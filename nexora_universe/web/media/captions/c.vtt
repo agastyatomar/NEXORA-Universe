@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 31, C. Low-level procedural programming with direct memory access via pointers.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Operating systems, drivers, and embedded firmware are written in C.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Syntax, memory, pointers, structs, compilation, Arrays and strings, malloc and free.
+
+00:00:15.000 --> 00:00:20.000
+Here is C in action. int x = 42; int *p = &x; printf("%d", *p);
+
+00:00:20.000 --> 00:00:25.000
+Stack, heap & pointer visualizer. After you complete C, install the next concept: nexora install cpp

@@ -1,0 +1,5 @@
+Concept 13, Regex. Pattern matching for validating, searching, and transforming text.
+Why it matters: Validating emails, extracting log dates, and sanitizing input use regular expressions.
+You'll learn: Patterns, groups, common use cases, Literals and anchors, Character classes, Quantifiers, Lookarounds.
+Here is Regex in action. /^[a-z0-9_]+@[a-z0-9.]+\.[a-z]{2,}$/i
+Live regex pattern tester. After you complete Regex, install the next concept: nexora install python

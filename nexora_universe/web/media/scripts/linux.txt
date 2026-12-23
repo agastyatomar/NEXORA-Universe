@@ -1,0 +1,5 @@
+Concept 9, Linux / Shell. The operating system powering servers, containers, Android, and supercomputers.
+Why it matters: Deploying a web app almost always means running commands on a Linux machine.
+You'll learn: Commands, files, permissions, pipes, scripting, Filesystem, Pipes and redirects.
+Here is Linux / Shell in action. ls -la, cd project, grep -R 'TODO' ., chmod +x run.sh
+Interactive command walkthrough. After you complete Linux / Shell, install the next concept: nexora install binary

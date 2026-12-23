@@ -1,0 +1,5 @@
+Concept 107, Haskell Basics. Pure functional language with strong static types and laziness.
+Why it matters: Compilers and financial engines use Haskell for correctness.
+You'll learn: Pure functions, types, recursion, Laziness, Monads intro.
+Here is Haskell Basics in action. doubleAll xs = map (*2) xs
+Boolean logic gate tester. After you complete Haskell Basics, install the next concept: nexora install elixir

@@ -1,0 +1,758 @@
+{
+  "id": "r",
+  "seq": 70,
+  "phase": 4,
+  "name": "R",
+  "category": "Backend",
+  "priority": "P3",
+  "plannedLevels": 20,
+  "nextId": "dart",
+  "nextName": "Dart",
+  "summary": "Language and environment built for statistics and data analysis.",
+  "whyItMatters": "Researchers and analysts use R for statistical modeling and plots.",
+  "tagline": "Language and environment built for statistics and data analysis.",
+  "topics": [
+    "Data analysis",
+    "vectors",
+    "data frames",
+    "plots",
+    "Base plotting",
+    " Packages",
+    "Statistics",
+    "R Markdown"
+  ],
+  "objectives": [
+    "Understand Data analysis",
+    "Understand vectors",
+    "Understand data frames",
+    "Understand plots",
+    "Understand Base plotting",
+    "Understand  Packages"
+  ],
+  "prerequisites": [
+    "Scala"
+  ],
+  "codeExample": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+  "simulation": {
+    "type": "chart",
+    "title": "Complexity / metrics chart"
+  },
+  "video": {
+    "file": "./media/videos/r.mp4",
+    "poster": "./media/posters/r.png",
+    "captions": "./media/captions/r.vtt",
+    "scriptFile": "./media/scripts/r.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #70  ·  PHASE 4 · PROFESSIONAL",
+        "title": "R",
+        "body": "Language and environment built for statistics and data analysis.",
+        "foot": "20 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use R",
+        "body": "Researchers and analysts use R for statistical modeling and plots.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Data analysis",
+          "vectors",
+          "data frames",
+          "plots",
+          "Base plotting",
+          " Packages",
+          "Statistics"
+        ],
+        "foot": "Study one concept at a time · 20 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "R in action",
+        "body": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Complexity / metrics chart",
+        "body": "After you complete R, install the next concept:",
+        "foot": "nexora install dart"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 70, R. Language and environment built for statistics and data analysis."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Researchers and analysts use R for statistical modeling and plots."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Data analysis, vectors, data frames, plots, Base plotting,  Packages, Statistics."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is R in action. summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Complexity / metrics chart. After you complete R, install the next concept: nexora install dart"
+      }
+    ],
+    "script": "Concept 70, R. Language and environment built for statistics and data analysis.\nWhy it matters: Researchers and analysts use R for statistical modeling and plots.\nYou'll learn: Data analysis, vectors, data frames, plots, Base plotting,  Packages, Statistics.\nHere is R in action. summary(mtcars); plot(mtcars$wt, mtcars$mpg)\nComplexity / metrics chart. After you complete R, install the next concept: nexora install dart"
+  },
+  "research": [
+    {
+      "title": "MDN Server-side Programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_server-side",
+      "note": "Canonical reference for R"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "note": "Canonical reference for R"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Data analysis",
+      "type": "video",
+      "topic": "Data analysis",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Data analysis within R.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Data analysis. Language and environment built for statistics and data analysis.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the Data analysis example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Data analysis?",
+        "options": [
+          "Ignore Data analysis and guess the output",
+          "Memorize syntax without testing Data analysis",
+          "Apply Data analysis only on desktop devices",
+          "Data analysis: Language and environment built for statistics and data analysis"
+        ],
+        "answer": 3,
+        "why": "Data analysis: Language and environment built for statistics and data analysis"
+      },
+      "hint": "Re-read the lesson on Data analysis; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Data analysis. Language and environment built for statistics and data analysis. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See vectors work",
+      "type": "simulation",
+      "topic": "vectors",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply vectors within R.",
+      "explanation": "Interact with the visual simulation to observe vectors step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the vectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust vectors?",
+        "options": [
+          "Ignore vectors and guess the output",
+          "Use vectors correctly and verify the result",
+          "Memorize syntax without testing vectors",
+          "Apply vectors only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use vectors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on vectors; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe vectors step by step. Open the Complexity / metrics chart below and observe the behavior. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first data frames example",
+      "type": "live example",
+      "topic": "data frames",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply data frames within R.",
+      "explanation": "Run and edit a real example of data frames in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the data frames example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the data frames example produce?",
+        "options": [
+          "Ignore data frames and guess the output",
+          "Memorize syntax without testing data frames",
+          "Apply data frames only on desktop devices",
+          "Use data frames correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use data frames correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on data frames; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of data frames in the live playground. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "plots in the real world",
+      "type": "real world",
+      "topic": "plots",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply plots within R.",
+      "explanation": "Connect plots to how real engineering teams use it in production. Researchers and analysts use R for statistical modeling and plots.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the plots example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on plots?",
+        "options": [
+          "Ignore plots and guess the output",
+          "Use plots correctly and verify the result",
+          "Memorize syntax without testing plots",
+          "Apply plots only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use plots correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on plots; look at the key idea example and the simulation.",
+      "solution": "Connect plots to how real engineering teams use it in production. Researchers and analysts use R for statistical modeling and plots. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Base plotting mistake",
+      "type": "bug hunt",
+      "topic": "Base plotting",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Base plotting within R.",
+      "explanation": "Find and fix a classic mistake developers make with Base plotting. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the Base plotting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Base plotting?",
+        "options": [
+          "Ignore Base plotting and guess the output",
+          "Memorize syntax without testing Base plotting",
+          "Apply Base plotting only on desktop devices",
+          "Use Base plotting correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Base plotting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Base plotting; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Base plotting. Classic pitfall: Forgetting to handle errors and timeouts. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice:  Packages",
+      "type": "practice",
+      "topic": " Packages",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply  Packages within R.",
+      "explanation": "Solve a hands-on task using  Packages and check your understanding. Apply  Packages to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the  Packages example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the  Packages task?",
+        "options": [
+          "Ignore  Packages and guess the output",
+          "Use  Packages correctly and verify the result",
+          "Memorize syntax without testing  Packages",
+          "Apply  Packages only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use  Packages correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on  Packages; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using  Packages and check your understanding. Apply  Packages to a small, concrete problem and verify the result. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Statistics checkpoint",
+      "type": "quiz",
+      "topic": "Statistics",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Statistics within R.",
+      "explanation": "Confirm you understand Statistics before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the Statistics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Statistics?",
+        "options": [
+          "Ignore Statistics and guess the output",
+          "Memorize syntax without testing Statistics",
+          "Apply Statistics only on desktop devices",
+          "Statistics: Language and environment built for statistics and data analysis"
+        ],
+        "answer": 3,
+        "why": "Statistics: Language and environment built for statistics and data analysis"
+      },
+      "hint": "Re-read the lesson on Statistics; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Statistics before moving on. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet R Markdown",
+      "type": "video",
+      "topic": "R Markdown",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply R Markdown within R.",
+      "explanation": "Watch the focused concept lesson to build the mental model of R Markdown. Language and environment built for statistics and data analysis.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the R Markdown example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use R Markdown?",
+        "options": [
+          "Ignore R Markdown and guess the output",
+          "Memorize syntax without testing R Markdown",
+          "R Markdown: Language and environment built for statistics and data analysis",
+          "Apply R Markdown only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "R Markdown: Language and environment built for statistics and data analysis"
+      },
+      "hint": "Re-read the lesson on R Markdown; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of R Markdown. Language and environment built for statistics and data analysis. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Data analysis work",
+      "type": "simulation",
+      "topic": "Data analysis",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Data analysis within R.",
+      "explanation": "Interact with the visual simulation to observe Data analysis step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the Data analysis example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Data analysis simulation demonstrate?",
+        "options": [
+          "Use Data analysis correctly and verify the result",
+          "Ignore Data analysis and guess the output",
+          "Memorize syntax without testing Data analysis",
+          "Apply Data analysis only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Data analysis correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Data analysis; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Data analysis step by step. Open the Complexity / metrics chart below and observe the behavior. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first vectors example",
+      "type": "live example",
+      "topic": "vectors",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply vectors within R.",
+      "explanation": "Run and edit a real example of vectors in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the vectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements vectors?",
+        "options": [
+          "Ignore vectors and guess the output",
+          "Memorize syntax without testing vectors",
+          "Use vectors correctly and verify the result",
+          "Apply vectors only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use vectors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on vectors; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of vectors in the live playground. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "data frames in the real world",
+      "type": "real world",
+      "topic": "data frames",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply data frames within R.",
+      "explanation": "Connect data frames to how real engineering teams use it in production. Researchers and analysts use R for statistical modeling and plots.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the data frames example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does data frames solve in production?",
+        "options": [
+          "Use data frames correctly and verify the result",
+          "Ignore data frames and guess the output",
+          "Memorize syntax without testing data frames",
+          "Apply data frames only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use data frames correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on data frames; look at the key idea example and the simulation.",
+      "solution": "Connect data frames to how real engineering teams use it in production. Researchers and analysts use R for statistical modeling and plots. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the plots mistake",
+      "type": "bug hunt",
+      "topic": "plots",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply plots within R.",
+      "explanation": "Find and fix a classic mistake developers make with plots. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the plots example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the plots example?",
+        "options": [
+          "Ignore plots and guess the output",
+          "Memorize syntax without testing plots",
+          "Use plots correctly and verify the result",
+          "Apply plots only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use plots correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on plots; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with plots. Classic pitfall: Trusting client input without validation. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Base plotting",
+      "type": "practice",
+      "topic": "Base plotting",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Base plotting within R.",
+      "explanation": "Solve a hands-on task using Base plotting and check your understanding. Apply Base plotting to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the Base plotting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Base plotting?",
+        "options": [
+          "Use Base plotting correctly and verify the result",
+          "Ignore Base plotting and guess the output",
+          "Memorize syntax without testing Base plotting",
+          "Apply Base plotting only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Base plotting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Base plotting; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Base plotting and check your understanding. Apply Base plotting to a small, concrete problem and verify the result. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": " Packages checkpoint",
+      "type": "quiz",
+      "topic": " Packages",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply  Packages within R.",
+      "explanation": "Confirm you understand  Packages before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the  Packages example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes  Packages?",
+        "options": [
+          "Ignore  Packages and guess the output",
+          "Memorize syntax without testing  Packages",
+          " Packages: Language and environment built for statistics and data analysis",
+          "Apply  Packages only on desktop devices"
+        ],
+        "answer": 2,
+        "why": " Packages: Language and environment built for statistics and data analysis"
+      },
+      "hint": "Re-read the lesson on  Packages; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand  Packages before moving on. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Statistics",
+      "type": "video",
+      "topic": "Statistics",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Statistics within R.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Statistics. Language and environment built for statistics and data analysis.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the Statistics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Statistics?",
+        "options": [
+          "Ignore Statistics and guess the output",
+          "Statistics: Language and environment built for statistics and data analysis",
+          "Memorize syntax without testing Statistics",
+          "Apply Statistics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Statistics: Language and environment built for statistics and data analysis"
+      },
+      "hint": "Re-read the lesson on Statistics; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Statistics. Language and environment built for statistics and data analysis. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See R Markdown work",
+      "type": "simulation",
+      "topic": "R Markdown",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply R Markdown within R.",
+      "explanation": "Interact with the visual simulation to observe R Markdown step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the R Markdown example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using R Markdown?",
+        "options": [
+          "Ignore R Markdown and guess the output",
+          "Memorize syntax without testing R Markdown",
+          "Apply R Markdown only on desktop devices",
+          "Use R Markdown correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use R Markdown correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on R Markdown; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe R Markdown step by step. Open the Complexity / metrics chart below and observe the behavior. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first Data analysis example",
+      "type": "live example",
+      "topic": "Data analysis",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Data analysis within R.",
+      "explanation": "Run and edit a real example of Data analysis in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the Data analysis example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Data analysis result?",
+        "options": [
+          "Ignore Data analysis and guess the output",
+          "Use Data analysis correctly and verify the result",
+          "Memorize syntax without testing Data analysis",
+          "Apply Data analysis only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Data analysis correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Data analysis; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Data analysis in the live playground. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "vectors in the real world",
+      "type": "real world",
+      "topic": "vectors",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply vectors within R.",
+      "explanation": "Connect vectors to how real engineering teams use it in production. Researchers and analysts use R for statistical modeling and plots.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the vectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is vectors commonly used?",
+        "options": [
+          "Ignore vectors and guess the output",
+          "Memorize syntax without testing vectors",
+          "Apply vectors only on desktop devices",
+          "Use vectors correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use vectors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on vectors; look at the key idea example and the simulation.",
+      "solution": "Connect vectors to how real engineering teams use it in production. Researchers and analysts use R for statistical modeling and plots. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the data frames mistake",
+      "type": "bug hunt",
+      "topic": "data frames",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply data frames within R.",
+      "explanation": "Find and fix a classic mistake developers make with data frames. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the data frames example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this data frames mistake?",
+        "options": [
+          "Ignore data frames and guess the output",
+          "Use data frames correctly and verify the result",
+          "Memorize syntax without testing data frames",
+          "Apply data frames only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use data frames correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on data frames; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with data frames. Classic pitfall: Blocking the event loop with heavy synchronous work. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: plots",
+      "type": "practice",
+      "topic": "plots",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply plots within R.",
+      "explanation": "Solve a hands-on task using plots and check your understanding. Apply plots to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "summary(mtcars); plot(mtcars$wt, mtcars$mpg)"
+      },
+      "task": "Try the plots example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your plots solution?",
+        "options": [
+          "Ignore plots and guess the output",
+          "Memorize syntax without testing plots",
+          "Apply plots only on desktop devices",
+          "Use plots correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use plots correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on plots; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using plots and check your understanding. Apply plots to a small, concrete problem and verify the result. summary(mtcars); plot(mtcars$wt, mtcars$mpg)",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Statistics?",
+      "options": [
+        "Ignore Statistics and guess the output",
+        "Memorize syntax without testing Statistics",
+        "Apply Statistics only on desktop devices",
+        "Statistics: Language and environment built for statistics and data analysis"
+      ],
+      "answer": 3,
+      "why": "Statistics: Language and environment built for statistics and data analysis"
+    },
+    {
+      "question": "Which best describes  Packages?",
+      "options": [
+        "Ignore  Packages and guess the output",
+        "Memorize syntax without testing  Packages",
+        " Packages: Language and environment built for statistics and data analysis",
+        "Apply  Packages only on desktop devices"
+      ],
+      "answer": 2,
+      "why": " Packages: Language and environment built for statistics and data analysis"
+    }
+  ]
+}

@@ -1,0 +1,757 @@
+{
+  "id": "programming-paradigms",
+  "seq": 84,
+  "phase": 4,
+  "name": "Programming Paradigms",
+  "category": "CS Fundamentals",
+  "priority": "P2",
+  "plannedLevels": 20,
+  "nextId": "grpc",
+  "nextName": "gRPC / Protobuf basics",
+  "summary": "Different ways to structure programs: OOP, functional, procedural, event-driven.",
+  "whyItMatters": "Choosing the right paradigm simplifies state, concurrency, and reuse.",
+  "tagline": "Different ways to structure programs: OOP, functional, procedural, event-driven.",
+  "topics": [
+    "OOP",
+    "functional",
+    "procedural",
+    "event-driven",
+    "Object-oriented",
+    "Declarative",
+    "Choosing a paradigm"
+  ],
+  "objectives": [
+    "Understand OOP",
+    "Understand functional",
+    "Understand procedural",
+    "Understand event-driven",
+    "Understand Object-oriented",
+    "Understand Declarative"
+  ],
+  "prerequisites": [
+    "Compilers & Interpreters"
+  ],
+  "codeExample": "OOP: objects · FP: pure functions · Event-driven: reactions",
+  "simulation": {
+    "type": "data",
+    "title": "Structured data inspector"
+  },
+  "video": {
+    "file": "./media/videos/programming-paradigms.mp4",
+    "poster": "./media/posters/programming-paradigms.png",
+    "captions": "./media/captions/programming-paradigms.vtt",
+    "scriptFile": "./media/scripts/programming-paradigms.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #84  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Programming Paradigms",
+        "body": "Different ways to structure programs: OOP, functional, procedural, event-driven.",
+        "foot": "20 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Programming Paradigms",
+        "body": "Choosing the right paradigm simplifies state, concurrency, and reuse.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "OOP",
+          "functional",
+          "procedural",
+          "event-driven",
+          "Object-oriented",
+          "Declarative",
+          "Choosing a paradigm"
+        ],
+        "foot": "Study one concept at a time · 20 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Programming Paradigms in action",
+        "body": "OOP: objects · FP: pure functions · Event-driven: reactions",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Structured data inspector",
+        "body": "After you complete Programming Paradigms, install the next concept:",
+        "foot": "nexora install grpc"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 84, Programming Paradigms. Different ways to structure programs: OOP, functional, procedural, event-driven."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Choosing the right paradigm simplifies state, concurrency, and reuse."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: OOP, functional, procedural, event-driven, Object-oriented, Declarative, Choosing a paradigm."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Programming Paradigms in action. OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Structured data inspector. After you complete Programming Paradigms, install the next concept: nexora install grpc"
+      }
+    ],
+    "script": "Concept 84, Programming Paradigms. Different ways to structure programs: OOP, functional, procedural, event-driven.\nWhy it matters: Choosing the right paradigm simplifies state, concurrency, and reuse.\nYou'll learn: OOP, functional, procedural, event-driven, Object-oriented, Declarative, Choosing a paradigm.\nHere is Programming Paradigms in action. OOP: objects · FP: pure functions · Event-driven: reactions\nStructured data inspector. After you complete Programming Paradigms, install the next concept: nexora install grpc"
+  },
+  "research": [
+    {
+      "title": "MIT OCW — Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "note": "Canonical reference for Programming Paradigms"
+    },
+    {
+      "title": "VisuAlgo — Visualize Data Structures",
+      "url": "https://visualgo.net/",
+      "note": "Canonical reference for Programming Paradigms"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet OOP",
+      "type": "video",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within Programming Paradigms.",
+      "explanation": "Watch the focused concept lesson to build the mental model of OOP. Different ways to structure programs: OOP, functional, procedural, event-driven.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of OOP?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "OOP: Different ways to structure programs: OOP, functional, procedural, event-driven",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "OOP: Different ways to structure programs: OOP, functional, procedural, event-driven"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of OOP. Different ways to structure programs: OOP, functional, procedural, event-driven. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 2,
+      "title": "See functional work",
+      "type": "simulation",
+      "topic": "functional",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply functional within Programming Paradigms.",
+      "explanation": "Interact with the visual simulation to observe functional step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the functional example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust functional?",
+        "options": [
+          "Ignore functional and guess the output",
+          "Memorize syntax without testing functional",
+          "Apply functional only on desktop devices",
+          "Use functional correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use functional correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on functional; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe functional step by step. Open the Structured data inspector below and observe the behavior. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 3,
+      "title": "Your first procedural example",
+      "type": "live example",
+      "topic": "procedural",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply procedural within Programming Paradigms.",
+      "explanation": "Run and edit a real example of procedural in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the procedural example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the procedural example produce?",
+        "options": [
+          "Ignore procedural and guess the output",
+          "Use procedural correctly and verify the result",
+          "Memorize syntax without testing procedural",
+          "Apply procedural only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use procedural correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on procedural; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of procedural in the live playground. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 4,
+      "title": "event-driven in the real world",
+      "type": "real world",
+      "topic": "event-driven",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply event-driven within Programming Paradigms.",
+      "explanation": "Connect event-driven to how real engineering teams use it in production. Choosing the right paradigm simplifies state, concurrency, and reuse.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the event-driven example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on event-driven?",
+        "options": [
+          "Ignore event-driven and guess the output",
+          "Memorize syntax without testing event-driven",
+          "Apply event-driven only on desktop devices",
+          "Use event-driven correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use event-driven correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on event-driven; look at the key idea example and the simulation.",
+      "solution": "Connect event-driven to how real engineering teams use it in production. Choosing the right paradigm simplifies state, concurrency, and reuse. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Object-oriented mistake",
+      "type": "bug hunt",
+      "topic": "Object-oriented",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Object-oriented within Programming Paradigms.",
+      "explanation": "Find and fix a classic mistake developers make with Object-oriented. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the Object-oriented example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Object-oriented?",
+        "options": [
+          "Ignore Object-oriented and guess the output",
+          "Use Object-oriented correctly and verify the result",
+          "Memorize syntax without testing Object-oriented",
+          "Apply Object-oriented only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Object-oriented correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Object-oriented; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Object-oriented. Classic pitfall: Ignoring worst-case complexity. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Declarative",
+      "type": "practice",
+      "topic": "Declarative",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Declarative within Programming Paradigms.",
+      "explanation": "Solve a hands-on task using Declarative and check your understanding. Apply Declarative to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the Declarative example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Declarative task?",
+        "options": [
+          "Ignore Declarative and guess the output",
+          "Memorize syntax without testing Declarative",
+          "Apply Declarative only on desktop devices",
+          "Use Declarative correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Declarative correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Declarative; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Declarative and check your understanding. Apply Declarative to a small, concrete problem and verify the result. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 7,
+      "title": "Choosing a paradigm checkpoint",
+      "type": "quiz",
+      "topic": "Choosing a paradigm",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Choosing a paradigm within Programming Paradigms.",
+      "explanation": "Confirm you understand Choosing a paradigm before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the Choosing a paradigm example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Choosing a paradigm?",
+        "options": [
+          "Ignore Choosing a paradigm and guess the output",
+          "Choosing a paradigm: Different ways to structure programs: OOP, functional, procedural, event-driven",
+          "Memorize syntax without testing Choosing a paradigm",
+          "Apply Choosing a paradigm only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Choosing a paradigm: Different ways to structure programs: OOP, functional, procedural, event-driven"
+      },
+      "hint": "Re-read the lesson on Choosing a paradigm; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Choosing a paradigm before moving on. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 8,
+      "title": "Meet OOP",
+      "type": "video",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within Programming Paradigms.",
+      "explanation": "Watch the focused concept lesson to build the mental model of OOP. Different ways to structure programs: OOP, functional, procedural, event-driven.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use OOP?",
+        "options": [
+          "OOP: Different ways to structure programs: OOP, functional, procedural, event-driven",
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "OOP: Different ways to structure programs: OOP, functional, procedural, event-driven"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of OOP. Different ways to structure programs: OOP, functional, procedural, event-driven. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 9,
+      "title": "See functional work",
+      "type": "simulation",
+      "topic": "functional",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply functional within Programming Paradigms.",
+      "explanation": "Interact with the visual simulation to observe functional step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the functional example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the functional simulation demonstrate?",
+        "options": [
+          "Ignore functional and guess the output",
+          "Memorize syntax without testing functional",
+          "Use functional correctly and verify the result",
+          "Apply functional only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use functional correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on functional; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe functional step by step. Open the Structured data inspector below and observe the behavior. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 10,
+      "title": "Your first procedural example",
+      "type": "live example",
+      "topic": "procedural",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply procedural within Programming Paradigms.",
+      "explanation": "Run and edit a real example of procedural in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the procedural example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements procedural?",
+        "options": [
+          "Use procedural correctly and verify the result",
+          "Ignore procedural and guess the output",
+          "Memorize syntax without testing procedural",
+          "Apply procedural only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use procedural correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on procedural; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of procedural in the live playground. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 11,
+      "title": "event-driven in the real world",
+      "type": "real world",
+      "topic": "event-driven",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply event-driven within Programming Paradigms.",
+      "explanation": "Connect event-driven to how real engineering teams use it in production. Choosing the right paradigm simplifies state, concurrency, and reuse.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the event-driven example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does event-driven solve in production?",
+        "options": [
+          "Ignore event-driven and guess the output",
+          "Memorize syntax without testing event-driven",
+          "Use event-driven correctly and verify the result",
+          "Apply event-driven only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use event-driven correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on event-driven; look at the key idea example and the simulation.",
+      "solution": "Connect event-driven to how real engineering teams use it in production. Choosing the right paradigm simplifies state, concurrency, and reuse. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Object-oriented mistake",
+      "type": "bug hunt",
+      "topic": "Object-oriented",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Object-oriented within Programming Paradigms.",
+      "explanation": "Find and fix a classic mistake developers make with Object-oriented. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the Object-oriented example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Object-oriented example?",
+        "options": [
+          "Use Object-oriented correctly and verify the result",
+          "Ignore Object-oriented and guess the output",
+          "Memorize syntax without testing Object-oriented",
+          "Apply Object-oriented only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Object-oriented correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Object-oriented; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Object-oriented. Classic pitfall: Off-by-one errors in loops and indices. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Declarative",
+      "type": "practice",
+      "topic": "Declarative",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Declarative within Programming Paradigms.",
+      "explanation": "Solve a hands-on task using Declarative and check your understanding. Apply Declarative to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the Declarative example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Declarative?",
+        "options": [
+          "Ignore Declarative and guess the output",
+          "Memorize syntax without testing Declarative",
+          "Use Declarative correctly and verify the result",
+          "Apply Declarative only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Declarative correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Declarative; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Declarative and check your understanding. Apply Declarative to a small, concrete problem and verify the result. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 20,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 14,
+      "title": "Choosing a paradigm checkpoint",
+      "type": "quiz",
+      "topic": "Choosing a paradigm",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Choosing a paradigm within Programming Paradigms.",
+      "explanation": "Confirm you understand Choosing a paradigm before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the Choosing a paradigm example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Choosing a paradigm?",
+        "options": [
+          "Choosing a paradigm: Different ways to structure programs: OOP, functional, procedural, event-driven",
+          "Ignore Choosing a paradigm and guess the output",
+          "Memorize syntax without testing Choosing a paradigm",
+          "Apply Choosing a paradigm only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Choosing a paradigm: Different ways to structure programs: OOP, functional, procedural, event-driven"
+      },
+      "hint": "Re-read the lesson on Choosing a paradigm; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Choosing a paradigm before moving on. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 22,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 15,
+      "title": "Meet OOP",
+      "type": "video",
+      "topic": "OOP",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within Programming Paradigms.",
+      "explanation": "Watch the focused concept lesson to build the mental model of OOP. Different ways to structure programs: OOP, functional, procedural, event-driven.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe OOP?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices",
+          "OOP: Different ways to structure programs: OOP, functional, procedural, event-driven"
+        ],
+        "answer": 3,
+        "why": "OOP: Different ways to structure programs: OOP, functional, procedural, event-driven"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of OOP. Different ways to structure programs: OOP, functional, procedural, event-driven. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 10,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 16,
+      "title": "See functional work",
+      "type": "simulation",
+      "topic": "functional",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply functional within Programming Paradigms.",
+      "explanation": "Interact with the visual simulation to observe functional step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the functional example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using functional?",
+        "options": [
+          "Ignore functional and guess the output",
+          "Use functional correctly and verify the result",
+          "Memorize syntax without testing functional",
+          "Apply functional only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use functional correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on functional; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe functional step by step. Open the Structured data inspector below and observe the behavior. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 12,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 17,
+      "title": "Your first procedural example",
+      "type": "live example",
+      "topic": "procedural",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply procedural within Programming Paradigms.",
+      "explanation": "Run and edit a real example of procedural in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the procedural example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the procedural result?",
+        "options": [
+          "Ignore procedural and guess the output",
+          "Memorize syntax without testing procedural",
+          "Apply procedural only on desktop devices",
+          "Use procedural correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use procedural correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on procedural; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of procedural in the live playground. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 14,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 18,
+      "title": "event-driven in the real world",
+      "type": "real world",
+      "topic": "event-driven",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply event-driven within Programming Paradigms.",
+      "explanation": "Connect event-driven to how real engineering teams use it in production. Choosing the right paradigm simplifies state, concurrency, and reuse.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the event-driven example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is event-driven commonly used?",
+        "options": [
+          "Ignore event-driven and guess the output",
+          "Use event-driven correctly and verify the result",
+          "Memorize syntax without testing event-driven",
+          "Apply event-driven only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use event-driven correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on event-driven; look at the key idea example and the simulation.",
+      "solution": "Connect event-driven to how real engineering teams use it in production. Choosing the right paradigm simplifies state, concurrency, and reuse. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 16,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Object-oriented mistake",
+      "type": "bug hunt",
+      "topic": "Object-oriented",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Object-oriented within Programming Paradigms.",
+      "explanation": "Find and fix a classic mistake developers make with Object-oriented. Classic pitfall: Choosing the wrong data structure for the access pattern.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the Object-oriented example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Object-oriented mistake?",
+        "options": [
+          "Ignore Object-oriented and guess the output",
+          "Memorize syntax without testing Object-oriented",
+          "Apply Object-oriented only on desktop devices",
+          "Use Object-oriented correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Object-oriented correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Object-oriented; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Object-oriented. Classic pitfall: Choosing the wrong data structure for the access pattern. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 18,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Declarative",
+      "type": "practice",
+      "topic": "Declarative",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Declarative within Programming Paradigms.",
+      "explanation": "Solve a hands-on task using Declarative and check your understanding. Apply Declarative to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "OOP: objects · FP: pure functions · Event-driven: reactions"
+      },
+      "task": "Try the Declarative example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Declarative solution?",
+        "options": [
+          "Ignore Declarative and guess the output",
+          "Use Declarative correctly and verify the result",
+          "Memorize syntax without testing Declarative",
+          "Apply Declarative only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Declarative correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Declarative; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Declarative and check your understanding. Apply Declarative to a small, concrete problem and verify the result. OOP: objects · FP: pure functions · Event-driven: reactions",
+      "xp": 20,
+      "commonMistake": "Ignoring worst-case complexity"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Choosing a paradigm?",
+      "options": [
+        "Ignore Choosing a paradigm and guess the output",
+        "Choosing a paradigm: Different ways to structure programs: OOP, functional, procedural, event-driven",
+        "Memorize syntax without testing Choosing a paradigm",
+        "Apply Choosing a paradigm only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Choosing a paradigm: Different ways to structure programs: OOP, functional, procedural, event-driven"
+    },
+    {
+      "question": "Which best describes Choosing a paradigm?",
+      "options": [
+        "Choosing a paradigm: Different ways to structure programs: OOP, functional, procedural, event-driven",
+        "Ignore Choosing a paradigm and guess the output",
+        "Memorize syntax without testing Choosing a paradigm",
+        "Apply Choosing a paradigm only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Choosing a paradigm: Different ways to structure programs: OOP, functional, procedural, event-driven"
+    }
+  ]
+}

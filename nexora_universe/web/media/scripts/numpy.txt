@@ -1,0 +1,5 @@
+Concept 95, NumPy. Fast numeric arrays and vectorized math for Python.
+Why it matters: All scientific Python libraries build on NumPy's ndarray.
+You'll learn: Arrays, operations, broadcasting, ndarray, Vectorization, Indexing, Linear algebra.
+Here is NumPy in action. import numpy as np, a = np.array([1,2,3]) * 2  # [2,4,6]
+Complexity / metrics chart. After you complete NumPy, install the next concept: nexora install pandas

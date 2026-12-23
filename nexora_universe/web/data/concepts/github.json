@@ -1,0 +1,609 @@
+{
+  "id": "github",
+  "seq": 8,
+  "phase": 1,
+  "name": "GitHub",
+  "category": "DevOps",
+  "priority": "P1",
+  "plannedLevels": 15,
+  "nextId": "linux",
+  "nextName": "Linux / Shell",
+  "summary": "Host Git repos, review pull requests, and automate workflows with the community.",
+  "whyItMatters": "Open-source projects accept fixes through issues and pull requests on GitHub.",
+  "tagline": "Host Git repos, review pull requests, and automate workflows with the community.",
+  "topics": [
+    "PRs",
+    "issues",
+    "actions",
+    "collaboration",
+    "Repositories",
+    "Pull requests",
+    "Code review",
+    "Actions automation",
+    "README and docs"
+  ],
+  "objectives": [
+    "Understand PRs",
+    "Understand issues",
+    "Understand actions",
+    "Understand collaboration",
+    "Understand Repositories",
+    "Understand Pull requests"
+  ],
+  "prerequisites": [
+    "Git"
+  ],
+  "codeExample": "git push origin main\n# Open a PR → review → merge",
+  "simulation": {
+    "type": "git",
+    "title": "Interactive commit & branch graph"
+  },
+  "video": {
+    "file": "./media/videos/github.mp4",
+    "poster": "./media/posters/github.png",
+    "captions": "./media/captions/github.vtt",
+    "scriptFile": "./media/scripts/github.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #8  ·  PHASE 1 · BASIC",
+        "title": "GitHub",
+        "body": "Host Git repos, review pull requests, and automate workflows with the community.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use GitHub",
+        "body": "Open-source projects accept fixes through issues and pull requests on GitHub.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "PRs",
+          "issues",
+          "actions",
+          "collaboration",
+          "Repositories",
+          "Pull requests",
+          "Code review"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "GitHub in action",
+        "body": "git push origin main\n# Open a PR → review → merge",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Interactive commit & branch graph",
+        "body": "After you complete GitHub, install the next concept:",
+        "foot": "nexora install linux"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 8, GitHub. Host Git repos, review pull requests, and automate workflows with the community."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Open-source projects accept fixes through issues and pull requests on GitHub."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: PRs, issues, actions, collaboration, Repositories, Pull requests, Code review."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is GitHub in action. git push origin main, # Open a PR → review → merge"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Interactive commit & branch graph. After you complete GitHub, install the next concept: nexora install linux"
+      }
+    ],
+    "script": "Concept 8, GitHub. Host Git repos, review pull requests, and automate workflows with the community.\nWhy it matters: Open-source projects accept fixes through issues and pull requests on GitHub.\nYou'll learn: PRs, issues, actions, collaboration, Repositories, Pull requests, Code review.\nHere is GitHub in action. git push origin main, # Open a PR → review → merge\nInteractive commit & branch graph. After you complete GitHub, install the next concept: nexora install linux"
+  },
+  "research": [
+    {
+      "title": "Docker Documentation",
+      "url": "https://docs.docker.com/",
+      "note": "Canonical reference for GitHub"
+    },
+    {
+      "title": "GitHub Actions Docs",
+      "url": "https://docs.github.com/en/actions",
+      "note": "Canonical reference for GitHub"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet PRs",
+      "type": "video",
+      "topic": "PRs",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply PRs within GitHub.",
+      "explanation": "Watch the focused concept lesson to build the mental model of PRs. Host Git repos, review pull requests, and automate workflows with the community.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the PRs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of PRs?",
+        "options": [
+          "Ignore PRs and guess the output",
+          "PRs: Host Git repos, review pull requests, and automate workflows with the community",
+          "Memorize syntax without testing PRs",
+          "Apply PRs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "PRs: Host Git repos, review pull requests, and automate workflows with the community"
+      },
+      "hint": "Re-read the lesson on PRs; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of PRs. Host Git repos, review pull requests, and automate workflows with the community. git push origin main\n# Open a PR → review → merge",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 2,
+      "title": "See issues work",
+      "type": "simulation",
+      "topic": "issues",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply issues within GitHub.",
+      "explanation": "Interact with the visual simulation to observe issues step by step. Open the Interactive commit & branch graph below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the issues example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust issues?",
+        "options": [
+          "Ignore issues and guess the output",
+          "Memorize syntax without testing issues",
+          "Apply issues only on desktop devices",
+          "Use issues correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use issues correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on issues; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe issues step by step. Open the Interactive commit & branch graph below and observe the behavior. git push origin main\n# Open a PR → review → merge",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 3,
+      "title": "Your first actions example",
+      "type": "live example",
+      "topic": "actions",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply actions within GitHub.",
+      "explanation": "Run and edit a real example of actions in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the actions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the actions example produce?",
+        "options": [
+          "Ignore actions and guess the output",
+          "Use actions correctly and verify the result",
+          "Memorize syntax without testing actions",
+          "Apply actions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use actions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on actions; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of actions in the live playground. git push origin main\n# Open a PR → review → merge",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 4,
+      "title": "collaboration in the real world",
+      "type": "real world",
+      "topic": "collaboration",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply collaboration within GitHub.",
+      "explanation": "Connect collaboration to how real engineering teams use it in production. Open-source projects accept fixes through issues and pull requests on GitHub.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the collaboration example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on collaboration?",
+        "options": [
+          "Ignore collaboration and guess the output",
+          "Memorize syntax without testing collaboration",
+          "Apply collaboration only on desktop devices",
+          "Use collaboration correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use collaboration correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on collaboration; look at the key idea example and the simulation.",
+      "solution": "Connect collaboration to how real engineering teams use it in production. Open-source projects accept fixes through issues and pull requests on GitHub. git push origin main\n# Open a PR → review → merge",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Repositories mistake",
+      "type": "bug hunt",
+      "topic": "Repositories",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Repositories within GitHub.",
+      "explanation": "Find and fix a classic mistake developers make with Repositories. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the Repositories example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Repositories?",
+        "options": [
+          "Ignore Repositories and guess the output",
+          "Use Repositories correctly and verify the result",
+          "Memorize syntax without testing Repositories",
+          "Apply Repositories only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Repositories correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Repositories; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Repositories. Classic pitfall: Not pinning dependency versions. git push origin main\n# Open a PR → review → merge",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Pull requests",
+      "type": "practice",
+      "topic": "Pull requests",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Pull requests within GitHub.",
+      "explanation": "Solve a hands-on task using Pull requests and check your understanding. Apply Pull requests to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the Pull requests example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Pull requests task?",
+        "options": [
+          "Ignore Pull requests and guess the output",
+          "Memorize syntax without testing Pull requests",
+          "Apply Pull requests only on desktop devices",
+          "Use Pull requests correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Pull requests correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pull requests; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Pull requests and check your understanding. Apply Pull requests to a small, concrete problem and verify the result. git push origin main\n# Open a PR → review → merge",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 7,
+      "title": "Code review checkpoint",
+      "type": "quiz",
+      "topic": "Code review",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Code review within GitHub.",
+      "explanation": "Confirm you understand Code review before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the Code review example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Code review?",
+        "options": [
+          "Ignore Code review and guess the output",
+          "Code review: Host Git repos, review pull requests, and automate workflows with the community",
+          "Memorize syntax without testing Code review",
+          "Apply Code review only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Code review: Host Git repos, review pull requests, and automate workflows with the community"
+      },
+      "hint": "Re-read the lesson on Code review; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Code review before moving on. git push origin main\n# Open a PR → review → merge",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 8,
+      "title": "Meet Actions automation",
+      "type": "video",
+      "topic": "Actions automation",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Actions automation within GitHub.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Actions automation. Host Git repos, review pull requests, and automate workflows with the community.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the Actions automation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Actions automation?",
+        "options": [
+          "Actions automation: Host Git repos, review pull requests, and automate workflows with the community",
+          "Ignore Actions automation and guess the output",
+          "Memorize syntax without testing Actions automation",
+          "Apply Actions automation only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Actions automation: Host Git repos, review pull requests, and automate workflows with the community"
+      },
+      "hint": "Re-read the lesson on Actions automation; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Actions automation. Host Git repos, review pull requests, and automate workflows with the community. git push origin main\n# Open a PR → review → merge",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 9,
+      "title": "See README and docs work",
+      "type": "simulation",
+      "topic": "README and docs",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply README and docs within GitHub.",
+      "explanation": "Interact with the visual simulation to observe README and docs step by step. Open the Interactive commit & branch graph below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the README and docs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the README and docs simulation demonstrate?",
+        "options": [
+          "Ignore README and docs and guess the output",
+          "Memorize syntax without testing README and docs",
+          "Use README and docs correctly and verify the result",
+          "Apply README and docs only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use README and docs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on README and docs; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe README and docs step by step. Open the Interactive commit & branch graph below and observe the behavior. git push origin main\n# Open a PR → review → merge",
+      "xp": 12,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 10,
+      "title": "Your first PRs example",
+      "type": "live example",
+      "topic": "PRs",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply PRs within GitHub.",
+      "explanation": "Run and edit a real example of PRs in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the PRs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements PRs?",
+        "options": [
+          "Use PRs correctly and verify the result",
+          "Ignore PRs and guess the output",
+          "Memorize syntax without testing PRs",
+          "Apply PRs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use PRs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on PRs; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of PRs in the live playground. git push origin main\n# Open a PR → review → merge",
+      "xp": 14,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 11,
+      "title": "issues in the real world",
+      "type": "real world",
+      "topic": "issues",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply issues within GitHub.",
+      "explanation": "Connect issues to how real engineering teams use it in production. Open-source projects accept fixes through issues and pull requests on GitHub.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the issues example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does issues solve in production?",
+        "options": [
+          "Ignore issues and guess the output",
+          "Memorize syntax without testing issues",
+          "Use issues correctly and verify the result",
+          "Apply issues only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use issues correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on issues; look at the key idea example and the simulation.",
+      "solution": "Connect issues to how real engineering teams use it in production. Open-source projects accept fixes through issues and pull requests on GitHub. git push origin main\n# Open a PR → review → merge",
+      "xp": 16,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 12,
+      "title": "Spot the actions mistake",
+      "type": "bug hunt",
+      "topic": "actions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply actions within GitHub.",
+      "explanation": "Find and fix a classic mistake developers make with actions. Classic pitfall: Committing secrets to the repository.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the actions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the actions example?",
+        "options": [
+          "Use actions correctly and verify the result",
+          "Ignore actions and guess the output",
+          "Memorize syntax without testing actions",
+          "Apply actions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use actions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on actions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with actions. Classic pitfall: Committing secrets to the repository. git push origin main\n# Open a PR → review → merge",
+      "xp": 18,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 13,
+      "title": "Practice: collaboration",
+      "type": "practice",
+      "topic": "collaboration",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply collaboration within GitHub.",
+      "explanation": "Solve a hands-on task using collaboration and check your understanding. Apply collaboration to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the collaboration example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for collaboration?",
+        "options": [
+          "Ignore collaboration and guess the output",
+          "Memorize syntax without testing collaboration",
+          "Use collaboration correctly and verify the result",
+          "Apply collaboration only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use collaboration correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on collaboration; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using collaboration and check your understanding. Apply collaboration to a small, concrete problem and verify the result. git push origin main\n# Open a PR → review → merge",
+      "xp": 20,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 14,
+      "title": "Repositories checkpoint",
+      "type": "quiz",
+      "topic": "Repositories",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Repositories within GitHub.",
+      "explanation": "Confirm you understand Repositories before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the Repositories example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Repositories?",
+        "options": [
+          "Repositories: Host Git repos, review pull requests, and automate workflows with the community",
+          "Ignore Repositories and guess the output",
+          "Memorize syntax without testing Repositories",
+          "Apply Repositories only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Repositories: Host Git repos, review pull requests, and automate workflows with the community"
+      },
+      "hint": "Re-read the lesson on Repositories; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Repositories before moving on. git push origin main\n# Open a PR → review → merge",
+      "xp": 22,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 15,
+      "title": "Meet Pull requests",
+      "type": "video",
+      "topic": "Pull requests",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Pull requests within GitHub.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Pull requests. Host Git repos, review pull requests, and automate workflows with the community.",
+      "example": {
+        "lang": "text",
+        "code": "git push origin main\n# Open a PR → review → merge"
+      },
+      "task": "Try the Pull requests example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Pull requests?",
+        "options": [
+          "Ignore Pull requests and guess the output",
+          "Memorize syntax without testing Pull requests",
+          "Apply Pull requests only on desktop devices",
+          "Pull requests: Host Git repos, review pull requests, and automate workflows with the community"
+        ],
+        "answer": 3,
+        "why": "Pull requests: Host Git repos, review pull requests, and automate workflows with the community"
+      },
+      "hint": "Re-read the lesson on Pull requests; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Pull requests. Host Git repos, review pull requests, and automate workflows with the community. git push origin main\n# Open a PR → review → merge",
+      "xp": 10,
+      "commonMistake": "Committing secrets to the repository"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Code review?",
+      "options": [
+        "Ignore Code review and guess the output",
+        "Code review: Host Git repos, review pull requests, and automate workflows with the community",
+        "Memorize syntax without testing Code review",
+        "Apply Code review only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Code review: Host Git repos, review pull requests, and automate workflows with the community"
+    },
+    {
+      "question": "Which best describes Repositories?",
+      "options": [
+        "Repositories: Host Git repos, review pull requests, and automate workflows with the community",
+        "Ignore Repositories and guess the output",
+        "Memorize syntax without testing Repositories",
+        "Apply Repositories only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Repositories: Host Git repos, review pull requests, and automate workflows with the community"
+    }
+  ]
+}

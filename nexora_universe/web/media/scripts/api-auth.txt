@@ -1,0 +1,5 @@
+Concept 47, API Authentication. Secure API calls with keys, tokens, scopes, and rotation.
+Why it matters: Third-party integrations use scoped API keys that can be revoked safely.
+You'll learn: API keys, OAuth, JWT flows, Bearer tokens, Scopes, Key rotation, Rate limits.
+Here is API Authentication in action. X-API-Key: ****, # never commit keys to Git
+Request threat & defense simulator. After you complete API Authentication, install the next concept: nexora install postgresql

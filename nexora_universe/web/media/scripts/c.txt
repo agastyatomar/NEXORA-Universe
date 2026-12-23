@@ -1,0 +1,5 @@
+Concept 31, C. Low-level procedural programming with direct memory access via pointers.
+Why it matters: Operating systems, drivers, and embedded firmware are written in C.
+You'll learn: Syntax, memory, pointers, structs, compilation, Arrays and strings, malloc and free.
+Here is C in action. int x = 42; int *p = &x; printf("%d", *p);
+Stack, heap & pointer visualizer. After you complete C, install the next concept: nexora install cpp

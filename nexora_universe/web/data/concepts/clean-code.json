@@ -1,0 +1,609 @@
+{
+  "id": "clean-code",
+  "seq": 59,
+  "phase": 3,
+  "name": "Clean Code & Refactoring",
+  "category": "Software Engineering",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "build-projects",
+  "nextName": "Build Real Projects",
+  "summary": "Write code humans can read, change, and trust.",
+  "whyItMatters": "Clear names and small functions cut bugs and onboarding time.",
+  "tagline": "Write code humans can read, change, and trust.",
+  "topics": [
+    "Naming",
+    "functions",
+    "smells",
+    "refactors",
+    "Small functions",
+    "Comments",
+    "DRY",
+    "Code smells",
+    "Refactoring"
+  ],
+  "objectives": [
+    "Understand Naming",
+    "Understand functions",
+    "Understand smells",
+    "Understand refactors",
+    "Understand Small functions",
+    "Understand Comments"
+  ],
+  "prerequisites": [
+    "Web Animation"
+  ],
+  "codeExample": "function calculateTotal(items) { /* one clear job */ }",
+  "simulation": {
+    "type": "debug",
+    "title": "Error trace & breakpoint walkthrough"
+  },
+  "video": {
+    "file": "./media/videos/clean-code.mp4",
+    "poster": "./media/posters/clean-code.png",
+    "captions": "./media/captions/clean-code.vtt",
+    "scriptFile": "./media/scripts/clean-code.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #59  ·  PHASE 3 · ADVANCED",
+        "title": "Clean Code & Refactoring",
+        "body": "Write code humans can read, change, and trust.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Clean Code & Refactoring",
+        "body": "Clear names and small functions cut bugs and onboarding time.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Naming",
+          "functions",
+          "smells",
+          "refactors",
+          "Small functions",
+          "Comments",
+          "DRY"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Clean Code & Refactoring in action",
+        "body": "function calculateTotal(items) { /* one clear job */ }",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Error trace & breakpoint walkthrough",
+        "body": "After you complete Clean Code & Refactoring, install the next concept:",
+        "foot": "nexora install build-projects"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 59, Clean Code & Refactoring. Write code humans can read, change, and trust."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Clear names and small functions cut bugs and onboarding time."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Naming, functions, smells, refactors, Small functions, Comments, DRY."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Clean Code & Refactoring in action. function calculateTotal(items) { /* one clear job */ }"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Error trace & breakpoint walkthrough. After you complete Clean Code & Refactoring, install the next concept: nexora install build-projects"
+      }
+    ],
+    "script": "Concept 59, Clean Code & Refactoring. Write code humans can read, change, and trust.\nWhy it matters: Clear names and small functions cut bugs and onboarding time.\nYou'll learn: Naming, functions, smells, refactors, Small functions, Comments, DRY.\nHere is Clean Code & Refactoring in action. function calculateTotal(items) { /* one clear job */ }\nError trace & breakpoint walkthrough. After you complete Clean Code & Refactoring, install the next concept: nexora install build-projects"
+  },
+  "research": [
+    {
+      "title": "Martin Fowler — Refactoring",
+      "url": "https://refactoring.com/",
+      "note": "Canonical reference for Clean Code & Refactoring"
+    },
+    {
+      "title": "Google Engineering Practices",
+      "url": "https://google.github.io/eng-practices/",
+      "note": "Canonical reference for Clean Code & Refactoring"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Naming",
+      "type": "video",
+      "topic": "Naming",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Naming within Clean Code & Refactoring.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Naming. Write code humans can read, change, and trust.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the Naming example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Naming?",
+        "options": [
+          "Naming: Write code humans can read, change, and trust",
+          "Ignore Naming and guess the output",
+          "Memorize syntax without testing Naming",
+          "Apply Naming only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Naming: Write code humans can read, change, and trust"
+      },
+      "hint": "Re-read the lesson on Naming; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Naming. Write code humans can read, change, and trust. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 10,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 2,
+      "title": "See functions work",
+      "type": "simulation",
+      "topic": "functions",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply functions within Clean Code & Refactoring.",
+      "explanation": "Interact with the visual simulation to observe functions step by step. Open the Error trace & breakpoint walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust functions?",
+        "options": [
+          "Ignore functions and guess the output",
+          "Memorize syntax without testing functions",
+          "Use functions correctly and verify the result",
+          "Apply functions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on functions; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe functions step by step. Open the Error trace & breakpoint walkthrough below and observe the behavior. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 12,
+      "commonMistake": "Coupling modules tightly"
+    },
+    {
+      "num": 3,
+      "title": "Your first smells example",
+      "type": "live example",
+      "topic": "smells",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply smells within Clean Code & Refactoring.",
+      "explanation": "Run and edit a real example of smells in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the smells example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the smells example produce?",
+        "options": [
+          "Use smells correctly and verify the result",
+          "Ignore smells and guess the output",
+          "Memorize syntax without testing smells",
+          "Apply smells only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use smells correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on smells; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of smells in the live playground. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 14,
+      "commonMistake": "Writing clever code instead of readable code"
+    },
+    {
+      "num": 4,
+      "title": "refactors in the real world",
+      "type": "real world",
+      "topic": "refactors",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply refactors within Clean Code & Refactoring.",
+      "explanation": "Connect refactors to how real engineering teams use it in production. Clear names and small functions cut bugs and onboarding time.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the refactors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on refactors?",
+        "options": [
+          "Ignore refactors and guess the output",
+          "Memorize syntax without testing refactors",
+          "Use refactors correctly and verify the result",
+          "Apply refactors only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use refactors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on refactors; look at the key idea example and the simulation.",
+      "solution": "Connect refactors to how real engineering teams use it in production. Clear names and small functions cut bugs and onboarding time. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 16,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Small functions mistake",
+      "type": "bug hunt",
+      "topic": "Small functions",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Small functions within Clean Code & Refactoring.",
+      "explanation": "Find and fix a classic mistake developers make with Small functions. Classic pitfall: Coupling modules tightly.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the Small functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Small functions?",
+        "options": [
+          "Use Small functions correctly and verify the result",
+          "Ignore Small functions and guess the output",
+          "Memorize syntax without testing Small functions",
+          "Apply Small functions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Small functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Small functions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Small functions. Classic pitfall: Coupling modules tightly. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 18,
+      "commonMistake": "Coupling modules tightly"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Comments",
+      "type": "practice",
+      "topic": "Comments",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Comments within Clean Code & Refactoring.",
+      "explanation": "Solve a hands-on task using Comments and check your understanding. Apply Comments to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the Comments example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Comments task?",
+        "options": [
+          "Ignore Comments and guess the output",
+          "Memorize syntax without testing Comments",
+          "Use Comments correctly and verify the result",
+          "Apply Comments only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Comments correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Comments; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Comments and check your understanding. Apply Comments to a small, concrete problem and verify the result. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 20,
+      "commonMistake": "Writing clever code instead of readable code"
+    },
+    {
+      "num": 7,
+      "title": "DRY checkpoint",
+      "type": "quiz",
+      "topic": "DRY",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply DRY within Clean Code & Refactoring.",
+      "explanation": "Confirm you understand DRY before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the DRY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of DRY?",
+        "options": [
+          "DRY: Write code humans can read, change, and trust",
+          "Ignore DRY and guess the output",
+          "Memorize syntax without testing DRY",
+          "Apply DRY only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "DRY: Write code humans can read, change, and trust"
+      },
+      "hint": "Re-read the lesson on DRY; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand DRY before moving on. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 22,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 8,
+      "title": "Meet Code smells",
+      "type": "video",
+      "topic": "Code smells",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Code smells within Clean Code & Refactoring.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Code smells. Write code humans can read, change, and trust.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the Code smells example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Code smells?",
+        "options": [
+          "Ignore Code smells and guess the output",
+          "Memorize syntax without testing Code smells",
+          "Apply Code smells only on desktop devices",
+          "Code smells: Write code humans can read, change, and trust"
+        ],
+        "answer": 3,
+        "why": "Code smells: Write code humans can read, change, and trust"
+      },
+      "hint": "Re-read the lesson on Code smells; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Code smells. Write code humans can read, change, and trust. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 10,
+      "commonMistake": "Coupling modules tightly"
+    },
+    {
+      "num": 9,
+      "title": "See Refactoring work",
+      "type": "simulation",
+      "topic": "Refactoring",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Refactoring within Clean Code & Refactoring.",
+      "explanation": "Interact with the visual simulation to observe Refactoring step by step. Open the Error trace & breakpoint walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the Refactoring example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Refactoring simulation demonstrate?",
+        "options": [
+          "Ignore Refactoring and guess the output",
+          "Use Refactoring correctly and verify the result",
+          "Memorize syntax without testing Refactoring",
+          "Apply Refactoring only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Refactoring correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Refactoring; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Refactoring step by step. Open the Error trace & breakpoint walkthrough below and observe the behavior. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 12,
+      "commonMistake": "Writing clever code instead of readable code"
+    },
+    {
+      "num": 10,
+      "title": "Your first Naming example",
+      "type": "live example",
+      "topic": "Naming",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Naming within Clean Code & Refactoring.",
+      "explanation": "Run and edit a real example of Naming in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the Naming example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Naming?",
+        "options": [
+          "Ignore Naming and guess the output",
+          "Memorize syntax without testing Naming",
+          "Apply Naming only on desktop devices",
+          "Use Naming correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Naming correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Naming; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Naming in the live playground. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 14,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 11,
+      "title": "functions in the real world",
+      "type": "real world",
+      "topic": "functions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply functions within Clean Code & Refactoring.",
+      "explanation": "Connect functions to how real engineering teams use it in production. Clear names and small functions cut bugs and onboarding time.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does functions solve in production?",
+        "options": [
+          "Ignore functions and guess the output",
+          "Use functions correctly and verify the result",
+          "Memorize syntax without testing functions",
+          "Apply functions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on functions; look at the key idea example and the simulation.",
+      "solution": "Connect functions to how real engineering teams use it in production. Clear names and small functions cut bugs and onboarding time. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 16,
+      "commonMistake": "Coupling modules tightly"
+    },
+    {
+      "num": 12,
+      "title": "Spot the smells mistake",
+      "type": "bug hunt",
+      "topic": "smells",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply smells within Clean Code & Refactoring.",
+      "explanation": "Find and fix a classic mistake developers make with smells. Classic pitfall: Writing clever code instead of readable code.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the smells example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the smells example?",
+        "options": [
+          "Ignore smells and guess the output",
+          "Memorize syntax without testing smells",
+          "Apply smells only on desktop devices",
+          "Use smells correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use smells correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on smells; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with smells. Classic pitfall: Writing clever code instead of readable code. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 18,
+      "commonMistake": "Writing clever code instead of readable code"
+    },
+    {
+      "num": 13,
+      "title": "Practice: refactors",
+      "type": "practice",
+      "topic": "refactors",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply refactors within Clean Code & Refactoring.",
+      "explanation": "Solve a hands-on task using refactors and check your understanding. Apply refactors to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the refactors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for refactors?",
+        "options": [
+          "Ignore refactors and guess the output",
+          "Use refactors correctly and verify the result",
+          "Memorize syntax without testing refactors",
+          "Apply refactors only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use refactors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on refactors; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using refactors and check your understanding. Apply refactors to a small, concrete problem and verify the result. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 20,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 14,
+      "title": "Small functions checkpoint",
+      "type": "quiz",
+      "topic": "Small functions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Small functions within Clean Code & Refactoring.",
+      "explanation": "Confirm you understand Small functions before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the Small functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Small functions?",
+        "options": [
+          "Ignore Small functions and guess the output",
+          "Memorize syntax without testing Small functions",
+          "Apply Small functions only on desktop devices",
+          "Small functions: Write code humans can read, change, and trust"
+        ],
+        "answer": 3,
+        "why": "Small functions: Write code humans can read, change, and trust"
+      },
+      "hint": "Re-read the lesson on Small functions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Small functions before moving on. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 22,
+      "commonMistake": "Coupling modules tightly"
+    },
+    {
+      "num": 15,
+      "title": "Meet Comments",
+      "type": "video",
+      "topic": "Comments",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Comments within Clean Code & Refactoring.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Comments. Write code humans can read, change, and trust.",
+      "example": {
+        "lang": "text",
+        "code": "function calculateTotal(items) { /* one clear job */ }"
+      },
+      "task": "Try the Comments example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Comments?",
+        "options": [
+          "Ignore Comments and guess the output",
+          "Memorize syntax without testing Comments",
+          "Comments: Write code humans can read, change, and trust",
+          "Apply Comments only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Comments: Write code humans can read, change, and trust"
+      },
+      "hint": "Re-read the lesson on Comments; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Comments. Write code humans can read, change, and trust. function calculateTotal(items) { /* one clear job */ }",
+      "xp": 10,
+      "commonMistake": "Writing clever code instead of readable code"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of DRY?",
+      "options": [
+        "DRY: Write code humans can read, change, and trust",
+        "Ignore DRY and guess the output",
+        "Memorize syntax without testing DRY",
+        "Apply DRY only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "DRY: Write code humans can read, change, and trust"
+    },
+    {
+      "question": "Which best describes Small functions?",
+      "options": [
+        "Ignore Small functions and guess the output",
+        "Memorize syntax without testing Small functions",
+        "Apply Small functions only on desktop devices",
+        "Small functions: Write code humans can read, change, and trust"
+      ],
+      "answer": 3,
+      "why": "Small functions: Write code humans can read, change, and trust"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Concept 68, Swift. Safe, fast language for iOS, macOS, and server-side Swift.
+Why it matters: Every iPhone app is built with Swift and SwiftUI or UIKit.
+You'll learn: Syntax, optionals, structs, iOS basics, Value types, Protocols, Generics.
+Here is Swift in action. let name: String? = nil, print(name ?? 'guest')
+Stack, heap & pointer visualizer. After you complete Swift, install the next concept: nexora install scala

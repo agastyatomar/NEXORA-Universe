@@ -1,0 +1,446 @@
+{
+  "id": "secure-coding",
+  "seq": 116,
+  "phase": 4,
+  "name": "Secure Coding Practices",
+  "category": "Security",
+  "priority": "P2",
+  "plannedLevels": 10,
+  "nextId": "sql-analytics",
+  "nextName": "SQL for Data Analysis",
+  "summary": "Build safety into every line: validate input, protect secrets, fail safely.",
+  "whyItMatters": "Parameterized queries and output escaping prevent most web vulnerabilities.",
+  "tagline": "Build safety into every line: validate input, protect secrets, fail safely.",
+  "topics": [
+    "Validation",
+    "secrets",
+    "least privilege",
+    "Input validation",
+    "Output encoding",
+    "Dependencies",
+    "Error handling"
+  ],
+  "objectives": [
+    "Understand Validation",
+    "Understand secrets",
+    "Understand least privilege",
+    "Understand Input validation",
+    "Understand Output encoding",
+    "Understand Dependencies"
+  ],
+  "prerequisites": [
+    "Monitoring & Logging"
+  ],
+  "codeExample": "const safe = sanitize(input); // never trust external data",
+  "simulation": {
+    "type": "security",
+    "title": "Request threat & defense simulator"
+  },
+  "video": {
+    "file": "./media/videos/secure-coding.mp4",
+    "poster": "./media/posters/secure-coding.png",
+    "captions": "./media/captions/secure-coding.vtt",
+    "scriptFile": "./media/scripts/secure-coding.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #116  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Secure Coding Practices",
+        "body": "Build safety into every line: validate input, protect secrets, fail safely.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Secure Coding Practices",
+        "body": "Parameterized queries and output escaping prevent most web vulnerabilities.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Validation",
+          "secrets",
+          "least privilege",
+          "Input validation",
+          "Output encoding",
+          "Dependencies",
+          "Error handling"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Secure Coding Practices in action",
+        "body": "const safe = sanitize(input); // never trust external data",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Request threat & defense simulator",
+        "body": "After you complete Secure Coding Practices, install the next concept:",
+        "foot": "nexora install sql-analytics"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 116, Secure Coding Practices. Build safety into every line: validate input, protect secrets, fail safely."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Parameterized queries and output escaping prevent most web vulnerabilities."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Validation, secrets, least privilege, Input validation, Output encoding, Dependencies, Error handling."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Secure Coding Practices in action. const safe = sanitize(input); // never trust external data"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Request threat & defense simulator. After you complete Secure Coding Practices, install the next concept: nexora install sql-analytics"
+      }
+    ],
+    "script": "Concept 116, Secure Coding Practices. Build safety into every line: validate input, protect secrets, fail safely.\nWhy it matters: Parameterized queries and output escaping prevent most web vulnerabilities.\nYou'll learn: Validation, secrets, least privilege, Input validation, Output encoding, Dependencies, Error handling.\nHere is Secure Coding Practices in action. const safe = sanitize(input); // never trust external data\nRequest threat & defense simulator. After you complete Secure Coding Practices, install the next concept: nexora install sql-analytics"
+  },
+  "research": [
+    {
+      "title": "OWASP Top 10",
+      "url": "https://owasp.org/www-project-top-ten/",
+      "note": "Canonical reference for Secure Coding Practices"
+    },
+    {
+      "title": "MDN Web Security",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Security",
+      "note": "Canonical reference for Secure Coding Practices"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Validation",
+      "type": "video",
+      "topic": "Validation",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Validation within Secure Coding Practices.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Validation. Build safety into every line: validate input, protect secrets, fail safely.",
+      "example": {
+        "lang": "text",
+        "code": "const safe = sanitize(input); // never trust external data"
+      },
+      "task": "Try the Validation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Validation?",
+        "options": [
+          "Ignore Validation and guess the output",
+          "Validation: Build safety into every line: validate input, protect secrets, fail safely",
+          "Memorize syntax without testing Validation",
+          "Apply Validation only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Validation: Build safety into every line: validate input, protect secrets, fail safely"
+      },
+      "hint": "Re-read the lesson on Validation; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Validation. Build safety into every line: validate input, protect secrets, fail safely. const safe = sanitize(input); // never trust external data",
+      "xp": 10,
+      "commonMistake": "Rolling your own crypto instead of standard libraries"
+    },
+    {
+      "num": 2,
+      "title": "See secrets work",
+      "type": "simulation",
+      "topic": "secrets",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply secrets within Secure Coding Practices.",
+      "explanation": "Interact with the visual simulation to observe secrets step by step. Open the Request threat & defense simulator below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "const safe = sanitize(input); // never trust external data"
+      },
+      "task": "Try the secrets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust secrets?",
+        "options": [
+          "Ignore secrets and guess the output",
+          "Memorize syntax without testing secrets",
+          "Apply secrets only on desktop devices",
+          "Use secrets correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use secrets correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on secrets; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe secrets step by step. Open the Request threat & defense simulator below and observe the behavior. const safe = sanitize(input); // never trust external data",
+      "xp": 12,
+      "commonMistake": "Using broad permissions instead of least privilege"
+    },
+    {
+      "num": 3,
+      "title": "Your first least privilege example",
+      "type": "live example",
+      "topic": "least privilege",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply least privilege within Secure Coding Practices.",
+      "explanation": "Run and edit a real example of least privilege in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "const safe = sanitize(input); // never trust external data"
+      },
+      "task": "Try the least privilege example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the least privilege example produce?",
+        "options": [
+          "Ignore least privilege and guess the output",
+          "Use least privilege correctly and verify the result",
+          "Memorize syntax without testing least privilege",
+          "Apply least privilege only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use least privilege correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on least privilege; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of least privilege in the live playground. const safe = sanitize(input); // never trust external data",
+      "xp": 14,
+      "commonMistake": "Trusting user input or hiding secrets in client code"
+    },
+    {
+      "num": 4,
+      "title": "Input validation in the real world",
+      "type": "real world",
+      "topic": "Input validation",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Input validation within Secure Coding Practices.",
+      "explanation": "Connect Input validation to how real engineering teams use it in production. Parameterized queries and output escaping prevent most web vulnerabilities.",
+      "example": {
+        "lang": "text",
+        "code": "const safe = sanitize(input); // never trust external data"
+      },
+      "task": "Try the Input validation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Input validation?",
+        "options": [
+          "Ignore Input validation and guess the output",
+          "Memorize syntax without testing Input validation",
+          "Apply Input validation only on desktop devices",
+          "Use Input validation correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Input validation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Input validation; look at the key idea example and the simulation.",
+      "solution": "Connect Input validation to how real engineering teams use it in production. Parameterized queries and output escaping prevent most web vulnerabilities. const safe = sanitize(input); // never trust external data",
+      "xp": 16,
+      "commonMistake": "Rolling your own crypto instead of standard libraries"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Output encoding mistake",
+      "type": "bug hunt",
+      "topic": "Output encoding",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Output encoding within Secure Coding Practices.",
+      "explanation": "Find and fix a classic mistake developers make with Output encoding. Classic pitfall: Using broad permissions instead of least privilege.",
+      "example": {
+        "lang": "text",
+        "code": "const safe = sanitize(input); // never trust external data"
+      },
+      "task": "Try the Output encoding example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Output encoding?",
+        "options": [
+          "Ignore Output encoding and guess the output",
+          "Use Output encoding correctly and verify the result",
+          "Memorize syntax without testing Output encoding",
+          "Apply Output encoding only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Output encoding correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Output encoding; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Output encoding. Classic pitfall: Using broad permissions instead of least privilege. const safe = sanitize(input); // never trust external data",
+      "xp": 18,
+      "commonMistake": "Using broad permissions instead of least privilege"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Dependencies",
+      "type": "practice",
+      "topic": "Dependencies",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Dependencies within Secure Coding Practices.",
+      "explanation": "Solve a hands-on task using Dependencies and check your understanding. Apply Dependencies to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "const safe = sanitize(input); // never trust external data"
+      },
+      "task": "Try the Dependencies example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Dependencies task?",
+        "options": [
+          "Ignore Dependencies and guess the output",
+          "Memorize syntax without testing Dependencies",
+          "Apply Dependencies only on desktop devices",
+          "Use Dependencies correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Dependencies correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Dependencies; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Dependencies and check your understanding. Apply Dependencies to a small, concrete problem and verify the result. const safe = sanitize(input); // never trust external data",
+      "xp": 20,
+      "commonMistake": "Trusting user input or hiding secrets in client code"
+    },
+    {
+      "num": 7,
+      "title": "Error handling checkpoint",
+      "type": "quiz",
+      "topic": "Error handling",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Error handling within Secure Coding Practices.",
+      "explanation": "Confirm you understand Error handling before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "const safe = sanitize(input); // never trust external data"
+      },
+      "task": "Try the Error handling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Error handling?",
+        "options": [
+          "Ignore Error handling and guess the output",
+          "Error handling: Build safety into every line: validate input, protect secrets, fail safely",
+          "Memorize syntax without testing Error handling",
+          "Apply Error handling only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Error handling: Build safety into every line: validate input, protect secrets, fail safely"
+      },
+      "hint": "Re-read the lesson on Error handling; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Error handling before moving on. const safe = sanitize(input); // never trust external data",
+      "xp": 22,
+      "commonMistake": "Rolling your own crypto instead of standard libraries"
+    },
+    {
+      "num": 8,
+      "title": "Meet Validation",
+      "type": "video",
+      "topic": "Validation",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Validation within Secure Coding Practices.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Validation. Build safety into every line: validate input, protect secrets, fail safely.",
+      "example": {
+        "lang": "text",
+        "code": "const safe = sanitize(input); // never trust external data"
+      },
+      "task": "Try the Validation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Validation?",
+        "options": [
+          "Validation: Build safety into every line: validate input, protect secrets, fail safely",
+          "Ignore Validation and guess the output",
+          "Memorize syntax without testing Validation",
+          "Apply Validation only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Validation: Build safety into every line: validate input, protect secrets, fail safely"
+      },
+      "hint": "Re-read the lesson on Validation; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Validation. Build safety into every line: validate input, protect secrets, fail safely. const safe = sanitize(input); // never trust external data",
+      "xp": 10,
+      "commonMistake": "Using broad permissions instead of least privilege"
+    },
+    {
+      "num": 9,
+      "title": "See secrets work",
+      "type": "simulation",
+      "topic": "secrets",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply secrets within Secure Coding Practices.",
+      "explanation": "Interact with the visual simulation to observe secrets step by step. Open the Request threat & defense simulator below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "const safe = sanitize(input); // never trust external data"
+      },
+      "task": "Try the secrets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the secrets simulation demonstrate?",
+        "options": [
+          "Ignore secrets and guess the output",
+          "Memorize syntax without testing secrets",
+          "Use secrets correctly and verify the result",
+          "Apply secrets only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use secrets correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on secrets; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe secrets step by step. Open the Request threat & defense simulator below and observe the behavior. const safe = sanitize(input); // never trust external data",
+      "xp": 12,
+      "commonMistake": "Trusting user input or hiding secrets in client code"
+    },
+    {
+      "num": 10,
+      "title": "Your first least privilege example",
+      "type": "live example",
+      "topic": "least privilege",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply least privilege within Secure Coding Practices.",
+      "explanation": "Run and edit a real example of least privilege in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "const safe = sanitize(input); // never trust external data"
+      },
+      "task": "Try the least privilege example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements least privilege?",
+        "options": [
+          "Use least privilege correctly and verify the result",
+          "Ignore least privilege and guess the output",
+          "Memorize syntax without testing least privilege",
+          "Apply least privilege only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use least privilege correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on least privilege; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of least privilege in the live playground. const safe = sanitize(input); // never trust external data",
+      "xp": 14,
+      "commonMistake": "Rolling your own crypto instead of standard libraries"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Error handling?",
+      "options": [
+        "Ignore Error handling and guess the output",
+        "Error handling: Build safety into every line: validate input, protect secrets, fail safely",
+        "Memorize syntax without testing Error handling",
+        "Apply Error handling only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Error handling: Build safety into every line: validate input, protect secrets, fail safely"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 117, SQL for Data Analysis. Use SQL to answer business questions with aggregations and windows.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Growth teams compute retention and cohorts directly in the warehouse.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Analytics queries, windows basics, Aggregations, Window functions, Cohorts, CTEs, Pivot.
+
+00:00:15.000 --> 00:00:20.000
+Here is SQL for Data Analysis in action. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales
+
+00:00:20.000 --> 00:00:25.000
+Live SQL query runner (toy database). After you complete SQL for Data Analysis, install the next concept: nexora install mobile-ui-ux

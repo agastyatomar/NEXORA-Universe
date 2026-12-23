@@ -1,0 +1,607 @@
+{
+  "id": "compilers",
+  "seq": 83,
+  "phase": 4,
+  "name": "Compilers & Interpreters",
+  "category": "CS Fundamentals",
+  "priority": "P3",
+  "plannedLevels": 15,
+  "nextId": "programming-paradigms",
+  "nextName": "Programming Paradigms",
+  "summary": "Translate source code into executable instructions through parsing and codegen.",
+  "whyItMatters": "Every language toolchain lexes, parses, optimizes, and emits code.",
+  "tagline": "Translate source code into executable instructions through parsing and codegen.",
+  "topics": [
+    "Parsing",
+    "AST",
+    "compile vs interpret basics",
+    "Lexing",
+    "Semantic analysis",
+    "Optimization",
+    "Code generation"
+  ],
+  "objectives": [
+    "Understand Parsing",
+    "Understand AST",
+    "Understand compile vs interpret basics",
+    "Understand Lexing",
+    "Understand Semantic analysis",
+    "Understand Optimization"
+  ],
+  "prerequisites": [
+    "React Native"
+  ],
+  "codeExample": "source → tokens → AST → IR → machine code",
+  "simulation": {
+    "type": "pipeline",
+    "title": "Build / CI pipeline flow"
+  },
+  "video": {
+    "file": "./media/videos/compilers.mp4",
+    "poster": "./media/posters/compilers.png",
+    "captions": "./media/captions/compilers.vtt",
+    "scriptFile": "./media/scripts/compilers.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #83  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Compilers & Interpreters",
+        "body": "Translate source code into executable instructions through parsing and codegen.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Compilers & Interpreters",
+        "body": "Every language toolchain lexes, parses, optimizes, and emits code.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Parsing",
+          "AST",
+          "compile vs interpret basics",
+          "Lexing",
+          "Semantic analysis",
+          "Optimization",
+          "Code generation"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Compilers & Interpreters in action",
+        "body": "source → tokens → AST → IR → machine code",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Build / CI pipeline flow",
+        "body": "After you complete Compilers & Interpreters, install the next concept:",
+        "foot": "nexora install programming-paradigms"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 83, Compilers & Interpreters. Translate source code into executable instructions through parsing and codegen."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Every language toolchain lexes, parses, optimizes, and emits code."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Parsing, AST, compile vs interpret basics, Lexing, Semantic analysis, Optimization, Code generation."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Compilers & Interpreters in action. source → tokens → AST → IR → machine code"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Build / CI pipeline flow. After you complete Compilers & Interpreters, install the next concept: nexora install programming-paradigms"
+      }
+    ],
+    "script": "Concept 83, Compilers & Interpreters. Translate source code into executable instructions through parsing and codegen.\nWhy it matters: Every language toolchain lexes, parses, optimizes, and emits code.\nYou'll learn: Parsing, AST, compile vs interpret basics, Lexing, Semantic analysis, Optimization, Code generation.\nHere is Compilers & Interpreters in action. source → tokens → AST → IR → machine code\nBuild / CI pipeline flow. After you complete Compilers & Interpreters, install the next concept: nexora install programming-paradigms"
+  },
+  "research": [
+    {
+      "title": "MIT OCW — Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "note": "Canonical reference for Compilers & Interpreters"
+    },
+    {
+      "title": "VisuAlgo — Visualize Data Structures",
+      "url": "https://visualgo.net/",
+      "note": "Canonical reference for Compilers & Interpreters"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Parsing",
+      "type": "video",
+      "topic": "Parsing",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Parsing within Compilers & Interpreters.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Parsing. Translate source code into executable instructions through parsing and codegen.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Parsing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Parsing?",
+        "options": [
+          "Parsing: Translate source code into executable instructions through parsing and codegen",
+          "Ignore Parsing and guess the output",
+          "Memorize syntax without testing Parsing",
+          "Apply Parsing only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Parsing: Translate source code into executable instructions through parsing and codegen"
+      },
+      "hint": "Re-read the lesson on Parsing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Parsing. Translate source code into executable instructions through parsing and codegen. source → tokens → AST → IR → machine code",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 2,
+      "title": "See AST work",
+      "type": "simulation",
+      "topic": "AST",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply AST within Compilers & Interpreters.",
+      "explanation": "Interact with the visual simulation to observe AST step by step. Open the Build / CI pipeline flow below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the AST example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust AST?",
+        "options": [
+          "Ignore AST and guess the output",
+          "Memorize syntax without testing AST",
+          "Use AST correctly and verify the result",
+          "Apply AST only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use AST correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on AST; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe AST step by step. Open the Build / CI pipeline flow below and observe the behavior. source → tokens → AST → IR → machine code",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 3,
+      "title": "Your first compile vs interpret basics example",
+      "type": "live example",
+      "topic": "compile vs interpret basics",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply compile vs interpret basics within Compilers & Interpreters.",
+      "explanation": "Run and edit a real example of compile vs interpret basics in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the compile vs interpret basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the compile vs interpret basics example produce?",
+        "options": [
+          "Use compile vs interpret basics correctly and verify the result",
+          "Ignore compile vs interpret basics and guess the output",
+          "Memorize syntax without testing compile vs interpret basics",
+          "Apply compile vs interpret basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use compile vs interpret basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on compile vs interpret basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of compile vs interpret basics in the live playground. source → tokens → AST → IR → machine code",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 4,
+      "title": "Lexing in the real world",
+      "type": "real world",
+      "topic": "Lexing",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Lexing within Compilers & Interpreters.",
+      "explanation": "Connect Lexing to how real engineering teams use it in production. Every language toolchain lexes, parses, optimizes, and emits code.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Lexing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Lexing?",
+        "options": [
+          "Ignore Lexing and guess the output",
+          "Memorize syntax without testing Lexing",
+          "Use Lexing correctly and verify the result",
+          "Apply Lexing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Lexing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Lexing; look at the key idea example and the simulation.",
+      "solution": "Connect Lexing to how real engineering teams use it in production. Every language toolchain lexes, parses, optimizes, and emits code. source → tokens → AST → IR → machine code",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Semantic analysis mistake",
+      "type": "bug hunt",
+      "topic": "Semantic analysis",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Semantic analysis within Compilers & Interpreters.",
+      "explanation": "Find and fix a classic mistake developers make with Semantic analysis. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Semantic analysis example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Semantic analysis?",
+        "options": [
+          "Use Semantic analysis correctly and verify the result",
+          "Ignore Semantic analysis and guess the output",
+          "Memorize syntax without testing Semantic analysis",
+          "Apply Semantic analysis only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Semantic analysis correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Semantic analysis; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Semantic analysis. Classic pitfall: Ignoring worst-case complexity. source → tokens → AST → IR → machine code",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Optimization",
+      "type": "practice",
+      "topic": "Optimization",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Optimization within Compilers & Interpreters.",
+      "explanation": "Solve a hands-on task using Optimization and check your understanding. Apply Optimization to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Optimization example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Optimization task?",
+        "options": [
+          "Ignore Optimization and guess the output",
+          "Memorize syntax without testing Optimization",
+          "Use Optimization correctly and verify the result",
+          "Apply Optimization only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Optimization correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Optimization; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Optimization and check your understanding. Apply Optimization to a small, concrete problem and verify the result. source → tokens → AST → IR → machine code",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 7,
+      "title": "Code generation checkpoint",
+      "type": "quiz",
+      "topic": "Code generation",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Code generation within Compilers & Interpreters.",
+      "explanation": "Confirm you understand Code generation before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Code generation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Code generation?",
+        "options": [
+          "Code generation: Translate source code into executable instructions through parsing and codegen",
+          "Ignore Code generation and guess the output",
+          "Memorize syntax without testing Code generation",
+          "Apply Code generation only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Code generation: Translate source code into executable instructions through parsing and codegen"
+      },
+      "hint": "Re-read the lesson on Code generation; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Code generation before moving on. source → tokens → AST → IR → machine code",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 8,
+      "title": "Meet Parsing",
+      "type": "video",
+      "topic": "Parsing",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Parsing within Compilers & Interpreters.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Parsing. Translate source code into executable instructions through parsing and codegen.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Parsing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Parsing?",
+        "options": [
+          "Ignore Parsing and guess the output",
+          "Memorize syntax without testing Parsing",
+          "Apply Parsing only on desktop devices",
+          "Parsing: Translate source code into executable instructions through parsing and codegen"
+        ],
+        "answer": 3,
+        "why": "Parsing: Translate source code into executable instructions through parsing and codegen"
+      },
+      "hint": "Re-read the lesson on Parsing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Parsing. Translate source code into executable instructions through parsing and codegen. source → tokens → AST → IR → machine code",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 9,
+      "title": "See AST work",
+      "type": "simulation",
+      "topic": "AST",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply AST within Compilers & Interpreters.",
+      "explanation": "Interact with the visual simulation to observe AST step by step. Open the Build / CI pipeline flow below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the AST example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the AST simulation demonstrate?",
+        "options": [
+          "Ignore AST and guess the output",
+          "Use AST correctly and verify the result",
+          "Memorize syntax without testing AST",
+          "Apply AST only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use AST correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on AST; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe AST step by step. Open the Build / CI pipeline flow below and observe the behavior. source → tokens → AST → IR → machine code",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 10,
+      "title": "Your first compile vs interpret basics example",
+      "type": "live example",
+      "topic": "compile vs interpret basics",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply compile vs interpret basics within Compilers & Interpreters.",
+      "explanation": "Run and edit a real example of compile vs interpret basics in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the compile vs interpret basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements compile vs interpret basics?",
+        "options": [
+          "Ignore compile vs interpret basics and guess the output",
+          "Memorize syntax without testing compile vs interpret basics",
+          "Apply compile vs interpret basics only on desktop devices",
+          "Use compile vs interpret basics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use compile vs interpret basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on compile vs interpret basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of compile vs interpret basics in the live playground. source → tokens → AST → IR → machine code",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 11,
+      "title": "Lexing in the real world",
+      "type": "real world",
+      "topic": "Lexing",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Lexing within Compilers & Interpreters.",
+      "explanation": "Connect Lexing to how real engineering teams use it in production. Every language toolchain lexes, parses, optimizes, and emits code.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Lexing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Lexing solve in production?",
+        "options": [
+          "Ignore Lexing and guess the output",
+          "Use Lexing correctly and verify the result",
+          "Memorize syntax without testing Lexing",
+          "Apply Lexing only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Lexing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Lexing; look at the key idea example and the simulation.",
+      "solution": "Connect Lexing to how real engineering teams use it in production. Every language toolchain lexes, parses, optimizes, and emits code. source → tokens → AST → IR → machine code",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Semantic analysis mistake",
+      "type": "bug hunt",
+      "topic": "Semantic analysis",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Semantic analysis within Compilers & Interpreters.",
+      "explanation": "Find and fix a classic mistake developers make with Semantic analysis. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Semantic analysis example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Semantic analysis example?",
+        "options": [
+          "Ignore Semantic analysis and guess the output",
+          "Memorize syntax without testing Semantic analysis",
+          "Apply Semantic analysis only on desktop devices",
+          "Use Semantic analysis correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Semantic analysis correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Semantic analysis; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Semantic analysis. Classic pitfall: Off-by-one errors in loops and indices. source → tokens → AST → IR → machine code",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Optimization",
+      "type": "practice",
+      "topic": "Optimization",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Optimization within Compilers & Interpreters.",
+      "explanation": "Solve a hands-on task using Optimization and check your understanding. Apply Optimization to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Optimization example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Optimization?",
+        "options": [
+          "Ignore Optimization and guess the output",
+          "Use Optimization correctly and verify the result",
+          "Memorize syntax without testing Optimization",
+          "Apply Optimization only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Optimization correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Optimization; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Optimization and check your understanding. Apply Optimization to a small, concrete problem and verify the result. source → tokens → AST → IR → machine code",
+      "xp": 20,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 14,
+      "title": "Code generation checkpoint",
+      "type": "quiz",
+      "topic": "Code generation",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Code generation within Compilers & Interpreters.",
+      "explanation": "Confirm you understand Code generation before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Code generation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Code generation?",
+        "options": [
+          "Ignore Code generation and guess the output",
+          "Memorize syntax without testing Code generation",
+          "Apply Code generation only on desktop devices",
+          "Code generation: Translate source code into executable instructions through parsing and codegen"
+        ],
+        "answer": 3,
+        "why": "Code generation: Translate source code into executable instructions through parsing and codegen"
+      },
+      "hint": "Re-read the lesson on Code generation; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Code generation before moving on. source → tokens → AST → IR → machine code",
+      "xp": 22,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 15,
+      "title": "Meet Parsing",
+      "type": "video",
+      "topic": "Parsing",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Parsing within Compilers & Interpreters.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Parsing. Translate source code into executable instructions through parsing and codegen.",
+      "example": {
+        "lang": "text",
+        "code": "source → tokens → AST → IR → machine code"
+      },
+      "task": "Try the Parsing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Parsing?",
+        "options": [
+          "Ignore Parsing and guess the output",
+          "Memorize syntax without testing Parsing",
+          "Parsing: Translate source code into executable instructions through parsing and codegen",
+          "Apply Parsing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Parsing: Translate source code into executable instructions through parsing and codegen"
+      },
+      "hint": "Re-read the lesson on Parsing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Parsing. Translate source code into executable instructions through parsing and codegen. source → tokens → AST → IR → machine code",
+      "xp": 10,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Code generation?",
+      "options": [
+        "Code generation: Translate source code into executable instructions through parsing and codegen",
+        "Ignore Code generation and guess the output",
+        "Memorize syntax without testing Code generation",
+        "Apply Code generation only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Code generation: Translate source code into executable instructions through parsing and codegen"
+    },
+    {
+      "question": "Which best describes Code generation?",
+      "options": [
+        "Ignore Code generation and guess the output",
+        "Memorize syntax without testing Code generation",
+        "Apply Code generation only on desktop devices",
+        "Code generation: Translate source code into executable instructions through parsing and codegen"
+      ],
+      "answer": 3,
+      "why": "Code generation: Translate source code into executable instructions through parsing and codegen"
+    }
+  ]
+}

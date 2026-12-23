@@ -1,0 +1,386 @@
+{
+  "id": "perl",
+  "seq": 109,
+  "phase": 4,
+  "name": "Perl Basics",
+  "category": "Other Languages",
+  "priority": "P3",
+  "plannedLevels": 8,
+  "nextId": "matlab",
+  "nextName": "MATLAB/Octave Basics",
+  "summary": "Text-processing scripting language with powerful regular expressions.",
+  "whyItMatters": "Legacy log parsing and system administration scripts often use Perl.",
+  "tagline": "Text-processing scripting language with powerful regular expressions.",
+  "topics": [
+    "Text processing",
+    "scripting",
+    "Scalars and arrays",
+    "Regex",
+    "File handling",
+    "CPAN",
+    "One-liners"
+  ],
+  "objectives": [
+    "Understand Text processing",
+    "Understand scripting",
+    "Understand Scalars and arrays",
+    "Understand Regex",
+    "Understand File handling",
+    "Understand CPAN"
+  ],
+  "prerequisites": [
+    "Elixir Basics"
+  ],
+  "codeExample": "while (<>) { print if /ERROR/; }",
+  "simulation": {
+    "type": "regex",
+    "title": "Live regex pattern tester"
+  },
+  "video": {
+    "file": "./media/videos/perl.mp4",
+    "poster": "./media/posters/perl.png",
+    "captions": "./media/captions/perl.vtt",
+    "scriptFile": "./media/scripts/perl.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #109  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Perl Basics",
+        "body": "Text-processing scripting language with powerful regular expressions.",
+        "foot": "8 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Perl Basics",
+        "body": "Legacy log parsing and system administration scripts often use Perl.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Text processing",
+          "scripting",
+          "Scalars and arrays",
+          "Regex",
+          "File handling",
+          "CPAN",
+          "One-liners"
+        ],
+        "foot": "Study one concept at a time · 8 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Perl Basics in action",
+        "body": "while (<>) { print if /ERROR/; }",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live regex pattern tester",
+        "body": "After you complete Perl Basics, install the next concept:",
+        "foot": "nexora install matlab"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 109, Perl Basics. Text-processing scripting language with powerful regular expressions."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Legacy log parsing and system administration scripts often use Perl."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Text processing, scripting, Scalars and arrays, Regex, File handling, CPAN, One-liners."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Perl Basics in action. while (<>) { print if /ERROR/; }"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live regex pattern tester. After you complete Perl Basics, install the next concept: nexora install matlab"
+      }
+    ],
+    "script": "Concept 109, Perl Basics. Text-processing scripting language with powerful regular expressions.\nWhy it matters: Legacy log parsing and system administration scripts often use Perl.\nYou'll learn: Text processing, scripting, Scalars and arrays, Regex, File handling, CPAN, One-liners.\nHere is Perl Basics in action. while (<>) { print if /ERROR/; }\nLive regex pattern tester. After you complete Perl Basics, install the next concept: nexora install matlab"
+  },
+  "research": [
+    {
+      "title": "Rosetta Code",
+      "url": "https://rosettacode.org/wiki/Rosetta_Code",
+      "note": "Canonical reference for Perl Basics"
+    },
+    {
+      "title": "Learn X in Y Minutes",
+      "url": "https://learnxinyminutes.com/",
+      "note": "Canonical reference for Perl Basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Text processing",
+      "type": "video",
+      "topic": "Text processing",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Text processing within Perl Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Text processing. Text-processing scripting language with powerful regular expressions.",
+      "example": {
+        "lang": "text",
+        "code": "while (<>) { print if /ERROR/; }"
+      },
+      "task": "Try the Text processing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Text processing?",
+        "options": [
+          "Ignore Text processing and guess the output",
+          "Memorize syntax without testing Text processing",
+          "Text processing: Text-processing scripting language with powerful regular expressions",
+          "Apply Text processing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Text processing: Text-processing scripting language with powerful regular expressions"
+      },
+      "hint": "Re-read the lesson on Text processing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Text processing. Text-processing scripting language with powerful regular expressions. while (<>) { print if /ERROR/; }",
+      "xp": 10,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 2,
+      "title": "See scripting work",
+      "type": "simulation",
+      "topic": "scripting",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply scripting within Perl Basics.",
+      "explanation": "Interact with the visual simulation to observe scripting step by step. Open the Live regex pattern tester below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "while (<>) { print if /ERROR/; }"
+      },
+      "task": "Try the scripting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust scripting?",
+        "options": [
+          "Use scripting correctly and verify the result",
+          "Ignore scripting and guess the output",
+          "Memorize syntax without testing scripting",
+          "Apply scripting only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use scripting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripting; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe scripting step by step. Open the Live regex pattern tester below and observe the behavior. while (<>) { print if /ERROR/; }",
+      "xp": 12,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 3,
+      "title": "Your first Scalars and arrays example",
+      "type": "live example",
+      "topic": "Scalars and arrays",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Scalars and arrays within Perl Basics.",
+      "explanation": "Run and edit a real example of Scalars and arrays in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "while (<>) { print if /ERROR/; }"
+      },
+      "task": "Try the Scalars and arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Scalars and arrays example produce?",
+        "options": [
+          "Ignore Scalars and arrays and guess the output",
+          "Memorize syntax without testing Scalars and arrays",
+          "Use Scalars and arrays correctly and verify the result",
+          "Apply Scalars and arrays only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Scalars and arrays correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Scalars and arrays; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Scalars and arrays in the live playground. while (<>) { print if /ERROR/; }",
+      "xp": 14,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 4,
+      "title": "Regex in the real world",
+      "type": "real world",
+      "topic": "Regex",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Regex within Perl Basics.",
+      "explanation": "Connect Regex to how real engineering teams use it in production. Legacy log parsing and system administration scripts often use Perl.",
+      "example": {
+        "lang": "text",
+        "code": "while (<>) { print if /ERROR/; }"
+      },
+      "task": "Try the Regex example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Regex?",
+        "options": [
+          "Use Regex correctly and verify the result",
+          "Ignore Regex and guess the output",
+          "Memorize syntax without testing Regex",
+          "Apply Regex only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Regex correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Regex; look at the key idea example and the simulation.",
+      "solution": "Connect Regex to how real engineering teams use it in production. Legacy log parsing and system administration scripts often use Perl. while (<>) { print if /ERROR/; }",
+      "xp": 16,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 5,
+      "title": "Spot the File handling mistake",
+      "type": "bug hunt",
+      "topic": "File handling",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply File handling within Perl Basics.",
+      "explanation": "Find and fix a classic mistake developers make with File handling. Classic pitfall: Forgetting memory or ownership rules.",
+      "example": {
+        "lang": "text",
+        "code": "while (<>) { print if /ERROR/; }"
+      },
+      "task": "Try the File handling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles File handling?",
+        "options": [
+          "Ignore File handling and guess the output",
+          "Memorize syntax without testing File handling",
+          "Use File handling correctly and verify the result",
+          "Apply File handling only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use File handling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on File handling; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with File handling. Classic pitfall: Forgetting memory or ownership rules. while (<>) { print if /ERROR/; }",
+      "xp": 18,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 6,
+      "title": "Practice: CPAN",
+      "type": "practice",
+      "topic": "CPAN",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply CPAN within Perl Basics.",
+      "explanation": "Solve a hands-on task using CPAN and check your understanding. Apply CPAN to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "while (<>) { print if /ERROR/; }"
+      },
+      "task": "Try the CPAN example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the CPAN task?",
+        "options": [
+          "Use CPAN correctly and verify the result",
+          "Ignore CPAN and guess the output",
+          "Memorize syntax without testing CPAN",
+          "Apply CPAN only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use CPAN correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on CPAN; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using CPAN and check your understanding. Apply CPAN to a small, concrete problem and verify the result. while (<>) { print if /ERROR/; }",
+      "xp": 20,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 7,
+      "title": "One-liners checkpoint",
+      "type": "quiz",
+      "topic": "One-liners",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply One-liners within Perl Basics.",
+      "explanation": "Confirm you understand One-liners before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "while (<>) { print if /ERROR/; }"
+      },
+      "task": "Try the One-liners example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of One-liners?",
+        "options": [
+          "Ignore One-liners and guess the output",
+          "Memorize syntax without testing One-liners",
+          "One-liners: Text-processing scripting language with powerful regular expressions",
+          "Apply One-liners only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "One-liners: Text-processing scripting language with powerful regular expressions"
+      },
+      "hint": "Re-read the lesson on One-liners; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand One-liners before moving on. while (<>) { print if /ERROR/; }",
+      "xp": 22,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 8,
+      "title": "Meet Text processing",
+      "type": "video",
+      "topic": "Text processing",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Text processing within Perl Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Text processing. Text-processing scripting language with powerful regular expressions.",
+      "example": {
+        "lang": "text",
+        "code": "while (<>) { print if /ERROR/; }"
+      },
+      "task": "Try the Text processing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Text processing?",
+        "options": [
+          "Ignore Text processing and guess the output",
+          "Text processing: Text-processing scripting language with powerful regular expressions",
+          "Memorize syntax without testing Text processing",
+          "Apply Text processing only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Text processing: Text-processing scripting language with powerful regular expressions"
+      },
+      "hint": "Re-read the lesson on Text processing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Text processing. Text-processing scripting language with powerful regular expressions. while (<>) { print if /ERROR/; }",
+      "xp": 10,
+      "commonMistake": "Forgetting memory or ownership rules"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of One-liners?",
+      "options": [
+        "Ignore One-liners and guess the output",
+        "Memorize syntax without testing One-liners",
+        "One-liners: Text-processing scripting language with powerful regular expressions",
+        "Apply One-liners only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "One-liners: Text-processing scripting language with powerful regular expressions"
+    }
+  ]
+}

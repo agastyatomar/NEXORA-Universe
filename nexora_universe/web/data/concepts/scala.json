@@ -1,0 +1,605 @@
+{
+  "id": "scala",
+  "seq": 69,
+  "phase": 4,
+  "name": "Scala",
+  "category": "Backend",
+  "priority": "P3",
+  "plannedLevels": 15,
+  "nextId": "r",
+  "nextName": "R",
+  "summary": "Combines object-oriented and functional programming on the JVM.",
+  "whyItMatters": "Data pipelines with Spark are written in Scala.",
+  "tagline": "Combines object-oriented and functional programming on the JVM.",
+  "topics": [
+    "FP + JVM basics",
+    "Immutability",
+    "Case classes",
+    "Collections",
+    "Pattern matching",
+    "FP + OOP"
+  ],
+  "objectives": [
+    "Understand FP + JVM basics",
+    "Understand Immutability",
+    "Understand Case classes",
+    "Understand Collections",
+    "Understand Pattern matching",
+    "Understand FP + OOP"
+  ],
+  "prerequisites": [
+    "Swift"
+  ],
+  "codeExample": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+  "simulation": {
+    "type": "js",
+    "title": "Live JavaScript runner"
+  },
+  "video": {
+    "file": "./media/videos/scala.mp4",
+    "poster": "./media/posters/scala.png",
+    "captions": "./media/captions/scala.vtt",
+    "scriptFile": "./media/scripts/scala.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #69  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Scala",
+        "body": "Combines object-oriented and functional programming on the JVM.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Scala",
+        "body": "Data pipelines with Spark are written in Scala.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "FP + JVM basics",
+          "Immutability",
+          "Case classes",
+          "Collections",
+          "Pattern matching",
+          "FP + OOP"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Scala in action",
+        "body": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live JavaScript runner",
+        "body": "After you complete Scala, install the next concept:",
+        "foot": "nexora install r"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 69, Scala. Combines object-oriented and functional programming on the JVM."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Data pipelines with Spark are written in Scala."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: FP + JVM basics, Immutability, Case classes, Collections, Pattern matching, FP + OOP."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Scala in action. val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live JavaScript runner. After you complete Scala, install the next concept: nexora install r"
+      }
+    ],
+    "script": "Concept 69, Scala. Combines object-oriented and functional programming on the JVM.\nWhy it matters: Data pipelines with Spark are written in Scala.\nYou'll learn: FP + JVM basics, Immutability, Case classes, Collections, Pattern matching, FP + OOP.\nHere is Scala in action. val evens = nums.filter(_ % 2 == 0).map(_ * 2)\nLive JavaScript runner. After you complete Scala, install the next concept: nexora install r"
+  },
+  "research": [
+    {
+      "title": "MDN Server-side Programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_server-side",
+      "note": "Canonical reference for Scala"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "note": "Canonical reference for Scala"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet FP + JVM basics",
+      "type": "video",
+      "topic": "FP + JVM basics",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply FP + JVM basics within Scala.",
+      "explanation": "Watch the focused concept lesson to build the mental model of FP + JVM basics. Combines object-oriented and functional programming on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the FP + JVM basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of FP + JVM basics?",
+        "options": [
+          "Ignore FP + JVM basics and guess the output",
+          "Memorize syntax without testing FP + JVM basics",
+          "FP + JVM basics: Combines object-oriented and functional programming on the JVM",
+          "Apply FP + JVM basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "FP + JVM basics: Combines object-oriented and functional programming on the JVM"
+      },
+      "hint": "Re-read the lesson on FP + JVM basics; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of FP + JVM basics. Combines object-oriented and functional programming on the JVM. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See Immutability work",
+      "type": "simulation",
+      "topic": "Immutability",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Immutability within Scala.",
+      "explanation": "Interact with the visual simulation to observe Immutability step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the Immutability example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Immutability?",
+        "options": [
+          "Use Immutability correctly and verify the result",
+          "Ignore Immutability and guess the output",
+          "Memorize syntax without testing Immutability",
+          "Apply Immutability only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Immutability correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Immutability; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Immutability step by step. Open the Live JavaScript runner below and observe the behavior. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first Case classes example",
+      "type": "live example",
+      "topic": "Case classes",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Case classes within Scala.",
+      "explanation": "Run and edit a real example of Case classes in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the Case classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Case classes example produce?",
+        "options": [
+          "Ignore Case classes and guess the output",
+          "Memorize syntax without testing Case classes",
+          "Use Case classes correctly and verify the result",
+          "Apply Case classes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Case classes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Case classes; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Case classes in the live playground. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "Collections in the real world",
+      "type": "real world",
+      "topic": "Collections",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Collections within Scala.",
+      "explanation": "Connect Collections to how real engineering teams use it in production. Data pipelines with Spark are written in Scala.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the Collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Collections?",
+        "options": [
+          "Use Collections correctly and verify the result",
+          "Ignore Collections and guess the output",
+          "Memorize syntax without testing Collections",
+          "Apply Collections only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Collections; look at the key idea example and the simulation.",
+      "solution": "Connect Collections to how real engineering teams use it in production. Data pipelines with Spark are written in Scala. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Pattern matching mistake",
+      "type": "bug hunt",
+      "topic": "Pattern matching",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Pattern matching within Scala.",
+      "explanation": "Find and fix a classic mistake developers make with Pattern matching. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the Pattern matching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Pattern matching?",
+        "options": [
+          "Ignore Pattern matching and guess the output",
+          "Memorize syntax without testing Pattern matching",
+          "Use Pattern matching correctly and verify the result",
+          "Apply Pattern matching only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Pattern matching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pattern matching; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Pattern matching. Classic pitfall: Forgetting to handle errors and timeouts. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: FP + OOP",
+      "type": "practice",
+      "topic": "FP + OOP",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply FP + OOP within Scala.",
+      "explanation": "Solve a hands-on task using FP + OOP and check your understanding. Apply FP + OOP to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the FP + OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the FP + OOP task?",
+        "options": [
+          "Use FP + OOP correctly and verify the result",
+          "Ignore FP + OOP and guess the output",
+          "Memorize syntax without testing FP + OOP",
+          "Apply FP + OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use FP + OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on FP + OOP; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using FP + OOP and check your understanding. Apply FP + OOP to a small, concrete problem and verify the result. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "FP + JVM basics checkpoint",
+      "type": "quiz",
+      "topic": "FP + JVM basics",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply FP + JVM basics within Scala.",
+      "explanation": "Confirm you understand FP + JVM basics before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the FP + JVM basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of FP + JVM basics?",
+        "options": [
+          "Ignore FP + JVM basics and guess the output",
+          "Memorize syntax without testing FP + JVM basics",
+          "FP + JVM basics: Combines object-oriented and functional programming on the JVM",
+          "Apply FP + JVM basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "FP + JVM basics: Combines object-oriented and functional programming on the JVM"
+      },
+      "hint": "Re-read the lesson on FP + JVM basics; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand FP + JVM basics before moving on. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Immutability",
+      "type": "video",
+      "topic": "Immutability",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Immutability within Scala.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Immutability. Combines object-oriented and functional programming on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the Immutability example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Immutability?",
+        "options": [
+          "Ignore Immutability and guess the output",
+          "Immutability: Combines object-oriented and functional programming on the JVM",
+          "Memorize syntax without testing Immutability",
+          "Apply Immutability only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Immutability: Combines object-oriented and functional programming on the JVM"
+      },
+      "hint": "Re-read the lesson on Immutability; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Immutability. Combines object-oriented and functional programming on the JVM. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Case classes work",
+      "type": "simulation",
+      "topic": "Case classes",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Case classes within Scala.",
+      "explanation": "Interact with the visual simulation to observe Case classes step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the Case classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Case classes simulation demonstrate?",
+        "options": [
+          "Ignore Case classes and guess the output",
+          "Memorize syntax without testing Case classes",
+          "Apply Case classes only on desktop devices",
+          "Use Case classes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Case classes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Case classes; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Case classes step by step. Open the Live JavaScript runner below and observe the behavior. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first Collections example",
+      "type": "live example",
+      "topic": "Collections",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Collections within Scala.",
+      "explanation": "Run and edit a real example of Collections in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the Collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Collections?",
+        "options": [
+          "Ignore Collections and guess the output",
+          "Use Collections correctly and verify the result",
+          "Memorize syntax without testing Collections",
+          "Apply Collections only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Collections; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Collections in the live playground. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "Pattern matching in the real world",
+      "type": "real world",
+      "topic": "Pattern matching",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Pattern matching within Scala.",
+      "explanation": "Connect Pattern matching to how real engineering teams use it in production. Data pipelines with Spark are written in Scala.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the Pattern matching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Pattern matching solve in production?",
+        "options": [
+          "Ignore Pattern matching and guess the output",
+          "Memorize syntax without testing Pattern matching",
+          "Apply Pattern matching only on desktop devices",
+          "Use Pattern matching correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Pattern matching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pattern matching; look at the key idea example and the simulation.",
+      "solution": "Connect Pattern matching to how real engineering teams use it in production. Data pipelines with Spark are written in Scala. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the FP + OOP mistake",
+      "type": "bug hunt",
+      "topic": "FP + OOP",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply FP + OOP within Scala.",
+      "explanation": "Find and fix a classic mistake developers make with FP + OOP. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the FP + OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the FP + OOP example?",
+        "options": [
+          "Ignore FP + OOP and guess the output",
+          "Use FP + OOP correctly and verify the result",
+          "Memorize syntax without testing FP + OOP",
+          "Apply FP + OOP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use FP + OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on FP + OOP; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with FP + OOP. Classic pitfall: Trusting client input without validation. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: FP + JVM basics",
+      "type": "practice",
+      "topic": "FP + JVM basics",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply FP + JVM basics within Scala.",
+      "explanation": "Solve a hands-on task using FP + JVM basics and check your understanding. Apply FP + JVM basics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the FP + JVM basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for FP + JVM basics?",
+        "options": [
+          "Ignore FP + JVM basics and guess the output",
+          "Memorize syntax without testing FP + JVM basics",
+          "Apply FP + JVM basics only on desktop devices",
+          "Use FP + JVM basics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use FP + JVM basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on FP + JVM basics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using FP + JVM basics and check your understanding. Apply FP + JVM basics to a small, concrete problem and verify the result. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Immutability checkpoint",
+      "type": "quiz",
+      "topic": "Immutability",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Immutability within Scala.",
+      "explanation": "Confirm you understand Immutability before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the Immutability example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Immutability?",
+        "options": [
+          "Ignore Immutability and guess the output",
+          "Immutability: Combines object-oriented and functional programming on the JVM",
+          "Memorize syntax without testing Immutability",
+          "Apply Immutability only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Immutability: Combines object-oriented and functional programming on the JVM"
+      },
+      "hint": "Re-read the lesson on Immutability; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Immutability before moving on. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Case classes",
+      "type": "video",
+      "topic": "Case classes",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Case classes within Scala.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Case classes. Combines object-oriented and functional programming on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "val evens = nums.filter(_ % 2 == 0).map(_ * 2)"
+      },
+      "task": "Try the Case classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Case classes?",
+        "options": [
+          "Case classes: Combines object-oriented and functional programming on the JVM",
+          "Ignore Case classes and guess the output",
+          "Memorize syntax without testing Case classes",
+          "Apply Case classes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Case classes: Combines object-oriented and functional programming on the JVM"
+      },
+      "hint": "Re-read the lesson on Case classes; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Case classes. Combines object-oriented and functional programming on the JVM. val evens = nums.filter(_ % 2 == 0).map(_ * 2)",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of FP + JVM basics?",
+      "options": [
+        "Ignore FP + JVM basics and guess the output",
+        "Memorize syntax without testing FP + JVM basics",
+        "FP + JVM basics: Combines object-oriented and functional programming on the JVM",
+        "Apply FP + JVM basics only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "FP + JVM basics: Combines object-oriented and functional programming on the JVM"
+    },
+    {
+      "question": "Which best describes Immutability?",
+      "options": [
+        "Ignore Immutability and guess the output",
+        "Immutability: Combines object-oriented and functional programming on the JVM",
+        "Memorize syntax without testing Immutability",
+        "Apply Immutability only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Immutability: Combines object-oriented and functional programming on the JVM"
+    }
+  ]
+}

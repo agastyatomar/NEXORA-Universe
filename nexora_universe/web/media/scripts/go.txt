@@ -1,0 +1,5 @@
+Concept 61, Go (Golang). Simple, fast, statically typed language built for concurrency and services.
+Why it matters: Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go.
+You'll learn: Syntax, goroutines, channels, HTTP, tooling, Packages, Interfaces.
+Here is Go (Golang) in action. go func() { ch <- result }(); v := <-ch
+Stack, heap & pointer visualizer. After you complete Go (Golang), install the next concept: nexora install rust

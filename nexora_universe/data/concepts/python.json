@@ -1,0 +1,2329 @@
+{
+  "id": "python",
+  "seq": 14,
+  "phase": 2,
+  "name": "Python",
+  "category": "Backend",
+  "priority": "P1",
+  "plannedLevels": 70,
+  "nextId": "typescript",
+  "nextName": "TypeScript",
+  "summary": "A readable, general-purpose language for scripting, backend, data, and AI.",
+  "whyItMatters": "Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+  "tagline": "A readable, general-purpose language for scripting, backend, data, and AI.",
+  "topics": [
+    "Syntax to advanced",
+    "OOP",
+    "modules",
+    "files",
+    "virtual env",
+    "scripting",
+    "Syntax",
+    "Data types",
+    "Functions",
+    "Lists and dicts",
+    "Classes and OOP",
+    "Virtual environments",
+    "Standard library"
+  ],
+  "objectives": [
+    "Understand Syntax to advanced",
+    "Understand OOP",
+    "Understand modules",
+    "Understand files",
+    "Understand virtual env",
+    "Understand scripting"
+  ],
+  "prerequisites": [
+    "Regex"
+  ],
+  "codeExample": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+  "simulation": {
+    "type": "js",
+    "title": "Live JavaScript runner"
+  },
+  "video": {
+    "file": "./media/videos/python.mp4",
+    "poster": "./media/posters/python.png",
+    "captions": "./media/captions/python.vtt",
+    "scriptFile": "./media/scripts/python.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #14  ·  PHASE 2 · INTERMEDIATE",
+        "title": "Python",
+        "body": "A readable, general-purpose language for scripting, backend, data, and AI.",
+        "foot": "70 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Python",
+        "body": "Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Syntax to advanced",
+          "OOP",
+          "modules",
+          "files",
+          "virtual env",
+          "scripting",
+          "Syntax"
+        ],
+        "foot": "Study one concept at a time · 70 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Python in action",
+        "body": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live JavaScript runner",
+        "body": "After you complete Python, install the next concept:",
+        "foot": "nexora install typescript"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 14, Python. A readable, general-purpose language for scripting, backend, data, and AI."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Automation scripts, APIs, and machine-learning pipelines are commonly written in Python."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Syntax to advanced, OOP, modules, files, virtual env, scripting, Syntax."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Python in action. def greet(name):,     return f'Hello, {name}!', print(greet('NEXORA'))"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live JavaScript runner. After you complete Python, install the next concept: nexora install typescript"
+      }
+    ],
+    "script": "Concept 14, Python. A readable, general-purpose language for scripting, backend, data, and AI.\nWhy it matters: Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.\nYou'll learn: Syntax to advanced, OOP, modules, files, virtual env, scripting, Syntax.\nHere is Python in action. def greet(name):,     return f'Hello, {name}!', print(greet('NEXORA'))\nLive JavaScript runner. After you complete Python, install the next concept: nexora install typescript"
+  },
+  "research": [
+    {
+      "title": "Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "note": "Canonical reference for Python"
+    },
+    {
+      "title": "Python Packaging User Guide",
+      "url": "https://packaging.python.org/",
+      "note": "Canonical reference for Python"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Syntax to advanced",
+      "type": "video",
+      "topic": "Syntax to advanced",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax to advanced within Python.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax to advanced. A readable, general-purpose language for scripting, backend, data, and AI.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Syntax to advanced?",
+        "options": [
+          "Ignore Syntax to advanced and guess the output",
+          "Memorize syntax without testing Syntax to advanced",
+          "Apply Syntax to advanced only on desktop devices",
+          "Syntax to advanced: A readable, general-purpose language for scripting, backend, data, and AI"
+        ],
+        "answer": 3,
+        "why": "Syntax to advanced: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Syntax to advanced; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax to advanced. A readable, general-purpose language for scripting, backend, data, and AI. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See OOP work",
+      "type": "simulation",
+      "topic": "OOP",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply OOP within Python.",
+      "explanation": "Interact with the visual simulation to observe OOP step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust OOP?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Use OOP correctly and verify the result",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe OOP step by step. Open the Live JavaScript runner below and observe the behavior. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first modules example",
+      "type": "live example",
+      "topic": "modules",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply modules within Python.",
+      "explanation": "Run and edit a real example of modules in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the modules example produce?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices",
+          "Use modules correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of modules in the live playground. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "files in the real world",
+      "type": "real world",
+      "topic": "files",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply files within Python.",
+      "explanation": "Connect files to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on files?",
+        "options": [
+          "Ignore files and guess the output",
+          "Use files correctly and verify the result",
+          "Memorize syntax without testing files",
+          "Apply files only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on files; look at the key idea example and the simulation.",
+      "solution": "Connect files to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the virtual env mistake",
+      "type": "bug hunt",
+      "topic": "virtual env",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply virtual env within Python.",
+      "explanation": "Find and fix a classic mistake developers make with virtual env. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the virtual env example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles virtual env?",
+        "options": [
+          "Ignore virtual env and guess the output",
+          "Memorize syntax without testing virtual env",
+          "Apply virtual env only on desktop devices",
+          "Use virtual env correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use virtual env correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on virtual env; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with virtual env. Classic pitfall: Forgetting to handle errors and timeouts. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: scripting",
+      "type": "practice",
+      "topic": "scripting",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply scripting within Python.",
+      "explanation": "Solve a hands-on task using scripting and check your understanding. Apply scripting to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the scripting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the scripting task?",
+        "options": [
+          "Ignore scripting and guess the output",
+          "Use scripting correctly and verify the result",
+          "Memorize syntax without testing scripting",
+          "Apply scripting only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use scripting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripting; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using scripting and check your understanding. Apply scripting to a small, concrete problem and verify the result. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Syntax checkpoint",
+      "type": "quiz",
+      "topic": "Syntax",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Python.",
+      "explanation": "Confirm you understand Syntax before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Syntax: A readable, general-purpose language for scripting, backend, data, and AI"
+        ],
+        "answer": 3,
+        "why": "Syntax: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Syntax before moving on. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Data types",
+      "type": "video",
+      "topic": "Data types",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Data types within Python.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Data types. A readable, general-purpose language for scripting, backend, data, and AI.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Data types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Data types?",
+        "options": [
+          "Ignore Data types and guess the output",
+          "Memorize syntax without testing Data types",
+          "Data types: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Apply Data types only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Data types: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Data types; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Data types. A readable, general-purpose language for scripting, backend, data, and AI. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Functions work",
+      "type": "simulation",
+      "topic": "Functions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Functions within Python.",
+      "explanation": "Interact with the visual simulation to observe Functions step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Functions simulation demonstrate?",
+        "options": [
+          "Use Functions correctly and verify the result",
+          "Ignore Functions and guess the output",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Functions step by step. Open the Live JavaScript runner below and observe the behavior. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first Lists and dicts example",
+      "type": "live example",
+      "topic": "Lists and dicts",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Lists and dicts within Python.",
+      "explanation": "Run and edit a real example of Lists and dicts in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Lists and dicts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Lists and dicts?",
+        "options": [
+          "Ignore Lists and dicts and guess the output",
+          "Memorize syntax without testing Lists and dicts",
+          "Use Lists and dicts correctly and verify the result",
+          "Apply Lists and dicts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Lists and dicts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Lists and dicts; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Lists and dicts in the live playground. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "Classes and OOP in the real world",
+      "type": "real world",
+      "topic": "Classes and OOP",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Classes and OOP within Python.",
+      "explanation": "Connect Classes and OOP to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Classes and OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Classes and OOP solve in production?",
+        "options": [
+          "Use Classes and OOP correctly and verify the result",
+          "Ignore Classes and OOP and guess the output",
+          "Memorize syntax without testing Classes and OOP",
+          "Apply Classes and OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Classes and OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Classes and OOP; look at the key idea example and the simulation.",
+      "solution": "Connect Classes and OOP to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Virtual environments mistake",
+      "type": "bug hunt",
+      "topic": "Virtual environments",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Virtual environments within Python.",
+      "explanation": "Find and fix a classic mistake developers make with Virtual environments. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Virtual environments example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Virtual environments example?",
+        "options": [
+          "Ignore Virtual environments and guess the output",
+          "Memorize syntax without testing Virtual environments",
+          "Use Virtual environments correctly and verify the result",
+          "Apply Virtual environments only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Virtual environments correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Virtual environments; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Virtual environments. Classic pitfall: Trusting client input without validation. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Standard library",
+      "type": "practice",
+      "topic": "Standard library",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Standard library within Python.",
+      "explanation": "Solve a hands-on task using Standard library and check your understanding. Apply Standard library to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Standard library example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Standard library?",
+        "options": [
+          "Use Standard library correctly and verify the result",
+          "Ignore Standard library and guess the output",
+          "Memorize syntax without testing Standard library",
+          "Apply Standard library only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Standard library correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Standard library; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Standard library and check your understanding. Apply Standard library to a small, concrete problem and verify the result. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Syntax to advanced checkpoint",
+      "type": "quiz",
+      "topic": "Syntax to advanced",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax to advanced within Python.",
+      "explanation": "Confirm you understand Syntax to advanced before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Syntax to advanced?",
+        "options": [
+          "Ignore Syntax to advanced and guess the output",
+          "Memorize syntax without testing Syntax to advanced",
+          "Syntax to advanced: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Apply Syntax to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Syntax to advanced: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Syntax to advanced; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Syntax to advanced before moving on. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet OOP",
+      "type": "video",
+      "topic": "OOP",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within Python.",
+      "explanation": "Watch the focused concept lesson to build the mental model of OOP. A readable, general-purpose language for scripting, backend, data, and AI.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe OOP?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "OOP: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "OOP: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of OOP. A readable, general-purpose language for scripting, backend, data, and AI. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See modules work",
+      "type": "simulation",
+      "topic": "modules",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply modules within Python.",
+      "explanation": "Interact with the visual simulation to observe modules step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using modules?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices",
+          "Use modules correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe modules step by step. Open the Live JavaScript runner below and observe the behavior. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first files example",
+      "type": "live example",
+      "topic": "files",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply files within Python.",
+      "explanation": "Run and edit a real example of files in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the files result?",
+        "options": [
+          "Ignore files and guess the output",
+          "Use files correctly and verify the result",
+          "Memorize syntax without testing files",
+          "Apply files only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on files; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of files in the live playground. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "virtual env in the real world",
+      "type": "real world",
+      "topic": "virtual env",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply virtual env within Python.",
+      "explanation": "Connect virtual env to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the virtual env example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is virtual env commonly used?",
+        "options": [
+          "Ignore virtual env and guess the output",
+          "Memorize syntax without testing virtual env",
+          "Apply virtual env only on desktop devices",
+          "Use virtual env correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use virtual env correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on virtual env; look at the key idea example and the simulation.",
+      "solution": "Connect virtual env to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the scripting mistake",
+      "type": "bug hunt",
+      "topic": "scripting",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply scripting within Python.",
+      "explanation": "Find and fix a classic mistake developers make with scripting. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the scripting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this scripting mistake?",
+        "options": [
+          "Ignore scripting and guess the output",
+          "Use scripting correctly and verify the result",
+          "Memorize syntax without testing scripting",
+          "Apply scripting only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use scripting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripting; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with scripting. Classic pitfall: Blocking the event loop with heavy synchronous work. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Syntax",
+      "type": "practice",
+      "topic": "Syntax",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax within Python.",
+      "explanation": "Solve a hands-on task using Syntax and check your understanding. Apply Syntax to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Syntax solution?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Use Syntax correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Syntax and check your understanding. Apply Syntax to a small, concrete problem and verify the result. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 21,
+      "title": "Data types checkpoint",
+      "type": "quiz",
+      "topic": "Data types",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Data types within Python.",
+      "explanation": "Confirm you understand Data types before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Data types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Data types is true?",
+        "options": [
+          "Ignore Data types and guess the output",
+          "Data types: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Memorize syntax without testing Data types",
+          "Apply Data types only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Data types: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Data types; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Data types before moving on. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 22,
+      "title": "Meet Functions",
+      "type": "video",
+      "topic": "Functions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Functions within Python.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Functions. A readable, general-purpose language for scripting, backend, data, and AI.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Functions?",
+        "options": [
+          "Functions: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Ignore Functions and guess the output",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Functions: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Functions. A readable, general-purpose language for scripting, backend, data, and AI. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 23,
+      "title": "See Lists and dicts work",
+      "type": "simulation",
+      "topic": "Lists and dicts",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Lists and dicts within Python.",
+      "explanation": "Interact with the visual simulation to observe Lists and dicts step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Lists and dicts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Lists and dicts?",
+        "options": [
+          "Ignore Lists and dicts and guess the output",
+          "Memorize syntax without testing Lists and dicts",
+          "Use Lists and dicts correctly and verify the result",
+          "Apply Lists and dicts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Lists and dicts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Lists and dicts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Lists and dicts step by step. Open the Live JavaScript runner below and observe the behavior. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 24,
+      "title": "Your first Classes and OOP example",
+      "type": "live example",
+      "topic": "Classes and OOP",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Classes and OOP within Python.",
+      "explanation": "Run and edit a real example of Classes and OOP in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Classes and OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Classes and OOP example produce?",
+        "options": [
+          "Use Classes and OOP correctly and verify the result",
+          "Ignore Classes and OOP and guess the output",
+          "Memorize syntax without testing Classes and OOP",
+          "Apply Classes and OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Classes and OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Classes and OOP; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Classes and OOP in the live playground. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 25,
+      "title": "Virtual environments in the real world",
+      "type": "real world",
+      "topic": "Virtual environments",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Virtual environments within Python.",
+      "explanation": "Connect Virtual environments to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Virtual environments example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Virtual environments?",
+        "options": [
+          "Ignore Virtual environments and guess the output",
+          "Memorize syntax without testing Virtual environments",
+          "Use Virtual environments correctly and verify the result",
+          "Apply Virtual environments only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Virtual environments correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Virtual environments; look at the key idea example and the simulation.",
+      "solution": "Connect Virtual environments to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 26,
+      "title": "Spot the Standard library mistake",
+      "type": "bug hunt",
+      "topic": "Standard library",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Standard library within Python.",
+      "explanation": "Find and fix a classic mistake developers make with Standard library. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Standard library example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Standard library?",
+        "options": [
+          "Use Standard library correctly and verify the result",
+          "Ignore Standard library and guess the output",
+          "Memorize syntax without testing Standard library",
+          "Apply Standard library only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Standard library correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Standard library; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Standard library. Classic pitfall: Forgetting to handle errors and timeouts. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Syntax to advanced",
+      "type": "practice",
+      "topic": "Syntax to advanced",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax to advanced within Python.",
+      "explanation": "Solve a hands-on task using Syntax to advanced and check your understanding. Apply Syntax to advanced to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Syntax to advanced task?",
+        "options": [
+          "Ignore Syntax to advanced and guess the output",
+          "Memorize syntax without testing Syntax to advanced",
+          "Use Syntax to advanced correctly and verify the result",
+          "Apply Syntax to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Syntax to advanced correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax to advanced; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Syntax to advanced and check your understanding. Apply Syntax to advanced to a small, concrete problem and verify the result. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 28,
+      "title": "OOP checkpoint",
+      "type": "quiz",
+      "topic": "OOP",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within Python.",
+      "explanation": "Confirm you understand OOP before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of OOP?",
+        "options": [
+          "OOP: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "OOP: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand OOP before moving on. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 29,
+      "title": "Meet modules",
+      "type": "video",
+      "topic": "modules",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply modules within Python.",
+      "explanation": "Watch the focused concept lesson to build the mental model of modules. A readable, general-purpose language for scripting, backend, data, and AI.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use modules?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices",
+          "modules: A readable, general-purpose language for scripting, backend, data, and AI"
+        ],
+        "answer": 3,
+        "why": "modules: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of modules. A readable, general-purpose language for scripting, backend, data, and AI. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 30,
+      "title": "See files work",
+      "type": "simulation",
+      "topic": "files",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply files within Python.",
+      "explanation": "Interact with the visual simulation to observe files step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the files simulation demonstrate?",
+        "options": [
+          "Ignore files and guess the output",
+          "Use files correctly and verify the result",
+          "Memorize syntax without testing files",
+          "Apply files only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on files; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe files step by step. Open the Live JavaScript runner below and observe the behavior. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 31,
+      "title": "Your first virtual env example",
+      "type": "live example",
+      "topic": "virtual env",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply virtual env within Python.",
+      "explanation": "Run and edit a real example of virtual env in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the virtual env example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements virtual env?",
+        "options": [
+          "Ignore virtual env and guess the output",
+          "Memorize syntax without testing virtual env",
+          "Apply virtual env only on desktop devices",
+          "Use virtual env correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use virtual env correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on virtual env; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of virtual env in the live playground. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 32,
+      "title": "scripting in the real world",
+      "type": "real world",
+      "topic": "scripting",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply scripting within Python.",
+      "explanation": "Connect scripting to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the scripting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does scripting solve in production?",
+        "options": [
+          "Ignore scripting and guess the output",
+          "Use scripting correctly and verify the result",
+          "Memorize syntax without testing scripting",
+          "Apply scripting only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use scripting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripting; look at the key idea example and the simulation.",
+      "solution": "Connect scripting to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 33,
+      "title": "Spot the Syntax mistake",
+      "type": "bug hunt",
+      "topic": "Syntax",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax within Python.",
+      "explanation": "Find and fix a classic mistake developers make with Syntax. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Syntax example?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Use Syntax correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Syntax. Classic pitfall: Trusting client input without validation. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 34,
+      "title": "Practice: Data types",
+      "type": "practice",
+      "topic": "Data types",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Data types within Python.",
+      "explanation": "Solve a hands-on task using Data types and check your understanding. Apply Data types to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Data types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Data types?",
+        "options": [
+          "Ignore Data types and guess the output",
+          "Use Data types correctly and verify the result",
+          "Memorize syntax without testing Data types",
+          "Apply Data types only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Data types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Data types; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Data types and check your understanding. Apply Data types to a small, concrete problem and verify the result. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 35,
+      "title": "Functions checkpoint",
+      "type": "quiz",
+      "topic": "Functions",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Functions within Python.",
+      "explanation": "Confirm you understand Functions before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Functions?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices",
+          "Functions: A readable, general-purpose language for scripting, backend, data, and AI"
+        ],
+        "answer": 3,
+        "why": "Functions: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Functions before moving on. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 36,
+      "title": "Meet Lists and dicts",
+      "type": "video",
+      "topic": "Lists and dicts",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Lists and dicts within Python.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Lists and dicts. A readable, general-purpose language for scripting, backend, data, and AI.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Lists and dicts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Lists and dicts?",
+        "options": [
+          "Ignore Lists and dicts and guess the output",
+          "Memorize syntax without testing Lists and dicts",
+          "Lists and dicts: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Apply Lists and dicts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Lists and dicts: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Lists and dicts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Lists and dicts. A readable, general-purpose language for scripting, backend, data, and AI. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 37,
+      "title": "See Classes and OOP work",
+      "type": "simulation",
+      "topic": "Classes and OOP",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Classes and OOP within Python.",
+      "explanation": "Interact with the visual simulation to observe Classes and OOP step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Classes and OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Classes and OOP?",
+        "options": [
+          "Use Classes and OOP correctly and verify the result",
+          "Ignore Classes and OOP and guess the output",
+          "Memorize syntax without testing Classes and OOP",
+          "Apply Classes and OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Classes and OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Classes and OOP; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Classes and OOP step by step. Open the Live JavaScript runner below and observe the behavior. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 38,
+      "title": "Your first Virtual environments example",
+      "type": "live example",
+      "topic": "Virtual environments",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Virtual environments within Python.",
+      "explanation": "Run and edit a real example of Virtual environments in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Virtual environments example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Virtual environments result?",
+        "options": [
+          "Ignore Virtual environments and guess the output",
+          "Memorize syntax without testing Virtual environments",
+          "Use Virtual environments correctly and verify the result",
+          "Apply Virtual environments only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Virtual environments correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Virtual environments; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Virtual environments in the live playground. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 39,
+      "title": "Standard library in the real world",
+      "type": "real world",
+      "topic": "Standard library",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Standard library within Python.",
+      "explanation": "Connect Standard library to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Standard library example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Standard library commonly used?",
+        "options": [
+          "Use Standard library correctly and verify the result",
+          "Ignore Standard library and guess the output",
+          "Memorize syntax without testing Standard library",
+          "Apply Standard library only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Standard library correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Standard library; look at the key idea example and the simulation.",
+      "solution": "Connect Standard library to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 40,
+      "title": "Spot the Syntax to advanced mistake",
+      "type": "bug hunt",
+      "topic": "Syntax to advanced",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax to advanced within Python.",
+      "explanation": "Find and fix a classic mistake developers make with Syntax to advanced. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Syntax to advanced mistake?",
+        "options": [
+          "Ignore Syntax to advanced and guess the output",
+          "Memorize syntax without testing Syntax to advanced",
+          "Use Syntax to advanced correctly and verify the result",
+          "Apply Syntax to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Syntax to advanced correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax to advanced; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Syntax to advanced. Classic pitfall: Blocking the event loop with heavy synchronous work. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 41,
+      "title": "Practice: OOP",
+      "type": "practice",
+      "topic": "OOP",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply OOP within Python.",
+      "explanation": "Solve a hands-on task using OOP and check your understanding. Apply OOP to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your OOP solution?",
+        "options": [
+          "Use OOP correctly and verify the result",
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using OOP and check your understanding. Apply OOP to a small, concrete problem and verify the result. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 42,
+      "title": "modules checkpoint",
+      "type": "quiz",
+      "topic": "modules",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply modules within Python.",
+      "explanation": "Confirm you understand modules before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about modules is true?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Memorize syntax without testing modules",
+          "modules: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "modules: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand modules before moving on. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 43,
+      "title": "Meet files",
+      "type": "video",
+      "topic": "files",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply files within Python.",
+      "explanation": "Watch the focused concept lesson to build the mental model of files. A readable, general-purpose language for scripting, backend, data, and AI.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of files?",
+        "options": [
+          "Ignore files and guess the output",
+          "files: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Memorize syntax without testing files",
+          "Apply files only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "files: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on files; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of files. A readable, general-purpose language for scripting, backend, data, and AI. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 44,
+      "title": "See virtual env work",
+      "type": "simulation",
+      "topic": "virtual env",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply virtual env within Python.",
+      "explanation": "Interact with the visual simulation to observe virtual env step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the virtual env example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust virtual env?",
+        "options": [
+          "Ignore virtual env and guess the output",
+          "Memorize syntax without testing virtual env",
+          "Apply virtual env only on desktop devices",
+          "Use virtual env correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use virtual env correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on virtual env; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe virtual env step by step. Open the Live JavaScript runner below and observe the behavior. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 45,
+      "title": "Your first scripting example",
+      "type": "live example",
+      "topic": "scripting",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply scripting within Python.",
+      "explanation": "Run and edit a real example of scripting in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the scripting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the scripting example produce?",
+        "options": [
+          "Ignore scripting and guess the output",
+          "Use scripting correctly and verify the result",
+          "Memorize syntax without testing scripting",
+          "Apply scripting only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use scripting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripting; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of scripting in the live playground. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 46,
+      "title": "Syntax in the real world",
+      "type": "real world",
+      "topic": "Syntax",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Python.",
+      "explanation": "Connect Syntax to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Use Syntax correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Connect Syntax to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 47,
+      "title": "Spot the Data types mistake",
+      "type": "bug hunt",
+      "topic": "Data types",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Data types within Python.",
+      "explanation": "Find and fix a classic mistake developers make with Data types. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Data types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Data types?",
+        "options": [
+          "Ignore Data types and guess the output",
+          "Use Data types correctly and verify the result",
+          "Memorize syntax without testing Data types",
+          "Apply Data types only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Data types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Data types; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Data types. Classic pitfall: Forgetting to handle errors and timeouts. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 48,
+      "title": "Practice: Functions",
+      "type": "practice",
+      "topic": "Functions",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Functions within Python.",
+      "explanation": "Solve a hands-on task using Functions and check your understanding. Apply Functions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Functions task?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices",
+          "Use Functions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Functions and check your understanding. Apply Functions to a small, concrete problem and verify the result. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 49,
+      "title": "Lists and dicts checkpoint",
+      "type": "quiz",
+      "topic": "Lists and dicts",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Lists and dicts within Python.",
+      "explanation": "Confirm you understand Lists and dicts before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Lists and dicts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Lists and dicts?",
+        "options": [
+          "Ignore Lists and dicts and guess the output",
+          "Lists and dicts: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Memorize syntax without testing Lists and dicts",
+          "Apply Lists and dicts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Lists and dicts: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Lists and dicts; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Lists and dicts before moving on. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 50,
+      "title": "Meet Classes and OOP",
+      "type": "video",
+      "topic": "Classes and OOP",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Classes and OOP within Python.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Classes and OOP. A readable, general-purpose language for scripting, backend, data, and AI.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Classes and OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Classes and OOP?",
+        "options": [
+          "Classes and OOP: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Ignore Classes and OOP and guess the output",
+          "Memorize syntax without testing Classes and OOP",
+          "Apply Classes and OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Classes and OOP: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Classes and OOP; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Classes and OOP. A readable, general-purpose language for scripting, backend, data, and AI. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 51,
+      "title": "See Virtual environments work",
+      "type": "simulation",
+      "topic": "Virtual environments",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Virtual environments within Python.",
+      "explanation": "Interact with the visual simulation to observe Virtual environments step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Virtual environments example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Virtual environments simulation demonstrate?",
+        "options": [
+          "Ignore Virtual environments and guess the output",
+          "Memorize syntax without testing Virtual environments",
+          "Use Virtual environments correctly and verify the result",
+          "Apply Virtual environments only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Virtual environments correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Virtual environments; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Virtual environments step by step. Open the Live JavaScript runner below and observe the behavior. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 52,
+      "title": "Your first Standard library example",
+      "type": "live example",
+      "topic": "Standard library",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Standard library within Python.",
+      "explanation": "Run and edit a real example of Standard library in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Standard library example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Standard library?",
+        "options": [
+          "Use Standard library correctly and verify the result",
+          "Ignore Standard library and guess the output",
+          "Memorize syntax without testing Standard library",
+          "Apply Standard library only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Standard library correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Standard library; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Standard library in the live playground. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 53,
+      "title": "Syntax to advanced in the real world",
+      "type": "real world",
+      "topic": "Syntax to advanced",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax to advanced within Python.",
+      "explanation": "Connect Syntax to advanced to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Syntax to advanced solve in production?",
+        "options": [
+          "Ignore Syntax to advanced and guess the output",
+          "Memorize syntax without testing Syntax to advanced",
+          "Use Syntax to advanced correctly and verify the result",
+          "Apply Syntax to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Syntax to advanced correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax to advanced; look at the key idea example and the simulation.",
+      "solution": "Connect Syntax to advanced to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 54,
+      "title": "Spot the OOP mistake",
+      "type": "bug hunt",
+      "topic": "OOP",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply OOP within Python.",
+      "explanation": "Find and fix a classic mistake developers make with OOP. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the OOP example?",
+        "options": [
+          "Use OOP correctly and verify the result",
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with OOP. Classic pitfall: Trusting client input without validation. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 55,
+      "title": "Practice: modules",
+      "type": "practice",
+      "topic": "modules",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply modules within Python.",
+      "explanation": "Solve a hands-on task using modules and check your understanding. Apply modules to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for modules?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Memorize syntax without testing modules",
+          "Use modules correctly and verify the result",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using modules and check your understanding. Apply modules to a small, concrete problem and verify the result. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 56,
+      "title": "files checkpoint",
+      "type": "quiz",
+      "topic": "files",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply files within Python.",
+      "explanation": "Confirm you understand files before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes files?",
+        "options": [
+          "files: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Ignore files and guess the output",
+          "Memorize syntax without testing files",
+          "Apply files only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "files: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on files; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand files before moving on. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 57,
+      "title": "Meet virtual env",
+      "type": "video",
+      "topic": "virtual env",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply virtual env within Python.",
+      "explanation": "Watch the focused concept lesson to build the mental model of virtual env. A readable, general-purpose language for scripting, backend, data, and AI.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the virtual env example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe virtual env?",
+        "options": [
+          "Ignore virtual env and guess the output",
+          "Memorize syntax without testing virtual env",
+          "Apply virtual env only on desktop devices",
+          "virtual env: A readable, general-purpose language for scripting, backend, data, and AI"
+        ],
+        "answer": 3,
+        "why": "virtual env: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on virtual env; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of virtual env. A readable, general-purpose language for scripting, backend, data, and AI. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 58,
+      "title": "See scripting work",
+      "type": "simulation",
+      "topic": "scripting",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply scripting within Python.",
+      "explanation": "Interact with the visual simulation to observe scripting step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the scripting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using scripting?",
+        "options": [
+          "Ignore scripting and guess the output",
+          "Use scripting correctly and verify the result",
+          "Memorize syntax without testing scripting",
+          "Apply scripting only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use scripting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripting; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe scripting step by step. Open the Live JavaScript runner below and observe the behavior. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 59,
+      "title": "Your first Syntax example",
+      "type": "live example",
+      "topic": "Syntax",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax within Python.",
+      "explanation": "Run and edit a real example of Syntax in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Syntax result?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Use Syntax correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Syntax in the live playground. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 60,
+      "title": "Data types in the real world",
+      "type": "real world",
+      "topic": "Data types",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Data types within Python.",
+      "explanation": "Connect Data types to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Data types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Data types commonly used?",
+        "options": [
+          "Ignore Data types and guess the output",
+          "Use Data types correctly and verify the result",
+          "Memorize syntax without testing Data types",
+          "Apply Data types only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Data types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Data types; look at the key idea example and the simulation.",
+      "solution": "Connect Data types to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 61,
+      "title": "Spot the Functions mistake",
+      "type": "bug hunt",
+      "topic": "Functions",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Functions within Python.",
+      "explanation": "Find and fix a classic mistake developers make with Functions. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Functions mistake?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices",
+          "Use Functions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Functions. Classic pitfall: Blocking the event loop with heavy synchronous work. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 62,
+      "title": "Practice: Lists and dicts",
+      "type": "practice",
+      "topic": "Lists and dicts",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Lists and dicts within Python.",
+      "explanation": "Solve a hands-on task using Lists and dicts and check your understanding. Apply Lists and dicts to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Lists and dicts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Lists and dicts solution?",
+        "options": [
+          "Ignore Lists and dicts and guess the output",
+          "Use Lists and dicts correctly and verify the result",
+          "Memorize syntax without testing Lists and dicts",
+          "Apply Lists and dicts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Lists and dicts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Lists and dicts; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Lists and dicts and check your understanding. Apply Lists and dicts to a small, concrete problem and verify the result. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 63,
+      "title": "Classes and OOP checkpoint",
+      "type": "quiz",
+      "topic": "Classes and OOP",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Classes and OOP within Python.",
+      "explanation": "Confirm you understand Classes and OOP before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Classes and OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Classes and OOP is true?",
+        "options": [
+          "Ignore Classes and OOP and guess the output",
+          "Memorize syntax without testing Classes and OOP",
+          "Apply Classes and OOP only on desktop devices",
+          "Classes and OOP: A readable, general-purpose language for scripting, backend, data, and AI"
+        ],
+        "answer": 3,
+        "why": "Classes and OOP: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Classes and OOP; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Classes and OOP before moving on. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 64,
+      "title": "Meet Virtual environments",
+      "type": "video",
+      "topic": "Virtual environments",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Virtual environments within Python.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Virtual environments. A readable, general-purpose language for scripting, backend, data, and AI.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Virtual environments example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Virtual environments?",
+        "options": [
+          "Ignore Virtual environments and guess the output",
+          "Memorize syntax without testing Virtual environments",
+          "Virtual environments: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Apply Virtual environments only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Virtual environments: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on Virtual environments; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Virtual environments. A readable, general-purpose language for scripting, backend, data, and AI. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 65,
+      "title": "See Standard library work",
+      "type": "simulation",
+      "topic": "Standard library",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Standard library within Python.",
+      "explanation": "Interact with the visual simulation to observe Standard library step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Standard library example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Standard library?",
+        "options": [
+          "Use Standard library correctly and verify the result",
+          "Ignore Standard library and guess the output",
+          "Memorize syntax without testing Standard library",
+          "Apply Standard library only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Standard library correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Standard library; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Standard library step by step. Open the Live JavaScript runner below and observe the behavior. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 66,
+      "title": "Your first Syntax to advanced example",
+      "type": "live example",
+      "topic": "Syntax to advanced",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax to advanced within Python.",
+      "explanation": "Run and edit a real example of Syntax to advanced in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the Syntax to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Syntax to advanced example produce?",
+        "options": [
+          "Ignore Syntax to advanced and guess the output",
+          "Memorize syntax without testing Syntax to advanced",
+          "Use Syntax to advanced correctly and verify the result",
+          "Apply Syntax to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Syntax to advanced correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax to advanced; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Syntax to advanced in the live playground. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 67,
+      "title": "OOP in the real world",
+      "type": "real world",
+      "topic": "OOP",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within Python.",
+      "explanation": "Connect OOP to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on OOP?",
+        "options": [
+          "Use OOP correctly and verify the result",
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Connect OOP to how real engineering teams use it in production. Automation scripts, APIs, and machine-learning pipelines are commonly written in Python. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 68,
+      "title": "Spot the modules mistake",
+      "type": "bug hunt",
+      "topic": "modules",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply modules within Python.",
+      "explanation": "Find and fix a classic mistake developers make with modules. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles modules?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Memorize syntax without testing modules",
+          "Use modules correctly and verify the result",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with modules. Classic pitfall: Forgetting to handle errors and timeouts. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 69,
+      "title": "Practice: files",
+      "type": "practice",
+      "topic": "files",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply files within Python.",
+      "explanation": "Solve a hands-on task using files and check your understanding. Apply files to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the files task?",
+        "options": [
+          "Use files correctly and verify the result",
+          "Ignore files and guess the output",
+          "Memorize syntax without testing files",
+          "Apply files only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on files; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using files and check your understanding. Apply files to a small, concrete problem and verify the result. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 70,
+      "title": "virtual env checkpoint",
+      "type": "quiz",
+      "topic": "virtual env",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply virtual env within Python.",
+      "explanation": "Confirm you understand virtual env before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))"
+      },
+      "task": "Try the virtual env example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of virtual env?",
+        "options": [
+          "Ignore virtual env and guess the output",
+          "Memorize syntax without testing virtual env",
+          "virtual env: A readable, general-purpose language for scripting, backend, data, and AI",
+          "Apply virtual env only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "virtual env: A readable, general-purpose language for scripting, backend, data, and AI"
+      },
+      "hint": "Re-read the lesson on virtual env; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand virtual env before moving on. def greet(name):\n    return f'Hello, {name}!'\nprint(greet('NEXORA'))",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Syntax?",
+      "options": [
+        "Ignore Syntax and guess the output",
+        "Memorize syntax without testing Syntax",
+        "Apply Syntax only on desktop devices",
+        "Syntax: A readable, general-purpose language for scripting, backend, data, and AI"
+      ],
+      "answer": 3,
+      "why": "Syntax: A readable, general-purpose language for scripting, backend, data, and AI"
+    },
+    {
+      "question": "Which best describes Syntax to advanced?",
+      "options": [
+        "Ignore Syntax to advanced and guess the output",
+        "Memorize syntax without testing Syntax to advanced",
+        "Syntax to advanced: A readable, general-purpose language for scripting, backend, data, and AI",
+        "Apply Syntax to advanced only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Syntax to advanced: A readable, general-purpose language for scripting, backend, data, and AI"
+    },
+    {
+      "question": "Which statement about Data types is true?",
+      "options": [
+        "Ignore Data types and guess the output",
+        "Data types: A readable, general-purpose language for scripting, backend, data, and AI",
+        "Memorize syntax without testing Data types",
+        "Apply Data types only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Data types: A readable, general-purpose language for scripting, backend, data, and AI"
+    },
+    {
+      "question": "What is a key property of OOP?",
+      "options": [
+        "OOP: A readable, general-purpose language for scripting, backend, data, and AI",
+        "Ignore OOP and guess the output",
+        "Memorize syntax without testing OOP",
+        "Apply OOP only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "OOP: A readable, general-purpose language for scripting, backend, data, and AI"
+    },
+    {
+      "question": "Which best describes Functions?",
+      "options": [
+        "Ignore Functions and guess the output",
+        "Memorize syntax without testing Functions",
+        "Apply Functions only on desktop devices",
+        "Functions: A readable, general-purpose language for scripting, backend, data, and AI"
+      ],
+      "answer": 3,
+      "why": "Functions: A readable, general-purpose language for scripting, backend, data, and AI"
+    },
+    {
+      "question": "Which statement about modules is true?",
+      "options": [
+        "Ignore modules and guess the output",
+        "Memorize syntax without testing modules",
+        "modules: A readable, general-purpose language for scripting, backend, data, and AI",
+        "Apply modules only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "modules: A readable, general-purpose language for scripting, backend, data, and AI"
+    },
+    {
+      "question": "What is a key property of Lists and dicts?",
+      "options": [
+        "Ignore Lists and dicts and guess the output",
+        "Lists and dicts: A readable, general-purpose language for scripting, backend, data, and AI",
+        "Memorize syntax without testing Lists and dicts",
+        "Apply Lists and dicts only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Lists and dicts: A readable, general-purpose language for scripting, backend, data, and AI"
+    },
+    {
+      "question": "Which best describes files?",
+      "options": [
+        "files: A readable, general-purpose language for scripting, backend, data, and AI",
+        "Ignore files and guess the output",
+        "Memorize syntax without testing files",
+        "Apply files only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "files: A readable, general-purpose language for scripting, backend, data, and AI"
+    }
+  ]
+}

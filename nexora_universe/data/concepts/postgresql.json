@@ -1,0 +1,753 @@
+{
+  "id": "postgresql",
+  "seq": 48,
+  "phase": 3,
+  "name": "PostgreSQL",
+  "category": "Database",
+  "priority": "P2",
+  "plannedLevels": 20,
+  "nextId": "mongodb",
+  "nextName": "MongoDB",
+  "summary": "A powerful open-source relational DB with JSONB and advanced SQL.",
+  "whyItMatters": "Startups and enterprises use Postgres as their primary transactional store.",
+  "tagline": "A powerful open-source relational DB with JSONB and advanced SQL.",
+  "topics": [
+    "Advanced SQL",
+    "JSONB",
+    "indexes",
+    "transactions",
+    "Architecture",
+    "Window functions",
+    "Transactions/MVCC",
+    "Extensions"
+  ],
+  "objectives": [
+    "Understand Advanced SQL",
+    "Understand JSONB",
+    "Understand indexes",
+    "Understand transactions",
+    "Understand Architecture",
+    "Understand Window functions"
+  ],
+  "prerequisites": [
+    "API Authentication"
+  ],
+  "codeExample": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+  "simulation": {
+    "type": "sql",
+    "title": "Live SQL query runner (toy database)"
+  },
+  "video": {
+    "file": "./media/videos/postgresql.mp4",
+    "poster": "./media/posters/postgresql.png",
+    "captions": "./media/captions/postgresql.vtt",
+    "scriptFile": "./media/scripts/postgresql.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #48  ·  PHASE 3 · ADVANCED",
+        "title": "PostgreSQL",
+        "body": "A powerful open-source relational DB with JSONB and advanced SQL.",
+        "foot": "20 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use PostgreSQL",
+        "body": "Startups and enterprises use Postgres as their primary transactional store.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Advanced SQL",
+          "JSONB",
+          "indexes",
+          "transactions",
+          "Architecture",
+          "Window functions",
+          "Transactions/MVCC"
+        ],
+        "foot": "Study one concept at a time · 20 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "PostgreSQL in action",
+        "body": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live SQL query runner (toy database)",
+        "body": "After you complete PostgreSQL, install the next concept:",
+        "foot": "nexora install mongodb"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 48, PostgreSQL. A powerful open-source relational DB with JSONB and advanced SQL."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Startups and enterprises use Postgres as their primary transactional store."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Advanced SQL, JSONB, indexes, transactions, Architecture, Window functions, Transactions/MVCC."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is PostgreSQL in action. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live SQL query runner (toy database). After you complete PostgreSQL, install the next concept: nexora install mongodb"
+      }
+    ],
+    "script": "Concept 48, PostgreSQL. A powerful open-source relational DB with JSONB and advanced SQL.\nWhy it matters: Startups and enterprises use Postgres as their primary transactional store.\nYou'll learn: Advanced SQL, JSONB, indexes, transactions, Architecture, Window functions, Transactions/MVCC.\nHere is PostgreSQL in action. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';\nLive SQL query runner (toy database). After you complete PostgreSQL, install the next concept: nexora install mongodb"
+  },
+  "research": [
+    {
+      "title": "PostgreSQL Documentation",
+      "url": "https://www.postgresql.org/docs/current/",
+      "note": "Canonical reference for PostgreSQL"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Advanced SQL",
+      "type": "video",
+      "topic": "Advanced SQL",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Advanced SQL within PostgreSQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Advanced SQL. A powerful open-source relational DB with JSONB and advanced SQL.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Advanced SQL example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Advanced SQL?",
+        "options": [
+          "Ignore Advanced SQL and guess the output",
+          "Advanced SQL: A powerful open-source relational DB with JSONB and advanced SQL",
+          "Memorize syntax without testing Advanced SQL",
+          "Apply Advanced SQL only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Advanced SQL: A powerful open-source relational DB with JSONB and advanced SQL"
+      },
+      "hint": "Re-read the lesson on Advanced SQL; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Advanced SQL. A powerful open-source relational DB with JSONB and advanced SQL. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 10,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 2,
+      "title": "See JSONB work",
+      "type": "simulation",
+      "topic": "JSONB",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply JSONB within PostgreSQL.",
+      "explanation": "Interact with the visual simulation to observe JSONB step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the JSONB example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust JSONB?",
+        "options": [
+          "Ignore JSONB and guess the output",
+          "Memorize syntax without testing JSONB",
+          "Apply JSONB only on desktop devices",
+          "Use JSONB correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use JSONB correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JSONB; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe JSONB step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 12,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 3,
+      "title": "Your first indexes example",
+      "type": "live example",
+      "topic": "indexes",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply indexes within PostgreSQL.",
+      "explanation": "Run and edit a real example of indexes in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the indexes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the indexes example produce?",
+        "options": [
+          "Ignore indexes and guess the output",
+          "Use indexes correctly and verify the result",
+          "Memorize syntax without testing indexes",
+          "Apply indexes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use indexes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on indexes; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of indexes in the live playground. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 14,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 4,
+      "title": "transactions in the real world",
+      "type": "real world",
+      "topic": "transactions",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply transactions within PostgreSQL.",
+      "explanation": "Connect transactions to how real engineering teams use it in production. Startups and enterprises use Postgres as their primary transactional store.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on transactions?",
+        "options": [
+          "Ignore transactions and guess the output",
+          "Memorize syntax without testing transactions",
+          "Apply transactions only on desktop devices",
+          "Use transactions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use transactions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on transactions; look at the key idea example and the simulation.",
+      "solution": "Connect transactions to how real engineering teams use it in production. Startups and enterprises use Postgres as their primary transactional store. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 16,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Architecture mistake",
+      "type": "bug hunt",
+      "topic": "Architecture",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Architecture within PostgreSQL.",
+      "explanation": "Find and fix a classic mistake developers make with Architecture. Classic pitfall: Not using transactions for multi-step writes.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Architecture example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Architecture?",
+        "options": [
+          "Ignore Architecture and guess the output",
+          "Use Architecture correctly and verify the result",
+          "Memorize syntax without testing Architecture",
+          "Apply Architecture only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Architecture correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Architecture; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Architecture. Classic pitfall: Not using transactions for multi-step writes. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 18,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Window functions",
+      "type": "practice",
+      "topic": "Window functions",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Window functions within PostgreSQL.",
+      "explanation": "Solve a hands-on task using Window functions and check your understanding. Apply Window functions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Window functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Window functions task?",
+        "options": [
+          "Ignore Window functions and guess the output",
+          "Memorize syntax without testing Window functions",
+          "Apply Window functions only on desktop devices",
+          "Use Window functions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Window functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Window functions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Window functions and check your understanding. Apply Window functions to a small, concrete problem and verify the result. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 20,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 7,
+      "title": "Transactions/MVCC checkpoint",
+      "type": "quiz",
+      "topic": "Transactions/MVCC",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Transactions/MVCC within PostgreSQL.",
+      "explanation": "Confirm you understand Transactions/MVCC before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Transactions/MVCC example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Transactions/MVCC?",
+        "options": [
+          "Ignore Transactions/MVCC and guess the output",
+          "Transactions/MVCC: A powerful open-source relational DB with JSONB and advanced SQL",
+          "Memorize syntax without testing Transactions/MVCC",
+          "Apply Transactions/MVCC only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Transactions/MVCC: A powerful open-source relational DB with JSONB and advanced SQL"
+      },
+      "hint": "Re-read the lesson on Transactions/MVCC; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Transactions/MVCC before moving on. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 22,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 8,
+      "title": "Meet Extensions",
+      "type": "video",
+      "topic": "Extensions",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Extensions within PostgreSQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Extensions. A powerful open-source relational DB with JSONB and advanced SQL.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Extensions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Extensions?",
+        "options": [
+          "Extensions: A powerful open-source relational DB with JSONB and advanced SQL",
+          "Ignore Extensions and guess the output",
+          "Memorize syntax without testing Extensions",
+          "Apply Extensions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Extensions: A powerful open-source relational DB with JSONB and advanced SQL"
+      },
+      "hint": "Re-read the lesson on Extensions; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Extensions. A powerful open-source relational DB with JSONB and advanced SQL. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 10,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 9,
+      "title": "See Advanced SQL work",
+      "type": "simulation",
+      "topic": "Advanced SQL",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Advanced SQL within PostgreSQL.",
+      "explanation": "Interact with the visual simulation to observe Advanced SQL step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Advanced SQL example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Advanced SQL simulation demonstrate?",
+        "options": [
+          "Ignore Advanced SQL and guess the output",
+          "Memorize syntax without testing Advanced SQL",
+          "Use Advanced SQL correctly and verify the result",
+          "Apply Advanced SQL only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Advanced SQL correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Advanced SQL; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Advanced SQL step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 12,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 10,
+      "title": "Your first JSONB example",
+      "type": "live example",
+      "topic": "JSONB",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply JSONB within PostgreSQL.",
+      "explanation": "Run and edit a real example of JSONB in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the JSONB example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements JSONB?",
+        "options": [
+          "Use JSONB correctly and verify the result",
+          "Ignore JSONB and guess the output",
+          "Memorize syntax without testing JSONB",
+          "Apply JSONB only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use JSONB correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JSONB; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of JSONB in the live playground. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 14,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 11,
+      "title": "indexes in the real world",
+      "type": "real world",
+      "topic": "indexes",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply indexes within PostgreSQL.",
+      "explanation": "Connect indexes to how real engineering teams use it in production. Startups and enterprises use Postgres as their primary transactional store.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the indexes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does indexes solve in production?",
+        "options": [
+          "Ignore indexes and guess the output",
+          "Memorize syntax without testing indexes",
+          "Use indexes correctly and verify the result",
+          "Apply indexes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use indexes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on indexes; look at the key idea example and the simulation.",
+      "solution": "Connect indexes to how real engineering teams use it in production. Startups and enterprises use Postgres as their primary transactional store. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 16,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 12,
+      "title": "Spot the transactions mistake",
+      "type": "bug hunt",
+      "topic": "transactions",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply transactions within PostgreSQL.",
+      "explanation": "Find and fix a classic mistake developers make with transactions. Classic pitfall: Forgetting an index on a frequently filtered column.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the transactions example?",
+        "options": [
+          "Use transactions correctly and verify the result",
+          "Ignore transactions and guess the output",
+          "Memorize syntax without testing transactions",
+          "Apply transactions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use transactions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on transactions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with transactions. Classic pitfall: Forgetting an index on a frequently filtered column. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 18,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Architecture",
+      "type": "practice",
+      "topic": "Architecture",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Architecture within PostgreSQL.",
+      "explanation": "Solve a hands-on task using Architecture and check your understanding. Apply Architecture to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Architecture example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Architecture?",
+        "options": [
+          "Ignore Architecture and guess the output",
+          "Memorize syntax without testing Architecture",
+          "Use Architecture correctly and verify the result",
+          "Apply Architecture only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Architecture correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Architecture; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Architecture and check your understanding. Apply Architecture to a small, concrete problem and verify the result. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 20,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 14,
+      "title": "Window functions checkpoint",
+      "type": "quiz",
+      "topic": "Window functions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Window functions within PostgreSQL.",
+      "explanation": "Confirm you understand Window functions before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Window functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Window functions?",
+        "options": [
+          "Window functions: A powerful open-source relational DB with JSONB and advanced SQL",
+          "Ignore Window functions and guess the output",
+          "Memorize syntax without testing Window functions",
+          "Apply Window functions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Window functions: A powerful open-source relational DB with JSONB and advanced SQL"
+      },
+      "hint": "Re-read the lesson on Window functions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Window functions before moving on. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 22,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 15,
+      "title": "Meet Transactions/MVCC",
+      "type": "video",
+      "topic": "Transactions/MVCC",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Transactions/MVCC within PostgreSQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Transactions/MVCC. A powerful open-source relational DB with JSONB and advanced SQL.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Transactions/MVCC example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Transactions/MVCC?",
+        "options": [
+          "Ignore Transactions/MVCC and guess the output",
+          "Memorize syntax without testing Transactions/MVCC",
+          "Apply Transactions/MVCC only on desktop devices",
+          "Transactions/MVCC: A powerful open-source relational DB with JSONB and advanced SQL"
+        ],
+        "answer": 3,
+        "why": "Transactions/MVCC: A powerful open-source relational DB with JSONB and advanced SQL"
+      },
+      "hint": "Re-read the lesson on Transactions/MVCC; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Transactions/MVCC. A powerful open-source relational DB with JSONB and advanced SQL. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 10,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 16,
+      "title": "See Extensions work",
+      "type": "simulation",
+      "topic": "Extensions",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Extensions within PostgreSQL.",
+      "explanation": "Interact with the visual simulation to observe Extensions step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Extensions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Extensions?",
+        "options": [
+          "Ignore Extensions and guess the output",
+          "Use Extensions correctly and verify the result",
+          "Memorize syntax without testing Extensions",
+          "Apply Extensions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Extensions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Extensions; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Extensions step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 12,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 17,
+      "title": "Your first Advanced SQL example",
+      "type": "live example",
+      "topic": "Advanced SQL",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Advanced SQL within PostgreSQL.",
+      "explanation": "Run and edit a real example of Advanced SQL in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the Advanced SQL example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Advanced SQL result?",
+        "options": [
+          "Ignore Advanced SQL and guess the output",
+          "Memorize syntax without testing Advanced SQL",
+          "Apply Advanced SQL only on desktop devices",
+          "Use Advanced SQL correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Advanced SQL correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Advanced SQL; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Advanced SQL in the live playground. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 14,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 18,
+      "title": "JSONB in the real world",
+      "type": "real world",
+      "topic": "JSONB",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply JSONB within PostgreSQL.",
+      "explanation": "Connect JSONB to how real engineering teams use it in production. Startups and enterprises use Postgres as their primary transactional store.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the JSONB example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is JSONB commonly used?",
+        "options": [
+          "Ignore JSONB and guess the output",
+          "Use JSONB correctly and verify the result",
+          "Memorize syntax without testing JSONB",
+          "Apply JSONB only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use JSONB correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JSONB; look at the key idea example and the simulation.",
+      "solution": "Connect JSONB to how real engineering teams use it in production. Startups and enterprises use Postgres as their primary transactional store. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 16,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 19,
+      "title": "Spot the indexes mistake",
+      "type": "bug hunt",
+      "topic": "indexes",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply indexes within PostgreSQL.",
+      "explanation": "Find and fix a classic mistake developers make with indexes. Classic pitfall: String-concatenating SQL instead of using parameters.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the indexes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this indexes mistake?",
+        "options": [
+          "Ignore indexes and guess the output",
+          "Memorize syntax without testing indexes",
+          "Apply indexes only on desktop devices",
+          "Use indexes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use indexes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on indexes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with indexes. Classic pitfall: String-concatenating SQL instead of using parameters. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 18,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 20,
+      "title": "Practice: transactions",
+      "type": "practice",
+      "topic": "transactions",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply transactions within PostgreSQL.",
+      "explanation": "Solve a hands-on task using transactions and check your understanding. Apply transactions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';"
+      },
+      "task": "Try the transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your transactions solution?",
+        "options": [
+          "Ignore transactions and guess the output",
+          "Use transactions correctly and verify the result",
+          "Memorize syntax without testing transactions",
+          "Apply transactions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use transactions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on transactions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using transactions and check your understanding. Apply transactions to a small, concrete problem and verify the result. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';",
+      "xp": 20,
+      "commonMistake": "Not using transactions for multi-step writes"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Transactions/MVCC?",
+      "options": [
+        "Ignore Transactions/MVCC and guess the output",
+        "Transactions/MVCC: A powerful open-source relational DB with JSONB and advanced SQL",
+        "Memorize syntax without testing Transactions/MVCC",
+        "Apply Transactions/MVCC only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Transactions/MVCC: A powerful open-source relational DB with JSONB and advanced SQL"
+    },
+    {
+      "question": "Which best describes Window functions?",
+      "options": [
+        "Window functions: A powerful open-source relational DB with JSONB and advanced SQL",
+        "Ignore Window functions and guess the output",
+        "Memorize syntax without testing Window functions",
+        "Apply Window functions only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Window functions: A powerful open-source relational DB with JSONB and advanced SQL"
+    }
+  ]
+}

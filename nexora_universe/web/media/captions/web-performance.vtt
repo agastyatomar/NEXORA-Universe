@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 52, SEO & Web Performance. Make pages load fast and feel instant on real devices.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Core Web Vitals measure loading, responsiveness, and visual stability.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Meta, Core Web Vitals, lazy load, caching, lighthouse mindset, Lazy loading, Bundling.
+
+00:00:15.000 --> 00:00:20.000
+Here is SEO & Web Performance in action. lazy load + compress + cache → faster LCP
+
+00:00:20.000 --> 00:00:25.000
+Complexity / metrics chart. After you complete SEO & Web Performance, install the next concept: nexora install nextjs

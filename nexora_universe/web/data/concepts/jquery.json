@@ -1,0 +1,446 @@
+{
+  "id": "jquery",
+  "seq": 78,
+  "phase": 4,
+  "name": "jQuery",
+  "category": "Frontend",
+  "priority": "P3",
+  "plannedLevels": 10,
+  "nextId": "android",
+  "nextName": "Android (Java/Kotlin)",
+  "summary": "Legacy DOM library that standardized cross-browser selection and AJAX.",
+  "whyItMatters": "Older sites still rely on jQuery plugins; modern code uses native DOM APIs.",
+  "tagline": "Legacy DOM library that standardized cross-browser selection and AJAX.",
+  "topics": [
+    "DOM",
+    "events",
+    "AJAX basics (legacy understanding)",
+    "Selectors",
+    "AJAX",
+    "Effects",
+    "Migrating to vanilla JS"
+  ],
+  "objectives": [
+    "Understand DOM",
+    "Understand events",
+    "Understand AJAX basics (legacy understanding)",
+    "Understand Selectors",
+    "Understand AJAX",
+    "Understand Effects"
+  ],
+  "prerequisites": [
+    "Bootstrap"
+  ],
+  "codeExample": "$('#btn').on('click', () => $('#msg').text('Hi'));",
+  "simulation": {
+    "type": "dom",
+    "title": "Live HTML/DOM preview"
+  },
+  "video": {
+    "file": "./media/videos/jquery.mp4",
+    "poster": "./media/posters/jquery.png",
+    "captions": "./media/captions/jquery.vtt",
+    "scriptFile": "./media/scripts/jquery.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #78  ·  PHASE 4 · PROFESSIONAL",
+        "title": "jQuery",
+        "body": "Legacy DOM library that standardized cross-browser selection and AJAX.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use jQuery",
+        "body": "Older sites still rely on jQuery plugins; modern code uses native DOM APIs.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "DOM",
+          "events",
+          "AJAX basics (legacy understanding)",
+          "Selectors",
+          "AJAX",
+          "Effects",
+          "Migrating to vanilla JS"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "jQuery in action",
+        "body": "$('#btn').on('click', () => $('#msg').text('Hi'));",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live HTML/DOM preview",
+        "body": "After you complete jQuery, install the next concept:",
+        "foot": "nexora install android"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 78, jQuery. Legacy DOM library that standardized cross-browser selection and AJAX."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Older sites still rely on jQuery plugins; modern code uses native DOM APIs."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: DOM, events, AJAX basics (legacy understanding), Selectors, AJAX, Effects, Migrating to vanilla JS."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is jQuery in action. $('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live HTML/DOM preview. After you complete jQuery, install the next concept: nexora install android"
+      }
+    ],
+    "script": "Concept 78, jQuery. Legacy DOM library that standardized cross-browser selection and AJAX.\nWhy it matters: Older sites still rely on jQuery plugins; modern code uses native DOM APIs.\nYou'll learn: DOM, events, AJAX basics (legacy understanding), Selectors, AJAX, Effects, Migrating to vanilla JS.\nHere is jQuery in action. $('#btn').on('click', () => $('#msg').text('Hi'));\nLive HTML/DOM preview. After you complete jQuery, install the next concept: nexora install android"
+  },
+  "research": [
+    {
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web",
+      "note": "Canonical reference for jQuery"
+    },
+    {
+      "title": "web.dev — Learn",
+      "url": "https://web.dev/learn/",
+      "note": "Canonical reference for jQuery"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet DOM",
+      "type": "video",
+      "topic": "DOM",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply DOM within jQuery.",
+      "explanation": "Watch the focused concept lesson to build the mental model of DOM. Legacy DOM library that standardized cross-browser selection and AJAX.",
+      "example": {
+        "lang": "text",
+        "code": "$('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      "task": "Try the DOM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of DOM?",
+        "options": [
+          "Ignore DOM and guess the output",
+          "Memorize syntax without testing DOM",
+          "Apply DOM only on desktop devices",
+          "DOM: Legacy DOM library that standardized cross-browser selection and AJAX"
+        ],
+        "answer": 3,
+        "why": "DOM: Legacy DOM library that standardized cross-browser selection and AJAX"
+      },
+      "hint": "Re-read the lesson on DOM; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of DOM. Legacy DOM library that standardized cross-browser selection and AJAX. $('#btn').on('click', () => $('#msg').text('Hi'));",
+      "xp": 10,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 2,
+      "title": "See events work",
+      "type": "simulation",
+      "topic": "events",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply events within jQuery.",
+      "explanation": "Interact with the visual simulation to observe events step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "$('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      "task": "Try the events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust events?",
+        "options": [
+          "Ignore events and guess the output",
+          "Use events correctly and verify the result",
+          "Memorize syntax without testing events",
+          "Apply events only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use events correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on events; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe events step by step. Open the Live HTML/DOM preview below and observe the behavior. $('#btn').on('click', () => $('#msg').text('Hi'));",
+      "xp": 12,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 3,
+      "title": "Your first AJAX basics (legacy understanding) example",
+      "type": "live example",
+      "topic": "AJAX basics (legacy understanding)",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply AJAX basics (legacy understanding) within jQuery.",
+      "explanation": "Run and edit a real example of AJAX basics (legacy understanding) in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "$('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      "task": "Try the AJAX basics (legacy understanding) example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the AJAX basics (legacy understanding) example produce?",
+        "options": [
+          "Ignore AJAX basics (legacy understanding) and guess the output",
+          "Memorize syntax without testing AJAX basics (legacy understanding)",
+          "Apply AJAX basics (legacy understanding) only on desktop devices",
+          "Use AJAX basics (legacy understanding) correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use AJAX basics (legacy understanding) correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on AJAX basics (legacy understanding); look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of AJAX basics (legacy understanding) in the live playground. $('#btn').on('click', () => $('#msg').text('Hi'));",
+      "xp": 14,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 4,
+      "title": "Selectors in the real world",
+      "type": "real world",
+      "topic": "Selectors",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Selectors within jQuery.",
+      "explanation": "Connect Selectors to how real engineering teams use it in production. Older sites still rely on jQuery plugins; modern code uses native DOM APIs.",
+      "example": {
+        "lang": "text",
+        "code": "$('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      "task": "Try the Selectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Selectors?",
+        "options": [
+          "Ignore Selectors and guess the output",
+          "Use Selectors correctly and verify the result",
+          "Memorize syntax without testing Selectors",
+          "Apply Selectors only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Selectors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Selectors; look at the key idea example and the simulation.",
+      "solution": "Connect Selectors to how real engineering teams use it in production. Older sites still rely on jQuery plugins; modern code uses native DOM APIs. $('#btn').on('click', () => $('#msg').text('Hi'));",
+      "xp": 16,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 5,
+      "title": "Spot the AJAX mistake",
+      "type": "bug hunt",
+      "topic": "AJAX",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply AJAX within jQuery.",
+      "explanation": "Find and fix a classic mistake developers make with AJAX. Classic pitfall: Assuming desktop width and skipping responsive checks.",
+      "example": {
+        "lang": "text",
+        "code": "$('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      "task": "Try the AJAX example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles AJAX?",
+        "options": [
+          "Ignore AJAX and guess the output",
+          "Memorize syntax without testing AJAX",
+          "Apply AJAX only on desktop devices",
+          "Use AJAX correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use AJAX correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on AJAX; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with AJAX. Classic pitfall: Assuming desktop width and skipping responsive checks. $('#btn').on('click', () => $('#msg').text('Hi'));",
+      "xp": 18,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Effects",
+      "type": "practice",
+      "topic": "Effects",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Effects within jQuery.",
+      "explanation": "Solve a hands-on task using Effects and check your understanding. Apply Effects to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "$('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      "task": "Try the Effects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Effects task?",
+        "options": [
+          "Ignore Effects and guess the output",
+          "Use Effects correctly and verify the result",
+          "Memorize syntax without testing Effects",
+          "Apply Effects only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Effects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Effects; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Effects and check your understanding. Apply Effects to a small, concrete problem and verify the result. $('#btn').on('click', () => $('#msg').text('Hi'));",
+      "xp": 20,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 7,
+      "title": "Migrating to vanilla JS checkpoint",
+      "type": "quiz",
+      "topic": "Migrating to vanilla JS",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Migrating to vanilla JS within jQuery.",
+      "explanation": "Confirm you understand Migrating to vanilla JS before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "$('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      "task": "Try the Migrating to vanilla JS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Migrating to vanilla JS?",
+        "options": [
+          "Ignore Migrating to vanilla JS and guess the output",
+          "Memorize syntax without testing Migrating to vanilla JS",
+          "Apply Migrating to vanilla JS only on desktop devices",
+          "Migrating to vanilla JS: Legacy DOM library that standardized cross-browser selection and AJAX"
+        ],
+        "answer": 3,
+        "why": "Migrating to vanilla JS: Legacy DOM library that standardized cross-browser selection and AJAX"
+      },
+      "hint": "Re-read the lesson on Migrating to vanilla JS; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Migrating to vanilla JS before moving on. $('#btn').on('click', () => $('#msg').text('Hi'));",
+      "xp": 22,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 8,
+      "title": "Meet DOM",
+      "type": "video",
+      "topic": "DOM",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply DOM within jQuery.",
+      "explanation": "Watch the focused concept lesson to build the mental model of DOM. Legacy DOM library that standardized cross-browser selection and AJAX.",
+      "example": {
+        "lang": "text",
+        "code": "$('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      "task": "Try the DOM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use DOM?",
+        "options": [
+          "Ignore DOM and guess the output",
+          "Memorize syntax without testing DOM",
+          "DOM: Legacy DOM library that standardized cross-browser selection and AJAX",
+          "Apply DOM only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "DOM: Legacy DOM library that standardized cross-browser selection and AJAX"
+      },
+      "hint": "Re-read the lesson on DOM; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of DOM. Legacy DOM library that standardized cross-browser selection and AJAX. $('#btn').on('click', () => $('#msg').text('Hi'));",
+      "xp": 10,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 9,
+      "title": "See events work",
+      "type": "simulation",
+      "topic": "events",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply events within jQuery.",
+      "explanation": "Interact with the visual simulation to observe events step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "$('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      "task": "Try the events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the events simulation demonstrate?",
+        "options": [
+          "Use events correctly and verify the result",
+          "Ignore events and guess the output",
+          "Memorize syntax without testing events",
+          "Apply events only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use events correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on events; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe events step by step. Open the Live HTML/DOM preview below and observe the behavior. $('#btn').on('click', () => $('#msg').text('Hi'));",
+      "xp": 12,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 10,
+      "title": "Your first AJAX basics (legacy understanding) example",
+      "type": "live example",
+      "topic": "AJAX basics (legacy understanding)",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply AJAX basics (legacy understanding) within jQuery.",
+      "explanation": "Run and edit a real example of AJAX basics (legacy understanding) in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "$('#btn').on('click', () => $('#msg').text('Hi'));"
+      },
+      "task": "Try the AJAX basics (legacy understanding) example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements AJAX basics (legacy understanding)?",
+        "options": [
+          "Ignore AJAX basics (legacy understanding) and guess the output",
+          "Memorize syntax without testing AJAX basics (legacy understanding)",
+          "Use AJAX basics (legacy understanding) correctly and verify the result",
+          "Apply AJAX basics (legacy understanding) only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use AJAX basics (legacy understanding) correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on AJAX basics (legacy understanding); look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of AJAX basics (legacy understanding) in the live playground. $('#btn').on('click', () => $('#msg').text('Hi'));",
+      "xp": 14,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Migrating to vanilla JS?",
+      "options": [
+        "Ignore Migrating to vanilla JS and guess the output",
+        "Memorize syntax without testing Migrating to vanilla JS",
+        "Apply Migrating to vanilla JS only on desktop devices",
+        "Migrating to vanilla JS: Legacy DOM library that standardized cross-browser selection and AJAX"
+      ],
+      "answer": 3,
+      "why": "Migrating to vanilla JS: Legacy DOM library that standardized cross-browser selection and AJAX"
+    }
+  ]
+}

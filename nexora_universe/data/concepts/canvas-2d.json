@@ -1,0 +1,608 @@
+{
+  "id": "canvas-2d",
+  "seq": 57,
+  "phase": 3,
+  "name": "Canvas 2D",
+  "category": "Game/Graphics",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "web-animation",
+  "nextName": "Web Animation",
+  "summary": "Draw graphics, charts, and animations directly in the browser.",
+  "whyItMatters": "Games, visualizers, and image editors render onto a 2D canvas.",
+  "tagline": "Draw graphics, charts, and animations directly in the browser.",
+  "topics": [
+    "Drawing",
+    "animation",
+    "interaction",
+    "Coordinates",
+    "Shapes",
+    "Colors",
+    "Text",
+    "Animation loop"
+  ],
+  "objectives": [
+    "Understand Drawing",
+    "Understand animation",
+    "Understand interaction",
+    "Understand Coordinates",
+    "Understand Shapes",
+    "Understand Colors"
+  ],
+  "prerequisites": [
+    "PWA / Offline Apps"
+  ],
+  "codeExample": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+  "simulation": {
+    "type": "sort",
+    "title": "Algorithm & sorting bar visualizer"
+  },
+  "video": {
+    "file": "./media/videos/canvas-2d.mp4",
+    "poster": "./media/posters/canvas-2d.png",
+    "captions": "./media/captions/canvas-2d.vtt",
+    "scriptFile": "./media/scripts/canvas-2d.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #57  ·  PHASE 3 · ADVANCED",
+        "title": "Canvas 2D",
+        "body": "Draw graphics, charts, and animations directly in the browser.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Canvas 2D",
+        "body": "Games, visualizers, and image editors render onto a 2D canvas.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Drawing",
+          "animation",
+          "interaction",
+          "Coordinates",
+          "Shapes",
+          "Colors",
+          "Text"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Canvas 2D in action",
+        "body": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Algorithm & sorting bar visualizer",
+        "body": "After you complete Canvas 2D, install the next concept:",
+        "foot": "nexora install web-animation"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 57, Canvas 2D. Draw graphics, charts, and animations directly in the browser."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Games, visualizers, and image editors render onto a 2D canvas."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Drawing, animation, interaction, Coordinates, Shapes, Colors, Text."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Canvas 2D in action. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Algorithm & sorting bar visualizer. After you complete Canvas 2D, install the next concept: nexora install web-animation"
+      }
+    ],
+    "script": "Concept 57, Canvas 2D. Draw graphics, charts, and animations directly in the browser.\nWhy it matters: Games, visualizers, and image editors render onto a 2D canvas.\nYou'll learn: Drawing, animation, interaction, Coordinates, Shapes, Colors, Text.\nHere is Canvas 2D in action. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);\nAlgorithm & sorting bar visualizer. After you complete Canvas 2D, install the next concept: nexora install web-animation"
+  },
+  "research": [
+    {
+      "title": "MDN Canvas API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Canonical reference for Canvas 2D"
+    },
+    {
+      "title": "Three.js Documentation",
+      "url": "https://threejs.org/docs/",
+      "note": "Canonical reference for Canvas 2D"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Drawing",
+      "type": "video",
+      "topic": "Drawing",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Drawing within Canvas 2D.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Drawing. Draw graphics, charts, and animations directly in the browser.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Drawing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Drawing?",
+        "options": [
+          "Ignore Drawing and guess the output",
+          "Memorize syntax without testing Drawing",
+          "Drawing: Draw graphics, charts, and animations directly in the browser",
+          "Apply Drawing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Drawing: Draw graphics, charts, and animations directly in the browser"
+      },
+      "hint": "Re-read the lesson on Drawing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Drawing. Draw graphics, charts, and animations directly in the browser. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 10,
+      "commonMistake": "Leaving animation loops running after leaving the screen"
+    },
+    {
+      "num": 2,
+      "title": "See animation work",
+      "type": "simulation",
+      "topic": "animation",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply animation within Canvas 2D.",
+      "explanation": "Interact with the visual simulation to observe animation step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the animation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust animation?",
+        "options": [
+          "Use animation correctly and verify the result",
+          "Ignore animation and guess the output",
+          "Memorize syntax without testing animation",
+          "Apply animation only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use animation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on animation; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe animation step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 12,
+      "commonMistake": "Ignoring collision edge cases"
+    },
+    {
+      "num": 3,
+      "title": "Your first interaction example",
+      "type": "live example",
+      "topic": "interaction",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply interaction within Canvas 2D.",
+      "explanation": "Run and edit a real example of interaction in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the interaction example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the interaction example produce?",
+        "options": [
+          "Ignore interaction and guess the output",
+          "Memorize syntax without testing interaction",
+          "Use interaction correctly and verify the result",
+          "Apply interaction only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use interaction correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on interaction; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of interaction in the live playground. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 14,
+      "commonMistake": "Tying movement to frame rate instead of delta time"
+    },
+    {
+      "num": 4,
+      "title": "Coordinates in the real world",
+      "type": "real world",
+      "topic": "Coordinates",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Coordinates within Canvas 2D.",
+      "explanation": "Connect Coordinates to how real engineering teams use it in production. Games, visualizers, and image editors render onto a 2D canvas.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Coordinates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Coordinates?",
+        "options": [
+          "Use Coordinates correctly and verify the result",
+          "Ignore Coordinates and guess the output",
+          "Memorize syntax without testing Coordinates",
+          "Apply Coordinates only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Coordinates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Coordinates; look at the key idea example and the simulation.",
+      "solution": "Connect Coordinates to how real engineering teams use it in production. Games, visualizers, and image editors render onto a 2D canvas. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 16,
+      "commonMistake": "Leaving animation loops running after leaving the screen"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Shapes mistake",
+      "type": "bug hunt",
+      "topic": "Shapes",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Shapes within Canvas 2D.",
+      "explanation": "Find and fix a classic mistake developers make with Shapes. Classic pitfall: Ignoring collision edge cases.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Shapes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Shapes?",
+        "options": [
+          "Ignore Shapes and guess the output",
+          "Memorize syntax without testing Shapes",
+          "Use Shapes correctly and verify the result",
+          "Apply Shapes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Shapes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Shapes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Shapes. Classic pitfall: Ignoring collision edge cases. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 18,
+      "commonMistake": "Ignoring collision edge cases"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Colors",
+      "type": "practice",
+      "topic": "Colors",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Colors within Canvas 2D.",
+      "explanation": "Solve a hands-on task using Colors and check your understanding. Apply Colors to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Colors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Colors task?",
+        "options": [
+          "Use Colors correctly and verify the result",
+          "Ignore Colors and guess the output",
+          "Memorize syntax without testing Colors",
+          "Apply Colors only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Colors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Colors; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Colors and check your understanding. Apply Colors to a small, concrete problem and verify the result. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 20,
+      "commonMistake": "Tying movement to frame rate instead of delta time"
+    },
+    {
+      "num": 7,
+      "title": "Text checkpoint",
+      "type": "quiz",
+      "topic": "Text",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Text within Canvas 2D.",
+      "explanation": "Confirm you understand Text before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Text example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Text?",
+        "options": [
+          "Ignore Text and guess the output",
+          "Memorize syntax without testing Text",
+          "Text: Draw graphics, charts, and animations directly in the browser",
+          "Apply Text only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Text: Draw graphics, charts, and animations directly in the browser"
+      },
+      "hint": "Re-read the lesson on Text; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Text before moving on. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 22,
+      "commonMistake": "Leaving animation loops running after leaving the screen"
+    },
+    {
+      "num": 8,
+      "title": "Meet Animation loop",
+      "type": "video",
+      "topic": "Animation loop",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Animation loop within Canvas 2D.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Animation loop. Draw graphics, charts, and animations directly in the browser.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Animation loop example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Animation loop?",
+        "options": [
+          "Ignore Animation loop and guess the output",
+          "Animation loop: Draw graphics, charts, and animations directly in the browser",
+          "Memorize syntax without testing Animation loop",
+          "Apply Animation loop only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Animation loop: Draw graphics, charts, and animations directly in the browser"
+      },
+      "hint": "Re-read the lesson on Animation loop; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Animation loop. Draw graphics, charts, and animations directly in the browser. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 10,
+      "commonMistake": "Ignoring collision edge cases"
+    },
+    {
+      "num": 9,
+      "title": "See Drawing work",
+      "type": "simulation",
+      "topic": "Drawing",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Drawing within Canvas 2D.",
+      "explanation": "Interact with the visual simulation to observe Drawing step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Drawing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Drawing simulation demonstrate?",
+        "options": [
+          "Ignore Drawing and guess the output",
+          "Memorize syntax without testing Drawing",
+          "Apply Drawing only on desktop devices",
+          "Use Drawing correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Drawing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Drawing; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Drawing step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 12,
+      "commonMistake": "Tying movement to frame rate instead of delta time"
+    },
+    {
+      "num": 10,
+      "title": "Your first animation example",
+      "type": "live example",
+      "topic": "animation",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply animation within Canvas 2D.",
+      "explanation": "Run and edit a real example of animation in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the animation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements animation?",
+        "options": [
+          "Ignore animation and guess the output",
+          "Use animation correctly and verify the result",
+          "Memorize syntax without testing animation",
+          "Apply animation only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use animation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on animation; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of animation in the live playground. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 14,
+      "commonMistake": "Leaving animation loops running after leaving the screen"
+    },
+    {
+      "num": 11,
+      "title": "interaction in the real world",
+      "type": "real world",
+      "topic": "interaction",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply interaction within Canvas 2D.",
+      "explanation": "Connect interaction to how real engineering teams use it in production. Games, visualizers, and image editors render onto a 2D canvas.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the interaction example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does interaction solve in production?",
+        "options": [
+          "Ignore interaction and guess the output",
+          "Memorize syntax without testing interaction",
+          "Apply interaction only on desktop devices",
+          "Use interaction correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use interaction correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on interaction; look at the key idea example and the simulation.",
+      "solution": "Connect interaction to how real engineering teams use it in production. Games, visualizers, and image editors render onto a 2D canvas. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 16,
+      "commonMistake": "Ignoring collision edge cases"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Coordinates mistake",
+      "type": "bug hunt",
+      "topic": "Coordinates",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Coordinates within Canvas 2D.",
+      "explanation": "Find and fix a classic mistake developers make with Coordinates. Classic pitfall: Tying movement to frame rate instead of delta time.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Coordinates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Coordinates example?",
+        "options": [
+          "Ignore Coordinates and guess the output",
+          "Use Coordinates correctly and verify the result",
+          "Memorize syntax without testing Coordinates",
+          "Apply Coordinates only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Coordinates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Coordinates; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Coordinates. Classic pitfall: Tying movement to frame rate instead of delta time. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 18,
+      "commonMistake": "Tying movement to frame rate instead of delta time"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Shapes",
+      "type": "practice",
+      "topic": "Shapes",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Shapes within Canvas 2D.",
+      "explanation": "Solve a hands-on task using Shapes and check your understanding. Apply Shapes to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Shapes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Shapes?",
+        "options": [
+          "Ignore Shapes and guess the output",
+          "Memorize syntax without testing Shapes",
+          "Apply Shapes only on desktop devices",
+          "Use Shapes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Shapes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Shapes; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Shapes and check your understanding. Apply Shapes to a small, concrete problem and verify the result. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 20,
+      "commonMistake": "Leaving animation loops running after leaving the screen"
+    },
+    {
+      "num": 14,
+      "title": "Colors checkpoint",
+      "type": "quiz",
+      "topic": "Colors",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Colors within Canvas 2D.",
+      "explanation": "Confirm you understand Colors before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Colors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Colors?",
+        "options": [
+          "Ignore Colors and guess the output",
+          "Colors: Draw graphics, charts, and animations directly in the browser",
+          "Memorize syntax without testing Colors",
+          "Apply Colors only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Colors: Draw graphics, charts, and animations directly in the browser"
+      },
+      "hint": "Re-read the lesson on Colors; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Colors before moving on. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 22,
+      "commonMistake": "Ignoring collision edge cases"
+    },
+    {
+      "num": 15,
+      "title": "Meet Text",
+      "type": "video",
+      "topic": "Text",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Text within Canvas 2D.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Text. Draw graphics, charts, and animations directly in the browser.",
+      "example": {
+        "lang": "text",
+        "code": "ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);"
+      },
+      "task": "Try the Text example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Text?",
+        "options": [
+          "Text: Draw graphics, charts, and animations directly in the browser",
+          "Ignore Text and guess the output",
+          "Memorize syntax without testing Text",
+          "Apply Text only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Text: Draw graphics, charts, and animations directly in the browser"
+      },
+      "hint": "Re-read the lesson on Text; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Text. Draw graphics, charts, and animations directly in the browser. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);",
+      "xp": 10,
+      "commonMistake": "Tying movement to frame rate instead of delta time"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Text?",
+      "options": [
+        "Ignore Text and guess the output",
+        "Memorize syntax without testing Text",
+        "Text: Draw graphics, charts, and animations directly in the browser",
+        "Apply Text only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Text: Draw graphics, charts, and animations directly in the browser"
+    },
+    {
+      "question": "Which best describes Colors?",
+      "options": [
+        "Ignore Colors and guess the output",
+        "Colors: Draw graphics, charts, and animations directly in the browser",
+        "Memorize syntax without testing Colors",
+        "Apply Colors only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Colors: Draw graphics, charts, and animations directly in the browser"
+    }
+  ]
+}

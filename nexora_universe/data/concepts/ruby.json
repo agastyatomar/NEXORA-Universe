@@ -1,0 +1,919 @@
+{
+  "id": "ruby",
+  "seq": 65,
+  "phase": 4,
+  "name": "Ruby",
+  "category": "Backend",
+  "priority": "P3",
+  "plannedLevels": 25,
+  "nextId": "rails",
+  "nextName": "Ruby on Rails",
+  "summary": "Expressive dynamic language built for developer happiness.",
+  "whyItMatters": "Ruby on Rails startups use Ruby for rapid product development.",
+  "tagline": "Expressive dynamic language built for developer happiness.",
+  "topics": [
+    "Syntax",
+    "OOP",
+    "blocks",
+    "gems",
+    "Objects",
+    "Modules",
+    "Mixins",
+    "Metaprogramming intro"
+  ],
+  "objectives": [
+    "Understand Syntax",
+    "Understand OOP",
+    "Understand blocks",
+    "Understand gems",
+    "Understand Objects",
+    "Understand Modules"
+  ],
+  "prerequisites": [
+    "PHP"
+  ],
+  "codeExample": "users.select { |u| u.xp > 100 }.map(&:name)",
+  "simulation": {
+    "type": "js",
+    "title": "Live JavaScript runner"
+  },
+  "video": {
+    "file": "./media/videos/ruby.mp4",
+    "poster": "./media/posters/ruby.png",
+    "captions": "./media/captions/ruby.vtt",
+    "scriptFile": "./media/scripts/ruby.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #65  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Ruby",
+        "body": "Expressive dynamic language built for developer happiness.",
+        "foot": "25 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Ruby",
+        "body": "Ruby on Rails startups use Ruby for rapid product development.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Syntax",
+          "OOP",
+          "blocks",
+          "gems",
+          "Objects",
+          "Modules",
+          "Mixins"
+        ],
+        "foot": "Study one concept at a time · 25 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Ruby in action",
+        "body": "users.select { |u| u.xp > 100 }.map(&:name)",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live JavaScript runner",
+        "body": "After you complete Ruby, install the next concept:",
+        "foot": "nexora install rails"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 65, Ruby. Expressive dynamic language built for developer happiness."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Ruby on Rails startups use Ruby for rapid product development."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Syntax, OOP, blocks, gems, Objects, Modules, Mixins."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Ruby in action. users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live JavaScript runner. After you complete Ruby, install the next concept: nexora install rails"
+      }
+    ],
+    "script": "Concept 65, Ruby. Expressive dynamic language built for developer happiness.\nWhy it matters: Ruby on Rails startups use Ruby for rapid product development.\nYou'll learn: Syntax, OOP, blocks, gems, Objects, Modules, Mixins.\nHere is Ruby in action. users.select { |u| u.xp > 100 }.map(&:name)\nLive JavaScript runner. After you complete Ruby, install the next concept: nexora install rails"
+  },
+  "research": [
+    {
+      "title": "MDN Server-side Programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_server-side",
+      "note": "Canonical reference for Ruby"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "note": "Canonical reference for Ruby"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Ruby.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Expressive dynamic language built for developer happiness.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Syntax: Expressive dynamic language built for developer happiness",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Syntax: Expressive dynamic language built for developer happiness"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Expressive dynamic language built for developer happiness. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See OOP work",
+      "type": "simulation",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply OOP within Ruby.",
+      "explanation": "Interact with the visual simulation to observe OOP step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust OOP?",
+        "options": [
+          "Use OOP correctly and verify the result",
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe OOP step by step. Open the Live JavaScript runner below and observe the behavior. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first blocks example",
+      "type": "live example",
+      "topic": "blocks",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply blocks within Ruby.",
+      "explanation": "Run and edit a real example of blocks in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the blocks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the blocks example produce?",
+        "options": [
+          "Ignore blocks and guess the output",
+          "Memorize syntax without testing blocks",
+          "Use blocks correctly and verify the result",
+          "Apply blocks only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use blocks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on blocks; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of blocks in the live playground. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "gems in the real world",
+      "type": "real world",
+      "topic": "gems",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply gems within Ruby.",
+      "explanation": "Connect gems to how real engineering teams use it in production. Ruby on Rails startups use Ruby for rapid product development.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the gems example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on gems?",
+        "options": [
+          "Use gems correctly and verify the result",
+          "Ignore gems and guess the output",
+          "Memorize syntax without testing gems",
+          "Apply gems only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use gems correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on gems; look at the key idea example and the simulation.",
+      "solution": "Connect gems to how real engineering teams use it in production. Ruby on Rails startups use Ruby for rapid product development. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Objects mistake",
+      "type": "bug hunt",
+      "topic": "Objects",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Objects within Ruby.",
+      "explanation": "Find and fix a classic mistake developers make with Objects. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Objects?",
+        "options": [
+          "Ignore Objects and guess the output",
+          "Memorize syntax without testing Objects",
+          "Use Objects correctly and verify the result",
+          "Apply Objects only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Objects; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Objects. Classic pitfall: Forgetting to handle errors and timeouts. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Modules",
+      "type": "practice",
+      "topic": "Modules",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Modules within Ruby.",
+      "explanation": "Solve a hands-on task using Modules and check your understanding. Apply Modules to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Modules task?",
+        "options": [
+          "Use Modules correctly and verify the result",
+          "Ignore Modules and guess the output",
+          "Memorize syntax without testing Modules",
+          "Apply Modules only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Modules; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Modules and check your understanding. Apply Modules to a small, concrete problem and verify the result. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Mixins checkpoint",
+      "type": "quiz",
+      "topic": "Mixins",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Mixins within Ruby.",
+      "explanation": "Confirm you understand Mixins before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Mixins example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Mixins?",
+        "options": [
+          "Ignore Mixins and guess the output",
+          "Memorize syntax without testing Mixins",
+          "Mixins: Expressive dynamic language built for developer happiness",
+          "Apply Mixins only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Mixins: Expressive dynamic language built for developer happiness"
+      },
+      "hint": "Re-read the lesson on Mixins; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Mixins before moving on. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Metaprogramming intro",
+      "type": "video",
+      "topic": "Metaprogramming intro",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Metaprogramming intro within Ruby.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Metaprogramming intro. Expressive dynamic language built for developer happiness.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Metaprogramming intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Metaprogramming intro?",
+        "options": [
+          "Ignore Metaprogramming intro and guess the output",
+          "Metaprogramming intro: Expressive dynamic language built for developer happiness",
+          "Memorize syntax without testing Metaprogramming intro",
+          "Apply Metaprogramming intro only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Metaprogramming intro: Expressive dynamic language built for developer happiness"
+      },
+      "hint": "Re-read the lesson on Metaprogramming intro; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Metaprogramming intro. Expressive dynamic language built for developer happiness. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Syntax work",
+      "type": "simulation",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax within Ruby.",
+      "explanation": "Interact with the visual simulation to observe Syntax step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Syntax simulation demonstrate?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Use Syntax correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Syntax step by step. Open the Live JavaScript runner below and observe the behavior. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first OOP example",
+      "type": "live example",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply OOP within Ruby.",
+      "explanation": "Run and edit a real example of OOP in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements OOP?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Use OOP correctly and verify the result",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of OOP in the live playground. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "blocks in the real world",
+      "type": "real world",
+      "topic": "blocks",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply blocks within Ruby.",
+      "explanation": "Connect blocks to how real engineering teams use it in production. Ruby on Rails startups use Ruby for rapid product development.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the blocks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does blocks solve in production?",
+        "options": [
+          "Ignore blocks and guess the output",
+          "Memorize syntax without testing blocks",
+          "Apply blocks only on desktop devices",
+          "Use blocks correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use blocks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on blocks; look at the key idea example and the simulation.",
+      "solution": "Connect blocks to how real engineering teams use it in production. Ruby on Rails startups use Ruby for rapid product development. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the gems mistake",
+      "type": "bug hunt",
+      "topic": "gems",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply gems within Ruby.",
+      "explanation": "Find and fix a classic mistake developers make with gems. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the gems example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the gems example?",
+        "options": [
+          "Ignore gems and guess the output",
+          "Use gems correctly and verify the result",
+          "Memorize syntax without testing gems",
+          "Apply gems only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use gems correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on gems; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with gems. Classic pitfall: Trusting client input without validation. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Objects",
+      "type": "practice",
+      "topic": "Objects",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Objects within Ruby.",
+      "explanation": "Solve a hands-on task using Objects and check your understanding. Apply Objects to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Objects?",
+        "options": [
+          "Ignore Objects and guess the output",
+          "Memorize syntax without testing Objects",
+          "Apply Objects only on desktop devices",
+          "Use Objects correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Objects; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Objects and check your understanding. Apply Objects to a small, concrete problem and verify the result. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Modules checkpoint",
+      "type": "quiz",
+      "topic": "Modules",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Modules within Ruby.",
+      "explanation": "Confirm you understand Modules before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Modules?",
+        "options": [
+          "Ignore Modules and guess the output",
+          "Modules: Expressive dynamic language built for developer happiness",
+          "Memorize syntax without testing Modules",
+          "Apply Modules only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Modules: Expressive dynamic language built for developer happiness"
+      },
+      "hint": "Re-read the lesson on Modules; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Modules before moving on. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Mixins",
+      "type": "video",
+      "topic": "Mixins",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Mixins within Ruby.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Mixins. Expressive dynamic language built for developer happiness.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Mixins example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Mixins?",
+        "options": [
+          "Mixins: Expressive dynamic language built for developer happiness",
+          "Ignore Mixins and guess the output",
+          "Memorize syntax without testing Mixins",
+          "Apply Mixins only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Mixins: Expressive dynamic language built for developer happiness"
+      },
+      "hint": "Re-read the lesson on Mixins; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Mixins. Expressive dynamic language built for developer happiness. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See Metaprogramming intro work",
+      "type": "simulation",
+      "topic": "Metaprogramming intro",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Metaprogramming intro within Ruby.",
+      "explanation": "Interact with the visual simulation to observe Metaprogramming intro step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Metaprogramming intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Metaprogramming intro?",
+        "options": [
+          "Ignore Metaprogramming intro and guess the output",
+          "Memorize syntax without testing Metaprogramming intro",
+          "Use Metaprogramming intro correctly and verify the result",
+          "Apply Metaprogramming intro only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Metaprogramming intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Metaprogramming intro; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Metaprogramming intro step by step. Open the Live JavaScript runner below and observe the behavior. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first Syntax example",
+      "type": "live example",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax within Ruby.",
+      "explanation": "Run and edit a real example of Syntax in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Syntax result?",
+        "options": [
+          "Use Syntax correctly and verify the result",
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Syntax in the live playground. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "OOP in the real world",
+      "type": "real world",
+      "topic": "OOP",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within Ruby.",
+      "explanation": "Connect OOP to how real engineering teams use it in production. Ruby on Rails startups use Ruby for rapid product development.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is OOP commonly used?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Use OOP correctly and verify the result",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Connect OOP to how real engineering teams use it in production. Ruby on Rails startups use Ruby for rapid product development. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the blocks mistake",
+      "type": "bug hunt",
+      "topic": "blocks",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply blocks within Ruby.",
+      "explanation": "Find and fix a classic mistake developers make with blocks. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the blocks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this blocks mistake?",
+        "options": [
+          "Use blocks correctly and verify the result",
+          "Ignore blocks and guess the output",
+          "Memorize syntax without testing blocks",
+          "Apply blocks only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use blocks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on blocks; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with blocks. Classic pitfall: Blocking the event loop with heavy synchronous work. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: gems",
+      "type": "practice",
+      "topic": "gems",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply gems within Ruby.",
+      "explanation": "Solve a hands-on task using gems and check your understanding. Apply gems to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the gems example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your gems solution?",
+        "options": [
+          "Ignore gems and guess the output",
+          "Memorize syntax without testing gems",
+          "Use gems correctly and verify the result",
+          "Apply gems only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use gems correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on gems; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using gems and check your understanding. Apply gems to a small, concrete problem and verify the result. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 21,
+      "title": "Objects checkpoint",
+      "type": "quiz",
+      "topic": "Objects",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Objects within Ruby.",
+      "explanation": "Confirm you understand Objects before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Objects is true?",
+        "options": [
+          "Objects: Expressive dynamic language built for developer happiness",
+          "Ignore Objects and guess the output",
+          "Memorize syntax without testing Objects",
+          "Apply Objects only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Objects: Expressive dynamic language built for developer happiness"
+      },
+      "hint": "Re-read the lesson on Objects; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Objects before moving on. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 22,
+      "title": "Meet Modules",
+      "type": "video",
+      "topic": "Modules",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Modules within Ruby.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Modules. Expressive dynamic language built for developer happiness.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Modules?",
+        "options": [
+          "Ignore Modules and guess the output",
+          "Memorize syntax without testing Modules",
+          "Apply Modules only on desktop devices",
+          "Modules: Expressive dynamic language built for developer happiness"
+        ],
+        "answer": 3,
+        "why": "Modules: Expressive dynamic language built for developer happiness"
+      },
+      "hint": "Re-read the lesson on Modules; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Modules. Expressive dynamic language built for developer happiness. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 23,
+      "title": "See Mixins work",
+      "type": "simulation",
+      "topic": "Mixins",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Mixins within Ruby.",
+      "explanation": "Interact with the visual simulation to observe Mixins step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Mixins example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Mixins?",
+        "options": [
+          "Ignore Mixins and guess the output",
+          "Use Mixins correctly and verify the result",
+          "Memorize syntax without testing Mixins",
+          "Apply Mixins only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Mixins correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Mixins; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Mixins step by step. Open the Live JavaScript runner below and observe the behavior. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 24,
+      "title": "Your first Metaprogramming intro example",
+      "type": "live example",
+      "topic": "Metaprogramming intro",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Metaprogramming intro within Ruby.",
+      "explanation": "Run and edit a real example of Metaprogramming intro in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Metaprogramming intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Metaprogramming intro example produce?",
+        "options": [
+          "Ignore Metaprogramming intro and guess the output",
+          "Memorize syntax without testing Metaprogramming intro",
+          "Apply Metaprogramming intro only on desktop devices",
+          "Use Metaprogramming intro correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Metaprogramming intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Metaprogramming intro; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Metaprogramming intro in the live playground. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 25,
+      "title": "Syntax in the real world",
+      "type": "real world",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Ruby.",
+      "explanation": "Connect Syntax to how real engineering teams use it in production. Ruby on Rails startups use Ruby for rapid product development.",
+      "example": {
+        "lang": "text",
+        "code": "users.select { |u| u.xp > 100 }.map(&:name)"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Use Syntax correctly and verify the result",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Connect Syntax to how real engineering teams use it in production. Ruby on Rails startups use Ruby for rapid product development. users.select { |u| u.xp > 100 }.map(&:name)",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Mixins?",
+      "options": [
+        "Ignore Mixins and guess the output",
+        "Memorize syntax without testing Mixins",
+        "Mixins: Expressive dynamic language built for developer happiness",
+        "Apply Mixins only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Mixins: Expressive dynamic language built for developer happiness"
+    },
+    {
+      "question": "Which best describes Modules?",
+      "options": [
+        "Ignore Modules and guess the output",
+        "Modules: Expressive dynamic language built for developer happiness",
+        "Memorize syntax without testing Modules",
+        "Apply Modules only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Modules: Expressive dynamic language built for developer happiness"
+    },
+    {
+      "question": "Which statement about Objects is true?",
+      "options": [
+        "Objects: Expressive dynamic language built for developer happiness",
+        "Ignore Objects and guess the output",
+        "Memorize syntax without testing Objects",
+        "Apply Objects only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Objects: Expressive dynamic language built for developer happiness"
+    }
+  ]
+}

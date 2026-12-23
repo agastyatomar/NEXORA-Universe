@@ -1,0 +1,5 @@
+Concept 58, Web Animation. Smooth, performant motion using CSS and the Web Animations API.
+Why it matters: Micro-interactions guide attention and make interfaces feel alive.
+You'll learn: CSS/JS animations, performance, Transitions, Keyframes, Easing, WAAPI, GPU-friendly properties.
+Here is Web Animation in action. el.animate([{opacity:0},{opacity:1}], {duration:300});
+Live layout & style sandbox. After you complete Web Animation, install the next concept: nexora install clean-code

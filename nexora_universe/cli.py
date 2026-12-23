@@ -58,11 +58,17 @@ class AppHandler(SimpleHTTPRequestHandler):
         path = self.path.split("?", 1)[0]
         if path == "/data/state.json":
             return self._json(state.get_state())
+        if path.startswith("/api/concept/"):
+            cid = path.rsplit("/", 1)[-1]
+            pack = state.installed_pack(cid)
+            if not pack:
+                return self._json({"error": "Concept not installed", "command": f"nexora install {cid}"}, 404)
+            return self._json(pack)
         return super().do_GET()
 
     def do_POST(self):
         path = self.path.split("?", 1)[0]
-        if path not in ("/api/complete", "/api/install", "/api/install-next"):
+        if path not in ("/api/complete", "/api/install", "/api/install-next", "/api/level-done"):
             return self._json({"error": "Not found"}, 404)
         if not self._local_only():
             return self._json({"error": "Use the CLI on this device to change installs (nexora install <id>)."}, 403)
@@ -76,6 +82,8 @@ class AppHandler(SimpleHTTPRequestHandler):
                 st = state.complete_concept(payload.get("id"))
             elif path == "/api/install-next":
                 st = state.next_step()
+            elif path == "/api/level-done":
+                st = state.level_done(payload.get("id"), payload.get("num"), payload.get("xp", 10))
             else:
                 st = state.install_concept(payload.get("id"))
             return self._json({"ok": True, "state": st})
@@ -91,7 +99,9 @@ def _print_next(st, just_done=None):
         print(f"\n✅ {just_done}")
     cur = st.get("current") or st.get("next")
     if cur:
-        print(f"   Current concept: #{cur['seq']} {cur['name']}  (Phase {cur['phase']} — {PHASE_NAMES[cur['phase']]})")
+        pack = state.installed_pack(cur["id"])
+        lv = f" · {pack['plannedLevels']} levels + video ready" if pack else ""
+        print(f"   Current concept: #{cur['seq']} {cur['name']}  (Phase {cur['phase']} — {PHASE_NAMES[cur['phase']]}){lv}")
         print(f"   Study it, then complete:  nexora complete {cur['id']}")
     if st.get("next"):
         nxt = st["next"]

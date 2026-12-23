@@ -1,0 +1,5 @@
+Concept 104, Shaders Basics. Small GPU programs that decide pixel color and effects.
+Why it matters: Post-processing, water, and lighting effects run in fragment shaders.
+You'll learn: GPU pipeline intuition, GPU pipeline, Vertex shader, Fragment shader, Uniforms, Math for shaders.
+Here is Shaders Basics in action. gl_FragColor = vec4(color, 1.0);
+Complexity / metrics chart. After you complete Shaders Basics, install the next concept: nexora install assembly

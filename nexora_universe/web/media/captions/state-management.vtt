@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 55, State Management. Predictable shared state across components and pages.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Carts, auth, and filters need one source of truth across many views.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Redux/Zustand/Pinia concepts, Local vs global state, Store pattern, Actions/mutations, Selectors, Persistence, Derived state.
+
+00:00:15.000 --> 00:00:20.000
+Here is State Management in action. dispatch('addToCart', item) → store updates → UI re-renders
+
+00:00:20.000 --> 00:00:25.000
+Structured data inspector. After you complete State Management, install the next concept: nexora install pwa

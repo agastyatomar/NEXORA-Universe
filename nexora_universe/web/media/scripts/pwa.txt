@@ -1,0 +1,5 @@
+Concept 56, PWA / Offline Apps. Web apps that install like native apps and work offline.
+Why it matters: NEXORA Universe itself is a PWA: manifest + service worker + offline cache.
+You'll learn: Manifest, service worker, caching, Web app manifest, Service workers, Cache strategies, Install prompt.
+Here is PWA / Offline Apps in action. manifest.webmanifest + sw.js → installable offline app
+Live web request: Browser → DNS → Server. After you complete PWA / Offline Apps, install the next concept: nexora install canvas-2d

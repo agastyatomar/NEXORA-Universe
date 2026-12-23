@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 116, Secure Coding Practices. Build safety into every line: validate input, protect secrets, fail safely.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Parameterized queries and output escaping prevent most web vulnerabilities.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Validation, secrets, least privilege, Input validation, Output encoding, Dependencies, Error handling.
+
+00:00:15.000 --> 00:00:20.000
+Here is Secure Coding Practices in action. const safe = sanitize(input); // never trust external data
+
+00:00:20.000 --> 00:00:25.000
+Request threat & defense simulator. After you complete Secure Coding Practices, install the next concept: nexora install sql-analytics

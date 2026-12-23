@@ -1,0 +1,5 @@
+Concept 120, UML & Diagrams. Visual modeling of classes, sequences, and system flows.
+Why it matters: Engineers sketch sequence and class diagrams before coding complex features.
+You'll learn: Flowcharts, sequence, class diagrams, Sequence diagrams, State diagrams, Use cases.
+Here is UML & Diagrams in action. User → API → DB (sequence diagram)
+Build / CI pipeline flow. After you complete UML & Diagrams, install the next concept: nexora status

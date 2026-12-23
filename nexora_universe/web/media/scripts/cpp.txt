@@ -1,0 +1,5 @@
+Concept 32, C++. C plus objects, RAII, and the STL for high-performance software.
+Why it matters: Game engines, browsers, and trading systems use C++ for speed.
+You'll learn: OOP, STL, memory, patterns, performance basics, Classes, RAII.
+Here is C++ in action. std::vector<int> v{3,1,2}; std::sort(v.begin(), v.end());
+Stack, heap & pointer visualizer. After you complete C++, install the next concept: nexora install java

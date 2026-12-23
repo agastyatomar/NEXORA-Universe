@@ -1,0 +1,447 @@
+{
+  "id": "boolean-logic",
+  "seq": 11,
+  "phase": 1,
+  "name": "Boolean Logic",
+  "category": "Math for Coders",
+  "priority": "P1",
+  "plannedLevels": 10,
+  "nextId": "json-yaml",
+  "nextName": "JSON & YAML",
+  "summary": "True/false logic that drives every condition, search filter, and circuit.",
+  "whyItMatters": "An 'if logged in AND has permission' check is an AND gate in your code.",
+  "tagline": "True/false logic that drives every condition, search filter, and circuit.",
+  "topics": [
+    "AND/OR/NOT",
+    "truth tables",
+    "gates",
+    "AND / OR / NOT",
+    "De Morgan's laws",
+    "Short-circuit evaluation",
+    "Logic gates",
+    "Conditionals"
+  ],
+  "objectives": [
+    "Understand AND/OR/NOT",
+    "Understand truth tables",
+    "Understand gates",
+    "Understand AND / OR / NOT",
+    "Understand De Morgan's laws",
+    "Understand Short-circuit evaluation"
+  ],
+  "prerequisites": [
+    "Binary & Number Systems"
+  ],
+  "codeExample": "true && false  // false\ntrue || false  // true\n!true          // false",
+  "simulation": {
+    "type": "logic",
+    "title": "Boolean logic gate tester"
+  },
+  "video": {
+    "file": "./media/videos/boolean-logic.mp4",
+    "poster": "./media/posters/boolean-logic.png",
+    "captions": "./media/captions/boolean-logic.vtt",
+    "scriptFile": "./media/scripts/boolean-logic.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #11  ·  PHASE 1 · BASIC",
+        "title": "Boolean Logic",
+        "body": "True/false logic that drives every condition, search filter, and circuit.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Boolean Logic",
+        "body": "An 'if logged in AND has permission' check is an AND gate in your code.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "AND/OR/NOT",
+          "truth tables",
+          "gates",
+          "AND / OR / NOT",
+          "De Morgan's laws",
+          "Short-circuit evaluation",
+          "Logic gates"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Boolean Logic in action",
+        "body": "true && false  // false\ntrue || false  // true\n!true          // false",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Boolean logic gate tester",
+        "body": "After you complete Boolean Logic, install the next concept:",
+        "foot": "nexora install json-yaml"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 11, Boolean Logic. True/false logic that drives every condition, search filter, and circuit."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: An 'if logged in AND has permission' check is an AND gate in your code."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: AND/OR/NOT, truth tables, gates, AND / OR / NOT, De Morgan's laws, Short-circuit evaluation, Logic gates."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Boolean Logic in action. true && false  // false, true || false  // true, !true          // false"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Boolean logic gate tester. After you complete Boolean Logic, install the next concept: nexora install json-yaml"
+      }
+    ],
+    "script": "Concept 11, Boolean Logic. True/false logic that drives every condition, search filter, and circuit.\nWhy it matters: An 'if logged in AND has permission' check is an AND gate in your code.\nYou'll learn: AND/OR/NOT, truth tables, gates, AND / OR / NOT, De Morgan's laws, Short-circuit evaluation, Logic gates.\nHere is Boolean Logic in action. true && false  // false, true || false  // true, !true          // false\nBoolean logic gate tester. After you complete Boolean Logic, install the next concept: nexora install json-yaml"
+  },
+  "research": [
+    {
+      "title": "Khan Academy — Computing",
+      "url": "https://www.khanacademy.org/computing/computer-science",
+      "note": "Canonical reference for Boolean Logic"
+    },
+    {
+      "title": "MIT OCW — Mathematics for CS",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+      "note": "Canonical reference for Boolean Logic"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet AND/OR/NOT",
+      "type": "video",
+      "topic": "AND/OR/NOT",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply AND/OR/NOT within Boolean Logic.",
+      "explanation": "Watch the focused concept lesson to build the mental model of AND/OR/NOT. True/false logic that drives every condition, search filter, and circuit.",
+      "example": {
+        "lang": "code",
+        "code": "true && false  // false\ntrue || false  // true\n!true          // false"
+      },
+      "task": "Try the AND/OR/NOT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of AND/OR/NOT?",
+        "options": [
+          "AND/OR/NOT: True/false logic that drives every condition, search filter, and circuit",
+          "Ignore AND/OR/NOT and guess the output",
+          "Memorize syntax without testing AND/OR/NOT",
+          "Apply AND/OR/NOT only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "AND/OR/NOT: True/false logic that drives every condition, search filter, and circuit"
+      },
+      "hint": "Re-read the lesson on AND/OR/NOT; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of AND/OR/NOT. True/false logic that drives every condition, search filter, and circuit. true && false  // false\ntrue || false  // true\n!true          // false",
+      "xp": 10,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 2,
+      "title": "See truth tables work",
+      "type": "simulation",
+      "topic": "truth tables",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply truth tables within Boolean Logic.",
+      "explanation": "Interact with the visual simulation to observe truth tables step by step. Open the Boolean logic gate tester below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "true && false  // false\ntrue || false  // true\n!true          // false"
+      },
+      "task": "Try the truth tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust truth tables?",
+        "options": [
+          "Ignore truth tables and guess the output",
+          "Memorize syntax without testing truth tables",
+          "Use truth tables correctly and verify the result",
+          "Apply truth tables only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use truth tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on truth tables; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe truth tables step by step. Open the Boolean logic gate tester below and observe the behavior. true && false  // false\ntrue || false  // true\n!true          // false",
+      "xp": 12,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 3,
+      "title": "Your first gates example",
+      "type": "live example",
+      "topic": "gates",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply gates within Boolean Logic.",
+      "explanation": "Run and edit a real example of gates in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "true && false  // false\ntrue || false  // true\n!true          // false"
+      },
+      "task": "Try the gates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the gates example produce?",
+        "options": [
+          "Use gates correctly and verify the result",
+          "Ignore gates and guess the output",
+          "Memorize syntax without testing gates",
+          "Apply gates only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use gates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on gates; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of gates in the live playground. true && false  // false\ntrue || false  // true\n!true          // false",
+      "xp": 14,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 4,
+      "title": "AND / OR / NOT in the real world",
+      "type": "real world",
+      "topic": "AND / OR / NOT",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply AND / OR / NOT within Boolean Logic.",
+      "explanation": "Connect AND / OR / NOT to how real engineering teams use it in production. An 'if logged in AND has permission' check is an AND gate in your code.",
+      "example": {
+        "lang": "code",
+        "code": "true && false  // false\ntrue || false  // true\n!true          // false"
+      },
+      "task": "Try the AND / OR / NOT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on AND / OR / NOT?",
+        "options": [
+          "Ignore AND / OR / NOT and guess the output",
+          "Memorize syntax without testing AND / OR / NOT",
+          "Use AND / OR / NOT correctly and verify the result",
+          "Apply AND / OR / NOT only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use AND / OR / NOT correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on AND / OR / NOT; look at the key idea example and the simulation.",
+      "solution": "Connect AND / OR / NOT to how real engineering teams use it in production. An 'if logged in AND has permission' check is an AND gate in your code. true && false  // false\ntrue || false  // true\n!true          // false",
+      "xp": 16,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 5,
+      "title": "Spot the De Morgan's laws mistake",
+      "type": "bug hunt",
+      "topic": "De Morgan's laws",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply De Morgan's laws within Boolean Logic.",
+      "explanation": "Find and fix a classic mistake developers make with De Morgan's laws. Classic pitfall: Forgetting integer overflow limits.",
+      "example": {
+        "lang": "code",
+        "code": "true && false  // false\ntrue || false  // true\n!true          // false"
+      },
+      "task": "Try the De Morgan's laws example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles De Morgan's laws?",
+        "options": [
+          "Use De Morgan's laws correctly and verify the result",
+          "Ignore De Morgan's laws and guess the output",
+          "Memorize syntax without testing De Morgan's laws",
+          "Apply De Morgan's laws only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use De Morgan's laws correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on De Morgan's laws; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with De Morgan's laws. Classic pitfall: Forgetting integer overflow limits. true && false  // false\ntrue || false  // true\n!true          // false",
+      "xp": 18,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Short-circuit evaluation",
+      "type": "practice",
+      "topic": "Short-circuit evaluation",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Short-circuit evaluation within Boolean Logic.",
+      "explanation": "Solve a hands-on task using Short-circuit evaluation and check your understanding. Apply Short-circuit evaluation to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "true && false  // false\ntrue || false  // true\n!true          // false"
+      },
+      "task": "Try the Short-circuit evaluation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Short-circuit evaluation task?",
+        "options": [
+          "Ignore Short-circuit evaluation and guess the output",
+          "Memorize syntax without testing Short-circuit evaluation",
+          "Use Short-circuit evaluation correctly and verify the result",
+          "Apply Short-circuit evaluation only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Short-circuit evaluation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Short-circuit evaluation; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Short-circuit evaluation and check your understanding. Apply Short-circuit evaluation to a small, concrete problem and verify the result. true && false  // false\ntrue || false  // true\n!true          // false",
+      "xp": 20,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 7,
+      "title": "Logic gates checkpoint",
+      "type": "quiz",
+      "topic": "Logic gates",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Logic gates within Boolean Logic.",
+      "explanation": "Confirm you understand Logic gates before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "true && false  // false\ntrue || false  // true\n!true          // false"
+      },
+      "task": "Try the Logic gates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Logic gates?",
+        "options": [
+          "Logic gates: True/false logic that drives every condition, search filter, and circuit",
+          "Ignore Logic gates and guess the output",
+          "Memorize syntax without testing Logic gates",
+          "Apply Logic gates only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Logic gates: True/false logic that drives every condition, search filter, and circuit"
+      },
+      "hint": "Re-read the lesson on Logic gates; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Logic gates before moving on. true && false  // false\ntrue || false  // true\n!true          // false",
+      "xp": 22,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 8,
+      "title": "Meet Conditionals",
+      "type": "video",
+      "topic": "Conditionals",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Conditionals within Boolean Logic.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Conditionals. True/false logic that drives every condition, search filter, and circuit.",
+      "example": {
+        "lang": "code",
+        "code": "true && false  // false\ntrue || false  // true\n!true          // false"
+      },
+      "task": "Try the Conditionals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Conditionals?",
+        "options": [
+          "Ignore Conditionals and guess the output",
+          "Memorize syntax without testing Conditionals",
+          "Apply Conditionals only on desktop devices",
+          "Conditionals: True/false logic that drives every condition, search filter, and circuit"
+        ],
+        "answer": 3,
+        "why": "Conditionals: True/false logic that drives every condition, search filter, and circuit"
+      },
+      "hint": "Re-read the lesson on Conditionals; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Conditionals. True/false logic that drives every condition, search filter, and circuit. true && false  // false\ntrue || false  // true\n!true          // false",
+      "xp": 10,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 9,
+      "title": "See AND/OR/NOT work",
+      "type": "simulation",
+      "topic": "AND/OR/NOT",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply AND/OR/NOT within Boolean Logic.",
+      "explanation": "Interact with the visual simulation to observe AND/OR/NOT step by step. Open the Boolean logic gate tester below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "true && false  // false\ntrue || false  // true\n!true          // false"
+      },
+      "task": "Try the AND/OR/NOT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the AND/OR/NOT simulation demonstrate?",
+        "options": [
+          "Ignore AND/OR/NOT and guess the output",
+          "Use AND/OR/NOT correctly and verify the result",
+          "Memorize syntax without testing AND/OR/NOT",
+          "Apply AND/OR/NOT only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use AND/OR/NOT correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on AND/OR/NOT; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe AND/OR/NOT step by step. Open the Boolean logic gate tester below and observe the behavior. true && false  // false\ntrue || false  // true\n!true          // false",
+      "xp": 12,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 10,
+      "title": "Your first truth tables example",
+      "type": "live example",
+      "topic": "truth tables",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply truth tables within Boolean Logic.",
+      "explanation": "Run and edit a real example of truth tables in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "true && false  // false\ntrue || false  // true\n!true          // false"
+      },
+      "task": "Try the truth tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements truth tables?",
+        "options": [
+          "Ignore truth tables and guess the output",
+          "Memorize syntax without testing truth tables",
+          "Apply truth tables only on desktop devices",
+          "Use truth tables correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use truth tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on truth tables; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of truth tables in the live playground. true && false  // false\ntrue || false  // true\n!true          // false",
+      "xp": 14,
+      "commonMistake": "Mixing up AND/OR precedence"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Logic gates?",
+      "options": [
+        "Logic gates: True/false logic that drives every condition, search filter, and circuit",
+        "Ignore Logic gates and guess the output",
+        "Memorize syntax without testing Logic gates",
+        "Apply Logic gates only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Logic gates: True/false logic that drives every condition, search filter, and circuit"
+    }
+  ]
+}

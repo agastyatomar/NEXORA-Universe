@@ -1,0 +1,5 @@
+Concept 39, WebSockets. Persistent two-way communication over a single TCP connection.
+Why it matters: Chat apps, live scores, and collaborative editors push updates instantly.
+You'll learn: Realtime communication, events, use cases, Handshake, Frames, Client/server, Reconnection.
+Here is WebSockets in action. ws.send(JSON.stringify({type:'message', text:'Hi'}));
+Live web request: Browser → DNS → Server. After you complete WebSockets, install the next concept: nexora install bash

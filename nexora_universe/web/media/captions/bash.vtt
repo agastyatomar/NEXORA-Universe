@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 40, Bash Scripting. Automating repetitive terminal tasks with shell scripts.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Backup scripts, deployments, and CI jobs are written in Bash.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Scripts, variables, loops, cron basics, Loops and conditions, Functions, Pipes.
+
+00:00:15.000 --> 00:00:20.000
+Here is Bash Scripting in action. for f in *.jpg; do convert "$f" "${f%.jpg}.webp"; done
+
+00:00:20.000 --> 00:00:25.000
+Interactive command walkthrough. After you complete Bash Scripting, install the next concept: nexora install docker

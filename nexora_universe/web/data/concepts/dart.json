@@ -1,0 +1,758 @@
+{
+  "id": "dart",
+  "seq": 71,
+  "phase": 4,
+  "name": "Dart",
+  "category": "Backend",
+  "priority": "P3",
+  "plannedLevels": 20,
+  "nextId": "spring-boot",
+  "nextName": "Spring Boot",
+  "summary": "Optimized client language powering Flutter apps.",
+  "whyItMatters": "Flutter compiles Dart to native ARM code for Android and iOS.",
+  "tagline": "Optimized client language powering Flutter apps.",
+  "topics": [
+    "Syntax",
+    "async",
+    "Flutter base",
+    "Types",
+    "Async futures",
+    "Streams",
+    "Classes",
+    "Isolates"
+  ],
+  "objectives": [
+    "Understand Syntax",
+    "Understand async",
+    "Understand Flutter base",
+    "Understand Types",
+    "Understand Async futures",
+    "Understand Streams"
+  ],
+  "prerequisites": [
+    "R"
+  ],
+  "codeExample": "final text = 'Hello'; print('$text 👋');",
+  "simulation": {
+    "type": "js",
+    "title": "Live JavaScript runner"
+  },
+  "video": {
+    "file": "./media/videos/dart.mp4",
+    "poster": "./media/posters/dart.png",
+    "captions": "./media/captions/dart.vtt",
+    "scriptFile": "./media/scripts/dart.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #71  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Dart",
+        "body": "Optimized client language powering Flutter apps.",
+        "foot": "20 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Dart",
+        "body": "Flutter compiles Dart to native ARM code for Android and iOS.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Syntax",
+          "async",
+          "Flutter base",
+          "Types",
+          "Async futures",
+          "Streams",
+          "Classes"
+        ],
+        "foot": "Study one concept at a time · 20 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Dart in action",
+        "body": "final text = 'Hello'; print('$text 👋');",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live JavaScript runner",
+        "body": "After you complete Dart, install the next concept:",
+        "foot": "nexora install spring-boot"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 71, Dart. Optimized client language powering Flutter apps."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Flutter compiles Dart to native ARM code for Android and iOS."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Syntax, async, Flutter base, Types, Async futures, Streams, Classes."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Dart in action. final text = 'Hello'; print('$text 👋');"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live JavaScript runner. After you complete Dart, install the next concept: nexora install spring-boot"
+      }
+    ],
+    "script": "Concept 71, Dart. Optimized client language powering Flutter apps.\nWhy it matters: Flutter compiles Dart to native ARM code for Android and iOS.\nYou'll learn: Syntax, async, Flutter base, Types, Async futures, Streams, Classes.\nHere is Dart in action. final text = 'Hello'; print('$text 👋');\nLive JavaScript runner. After you complete Dart, install the next concept: nexora install spring-boot"
+  },
+  "research": [
+    {
+      "title": "MDN Server-side Programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_server-side",
+      "note": "Canonical reference for Dart"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "note": "Canonical reference for Dart"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Dart.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Optimized client language powering Flutter apps.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Syntax?",
+        "options": [
+          "Syntax: Optimized client language powering Flutter apps",
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Syntax: Optimized client language powering Flutter apps"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Optimized client language powering Flutter apps. final text = 'Hello'; print('$text 👋');",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See async work",
+      "type": "simulation",
+      "topic": "async",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply async within Dart.",
+      "explanation": "Interact with the visual simulation to observe async step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the async example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust async?",
+        "options": [
+          "Ignore async and guess the output",
+          "Memorize syntax without testing async",
+          "Use async correctly and verify the result",
+          "Apply async only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use async correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on async; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe async step by step. Open the Live JavaScript runner below and observe the behavior. final text = 'Hello'; print('$text 👋');",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first Flutter base example",
+      "type": "live example",
+      "topic": "Flutter base",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Flutter base within Dart.",
+      "explanation": "Run and edit a real example of Flutter base in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Flutter base example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Flutter base example produce?",
+        "options": [
+          "Use Flutter base correctly and verify the result",
+          "Ignore Flutter base and guess the output",
+          "Memorize syntax without testing Flutter base",
+          "Apply Flutter base only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Flutter base correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Flutter base; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Flutter base in the live playground. final text = 'Hello'; print('$text 👋');",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "Types in the real world",
+      "type": "real world",
+      "topic": "Types",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Types within Dart.",
+      "explanation": "Connect Types to how real engineering teams use it in production. Flutter compiles Dart to native ARM code for Android and iOS.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Types?",
+        "options": [
+          "Ignore Types and guess the output",
+          "Memorize syntax without testing Types",
+          "Use Types correctly and verify the result",
+          "Apply Types only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Types; look at the key idea example and the simulation.",
+      "solution": "Connect Types to how real engineering teams use it in production. Flutter compiles Dart to native ARM code for Android and iOS. final text = 'Hello'; print('$text 👋');",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Async futures mistake",
+      "type": "bug hunt",
+      "topic": "Async futures",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Async futures within Dart.",
+      "explanation": "Find and fix a classic mistake developers make with Async futures. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Async futures example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Async futures?",
+        "options": [
+          "Use Async futures correctly and verify the result",
+          "Ignore Async futures and guess the output",
+          "Memorize syntax without testing Async futures",
+          "Apply Async futures only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Async futures correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Async futures; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Async futures. Classic pitfall: Forgetting to handle errors and timeouts. final text = 'Hello'; print('$text 👋');",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Streams",
+      "type": "practice",
+      "topic": "Streams",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Streams within Dart.",
+      "explanation": "Solve a hands-on task using Streams and check your understanding. Apply Streams to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Streams example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Streams task?",
+        "options": [
+          "Ignore Streams and guess the output",
+          "Memorize syntax without testing Streams",
+          "Use Streams correctly and verify the result",
+          "Apply Streams only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Streams correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Streams; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Streams and check your understanding. Apply Streams to a small, concrete problem and verify the result. final text = 'Hello'; print('$text 👋');",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Classes checkpoint",
+      "type": "quiz",
+      "topic": "Classes",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Classes within Dart.",
+      "explanation": "Confirm you understand Classes before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Classes?",
+        "options": [
+          "Classes: Optimized client language powering Flutter apps",
+          "Ignore Classes and guess the output",
+          "Memorize syntax without testing Classes",
+          "Apply Classes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Classes: Optimized client language powering Flutter apps"
+      },
+      "hint": "Re-read the lesson on Classes; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Classes before moving on. final text = 'Hello'; print('$text 👋');",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Isolates",
+      "type": "video",
+      "topic": "Isolates",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Isolates within Dart.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Isolates. Optimized client language powering Flutter apps.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Isolates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Isolates?",
+        "options": [
+          "Ignore Isolates and guess the output",
+          "Memorize syntax without testing Isolates",
+          "Apply Isolates only on desktop devices",
+          "Isolates: Optimized client language powering Flutter apps"
+        ],
+        "answer": 3,
+        "why": "Isolates: Optimized client language powering Flutter apps"
+      },
+      "hint": "Re-read the lesson on Isolates; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Isolates. Optimized client language powering Flutter apps. final text = 'Hello'; print('$text 👋');",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Syntax work",
+      "type": "simulation",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax within Dart.",
+      "explanation": "Interact with the visual simulation to observe Syntax step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Syntax simulation demonstrate?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Use Syntax correctly and verify the result",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Syntax step by step. Open the Live JavaScript runner below and observe the behavior. final text = 'Hello'; print('$text 👋');",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first async example",
+      "type": "live example",
+      "topic": "async",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply async within Dart.",
+      "explanation": "Run and edit a real example of async in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the async example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements async?",
+        "options": [
+          "Ignore async and guess the output",
+          "Memorize syntax without testing async",
+          "Apply async only on desktop devices",
+          "Use async correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use async correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on async; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of async in the live playground. final text = 'Hello'; print('$text 👋');",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "Flutter base in the real world",
+      "type": "real world",
+      "topic": "Flutter base",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Flutter base within Dart.",
+      "explanation": "Connect Flutter base to how real engineering teams use it in production. Flutter compiles Dart to native ARM code for Android and iOS.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Flutter base example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Flutter base solve in production?",
+        "options": [
+          "Ignore Flutter base and guess the output",
+          "Use Flutter base correctly and verify the result",
+          "Memorize syntax without testing Flutter base",
+          "Apply Flutter base only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Flutter base correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Flutter base; look at the key idea example and the simulation.",
+      "solution": "Connect Flutter base to how real engineering teams use it in production. Flutter compiles Dart to native ARM code for Android and iOS. final text = 'Hello'; print('$text 👋');",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Types mistake",
+      "type": "bug hunt",
+      "topic": "Types",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Types within Dart.",
+      "explanation": "Find and fix a classic mistake developers make with Types. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Types example?",
+        "options": [
+          "Ignore Types and guess the output",
+          "Memorize syntax without testing Types",
+          "Apply Types only on desktop devices",
+          "Use Types correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Types; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Types. Classic pitfall: Trusting client input without validation. final text = 'Hello'; print('$text 👋');",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Async futures",
+      "type": "practice",
+      "topic": "Async futures",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Async futures within Dart.",
+      "explanation": "Solve a hands-on task using Async futures and check your understanding. Apply Async futures to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Async futures example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Async futures?",
+        "options": [
+          "Ignore Async futures and guess the output",
+          "Use Async futures correctly and verify the result",
+          "Memorize syntax without testing Async futures",
+          "Apply Async futures only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Async futures correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Async futures; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Async futures and check your understanding. Apply Async futures to a small, concrete problem and verify the result. final text = 'Hello'; print('$text 👋');",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Streams checkpoint",
+      "type": "quiz",
+      "topic": "Streams",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Streams within Dart.",
+      "explanation": "Confirm you understand Streams before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Streams example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Streams?",
+        "options": [
+          "Ignore Streams and guess the output",
+          "Memorize syntax without testing Streams",
+          "Apply Streams only on desktop devices",
+          "Streams: Optimized client language powering Flutter apps"
+        ],
+        "answer": 3,
+        "why": "Streams: Optimized client language powering Flutter apps"
+      },
+      "hint": "Re-read the lesson on Streams; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Streams before moving on. final text = 'Hello'; print('$text 👋');",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Classes",
+      "type": "video",
+      "topic": "Classes",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Classes within Dart.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Classes. Optimized client language powering Flutter apps.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Classes?",
+        "options": [
+          "Ignore Classes and guess the output",
+          "Memorize syntax without testing Classes",
+          "Classes: Optimized client language powering Flutter apps",
+          "Apply Classes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Classes: Optimized client language powering Flutter apps"
+      },
+      "hint": "Re-read the lesson on Classes; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Classes. Optimized client language powering Flutter apps. final text = 'Hello'; print('$text 👋');",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See Isolates work",
+      "type": "simulation",
+      "topic": "Isolates",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Isolates within Dart.",
+      "explanation": "Interact with the visual simulation to observe Isolates step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Isolates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Isolates?",
+        "options": [
+          "Use Isolates correctly and verify the result",
+          "Ignore Isolates and guess the output",
+          "Memorize syntax without testing Isolates",
+          "Apply Isolates only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Isolates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Isolates; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Isolates step by step. Open the Live JavaScript runner below and observe the behavior. final text = 'Hello'; print('$text 👋');",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first Syntax example",
+      "type": "live example",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax within Dart.",
+      "explanation": "Run and edit a real example of Syntax in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Syntax result?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Use Syntax correctly and verify the result",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Syntax in the live playground. final text = 'Hello'; print('$text 👋');",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "async in the real world",
+      "type": "real world",
+      "topic": "async",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply async within Dart.",
+      "explanation": "Connect async to how real engineering teams use it in production. Flutter compiles Dart to native ARM code for Android and iOS.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the async example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is async commonly used?",
+        "options": [
+          "Use async correctly and verify the result",
+          "Ignore async and guess the output",
+          "Memorize syntax without testing async",
+          "Apply async only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use async correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on async; look at the key idea example and the simulation.",
+      "solution": "Connect async to how real engineering teams use it in production. Flutter compiles Dart to native ARM code for Android and iOS. final text = 'Hello'; print('$text 👋');",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Flutter base mistake",
+      "type": "bug hunt",
+      "topic": "Flutter base",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Flutter base within Dart.",
+      "explanation": "Find and fix a classic mistake developers make with Flutter base. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Flutter base example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Flutter base mistake?",
+        "options": [
+          "Ignore Flutter base and guess the output",
+          "Memorize syntax without testing Flutter base",
+          "Use Flutter base correctly and verify the result",
+          "Apply Flutter base only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Flutter base correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Flutter base; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Flutter base. Classic pitfall: Blocking the event loop with heavy synchronous work. final text = 'Hello'; print('$text 👋');",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Types",
+      "type": "practice",
+      "topic": "Types",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Types within Dart.",
+      "explanation": "Solve a hands-on task using Types and check your understanding. Apply Types to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "final text = 'Hello'; print('$text 👋');"
+      },
+      "task": "Try the Types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Types solution?",
+        "options": [
+          "Use Types correctly and verify the result",
+          "Ignore Types and guess the output",
+          "Memorize syntax without testing Types",
+          "Apply Types only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Types; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Types and check your understanding. Apply Types to a small, concrete problem and verify the result. final text = 'Hello'; print('$text 👋');",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Classes?",
+      "options": [
+        "Classes: Optimized client language powering Flutter apps",
+        "Ignore Classes and guess the output",
+        "Memorize syntax without testing Classes",
+        "Apply Classes only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Classes: Optimized client language powering Flutter apps"
+    },
+    {
+      "question": "Which best describes Streams?",
+      "options": [
+        "Ignore Streams and guess the output",
+        "Memorize syntax without testing Streams",
+        "Apply Streams only on desktop devices",
+        "Streams: Optimized client language powering Flutter apps"
+      ],
+      "answer": 3,
+      "why": "Streams: Optimized client language powering Flutter apps"
+    }
+  ]
+}

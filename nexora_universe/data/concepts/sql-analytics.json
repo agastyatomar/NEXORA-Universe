@@ -1,0 +1,507 @@
+{
+  "id": "sql-analytics",
+  "seq": 117,
+  "phase": 4,
+  "name": "SQL for Data Analysis",
+  "category": "AI / Data",
+  "priority": "P2",
+  "plannedLevels": 12,
+  "nextId": "mobile-ui-ux",
+  "nextName": "Mobile UI/UX Basics",
+  "summary": "Use SQL to answer business questions with aggregations and windows.",
+  "whyItMatters": "Growth teams compute retention and cohorts directly in the warehouse.",
+  "tagline": "Use SQL to answer business questions with aggregations and windows.",
+  "topics": [
+    "Analytics queries",
+    "windows basics",
+    "Aggregations",
+    "Window functions",
+    "Cohorts",
+    "CTEs",
+    "Pivot",
+    "Reporting"
+  ],
+  "objectives": [
+    "Understand Analytics queries",
+    "Understand windows basics",
+    "Understand Aggregations",
+    "Understand Window functions",
+    "Understand Cohorts",
+    "Understand CTEs"
+  ],
+  "prerequisites": [
+    "Secure Coding Practices"
+  ],
+  "codeExample": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+  "simulation": {
+    "type": "sql",
+    "title": "Live SQL query runner (toy database)"
+  },
+  "video": {
+    "file": "./media/videos/sql-analytics.mp4",
+    "poster": "./media/posters/sql-analytics.png",
+    "captions": "./media/captions/sql-analytics.vtt",
+    "scriptFile": "./media/scripts/sql-analytics.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #117  ·  PHASE 4 · PROFESSIONAL",
+        "title": "SQL for Data Analysis",
+        "body": "Use SQL to answer business questions with aggregations and windows.",
+        "foot": "12 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use SQL for Data Analysis",
+        "body": "Growth teams compute retention and cohorts directly in the warehouse.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Analytics queries",
+          "windows basics",
+          "Aggregations",
+          "Window functions",
+          "Cohorts",
+          "CTEs",
+          "Pivot"
+        ],
+        "foot": "Study one concept at a time · 12 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "SQL for Data Analysis in action",
+        "body": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live SQL query runner (toy database)",
+        "body": "After you complete SQL for Data Analysis, install the next concept:",
+        "foot": "nexora install mobile-ui-ux"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 117, SQL for Data Analysis. Use SQL to answer business questions with aggregations and windows."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Growth teams compute retention and cohorts directly in the warehouse."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Analytics queries, windows basics, Aggregations, Window functions, Cohorts, CTEs, Pivot."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is SQL for Data Analysis in action. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live SQL query runner (toy database). After you complete SQL for Data Analysis, install the next concept: nexora install mobile-ui-ux"
+      }
+    ],
+    "script": "Concept 117, SQL for Data Analysis. Use SQL to answer business questions with aggregations and windows.\nWhy it matters: Growth teams compute retention and cohorts directly in the warehouse.\nYou'll learn: Analytics queries, windows basics, Aggregations, Window functions, Cohorts, CTEs, Pivot.\nHere is SQL for Data Analysis in action. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales\nLive SQL query runner (toy database). After you complete SQL for Data Analysis, install the next concept: nexora install mobile-ui-ux"
+  },
+  "research": [
+    {
+      "title": "scikit-learn User Guide",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "note": "Canonical reference for SQL for Data Analysis"
+    },
+    {
+      "title": "3Blue1Brown — Neural Networks",
+      "url": "https://www.3blue1brown.com/topics/neural-networks",
+      "note": "Canonical reference for SQL for Data Analysis"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Analytics queries",
+      "type": "video",
+      "topic": "Analytics queries",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Analytics queries within SQL for Data Analysis.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Analytics queries. Use SQL to answer business questions with aggregations and windows.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the Analytics queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Analytics queries?",
+        "options": [
+          "Ignore Analytics queries and guess the output",
+          "Memorize syntax without testing Analytics queries",
+          "Analytics queries: Use SQL to answer business questions with aggregations and windows",
+          "Apply Analytics queries only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Analytics queries: Use SQL to answer business questions with aggregations and windows"
+      },
+      "hint": "Re-read the lesson on Analytics queries; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Analytics queries. Use SQL to answer business questions with aggregations and windows. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 10,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 2,
+      "title": "See windows basics work",
+      "type": "simulation",
+      "topic": "windows basics",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply windows basics within SQL for Data Analysis.",
+      "explanation": "Interact with the visual simulation to observe windows basics step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the windows basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust windows basics?",
+        "options": [
+          "Use windows basics correctly and verify the result",
+          "Ignore windows basics and guess the output",
+          "Memorize syntax without testing windows basics",
+          "Apply windows basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use windows basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on windows basics; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe windows basics step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 12,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 3,
+      "title": "Your first Aggregations example",
+      "type": "live example",
+      "topic": "Aggregations",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Aggregations within SQL for Data Analysis.",
+      "explanation": "Run and edit a real example of Aggregations in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the Aggregations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Aggregations example produce?",
+        "options": [
+          "Ignore Aggregations and guess the output",
+          "Memorize syntax without testing Aggregations",
+          "Use Aggregations correctly and verify the result",
+          "Apply Aggregations only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Aggregations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Aggregations; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Aggregations in the live playground. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 14,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 4,
+      "title": "Window functions in the real world",
+      "type": "real world",
+      "topic": "Window functions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Window functions within SQL for Data Analysis.",
+      "explanation": "Connect Window functions to how real engineering teams use it in production. Growth teams compute retention and cohorts directly in the warehouse.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the Window functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Window functions?",
+        "options": [
+          "Use Window functions correctly and verify the result",
+          "Ignore Window functions and guess the output",
+          "Memorize syntax without testing Window functions",
+          "Apply Window functions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Window functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Window functions; look at the key idea example and the simulation.",
+      "solution": "Connect Window functions to how real engineering teams use it in production. Growth teams compute retention and cohorts directly in the warehouse. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 16,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Cohorts mistake",
+      "type": "bug hunt",
+      "topic": "Cohorts",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Cohorts within SQL for Data Analysis.",
+      "explanation": "Find and fix a classic mistake developers make with Cohorts. Classic pitfall: Skipping data cleaning before modeling.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the Cohorts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Cohorts?",
+        "options": [
+          "Ignore Cohorts and guess the output",
+          "Memorize syntax without testing Cohorts",
+          "Use Cohorts correctly and verify the result",
+          "Apply Cohorts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Cohorts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Cohorts; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Cohorts. Classic pitfall: Skipping data cleaning before modeling. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 18,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 6,
+      "title": "Practice: CTEs",
+      "type": "practice",
+      "topic": "CTEs",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply CTEs within SQL for Data Analysis.",
+      "explanation": "Solve a hands-on task using CTEs and check your understanding. Apply CTEs to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the CTEs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the CTEs task?",
+        "options": [
+          "Use CTEs correctly and verify the result",
+          "Ignore CTEs and guess the output",
+          "Memorize syntax without testing CTEs",
+          "Apply CTEs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use CTEs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on CTEs; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using CTEs and check your understanding. Apply CTEs to a small, concrete problem and verify the result. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 20,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 7,
+      "title": "Pivot checkpoint",
+      "type": "quiz",
+      "topic": "Pivot",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Pivot within SQL for Data Analysis.",
+      "explanation": "Confirm you understand Pivot before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the Pivot example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Pivot?",
+        "options": [
+          "Ignore Pivot and guess the output",
+          "Memorize syntax without testing Pivot",
+          "Pivot: Use SQL to answer business questions with aggregations and windows",
+          "Apply Pivot only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Pivot: Use SQL to answer business questions with aggregations and windows"
+      },
+      "hint": "Re-read the lesson on Pivot; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Pivot before moving on. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 22,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 8,
+      "title": "Meet Reporting",
+      "type": "video",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Reporting within SQL for Data Analysis.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Reporting. Use SQL to answer business questions with aggregations and windows.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the Reporting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Reporting?",
+        "options": [
+          "Ignore Reporting and guess the output",
+          "Reporting: Use SQL to answer business questions with aggregations and windows",
+          "Memorize syntax without testing Reporting",
+          "Apply Reporting only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Reporting: Use SQL to answer business questions with aggregations and windows"
+      },
+      "hint": "Re-read the lesson on Reporting; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Reporting. Use SQL to answer business questions with aggregations and windows. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 10,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 9,
+      "title": "See Analytics queries work",
+      "type": "simulation",
+      "topic": "Analytics queries",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Analytics queries within SQL for Data Analysis.",
+      "explanation": "Interact with the visual simulation to observe Analytics queries step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the Analytics queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Analytics queries simulation demonstrate?",
+        "options": [
+          "Ignore Analytics queries and guess the output",
+          "Memorize syntax without testing Analytics queries",
+          "Apply Analytics queries only on desktop devices",
+          "Use Analytics queries correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Analytics queries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Analytics queries; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Analytics queries step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 12,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 10,
+      "title": "Your first windows basics example",
+      "type": "live example",
+      "topic": "windows basics",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply windows basics within SQL for Data Analysis.",
+      "explanation": "Run and edit a real example of windows basics in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the windows basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements windows basics?",
+        "options": [
+          "Ignore windows basics and guess the output",
+          "Use windows basics correctly and verify the result",
+          "Memorize syntax without testing windows basics",
+          "Apply windows basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use windows basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on windows basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of windows basics in the live playground. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 14,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 11,
+      "title": "Aggregations in the real world",
+      "type": "real world",
+      "topic": "Aggregations",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Aggregations within SQL for Data Analysis.",
+      "explanation": "Connect Aggregations to how real engineering teams use it in production. Growth teams compute retention and cohorts directly in the warehouse.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the Aggregations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Aggregations solve in production?",
+        "options": [
+          "Ignore Aggregations and guess the output",
+          "Memorize syntax without testing Aggregations",
+          "Apply Aggregations only on desktop devices",
+          "Use Aggregations correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Aggregations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Aggregations; look at the key idea example and the simulation.",
+      "solution": "Connect Aggregations to how real engineering teams use it in production. Growth teams compute retention and cohorts directly in the warehouse. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 16,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Window functions mistake",
+      "type": "bug hunt",
+      "topic": "Window functions",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Window functions within SQL for Data Analysis.",
+      "explanation": "Find and fix a classic mistake developers make with Window functions. Classic pitfall: Training and testing on the same data.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales"
+      },
+      "task": "Try the Window functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Window functions example?",
+        "options": [
+          "Ignore Window functions and guess the output",
+          "Use Window functions correctly and verify the result",
+          "Memorize syntax without testing Window functions",
+          "Apply Window functions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Window functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Window functions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Window functions. Classic pitfall: Training and testing on the same data. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales",
+      "xp": 18,
+      "commonMistake": "Training and testing on the same data"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Pivot?",
+      "options": [
+        "Ignore Pivot and guess the output",
+        "Memorize syntax without testing Pivot",
+        "Pivot: Use SQL to answer business questions with aggregations and windows",
+        "Apply Pivot only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Pivot: Use SQL to answer business questions with aggregations and windows"
+    }
+  ]
+}

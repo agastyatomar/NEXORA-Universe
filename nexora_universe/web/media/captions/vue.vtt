@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 54, Vue.js. Progressive framework with reactive components and composition API.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Teams choose Vue for its gentle learning curve and clear templates.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Reactivity, components, directives, composition API, Templates, State.
+
+00:00:15.000 --> 00:00:20.000
+Here is Vue.js in action. const count = ref(0); // template updates automatically
+
+00:00:20.000 --> 00:00:25.000
+Live HTML/DOM preview. After you complete Vue.js, install the next concept: nexora install state-management

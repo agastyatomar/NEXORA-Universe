@@ -1,0 +1,5 @@
+Concept 117, SQL for Data Analysis. Use SQL to answer business questions with aggregations and windows.
+Why it matters: Growth teams compute retention and cohorts directly in the warehouse.
+You'll learn: Analytics queries, windows basics, Aggregations, Window functions, Cohorts, CTEs, Pivot.
+Here is SQL for Data Analysis in action. SELECT date, SUM(revenue) OVER (ORDER BY date) FROM sales
+Live SQL query runner (toy database). After you complete SQL for Data Analysis, install the next concept: nexora install mobile-ui-ux

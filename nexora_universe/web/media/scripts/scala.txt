@@ -1,0 +1,5 @@
+Concept 69, Scala. Combines object-oriented and functional programming on the JVM.
+Why it matters: Data pipelines with Spark are written in Scala.
+You'll learn: FP + JVM basics, Immutability, Case classes, Collections, Pattern matching, FP + OOP.
+Here is Scala in action. val evens = nums.filter(_ % 2 == 0).map(_ * 2)
+Live JavaScript runner. After you complete Scala, install the next concept: nexora install r

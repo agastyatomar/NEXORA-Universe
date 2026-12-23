@@ -1,0 +1,5 @@
+Concept 30, Package Managers (npm/pip). Tools that install, version, and share libraries reproducibly.
+Why it matters: npm and pip resolve dependencies and lock exact versions for builds.
+You'll learn: Install, versions, scripts, lockfiles, Dependencies, Versions and semver, Registries.
+Here is Package Managers (npm/pip) in action. npm install react, pip install requests
+Interactive command walkthrough. After you complete Package Managers (npm/pip), install the next concept: nexora install c

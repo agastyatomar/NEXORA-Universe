@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 9, Linux / Shell. The operating system powering servers, containers, Android, and supercomputers.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Deploying a web app almost always means running commands on a Linux machine.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Commands, files, permissions, pipes, scripting, Filesystem, Pipes and redirects.
+
+00:00:15.000 --> 00:00:20.000
+Here is Linux / Shell in action. ls -la, cd project, grep -R 'TODO' ., chmod +x run.sh
+
+00:00:20.000 --> 00:00:25.000
+Interactive command walkthrough. After you complete Linux / Shell, install the next concept: nexora install binary

@@ -8,7 +8,9 @@ CORE_DIR = Path(__file__).resolve().parent
 DATA_DIR = CORE_DIR / "data"
 CONFIG_DIR = Path(os.environ.get("NEXORA_HOME", Path.home() / ".nexora-universe"))
 CONFIG_FILE = CONFIG_DIR / "config.json"
+PROGRESS_FILE = CONFIG_DIR / "progress.json"
 CONCEPTS_DIR = CONFIG_DIR / "installed" / "concepts"
+PACKS_DIR = DATA_DIR / "concepts"
 
 
 def load_catalog():
@@ -74,6 +76,7 @@ def get_state(catalog=None):
     install_cmd = f"nexora install {next_track['id']}" if next_track else "nexora phases  # all 120 concepts complete 🎉"
     complete_cmd = f"nexora complete {current}" if current else None
 
+    progress = load_progress()
     return {
         "total": len(tracks),
         "installed": installed,
@@ -86,9 +89,50 @@ def get_state(catalog=None):
         "next": next_track,
         "installCommand": install_cmd,
         "completeCommand": complete_cmd,
+        "levelsDone": progress.get("levelsDone", {}),
+        "xp": progress.get("xp", 0),
         "config": str(CONFIG_FILE),
         "mode": cfg.get("mode", "one-by-one"),
     }
+
+
+def load_progress():
+    if PROGRESS_FILE.exists():
+        try:
+            return json.loads(PROGRESS_FILE.read_text())
+        except Exception:
+            return {}
+    return {}
+
+
+def save_progress(data):
+    CONFIG_DIR.mkdir(parents=True, exist_ok=True)
+    PROGRESS_FILE.write_text(json.dumps(data, indent=2))
+
+
+def level_done(concept_id, num, xp=10):
+    """Record a completed level inside an installed concept."""
+    st = get_state()
+    if concept_id not in st["installed"]:
+        raise SystemExit(f"Concept '{concept_id}' is not installed yet. Run: nexora install {concept_id}")
+    prog = load_progress()
+    done = prog.setdefault("levelsDone", {})
+    levels = done.setdefault(concept_id, [])
+    num = int(num)
+    if num not in levels:
+        levels.append(num)
+        levels.sort()
+        prog["xp"] = prog.get("xp", 0) + int(xp)
+        save_progress(prog)
+    return get_state()
+
+
+def installed_pack(concept_id):
+    """Return the full installed concept pack (levels, video, research)."""
+    path = CONCEPTS_DIR / f"{concept_id}.json"
+    if not path.exists():
+        return None
+    return json.loads(path.read_text())
 
 
 def install_concept(concept_id=None, catalog=None):
@@ -110,7 +154,8 @@ def install_concept(concept_id=None, catalog=None):
     cid = t["id"]
     CONCEPTS_DIR.mkdir(parents=True, exist_ok=True)
     out = CONCEPTS_DIR / f"{cid}.json"
-    out.write_text(json.dumps(t, ensure_ascii=False, indent=2))
+    pack_file = PACKS_DIR / f"{cid}.json"
+    shutil.copy2(pack_file, out) if pack_file.exists() else out.write_text(json.dumps(t, ensure_ascii=False, indent=2))
 
     cfg = load_config()
     installed = [i for i in cfg.get("installed", []) if i in tracks and i != cid]
@@ -161,7 +206,11 @@ def install_phase(phase, catalog=None):
         raise SystemExit(f"Unknown phase: {phase}")
     CONCEPTS_DIR.mkdir(parents=True, exist_ok=True)
     for t in tracks:
-        (CONCEPTS_DIR / f"{t['id']}.json").write_text(json.dumps(t, ensure_ascii=False, indent=2))
+        pack_file = PACKS_DIR / f"{t['id']}.json"
+        if pack_file.exists():
+            shutil.copy2(pack_file, CONCEPTS_DIR / f"{t['id']}.json")
+        else:
+            (CONCEPTS_DIR / f"{t['id']}.json").write_text(json.dumps(t, ensure_ascii=False, indent=2))
     cfg = load_config()
     installed = set(cfg.get("installed", [])) | {t["id"] for t in tracks}
     cfg["installed"] = sorted(installed, key=lambda i: by_id(catalog)[i]["seq"])

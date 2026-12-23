@@ -1,0 +1,5 @@
+Concept 100, API Design. Design clear, stable, well-documented interfaces for other developers.
+Why it matters: Good APIs use predictable resources, versioning, and helpful error shapes.
+You'll learn: REST principles, versioning, errors, docs, Resources, Pagination, Idempotency.
+Here is API Design in action. GET /v1/users/42 → { id, name } · 404 { error }
+Live web request: Browser → DNS → Server. After you complete API Design, install the next concept: nexora install discrete-math

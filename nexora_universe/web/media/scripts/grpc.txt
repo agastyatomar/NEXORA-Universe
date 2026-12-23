@@ -1,0 +1,5 @@
+Concept 85, gRPC / Protobuf basics. High-performance RPC using HTTP/2 and Protocol Buffers contracts.
+Why it matters: Internal microservices communicate with typed, streaming gRPC calls.
+You'll learn: Contracts, streaming concepts, Protobuf, Service contracts, HTTP/2, Streaming, Code generation.
+Here is gRPC / Protobuf basics in action. rpc GetUser(UserReq) returns (User) {}
+Live web request: Browser → DNS → Server. After you complete gRPC / Protobuf basics, install the next concept: nexora install kubernetes

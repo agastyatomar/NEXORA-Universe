@@ -1,0 +1,446 @@
+{
+  "id": "matlab",
+  "seq": 110,
+  "phase": 4,
+  "name": "MATLAB/Octave Basics",
+  "category": "Other Languages",
+  "priority": "P3",
+  "plannedLevels": 10,
+  "nextId": "interview-prep",
+  "nextName": "Interview Prep (Coding)",
+  "summary": "Matrix-focused environment for engineering and numerical computing.",
+  "whyItMatters": "Signal processing, control systems, and simulations use MATLAB/Octave.",
+  "tagline": "Matrix-focused environment for engineering and numerical computing.",
+  "topics": [
+    "Matrices",
+    "plots",
+    "computation",
+    "Plotting",
+    "Scripts",
+    "Toolboxes",
+    "Octave"
+  ],
+  "objectives": [
+    "Understand Matrices",
+    "Understand plots",
+    "Understand computation",
+    "Understand Plotting",
+    "Understand Scripts",
+    "Understand Toolboxes"
+  ],
+  "prerequisites": [
+    "Perl Basics"
+  ],
+  "codeExample": "A = [1 2; 3 4]; b = A * [5; 6];",
+  "simulation": {
+    "type": "chart",
+    "title": "Complexity / metrics chart"
+  },
+  "video": {
+    "file": "./media/videos/matlab.mp4",
+    "poster": "./media/posters/matlab.png",
+    "captions": "./media/captions/matlab.vtt",
+    "scriptFile": "./media/scripts/matlab.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #110  ·  PHASE 4 · PROFESSIONAL",
+        "title": "MATLAB/Octave Basics",
+        "body": "Matrix-focused environment for engineering and numerical computing.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use MATLAB/Octave Basics",
+        "body": "Signal processing, control systems, and simulations use MATLAB/Octave.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Matrices",
+          "plots",
+          "computation",
+          "Plotting",
+          "Scripts",
+          "Toolboxes",
+          "Octave"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "MATLAB/Octave Basics in action",
+        "body": "A = [1 2; 3 4]; b = A * [5; 6];",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Complexity / metrics chart",
+        "body": "After you complete MATLAB/Octave Basics, install the next concept:",
+        "foot": "nexora install interview-prep"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 110, MATLAB/Octave Basics. Matrix-focused environment for engineering and numerical computing."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Signal processing, control systems, and simulations use MATLAB/Octave."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Matrices, plots, computation, Plotting, Scripts, Toolboxes, Octave."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is MATLAB/Octave Basics in action. A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Complexity / metrics chart. After you complete MATLAB/Octave Basics, install the next concept: nexora install interview-prep"
+      }
+    ],
+    "script": "Concept 110, MATLAB/Octave Basics. Matrix-focused environment for engineering and numerical computing.\nWhy it matters: Signal processing, control systems, and simulations use MATLAB/Octave.\nYou'll learn: Matrices, plots, computation, Plotting, Scripts, Toolboxes, Octave.\nHere is MATLAB/Octave Basics in action. A = [1 2; 3 4]; b = A * [5; 6];\nComplexity / metrics chart. After you complete MATLAB/Octave Basics, install the next concept: nexora install interview-prep"
+  },
+  "research": [
+    {
+      "title": "Rosetta Code",
+      "url": "https://rosettacode.org/wiki/Rosetta_Code",
+      "note": "Canonical reference for MATLAB/Octave Basics"
+    },
+    {
+      "title": "Learn X in Y Minutes",
+      "url": "https://learnxinyminutes.com/",
+      "note": "Canonical reference for MATLAB/Octave Basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Matrices",
+      "type": "video",
+      "topic": "Matrices",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Matrices within MATLAB/Octave Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Matrices. Matrix-focused environment for engineering and numerical computing.",
+      "example": {
+        "lang": "text",
+        "code": "A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      "task": "Try the Matrices example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Matrices?",
+        "options": [
+          "Ignore Matrices and guess the output",
+          "Memorize syntax without testing Matrices",
+          "Apply Matrices only on desktop devices",
+          "Matrices: Matrix-focused environment for engineering and numerical computing"
+        ],
+        "answer": 3,
+        "why": "Matrices: Matrix-focused environment for engineering and numerical computing"
+      },
+      "hint": "Re-read the lesson on Matrices; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Matrices. Matrix-focused environment for engineering and numerical computing. A = [1 2; 3 4]; b = A * [5; 6];",
+      "xp": 10,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 2,
+      "title": "See plots work",
+      "type": "simulation",
+      "topic": "plots",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply plots within MATLAB/Octave Basics.",
+      "explanation": "Interact with the visual simulation to observe plots step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      "task": "Try the plots example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust plots?",
+        "options": [
+          "Ignore plots and guess the output",
+          "Use plots correctly and verify the result",
+          "Memorize syntax without testing plots",
+          "Apply plots only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use plots correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on plots; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe plots step by step. Open the Complexity / metrics chart below and observe the behavior. A = [1 2; 3 4]; b = A * [5; 6];",
+      "xp": 12,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 3,
+      "title": "Your first computation example",
+      "type": "live example",
+      "topic": "computation",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply computation within MATLAB/Octave Basics.",
+      "explanation": "Run and edit a real example of computation in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      "task": "Try the computation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the computation example produce?",
+        "options": [
+          "Ignore computation and guess the output",
+          "Memorize syntax without testing computation",
+          "Apply computation only on desktop devices",
+          "Use computation correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use computation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on computation; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of computation in the live playground. A = [1 2; 3 4]; b = A * [5; 6];",
+      "xp": 14,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 4,
+      "title": "Plotting in the real world",
+      "type": "real world",
+      "topic": "Plotting",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Plotting within MATLAB/Octave Basics.",
+      "explanation": "Connect Plotting to how real engineering teams use it in production. Signal processing, control systems, and simulations use MATLAB/Octave.",
+      "example": {
+        "lang": "text",
+        "code": "A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      "task": "Try the Plotting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Plotting?",
+        "options": [
+          "Ignore Plotting and guess the output",
+          "Use Plotting correctly and verify the result",
+          "Memorize syntax without testing Plotting",
+          "Apply Plotting only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Plotting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Plotting; look at the key idea example and the simulation.",
+      "solution": "Connect Plotting to how real engineering teams use it in production. Signal processing, control systems, and simulations use MATLAB/Octave. A = [1 2; 3 4]; b = A * [5; 6];",
+      "xp": 16,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Scripts mistake",
+      "type": "bug hunt",
+      "topic": "Scripts",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Scripts within MATLAB/Octave Basics.",
+      "explanation": "Find and fix a classic mistake developers make with Scripts. Classic pitfall: Forgetting memory or ownership rules.",
+      "example": {
+        "lang": "text",
+        "code": "A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      "task": "Try the Scripts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Scripts?",
+        "options": [
+          "Ignore Scripts and guess the output",
+          "Memorize syntax without testing Scripts",
+          "Apply Scripts only on desktop devices",
+          "Use Scripts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Scripts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Scripts; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Scripts. Classic pitfall: Forgetting memory or ownership rules. A = [1 2; 3 4]; b = A * [5; 6];",
+      "xp": 18,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Toolboxes",
+      "type": "practice",
+      "topic": "Toolboxes",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Toolboxes within MATLAB/Octave Basics.",
+      "explanation": "Solve a hands-on task using Toolboxes and check your understanding. Apply Toolboxes to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      "task": "Try the Toolboxes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Toolboxes task?",
+        "options": [
+          "Ignore Toolboxes and guess the output",
+          "Use Toolboxes correctly and verify the result",
+          "Memorize syntax without testing Toolboxes",
+          "Apply Toolboxes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Toolboxes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Toolboxes; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Toolboxes and check your understanding. Apply Toolboxes to a small, concrete problem and verify the result. A = [1 2; 3 4]; b = A * [5; 6];",
+      "xp": 20,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 7,
+      "title": "Octave checkpoint",
+      "type": "quiz",
+      "topic": "Octave",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Octave within MATLAB/Octave Basics.",
+      "explanation": "Confirm you understand Octave before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      "task": "Try the Octave example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Octave?",
+        "options": [
+          "Ignore Octave and guess the output",
+          "Memorize syntax without testing Octave",
+          "Apply Octave only on desktop devices",
+          "Octave: Matrix-focused environment for engineering and numerical computing"
+        ],
+        "answer": 3,
+        "why": "Octave: Matrix-focused environment for engineering and numerical computing"
+      },
+      "hint": "Re-read the lesson on Octave; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Octave before moving on. A = [1 2; 3 4]; b = A * [5; 6];",
+      "xp": 22,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 8,
+      "title": "Meet Matrices",
+      "type": "video",
+      "topic": "Matrices",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Matrices within MATLAB/Octave Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Matrices. Matrix-focused environment for engineering and numerical computing.",
+      "example": {
+        "lang": "text",
+        "code": "A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      "task": "Try the Matrices example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Matrices?",
+        "options": [
+          "Ignore Matrices and guess the output",
+          "Memorize syntax without testing Matrices",
+          "Matrices: Matrix-focused environment for engineering and numerical computing",
+          "Apply Matrices only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Matrices: Matrix-focused environment for engineering and numerical computing"
+      },
+      "hint": "Re-read the lesson on Matrices; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Matrices. Matrix-focused environment for engineering and numerical computing. A = [1 2; 3 4]; b = A * [5; 6];",
+      "xp": 10,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 9,
+      "title": "See plots work",
+      "type": "simulation",
+      "topic": "plots",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply plots within MATLAB/Octave Basics.",
+      "explanation": "Interact with the visual simulation to observe plots step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      "task": "Try the plots example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the plots simulation demonstrate?",
+        "options": [
+          "Use plots correctly and verify the result",
+          "Ignore plots and guess the output",
+          "Memorize syntax without testing plots",
+          "Apply plots only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use plots correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on plots; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe plots step by step. Open the Complexity / metrics chart below and observe the behavior. A = [1 2; 3 4]; b = A * [5; 6];",
+      "xp": 12,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 10,
+      "title": "Your first computation example",
+      "type": "live example",
+      "topic": "computation",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply computation within MATLAB/Octave Basics.",
+      "explanation": "Run and edit a real example of computation in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "A = [1 2; 3 4]; b = A * [5; 6];"
+      },
+      "task": "Try the computation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements computation?",
+        "options": [
+          "Ignore computation and guess the output",
+          "Memorize syntax without testing computation",
+          "Use computation correctly and verify the result",
+          "Apply computation only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use computation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on computation; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of computation in the live playground. A = [1 2; 3 4]; b = A * [5; 6];",
+      "xp": 14,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Octave?",
+      "options": [
+        "Ignore Octave and guess the output",
+        "Memorize syntax without testing Octave",
+        "Apply Octave only on desktop devices",
+        "Octave: Matrix-focused environment for engineering and numerical computing"
+      ],
+      "answer": 3,
+      "why": "Octave: Matrix-focused environment for engineering and numerical computing"
+    }
+  ]
+}

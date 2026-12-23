@@ -1,0 +1,602 @@
+{
+  "id": "discrete-math",
+  "seq": 101,
+  "phase": 4,
+  "name": "Discrete Math Basics",
+  "category": "Math for Coders",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "game-dev",
+  "nextName": "Game Dev Basics",
+  "summary": "Math of discrete structures: logic, sets, graphs, and counting.",
+  "whyItMatters": "Graph theory powers maps; combinatorics powers complexity analysis.",
+  "tagline": "Math of discrete structures: logic, sets, graphs, and counting.",
+  "topics": [
+    "Logic",
+    "sets",
+    "combinatorics basics",
+    "Relations",
+    "Graphs",
+    "Combinatorics",
+    "Proofs"
+  ],
+  "objectives": [
+    "Understand Logic",
+    "Understand sets",
+    "Understand combinatorics basics",
+    "Understand Relations",
+    "Understand Graphs",
+    "Understand Combinatorics"
+  ],
+  "prerequisites": [
+    "API Design"
+  ],
+  "codeExample": "sets, relations, graphs, proofs, counting",
+  "simulation": {
+    "type": "logic",
+    "title": "Boolean logic gate tester"
+  },
+  "video": {
+    "file": "./media/videos/discrete-math.mp4",
+    "poster": "./media/posters/discrete-math.png",
+    "captions": "./media/captions/discrete-math.vtt",
+    "scriptFile": "./media/scripts/discrete-math.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #101  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Discrete Math Basics",
+        "body": "Math of discrete structures: logic, sets, graphs, and counting.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Discrete Math Basics",
+        "body": "Graph theory powers maps; combinatorics powers complexity analysis.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Logic",
+          "sets",
+          "combinatorics basics",
+          "Relations",
+          "Graphs",
+          "Combinatorics",
+          "Proofs"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Discrete Math Basics in action",
+        "body": "sets, relations, graphs, proofs, counting",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Boolean logic gate tester",
+        "body": "After you complete Discrete Math Basics, install the next concept:",
+        "foot": "nexora install game-dev"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 101, Discrete Math Basics. Math of discrete structures: logic, sets, graphs, and counting."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Graph theory powers maps; combinatorics powers complexity analysis."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Logic, sets, combinatorics basics, Relations, Graphs, Combinatorics, Proofs."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Discrete Math Basics in action. sets, relations, graphs, proofs, counting"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Boolean logic gate tester. After you complete Discrete Math Basics, install the next concept: nexora install game-dev"
+      }
+    ],
+    "script": "Concept 101, Discrete Math Basics. Math of discrete structures: logic, sets, graphs, and counting.\nWhy it matters: Graph theory powers maps; combinatorics powers complexity analysis.\nYou'll learn: Logic, sets, combinatorics basics, Relations, Graphs, Combinatorics, Proofs.\nHere is Discrete Math Basics in action. sets, relations, graphs, proofs, counting\nBoolean logic gate tester. After you complete Discrete Math Basics, install the next concept: nexora install game-dev"
+  },
+  "research": [
+    {
+      "title": "MIT OCW 6.042J",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+      "note": "Canonical reference for Discrete Math Basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Logic",
+      "type": "video",
+      "topic": "Logic",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Logic within Discrete Math Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Logic. Math of discrete structures: logic, sets, graphs, and counting.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Logic example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Logic?",
+        "options": [
+          "Ignore Logic and guess the output",
+          "Memorize syntax without testing Logic",
+          "Logic: Math of discrete structures: logic, sets, graphs, and counting",
+          "Apply Logic only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Logic: Math of discrete structures: logic, sets, graphs, and counting"
+      },
+      "hint": "Re-read the lesson on Logic; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Logic. Math of discrete structures: logic, sets, graphs, and counting. sets, relations, graphs, proofs, counting",
+      "xp": 10,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 2,
+      "title": "See sets work",
+      "type": "simulation",
+      "topic": "sets",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply sets within Discrete Math Basics.",
+      "explanation": "Interact with the visual simulation to observe sets step by step. Open the Boolean logic gate tester below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the sets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust sets?",
+        "options": [
+          "Use sets correctly and verify the result",
+          "Ignore sets and guess the output",
+          "Memorize syntax without testing sets",
+          "Apply sets only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use sets correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on sets; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe sets step by step. Open the Boolean logic gate tester below and observe the behavior. sets, relations, graphs, proofs, counting",
+      "xp": 12,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 3,
+      "title": "Your first combinatorics basics example",
+      "type": "live example",
+      "topic": "combinatorics basics",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply combinatorics basics within Discrete Math Basics.",
+      "explanation": "Run and edit a real example of combinatorics basics in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the combinatorics basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the combinatorics basics example produce?",
+        "options": [
+          "Ignore combinatorics basics and guess the output",
+          "Memorize syntax without testing combinatorics basics",
+          "Use combinatorics basics correctly and verify the result",
+          "Apply combinatorics basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use combinatorics basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on combinatorics basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of combinatorics basics in the live playground. sets, relations, graphs, proofs, counting",
+      "xp": 14,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 4,
+      "title": "Relations in the real world",
+      "type": "real world",
+      "topic": "Relations",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Relations within Discrete Math Basics.",
+      "explanation": "Connect Relations to how real engineering teams use it in production. Graph theory powers maps; combinatorics powers complexity analysis.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Relations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Relations?",
+        "options": [
+          "Use Relations correctly and verify the result",
+          "Ignore Relations and guess the output",
+          "Memorize syntax without testing Relations",
+          "Apply Relations only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Relations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Relations; look at the key idea example and the simulation.",
+      "solution": "Connect Relations to how real engineering teams use it in production. Graph theory powers maps; combinatorics powers complexity analysis. sets, relations, graphs, proofs, counting",
+      "xp": 16,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Graphs mistake",
+      "type": "bug hunt",
+      "topic": "Graphs",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Graphs within Discrete Math Basics.",
+      "explanation": "Find and fix a classic mistake developers make with Graphs. Classic pitfall: Forgetting integer overflow limits.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Graphs?",
+        "options": [
+          "Ignore Graphs and guess the output",
+          "Memorize syntax without testing Graphs",
+          "Use Graphs correctly and verify the result",
+          "Apply Graphs only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Graphs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Graphs; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Graphs. Classic pitfall: Forgetting integer overflow limits. sets, relations, graphs, proofs, counting",
+      "xp": 18,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Combinatorics",
+      "type": "practice",
+      "topic": "Combinatorics",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Combinatorics within Discrete Math Basics.",
+      "explanation": "Solve a hands-on task using Combinatorics and check your understanding. Apply Combinatorics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Combinatorics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Combinatorics task?",
+        "options": [
+          "Use Combinatorics correctly and verify the result",
+          "Ignore Combinatorics and guess the output",
+          "Memorize syntax without testing Combinatorics",
+          "Apply Combinatorics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Combinatorics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Combinatorics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Combinatorics and check your understanding. Apply Combinatorics to a small, concrete problem and verify the result. sets, relations, graphs, proofs, counting",
+      "xp": 20,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 7,
+      "title": "Proofs checkpoint",
+      "type": "quiz",
+      "topic": "Proofs",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Proofs within Discrete Math Basics.",
+      "explanation": "Confirm you understand Proofs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Proofs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Proofs?",
+        "options": [
+          "Ignore Proofs and guess the output",
+          "Memorize syntax without testing Proofs",
+          "Proofs: Math of discrete structures: logic, sets, graphs, and counting",
+          "Apply Proofs only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Proofs: Math of discrete structures: logic, sets, graphs, and counting"
+      },
+      "hint": "Re-read the lesson on Proofs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Proofs before moving on. sets, relations, graphs, proofs, counting",
+      "xp": 22,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 8,
+      "title": "Meet Logic",
+      "type": "video",
+      "topic": "Logic",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Logic within Discrete Math Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Logic. Math of discrete structures: logic, sets, graphs, and counting.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Logic example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Logic?",
+        "options": [
+          "Ignore Logic and guess the output",
+          "Logic: Math of discrete structures: logic, sets, graphs, and counting",
+          "Memorize syntax without testing Logic",
+          "Apply Logic only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Logic: Math of discrete structures: logic, sets, graphs, and counting"
+      },
+      "hint": "Re-read the lesson on Logic; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Logic. Math of discrete structures: logic, sets, graphs, and counting. sets, relations, graphs, proofs, counting",
+      "xp": 10,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 9,
+      "title": "See sets work",
+      "type": "simulation",
+      "topic": "sets",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply sets within Discrete Math Basics.",
+      "explanation": "Interact with the visual simulation to observe sets step by step. Open the Boolean logic gate tester below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the sets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the sets simulation demonstrate?",
+        "options": [
+          "Ignore sets and guess the output",
+          "Memorize syntax without testing sets",
+          "Apply sets only on desktop devices",
+          "Use sets correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use sets correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on sets; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe sets step by step. Open the Boolean logic gate tester below and observe the behavior. sets, relations, graphs, proofs, counting",
+      "xp": 12,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 10,
+      "title": "Your first combinatorics basics example",
+      "type": "live example",
+      "topic": "combinatorics basics",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply combinatorics basics within Discrete Math Basics.",
+      "explanation": "Run and edit a real example of combinatorics basics in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the combinatorics basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements combinatorics basics?",
+        "options": [
+          "Ignore combinatorics basics and guess the output",
+          "Use combinatorics basics correctly and verify the result",
+          "Memorize syntax without testing combinatorics basics",
+          "Apply combinatorics basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use combinatorics basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on combinatorics basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of combinatorics basics in the live playground. sets, relations, graphs, proofs, counting",
+      "xp": 14,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 11,
+      "title": "Relations in the real world",
+      "type": "real world",
+      "topic": "Relations",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Relations within Discrete Math Basics.",
+      "explanation": "Connect Relations to how real engineering teams use it in production. Graph theory powers maps; combinatorics powers complexity analysis.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Relations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Relations solve in production?",
+        "options": [
+          "Ignore Relations and guess the output",
+          "Memorize syntax without testing Relations",
+          "Apply Relations only on desktop devices",
+          "Use Relations correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Relations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Relations; look at the key idea example and the simulation.",
+      "solution": "Connect Relations to how real engineering teams use it in production. Graph theory powers maps; combinatorics powers complexity analysis. sets, relations, graphs, proofs, counting",
+      "xp": 16,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Graphs mistake",
+      "type": "bug hunt",
+      "topic": "Graphs",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Graphs within Discrete Math Basics.",
+      "explanation": "Find and fix a classic mistake developers make with Graphs. Classic pitfall: Confusing bits and bytes.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Graphs example?",
+        "options": [
+          "Ignore Graphs and guess the output",
+          "Use Graphs correctly and verify the result",
+          "Memorize syntax without testing Graphs",
+          "Apply Graphs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Graphs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Graphs; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Graphs. Classic pitfall: Confusing bits and bytes. sets, relations, graphs, proofs, counting",
+      "xp": 18,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Combinatorics",
+      "type": "practice",
+      "topic": "Combinatorics",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Combinatorics within Discrete Math Basics.",
+      "explanation": "Solve a hands-on task using Combinatorics and check your understanding. Apply Combinatorics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Combinatorics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Combinatorics?",
+        "options": [
+          "Ignore Combinatorics and guess the output",
+          "Memorize syntax without testing Combinatorics",
+          "Apply Combinatorics only on desktop devices",
+          "Use Combinatorics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Combinatorics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Combinatorics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Combinatorics and check your understanding. Apply Combinatorics to a small, concrete problem and verify the result. sets, relations, graphs, proofs, counting",
+      "xp": 20,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 14,
+      "title": "Proofs checkpoint",
+      "type": "quiz",
+      "topic": "Proofs",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Proofs within Discrete Math Basics.",
+      "explanation": "Confirm you understand Proofs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Proofs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Proofs?",
+        "options": [
+          "Ignore Proofs and guess the output",
+          "Proofs: Math of discrete structures: logic, sets, graphs, and counting",
+          "Memorize syntax without testing Proofs",
+          "Apply Proofs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Proofs: Math of discrete structures: logic, sets, graphs, and counting"
+      },
+      "hint": "Re-read the lesson on Proofs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Proofs before moving on. sets, relations, graphs, proofs, counting",
+      "xp": 22,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 15,
+      "title": "Meet Logic",
+      "type": "video",
+      "topic": "Logic",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Logic within Discrete Math Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Logic. Math of discrete structures: logic, sets, graphs, and counting.",
+      "example": {
+        "lang": "text",
+        "code": "sets, relations, graphs, proofs, counting"
+      },
+      "task": "Try the Logic example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Logic?",
+        "options": [
+          "Logic: Math of discrete structures: logic, sets, graphs, and counting",
+          "Ignore Logic and guess the output",
+          "Memorize syntax without testing Logic",
+          "Apply Logic only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Logic: Math of discrete structures: logic, sets, graphs, and counting"
+      },
+      "hint": "Re-read the lesson on Logic; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Logic. Math of discrete structures: logic, sets, graphs, and counting. sets, relations, graphs, proofs, counting",
+      "xp": 10,
+      "commonMistake": "Confusing bits and bytes"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Proofs?",
+      "options": [
+        "Ignore Proofs and guess the output",
+        "Memorize syntax without testing Proofs",
+        "Proofs: Math of discrete structures: logic, sets, graphs, and counting",
+        "Apply Proofs only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Proofs: Math of discrete structures: logic, sets, graphs, and counting"
+    },
+    {
+      "question": "Which best describes Proofs?",
+      "options": [
+        "Ignore Proofs and guess the output",
+        "Proofs: Math of discrete structures: logic, sets, graphs, and counting",
+        "Memorize syntax without testing Proofs",
+        "Apply Proofs only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Proofs: Math of discrete structures: logic, sets, graphs, and counting"
+    }
+  ]
+}

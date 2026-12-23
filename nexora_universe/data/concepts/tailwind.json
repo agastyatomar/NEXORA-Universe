@@ -1,0 +1,759 @@
+{
+  "id": "tailwind",
+  "seq": 24,
+  "phase": 2,
+  "name": "Tailwind CSS",
+  "category": "Frontend",
+  "priority": "P2",
+  "plannedLevels": 20,
+  "nextId": "data-structures",
+  "nextName": "Data Structures",
+  "summary": "Utility-first CSS for building consistent designs fast.",
+  "whyItMatters": "Modern product teams style entire apps with small utility classes.",
+  "tagline": "Utility-first CSS for building consistent designs fast.",
+  "topics": [
+    "Utility-first styling",
+    "responsive",
+    "components",
+    "theming",
+    "Utility classes",
+    "Spacing and sizing",
+    "Responsive prefixes",
+    "Hover and focus",
+    "Composition"
+  ],
+  "objectives": [
+    "Understand Utility-first styling",
+    "Understand responsive",
+    "Understand components",
+    "Understand theming",
+    "Understand Utility classes",
+    "Understand Spacing and sizing"
+  ],
+  "prerequisites": [
+    "React"
+  ],
+  "codeExample": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+  "simulation": {
+    "type": "css",
+    "title": "Live layout & style sandbox"
+  },
+  "video": {
+    "file": "./media/videos/tailwind.mp4",
+    "poster": "./media/posters/tailwind.png",
+    "captions": "./media/captions/tailwind.vtt",
+    "scriptFile": "./media/scripts/tailwind.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #24  ·  PHASE 2 · INTERMEDIATE",
+        "title": "Tailwind CSS",
+        "body": "Utility-first CSS for building consistent designs fast.",
+        "foot": "20 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Tailwind CSS",
+        "body": "Modern product teams style entire apps with small utility classes.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Utility-first styling",
+          "responsive",
+          "components",
+          "theming",
+          "Utility classes",
+          "Spacing and sizing",
+          "Responsive prefixes"
+        ],
+        "foot": "Study one concept at a time · 20 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Tailwind CSS in action",
+        "body": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live layout & style sandbox",
+        "body": "After you complete Tailwind CSS, install the next concept:",
+        "foot": "nexora install data-structures"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 24, Tailwind CSS. Utility-first CSS for building consistent designs fast."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Modern product teams style entire apps with small utility classes."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Utility-first styling, responsive, components, theming, Utility classes, Spacing and sizing, Responsive prefixes."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Tailwind CSS in action. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live layout & style sandbox. After you complete Tailwind CSS, install the next concept: nexora install data-structures"
+      }
+    ],
+    "script": "Concept 24, Tailwind CSS. Utility-first CSS for building consistent designs fast.\nWhy it matters: Modern product teams style entire apps with small utility classes.\nYou'll learn: Utility-first styling, responsive, components, theming, Utility classes, Spacing and sizing, Responsive prefixes.\nHere is Tailwind CSS in action. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>\nLive layout & style sandbox. After you complete Tailwind CSS, install the next concept: nexora install data-structures"
+  },
+  "research": [
+    {
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web",
+      "note": "Canonical reference for Tailwind CSS"
+    },
+    {
+      "title": "web.dev — Learn",
+      "url": "https://web.dev/learn/",
+      "note": "Canonical reference for Tailwind CSS"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Utility-first styling",
+      "type": "video",
+      "topic": "Utility-first styling",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Utility-first styling within Tailwind CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Utility-first styling. Utility-first CSS for building consistent designs fast.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Utility-first styling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Utility-first styling?",
+        "options": [
+          "Ignore Utility-first styling and guess the output",
+          "Utility-first styling: Utility-first CSS for building consistent designs fast",
+          "Memorize syntax without testing Utility-first styling",
+          "Apply Utility-first styling only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Utility-first styling: Utility-first CSS for building consistent designs fast"
+      },
+      "hint": "Re-read the lesson on Utility-first styling; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Utility-first styling. Utility-first CSS for building consistent designs fast. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 10,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 2,
+      "title": "See responsive work",
+      "type": "simulation",
+      "topic": "responsive",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply responsive within Tailwind CSS.",
+      "explanation": "Interact with the visual simulation to observe responsive step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the responsive example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust responsive?",
+        "options": [
+          "Ignore responsive and guess the output",
+          "Memorize syntax without testing responsive",
+          "Apply responsive only on desktop devices",
+          "Use responsive correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use responsive correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on responsive; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe responsive step by step. Open the Live layout & style sandbox below and observe the behavior. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 12,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 3,
+      "title": "Your first components example",
+      "type": "live example",
+      "topic": "components",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply components within Tailwind CSS.",
+      "explanation": "Run and edit a real example of components in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the components example produce?",
+        "options": [
+          "Ignore components and guess the output",
+          "Use components correctly and verify the result",
+          "Memorize syntax without testing components",
+          "Apply components only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use components correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on components; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of components in the live playground. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 14,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 4,
+      "title": "theming in the real world",
+      "type": "real world",
+      "topic": "theming",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply theming within Tailwind CSS.",
+      "explanation": "Connect theming to how real engineering teams use it in production. Modern product teams style entire apps with small utility classes.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the theming example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on theming?",
+        "options": [
+          "Ignore theming and guess the output",
+          "Memorize syntax without testing theming",
+          "Apply theming only on desktop devices",
+          "Use theming correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use theming correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on theming; look at the key idea example and the simulation.",
+      "solution": "Connect theming to how real engineering teams use it in production. Modern product teams style entire apps with small utility classes. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 16,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Utility classes mistake",
+      "type": "bug hunt",
+      "topic": "Utility classes",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Utility classes within Tailwind CSS.",
+      "explanation": "Find and fix a classic mistake developers make with Utility classes. Classic pitfall: Assuming desktop width and skipping responsive checks.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Utility classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Utility classes?",
+        "options": [
+          "Ignore Utility classes and guess the output",
+          "Use Utility classes correctly and verify the result",
+          "Memorize syntax without testing Utility classes",
+          "Apply Utility classes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Utility classes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Utility classes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Utility classes. Classic pitfall: Assuming desktop width and skipping responsive checks. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 18,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Spacing and sizing",
+      "type": "practice",
+      "topic": "Spacing and sizing",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Spacing and sizing within Tailwind CSS.",
+      "explanation": "Solve a hands-on task using Spacing and sizing and check your understanding. Apply Spacing and sizing to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Spacing and sizing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Spacing and sizing task?",
+        "options": [
+          "Ignore Spacing and sizing and guess the output",
+          "Memorize syntax without testing Spacing and sizing",
+          "Apply Spacing and sizing only on desktop devices",
+          "Use Spacing and sizing correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Spacing and sizing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Spacing and sizing; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Spacing and sizing and check your understanding. Apply Spacing and sizing to a small, concrete problem and verify the result. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 20,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 7,
+      "title": "Responsive prefixes checkpoint",
+      "type": "quiz",
+      "topic": "Responsive prefixes",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Responsive prefixes within Tailwind CSS.",
+      "explanation": "Confirm you understand Responsive prefixes before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Responsive prefixes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Responsive prefixes?",
+        "options": [
+          "Ignore Responsive prefixes and guess the output",
+          "Responsive prefixes: Utility-first CSS for building consistent designs fast",
+          "Memorize syntax without testing Responsive prefixes",
+          "Apply Responsive prefixes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Responsive prefixes: Utility-first CSS for building consistent designs fast"
+      },
+      "hint": "Re-read the lesson on Responsive prefixes; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Responsive prefixes before moving on. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 22,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 8,
+      "title": "Meet Hover and focus",
+      "type": "video",
+      "topic": "Hover and focus",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Hover and focus within Tailwind CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Hover and focus. Utility-first CSS for building consistent designs fast.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Hover and focus example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Hover and focus?",
+        "options": [
+          "Hover and focus: Utility-first CSS for building consistent designs fast",
+          "Ignore Hover and focus and guess the output",
+          "Memorize syntax without testing Hover and focus",
+          "Apply Hover and focus only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Hover and focus: Utility-first CSS for building consistent designs fast"
+      },
+      "hint": "Re-read the lesson on Hover and focus; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Hover and focus. Utility-first CSS for building consistent designs fast. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 10,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 9,
+      "title": "See Composition work",
+      "type": "simulation",
+      "topic": "Composition",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Composition within Tailwind CSS.",
+      "explanation": "Interact with the visual simulation to observe Composition step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Composition example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Composition simulation demonstrate?",
+        "options": [
+          "Ignore Composition and guess the output",
+          "Memorize syntax without testing Composition",
+          "Use Composition correctly and verify the result",
+          "Apply Composition only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Composition correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Composition; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Composition step by step. Open the Live layout & style sandbox below and observe the behavior. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 12,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 10,
+      "title": "Your first Utility-first styling example",
+      "type": "live example",
+      "topic": "Utility-first styling",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Utility-first styling within Tailwind CSS.",
+      "explanation": "Run and edit a real example of Utility-first styling in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Utility-first styling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Utility-first styling?",
+        "options": [
+          "Use Utility-first styling correctly and verify the result",
+          "Ignore Utility-first styling and guess the output",
+          "Memorize syntax without testing Utility-first styling",
+          "Apply Utility-first styling only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Utility-first styling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Utility-first styling; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Utility-first styling in the live playground. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 14,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 11,
+      "title": "responsive in the real world",
+      "type": "real world",
+      "topic": "responsive",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply responsive within Tailwind CSS.",
+      "explanation": "Connect responsive to how real engineering teams use it in production. Modern product teams style entire apps with small utility classes.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the responsive example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does responsive solve in production?",
+        "options": [
+          "Ignore responsive and guess the output",
+          "Memorize syntax without testing responsive",
+          "Use responsive correctly and verify the result",
+          "Apply responsive only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use responsive correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on responsive; look at the key idea example and the simulation.",
+      "solution": "Connect responsive to how real engineering teams use it in production. Modern product teams style entire apps with small utility classes. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 16,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 12,
+      "title": "Spot the components mistake",
+      "type": "bug hunt",
+      "topic": "components",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply components within Tailwind CSS.",
+      "explanation": "Find and fix a classic mistake developers make with components. Classic pitfall: Mutating state directly instead of updating it immutably.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the components example?",
+        "options": [
+          "Use components correctly and verify the result",
+          "Ignore components and guess the output",
+          "Memorize syntax without testing components",
+          "Apply components only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use components correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on components; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with components. Classic pitfall: Mutating state directly instead of updating it immutably. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 18,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 13,
+      "title": "Practice: theming",
+      "type": "practice",
+      "topic": "theming",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply theming within Tailwind CSS.",
+      "explanation": "Solve a hands-on task using theming and check your understanding. Apply theming to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the theming example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for theming?",
+        "options": [
+          "Ignore theming and guess the output",
+          "Memorize syntax without testing theming",
+          "Use theming correctly and verify the result",
+          "Apply theming only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use theming correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on theming; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using theming and check your understanding. Apply theming to a small, concrete problem and verify the result. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 20,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 14,
+      "title": "Utility classes checkpoint",
+      "type": "quiz",
+      "topic": "Utility classes",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Utility classes within Tailwind CSS.",
+      "explanation": "Confirm you understand Utility classes before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Utility classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Utility classes?",
+        "options": [
+          "Utility classes: Utility-first CSS for building consistent designs fast",
+          "Ignore Utility classes and guess the output",
+          "Memorize syntax without testing Utility classes",
+          "Apply Utility classes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Utility classes: Utility-first CSS for building consistent designs fast"
+      },
+      "hint": "Re-read the lesson on Utility classes; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Utility classes before moving on. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 22,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 15,
+      "title": "Meet Spacing and sizing",
+      "type": "video",
+      "topic": "Spacing and sizing",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Spacing and sizing within Tailwind CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Spacing and sizing. Utility-first CSS for building consistent designs fast.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Spacing and sizing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Spacing and sizing?",
+        "options": [
+          "Ignore Spacing and sizing and guess the output",
+          "Memorize syntax without testing Spacing and sizing",
+          "Apply Spacing and sizing only on desktop devices",
+          "Spacing and sizing: Utility-first CSS for building consistent designs fast"
+        ],
+        "answer": 3,
+        "why": "Spacing and sizing: Utility-first CSS for building consistent designs fast"
+      },
+      "hint": "Re-read the lesson on Spacing and sizing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Spacing and sizing. Utility-first CSS for building consistent designs fast. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 10,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 16,
+      "title": "See Responsive prefixes work",
+      "type": "simulation",
+      "topic": "Responsive prefixes",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Responsive prefixes within Tailwind CSS.",
+      "explanation": "Interact with the visual simulation to observe Responsive prefixes step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Responsive prefixes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Responsive prefixes?",
+        "options": [
+          "Ignore Responsive prefixes and guess the output",
+          "Use Responsive prefixes correctly and verify the result",
+          "Memorize syntax without testing Responsive prefixes",
+          "Apply Responsive prefixes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Responsive prefixes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Responsive prefixes; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Responsive prefixes step by step. Open the Live layout & style sandbox below and observe the behavior. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 12,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 17,
+      "title": "Your first Hover and focus example",
+      "type": "live example",
+      "topic": "Hover and focus",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Hover and focus within Tailwind CSS.",
+      "explanation": "Run and edit a real example of Hover and focus in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Hover and focus example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Hover and focus result?",
+        "options": [
+          "Ignore Hover and focus and guess the output",
+          "Memorize syntax without testing Hover and focus",
+          "Apply Hover and focus only on desktop devices",
+          "Use Hover and focus correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Hover and focus correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Hover and focus; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Hover and focus in the live playground. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 14,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 18,
+      "title": "Composition in the real world",
+      "type": "real world",
+      "topic": "Composition",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Composition within Tailwind CSS.",
+      "explanation": "Connect Composition to how real engineering teams use it in production. Modern product teams style entire apps with small utility classes.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Composition example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Composition commonly used?",
+        "options": [
+          "Ignore Composition and guess the output",
+          "Use Composition correctly and verify the result",
+          "Memorize syntax without testing Composition",
+          "Apply Composition only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Composition correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Composition; look at the key idea example and the simulation.",
+      "solution": "Connect Composition to how real engineering teams use it in production. Modern product teams style entire apps with small utility classes. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 16,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Utility-first styling mistake",
+      "type": "bug hunt",
+      "topic": "Utility-first styling",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Utility-first styling within Tailwind CSS.",
+      "explanation": "Find and fix a classic mistake developers make with Utility-first styling. Classic pitfall: Forgetting keys in lists or cleanup in effects.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the Utility-first styling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Utility-first styling mistake?",
+        "options": [
+          "Ignore Utility-first styling and guess the output",
+          "Memorize syntax without testing Utility-first styling",
+          "Apply Utility-first styling only on desktop devices",
+          "Use Utility-first styling correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Utility-first styling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Utility-first styling; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Utility-first styling. Classic pitfall: Forgetting keys in lists or cleanup in effects. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 18,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 20,
+      "title": "Practice: responsive",
+      "type": "practice",
+      "topic": "responsive",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply responsive within Tailwind CSS.",
+      "explanation": "Solve a hands-on task using responsive and check your understanding. Apply responsive to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>"
+      },
+      "task": "Try the responsive example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your responsive solution?",
+        "options": [
+          "Ignore responsive and guess the output",
+          "Use responsive correctly and verify the result",
+          "Memorize syntax without testing responsive",
+          "Apply responsive only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use responsive correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on responsive; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using responsive and check your understanding. Apply responsive to a small, concrete problem and verify the result. <div class=\"p-4 rounded-xl bg-teal-700 text-white\">Hi</div>",
+      "xp": 20,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Responsive prefixes?",
+      "options": [
+        "Ignore Responsive prefixes and guess the output",
+        "Responsive prefixes: Utility-first CSS for building consistent designs fast",
+        "Memorize syntax without testing Responsive prefixes",
+        "Apply Responsive prefixes only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Responsive prefixes: Utility-first CSS for building consistent designs fast"
+    },
+    {
+      "question": "Which best describes Utility classes?",
+      "options": [
+        "Utility classes: Utility-first CSS for building consistent designs fast",
+        "Ignore Utility classes and guess the output",
+        "Memorize syntax without testing Utility classes",
+        "Apply Utility classes only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Utility classes: Utility-first CSS for building consistent designs fast"
+    }
+  ]
+}

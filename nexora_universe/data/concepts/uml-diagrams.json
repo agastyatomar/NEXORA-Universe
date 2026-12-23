@@ -1,0 +1,384 @@
+{
+  "id": "uml-diagrams",
+  "seq": 120,
+  "phase": 4,
+  "name": "UML & Diagrams",
+  "category": "Software Engineering",
+  "priority": "P3",
+  "plannedLevels": 8,
+  "nextId": null,
+  "nextName": null,
+  "summary": "Visual modeling of classes, sequences, and system flows.",
+  "whyItMatters": "Engineers sketch sequence and class diagrams before coding complex features.",
+  "tagline": "Visual modeling of classes, sequences, and system flows.",
+  "topics": [
+    "Flowcharts",
+    "sequence",
+    "class diagrams",
+    "Sequence diagrams",
+    "State diagrams",
+    "Use cases"
+  ],
+  "objectives": [
+    "Understand Flowcharts",
+    "Understand sequence",
+    "Understand class diagrams",
+    "Understand Sequence diagrams",
+    "Understand State diagrams",
+    "Understand Use cases"
+  ],
+  "prerequisites": [
+    "Networking in Code"
+  ],
+  "codeExample": "User → API → DB (sequence diagram)",
+  "simulation": {
+    "type": "pipeline",
+    "title": "Build / CI pipeline flow"
+  },
+  "video": {
+    "file": "./media/videos/uml-diagrams.mp4",
+    "poster": "./media/posters/uml-diagrams.png",
+    "captions": "./media/captions/uml-diagrams.vtt",
+    "scriptFile": "./media/scripts/uml-diagrams.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #120  ·  PHASE 4 · PROFESSIONAL",
+        "title": "UML & Diagrams",
+        "body": "Visual modeling of classes, sequences, and system flows.",
+        "foot": "8 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use UML & Diagrams",
+        "body": "Engineers sketch sequence and class diagrams before coding complex features.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Flowcharts",
+          "sequence",
+          "class diagrams",
+          "Sequence diagrams",
+          "State diagrams",
+          "Use cases"
+        ],
+        "foot": "Study one concept at a time · 8 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "UML & Diagrams in action",
+        "body": "User → API → DB (sequence diagram)",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Build / CI pipeline flow",
+        "body": "After you complete UML & Diagrams, install the next concept:",
+        "foot": "nexora status"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 120, UML & Diagrams. Visual modeling of classes, sequences, and system flows."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Engineers sketch sequence and class diagrams before coding complex features."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Flowcharts, sequence, class diagrams, Sequence diagrams, State diagrams, Use cases."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is UML & Diagrams in action. User → API → DB (sequence diagram)"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Build / CI pipeline flow. After you complete UML & Diagrams, install the next concept: nexora status"
+      }
+    ],
+    "script": "Concept 120, UML & Diagrams. Visual modeling of classes, sequences, and system flows.\nWhy it matters: Engineers sketch sequence and class diagrams before coding complex features.\nYou'll learn: Flowcharts, sequence, class diagrams, Sequence diagrams, State diagrams, Use cases.\nHere is UML & Diagrams in action. User → API → DB (sequence diagram)\nBuild / CI pipeline flow. After you complete UML & Diagrams, install the next concept: nexora status"
+  },
+  "research": [
+    {
+      "title": "Martin Fowler — Refactoring",
+      "url": "https://refactoring.com/",
+      "note": "Canonical reference for UML & Diagrams"
+    },
+    {
+      "title": "Google Engineering Practices",
+      "url": "https://google.github.io/eng-practices/",
+      "note": "Canonical reference for UML & Diagrams"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Flowcharts",
+      "type": "video",
+      "topic": "Flowcharts",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Flowcharts within UML & Diagrams.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Flowcharts. Visual modeling of classes, sequences, and system flows.",
+      "example": {
+        "lang": "text",
+        "code": "User → API → DB (sequence diagram)"
+      },
+      "task": "Try the Flowcharts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Flowcharts?",
+        "options": [
+          "Ignore Flowcharts and guess the output",
+          "Flowcharts: Visual modeling of classes, sequences, and system flows",
+          "Memorize syntax without testing Flowcharts",
+          "Apply Flowcharts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Flowcharts: Visual modeling of classes, sequences, and system flows"
+      },
+      "hint": "Re-read the lesson on Flowcharts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Flowcharts. Visual modeling of classes, sequences, and system flows. User → API → DB (sequence diagram)",
+      "xp": 10,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 2,
+      "title": "See sequence work",
+      "type": "simulation",
+      "topic": "sequence",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply sequence within UML & Diagrams.",
+      "explanation": "Interact with the visual simulation to observe sequence step by step. Open the Build / CI pipeline flow below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "User → API → DB (sequence diagram)"
+      },
+      "task": "Try the sequence example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust sequence?",
+        "options": [
+          "Ignore sequence and guess the output",
+          "Memorize syntax without testing sequence",
+          "Apply sequence only on desktop devices",
+          "Use sequence correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use sequence correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on sequence; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe sequence step by step. Open the Build / CI pipeline flow below and observe the behavior. User → API → DB (sequence diagram)",
+      "xp": 12,
+      "commonMistake": "Coupling modules tightly"
+    },
+    {
+      "num": 3,
+      "title": "Your first class diagrams example",
+      "type": "live example",
+      "topic": "class diagrams",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply class diagrams within UML & Diagrams.",
+      "explanation": "Run and edit a real example of class diagrams in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "User → API → DB (sequence diagram)"
+      },
+      "task": "Try the class diagrams example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the class diagrams example produce?",
+        "options": [
+          "Ignore class diagrams and guess the output",
+          "Use class diagrams correctly and verify the result",
+          "Memorize syntax without testing class diagrams",
+          "Apply class diagrams only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use class diagrams correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on class diagrams; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of class diagrams in the live playground. User → API → DB (sequence diagram)",
+      "xp": 14,
+      "commonMistake": "Writing clever code instead of readable code"
+    },
+    {
+      "num": 4,
+      "title": "Sequence diagrams in the real world",
+      "type": "real world",
+      "topic": "Sequence diagrams",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Sequence diagrams within UML & Diagrams.",
+      "explanation": "Connect Sequence diagrams to how real engineering teams use it in production. Engineers sketch sequence and class diagrams before coding complex features.",
+      "example": {
+        "lang": "text",
+        "code": "User → API → DB (sequence diagram)"
+      },
+      "task": "Try the Sequence diagrams example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Sequence diagrams?",
+        "options": [
+          "Ignore Sequence diagrams and guess the output",
+          "Memorize syntax without testing Sequence diagrams",
+          "Apply Sequence diagrams only on desktop devices",
+          "Use Sequence diagrams correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Sequence diagrams correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Sequence diagrams; look at the key idea example and the simulation.",
+      "solution": "Connect Sequence diagrams to how real engineering teams use it in production. Engineers sketch sequence and class diagrams before coding complex features. User → API → DB (sequence diagram)",
+      "xp": 16,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 5,
+      "title": "Spot the State diagrams mistake",
+      "type": "bug hunt",
+      "topic": "State diagrams",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply State diagrams within UML & Diagrams.",
+      "explanation": "Find and fix a classic mistake developers make with State diagrams. Classic pitfall: Coupling modules tightly.",
+      "example": {
+        "lang": "text",
+        "code": "User → API → DB (sequence diagram)"
+      },
+      "task": "Try the State diagrams example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles State diagrams?",
+        "options": [
+          "Ignore State diagrams and guess the output",
+          "Use State diagrams correctly and verify the result",
+          "Memorize syntax without testing State diagrams",
+          "Apply State diagrams only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use State diagrams correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on State diagrams; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with State diagrams. Classic pitfall: Coupling modules tightly. User → API → DB (sequence diagram)",
+      "xp": 18,
+      "commonMistake": "Coupling modules tightly"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Use cases",
+      "type": "practice",
+      "topic": "Use cases",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Use cases within UML & Diagrams.",
+      "explanation": "Solve a hands-on task using Use cases and check your understanding. Apply Use cases to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "User → API → DB (sequence diagram)"
+      },
+      "task": "Try the Use cases example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Use cases task?",
+        "options": [
+          "Ignore Use cases and guess the output",
+          "Memorize syntax without testing Use cases",
+          "Apply Use cases only on desktop devices",
+          "Use Use cases correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Use cases correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Use cases; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Use cases and check your understanding. Apply Use cases to a small, concrete problem and verify the result. User → API → DB (sequence diagram)",
+      "xp": 20,
+      "commonMistake": "Writing clever code instead of readable code"
+    },
+    {
+      "num": 7,
+      "title": "Flowcharts checkpoint",
+      "type": "quiz",
+      "topic": "Flowcharts",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Flowcharts within UML & Diagrams.",
+      "explanation": "Confirm you understand Flowcharts before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "User → API → DB (sequence diagram)"
+      },
+      "task": "Try the Flowcharts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Flowcharts?",
+        "options": [
+          "Ignore Flowcharts and guess the output",
+          "Flowcharts: Visual modeling of classes, sequences, and system flows",
+          "Memorize syntax without testing Flowcharts",
+          "Apply Flowcharts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Flowcharts: Visual modeling of classes, sequences, and system flows"
+      },
+      "hint": "Re-read the lesson on Flowcharts; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Flowcharts before moving on. User → API → DB (sequence diagram)",
+      "xp": 22,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 8,
+      "title": "Meet sequence",
+      "type": "video",
+      "topic": "sequence",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply sequence within UML & Diagrams.",
+      "explanation": "Watch the focused concept lesson to build the mental model of sequence. Visual modeling of classes, sequences, and system flows.",
+      "example": {
+        "lang": "text",
+        "code": "User → API → DB (sequence diagram)"
+      },
+      "task": "Try the sequence example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use sequence?",
+        "options": [
+          "sequence: Visual modeling of classes, sequences, and system flows",
+          "Ignore sequence and guess the output",
+          "Memorize syntax without testing sequence",
+          "Apply sequence only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "sequence: Visual modeling of classes, sequences, and system flows"
+      },
+      "hint": "Re-read the lesson on sequence; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of sequence. Visual modeling of classes, sequences, and system flows. User → API → DB (sequence diagram)",
+      "xp": 10,
+      "commonMistake": "Coupling modules tightly"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Flowcharts?",
+      "options": [
+        "Ignore Flowcharts and guess the output",
+        "Flowcharts: Visual modeling of classes, sequences, and system flows",
+        "Memorize syntax without testing Flowcharts",
+        "Apply Flowcharts only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Flowcharts: Visual modeling of classes, sequences, and system flows"
+    }
+  ]
+}

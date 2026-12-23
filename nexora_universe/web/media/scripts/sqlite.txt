@@ -1,0 +1,5 @@
+Concept 19, SQLite. A zero-configuration database stored in a single file inside your app.
+Why it matters: Android apps, browsers, and desktop tools use SQLite for local offline data.
+You'll learn: Embedded DB, schema, queries, app usage, Creating tables, Transactions, App integration.
+Here is SQLite in action. sqlite3 app.db 'SELECT * FROM progress;'
+Live SQL query runner (toy database). After you complete SQLite, install the next concept: nexora install nodejs

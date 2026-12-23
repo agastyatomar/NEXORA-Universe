@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 90, Firebase. Google's app platform for auth, Firestore, hosting, and realtime sync.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Mobile apps ship realtime features quickly with Firebase Auth and Firestore.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Auth, Firestore, hosting, realtime basics, Realtime, Security rules.
+
+00:00:15.000 --> 00:00:20.000
+Here is Firebase in action. db.collection('notes').add({ text: 'Hi' });
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete Firebase, install the next concept: nexora install ai-fundamentals

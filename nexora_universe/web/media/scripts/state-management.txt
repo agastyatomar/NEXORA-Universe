@@ -1,0 +1,5 @@
+Concept 55, State Management. Predictable shared state across components and pages.
+Why it matters: Carts, auth, and filters need one source of truth across many views.
+You'll learn: Redux/Zustand/Pinia concepts, Local vs global state, Store pattern, Actions/mutations, Selectors, Persistence, Derived state.
+Here is State Management in action. dispatch('addToCart', item) → store updates → UI re-renders
+Structured data inspector. After you complete State Management, install the next concept: nexora install pwa

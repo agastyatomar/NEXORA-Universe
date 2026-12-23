@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 37, Memory Management. Stack, heap, garbage collection, and avoiding leaks.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: A forgotten reference in a long-running server slowly eats RAM until it crashes.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Stack/heap, GC, leaks, pointers concept, Stack vs heap, Pointers/references, Garbage collection.
+
+00:00:15.000 --> 00:00:20.000
+Here is Memory Management in action. stack: locals (fast) · heap: objects (dynamic) → GC
+
+00:00:20.000 --> 00:00:25.000
+Stack, heap & pointer visualizer. After you complete Memory Management, install the next concept: nexora install networking

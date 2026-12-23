@@ -1,0 +1,1243 @@
+{
+  "id": "linux",
+  "seq": 9,
+  "phase": 1,
+  "name": "Linux / Shell",
+  "category": "DevOps",
+  "priority": "P1",
+  "plannedLevels": 35,
+  "nextId": "binary",
+  "nextName": "Binary & Number Systems",
+  "summary": "The operating system powering servers, containers, Android, and supercomputers.",
+  "whyItMatters": "Deploying a web app almost always means running commands on a Linux machine.",
+  "tagline": "The operating system powering servers, containers, Android, and supercomputers.",
+  "topics": [
+    "Commands",
+    "files",
+    "permissions",
+    "pipes",
+    "scripting",
+    "Filesystem",
+    "Pipes and redirects",
+    "Processes",
+    "Package managers",
+    "Shell navigation"
+  ],
+  "objectives": [
+    "Understand Commands",
+    "Understand files",
+    "Understand permissions",
+    "Understand pipes",
+    "Understand scripting",
+    "Understand Filesystem"
+  ],
+  "prerequisites": [
+    "GitHub"
+  ],
+  "codeExample": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+  "simulation": {
+    "type": "terminal",
+    "title": "Interactive command walkthrough"
+  },
+  "video": {
+    "file": "./media/videos/linux.mp4",
+    "poster": "./media/posters/linux.png",
+    "captions": "./media/captions/linux.vtt",
+    "scriptFile": "./media/scripts/linux.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #9  ·  PHASE 1 · BASIC",
+        "title": "Linux / Shell",
+        "body": "The operating system powering servers, containers, Android, and supercomputers.",
+        "foot": "35 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Linux / Shell",
+        "body": "Deploying a web app almost always means running commands on a Linux machine.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Commands",
+          "files",
+          "permissions",
+          "pipes",
+          "scripting",
+          "Filesystem",
+          "Pipes and redirects"
+        ],
+        "foot": "Study one concept at a time · 35 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Linux / Shell in action",
+        "body": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Interactive command walkthrough",
+        "body": "After you complete Linux / Shell, install the next concept:",
+        "foot": "nexora install binary"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 9, Linux / Shell. The operating system powering servers, containers, Android, and supercomputers."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Deploying a web app almost always means running commands on a Linux machine."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Commands, files, permissions, pipes, scripting, Filesystem, Pipes and redirects."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Linux / Shell in action. ls -la, cd project, grep -R 'TODO' ., chmod +x run.sh"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Interactive command walkthrough. After you complete Linux / Shell, install the next concept: nexora install binary"
+      }
+    ],
+    "script": "Concept 9, Linux / Shell. The operating system powering servers, containers, Android, and supercomputers.\nWhy it matters: Deploying a web app almost always means running commands on a Linux machine.\nYou'll learn: Commands, files, permissions, pipes, scripting, Filesystem, Pipes and redirects.\nHere is Linux / Shell in action. ls -la, cd project, grep -R 'TODO' ., chmod +x run.sh\nInteractive command walkthrough. After you complete Linux / Shell, install the next concept: nexora install binary"
+  },
+  "research": [
+    {
+      "title": "Linux Journey",
+      "url": "https://linuxjourney.com/",
+      "note": "Canonical reference for Linux / Shell"
+    },
+    {
+      "title": "man7.org Linux Manual Pages",
+      "url": "https://man7.org/linux/man-pages/",
+      "note": "Canonical reference for Linux / Shell"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Commands",
+      "type": "video",
+      "topic": "Commands",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Commands within Linux / Shell.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Commands. The operating system powering servers, containers, Android, and supercomputers.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Commands example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Commands?",
+        "options": [
+          "Ignore Commands and guess the output",
+          "Memorize syntax without testing Commands",
+          "Commands: The operating system powering servers, containers, Android, and supercomputers",
+          "Apply Commands only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Commands: The operating system powering servers, containers, Android, and supercomputers"
+      },
+      "hint": "Re-read the lesson on Commands; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Commands. The operating system powering servers, containers, Android, and supercomputers. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 2,
+      "title": "See files work",
+      "type": "simulation",
+      "topic": "files",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply files within Linux / Shell.",
+      "explanation": "Interact with the visual simulation to observe files step by step. Open the Interactive command walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust files?",
+        "options": [
+          "Use files correctly and verify the result",
+          "Ignore files and guess the output",
+          "Memorize syntax without testing files",
+          "Apply files only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on files; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe files step by step. Open the Interactive command walkthrough below and observe the behavior. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 3,
+      "title": "Your first permissions example",
+      "type": "live example",
+      "topic": "permissions",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply permissions within Linux / Shell.",
+      "explanation": "Run and edit a real example of permissions in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the permissions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the permissions example produce?",
+        "options": [
+          "Ignore permissions and guess the output",
+          "Memorize syntax without testing permissions",
+          "Use permissions correctly and verify the result",
+          "Apply permissions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use permissions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on permissions; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of permissions in the live playground. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 4,
+      "title": "pipes in the real world",
+      "type": "real world",
+      "topic": "pipes",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply pipes within Linux / Shell.",
+      "explanation": "Connect pipes to how real engineering teams use it in production. Deploying a web app almost always means running commands on a Linux machine.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the pipes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on pipes?",
+        "options": [
+          "Use pipes correctly and verify the result",
+          "Ignore pipes and guess the output",
+          "Memorize syntax without testing pipes",
+          "Apply pipes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use pipes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on pipes; look at the key idea example and the simulation.",
+      "solution": "Connect pipes to how real engineering teams use it in production. Deploying a web app almost always means running commands on a Linux machine. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 5,
+      "title": "Spot the scripting mistake",
+      "type": "bug hunt",
+      "topic": "scripting",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply scripting within Linux / Shell.",
+      "explanation": "Find and fix a classic mistake developers make with scripting. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the scripting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles scripting?",
+        "options": [
+          "Ignore scripting and guess the output",
+          "Memorize syntax without testing scripting",
+          "Use scripting correctly and verify the result",
+          "Apply scripting only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use scripting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripting; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with scripting. Classic pitfall: Not pinning dependency versions. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Filesystem",
+      "type": "practice",
+      "topic": "Filesystem",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Filesystem within Linux / Shell.",
+      "explanation": "Solve a hands-on task using Filesystem and check your understanding. Apply Filesystem to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Filesystem example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Filesystem task?",
+        "options": [
+          "Use Filesystem correctly and verify the result",
+          "Ignore Filesystem and guess the output",
+          "Memorize syntax without testing Filesystem",
+          "Apply Filesystem only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Filesystem correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Filesystem; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Filesystem and check your understanding. Apply Filesystem to a small, concrete problem and verify the result. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 7,
+      "title": "Pipes and redirects checkpoint",
+      "type": "quiz",
+      "topic": "Pipes and redirects",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Pipes and redirects within Linux / Shell.",
+      "explanation": "Confirm you understand Pipes and redirects before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Pipes and redirects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Pipes and redirects?",
+        "options": [
+          "Ignore Pipes and redirects and guess the output",
+          "Memorize syntax without testing Pipes and redirects",
+          "Pipes and redirects: The operating system powering servers, containers, Android, and supercomputers",
+          "Apply Pipes and redirects only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Pipes and redirects: The operating system powering servers, containers, Android, and supercomputers"
+      },
+      "hint": "Re-read the lesson on Pipes and redirects; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Pipes and redirects before moving on. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 8,
+      "title": "Meet Processes",
+      "type": "video",
+      "topic": "Processes",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Processes within Linux / Shell.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Processes. The operating system powering servers, containers, Android, and supercomputers.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Processes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Processes?",
+        "options": [
+          "Ignore Processes and guess the output",
+          "Processes: The operating system powering servers, containers, Android, and supercomputers",
+          "Memorize syntax without testing Processes",
+          "Apply Processes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Processes: The operating system powering servers, containers, Android, and supercomputers"
+      },
+      "hint": "Re-read the lesson on Processes; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Processes. The operating system powering servers, containers, Android, and supercomputers. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 9,
+      "title": "See Package managers work",
+      "type": "simulation",
+      "topic": "Package managers",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Package managers within Linux / Shell.",
+      "explanation": "Interact with the visual simulation to observe Package managers step by step. Open the Interactive command walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Package managers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Package managers simulation demonstrate?",
+        "options": [
+          "Ignore Package managers and guess the output",
+          "Memorize syntax without testing Package managers",
+          "Apply Package managers only on desktop devices",
+          "Use Package managers correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Package managers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Package managers; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Package managers step by step. Open the Interactive command walkthrough below and observe the behavior. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 12,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 10,
+      "title": "Your first Shell navigation example",
+      "type": "live example",
+      "topic": "Shell navigation",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Shell navigation within Linux / Shell.",
+      "explanation": "Run and edit a real example of Shell navigation in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Shell navigation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Shell navigation?",
+        "options": [
+          "Ignore Shell navigation and guess the output",
+          "Use Shell navigation correctly and verify the result",
+          "Memorize syntax without testing Shell navigation",
+          "Apply Shell navigation only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Shell navigation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Shell navigation; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Shell navigation in the live playground. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 14,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 11,
+      "title": "Commands in the real world",
+      "type": "real world",
+      "topic": "Commands",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Commands within Linux / Shell.",
+      "explanation": "Connect Commands to how real engineering teams use it in production. Deploying a web app almost always means running commands on a Linux machine.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Commands example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Commands solve in production?",
+        "options": [
+          "Ignore Commands and guess the output",
+          "Memorize syntax without testing Commands",
+          "Apply Commands only on desktop devices",
+          "Use Commands correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Commands correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Commands; look at the key idea example and the simulation.",
+      "solution": "Connect Commands to how real engineering teams use it in production. Deploying a web app almost always means running commands on a Linux machine. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 16,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 12,
+      "title": "Spot the files mistake",
+      "type": "bug hunt",
+      "topic": "files",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply files within Linux / Shell.",
+      "explanation": "Find and fix a classic mistake developers make with files. Classic pitfall: Committing secrets to the repository.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the files example?",
+        "options": [
+          "Ignore files and guess the output",
+          "Use files correctly and verify the result",
+          "Memorize syntax without testing files",
+          "Apply files only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on files; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with files. Classic pitfall: Committing secrets to the repository. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 18,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 13,
+      "title": "Practice: permissions",
+      "type": "practice",
+      "topic": "permissions",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply permissions within Linux / Shell.",
+      "explanation": "Solve a hands-on task using permissions and check your understanding. Apply permissions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the permissions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for permissions?",
+        "options": [
+          "Ignore permissions and guess the output",
+          "Memorize syntax without testing permissions",
+          "Apply permissions only on desktop devices",
+          "Use permissions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use permissions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on permissions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using permissions and check your understanding. Apply permissions to a small, concrete problem and verify the result. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 20,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 14,
+      "title": "pipes checkpoint",
+      "type": "quiz",
+      "topic": "pipes",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply pipes within Linux / Shell.",
+      "explanation": "Confirm you understand pipes before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the pipes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes pipes?",
+        "options": [
+          "Ignore pipes and guess the output",
+          "pipes: The operating system powering servers, containers, Android, and supercomputers",
+          "Memorize syntax without testing pipes",
+          "Apply pipes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "pipes: The operating system powering servers, containers, Android, and supercomputers"
+      },
+      "hint": "Re-read the lesson on pipes; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand pipes before moving on. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 22,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 15,
+      "title": "Meet scripting",
+      "type": "video",
+      "topic": "scripting",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply scripting within Linux / Shell.",
+      "explanation": "Watch the focused concept lesson to build the mental model of scripting. The operating system powering servers, containers, Android, and supercomputers.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the scripting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe scripting?",
+        "options": [
+          "scripting: The operating system powering servers, containers, Android, and supercomputers",
+          "Ignore scripting and guess the output",
+          "Memorize syntax without testing scripting",
+          "Apply scripting only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "scripting: The operating system powering servers, containers, Android, and supercomputers"
+      },
+      "hint": "Re-read the lesson on scripting; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of scripting. The operating system powering servers, containers, Android, and supercomputers. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 10,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 16,
+      "title": "See Filesystem work",
+      "type": "simulation",
+      "topic": "Filesystem",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Filesystem within Linux / Shell.",
+      "explanation": "Interact with the visual simulation to observe Filesystem step by step. Open the Interactive command walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Filesystem example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Filesystem?",
+        "options": [
+          "Ignore Filesystem and guess the output",
+          "Memorize syntax without testing Filesystem",
+          "Use Filesystem correctly and verify the result",
+          "Apply Filesystem only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Filesystem correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Filesystem; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Filesystem step by step. Open the Interactive command walkthrough below and observe the behavior. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 12,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 17,
+      "title": "Your first Pipes and redirects example",
+      "type": "live example",
+      "topic": "Pipes and redirects",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Pipes and redirects within Linux / Shell.",
+      "explanation": "Run and edit a real example of Pipes and redirects in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Pipes and redirects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Pipes and redirects result?",
+        "options": [
+          "Use Pipes and redirects correctly and verify the result",
+          "Ignore Pipes and redirects and guess the output",
+          "Memorize syntax without testing Pipes and redirects",
+          "Apply Pipes and redirects only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Pipes and redirects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pipes and redirects; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Pipes and redirects in the live playground. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 14,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 18,
+      "title": "Processes in the real world",
+      "type": "real world",
+      "topic": "Processes",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Processes within Linux / Shell.",
+      "explanation": "Connect Processes to how real engineering teams use it in production. Deploying a web app almost always means running commands on a Linux machine.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Processes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Processes commonly used?",
+        "options": [
+          "Ignore Processes and guess the output",
+          "Memorize syntax without testing Processes",
+          "Use Processes correctly and verify the result",
+          "Apply Processes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Processes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Processes; look at the key idea example and the simulation.",
+      "solution": "Connect Processes to how real engineering teams use it in production. Deploying a web app almost always means running commands on a Linux machine. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 16,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Package managers mistake",
+      "type": "bug hunt",
+      "topic": "Package managers",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Package managers within Linux / Shell.",
+      "explanation": "Find and fix a classic mistake developers make with Package managers. Classic pitfall: Building different images for dev and prod.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Package managers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Package managers mistake?",
+        "options": [
+          "Use Package managers correctly and verify the result",
+          "Ignore Package managers and guess the output",
+          "Memorize syntax without testing Package managers",
+          "Apply Package managers only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Package managers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Package managers; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Package managers. Classic pitfall: Building different images for dev and prod. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 18,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Shell navigation",
+      "type": "practice",
+      "topic": "Shell navigation",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Shell navigation within Linux / Shell.",
+      "explanation": "Solve a hands-on task using Shell navigation and check your understanding. Apply Shell navigation to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Shell navigation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Shell navigation solution?",
+        "options": [
+          "Ignore Shell navigation and guess the output",
+          "Memorize syntax without testing Shell navigation",
+          "Use Shell navigation correctly and verify the result",
+          "Apply Shell navigation only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Shell navigation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Shell navigation; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Shell navigation and check your understanding. Apply Shell navigation to a small, concrete problem and verify the result. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 20,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 21,
+      "title": "Commands checkpoint",
+      "type": "quiz",
+      "topic": "Commands",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Commands within Linux / Shell.",
+      "explanation": "Confirm you understand Commands before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Commands example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Commands is true?",
+        "options": [
+          "Commands: The operating system powering servers, containers, Android, and supercomputers",
+          "Ignore Commands and guess the output",
+          "Memorize syntax without testing Commands",
+          "Apply Commands only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Commands: The operating system powering servers, containers, Android, and supercomputers"
+      },
+      "hint": "Re-read the lesson on Commands; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Commands before moving on. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 22,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 22,
+      "title": "Meet files",
+      "type": "video",
+      "topic": "files",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply files within Linux / Shell.",
+      "explanation": "Watch the focused concept lesson to build the mental model of files. The operating system powering servers, containers, Android, and supercomputers.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of files?",
+        "options": [
+          "Ignore files and guess the output",
+          "Memorize syntax without testing files",
+          "Apply files only on desktop devices",
+          "files: The operating system powering servers, containers, Android, and supercomputers"
+        ],
+        "answer": 3,
+        "why": "files: The operating system powering servers, containers, Android, and supercomputers"
+      },
+      "hint": "Re-read the lesson on files; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of files. The operating system powering servers, containers, Android, and supercomputers. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 23,
+      "title": "See permissions work",
+      "type": "simulation",
+      "topic": "permissions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply permissions within Linux / Shell.",
+      "explanation": "Interact with the visual simulation to observe permissions step by step. Open the Interactive command walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the permissions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust permissions?",
+        "options": [
+          "Ignore permissions and guess the output",
+          "Use permissions correctly and verify the result",
+          "Memorize syntax without testing permissions",
+          "Apply permissions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use permissions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on permissions; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe permissions step by step. Open the Interactive command walkthrough below and observe the behavior. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 24,
+      "title": "Your first pipes example",
+      "type": "live example",
+      "topic": "pipes",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply pipes within Linux / Shell.",
+      "explanation": "Run and edit a real example of pipes in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the pipes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the pipes example produce?",
+        "options": [
+          "Ignore pipes and guess the output",
+          "Memorize syntax without testing pipes",
+          "Apply pipes only on desktop devices",
+          "Use pipes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use pipes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on pipes; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of pipes in the live playground. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 25,
+      "title": "scripting in the real world",
+      "type": "real world",
+      "topic": "scripting",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply scripting within Linux / Shell.",
+      "explanation": "Connect scripting to how real engineering teams use it in production. Deploying a web app almost always means running commands on a Linux machine.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the scripting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on scripting?",
+        "options": [
+          "Ignore scripting and guess the output",
+          "Use scripting correctly and verify the result",
+          "Memorize syntax without testing scripting",
+          "Apply scripting only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use scripting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripting; look at the key idea example and the simulation.",
+      "solution": "Connect scripting to how real engineering teams use it in production. Deploying a web app almost always means running commands on a Linux machine. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 26,
+      "title": "Spot the Filesystem mistake",
+      "type": "bug hunt",
+      "topic": "Filesystem",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Filesystem within Linux / Shell.",
+      "explanation": "Find and fix a classic mistake developers make with Filesystem. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Filesystem example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Filesystem?",
+        "options": [
+          "Ignore Filesystem and guess the output",
+          "Memorize syntax without testing Filesystem",
+          "Apply Filesystem only on desktop devices",
+          "Use Filesystem correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Filesystem correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Filesystem; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Filesystem. Classic pitfall: Not pinning dependency versions. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Pipes and redirects",
+      "type": "practice",
+      "topic": "Pipes and redirects",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Pipes and redirects within Linux / Shell.",
+      "explanation": "Solve a hands-on task using Pipes and redirects and check your understanding. Apply Pipes and redirects to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Pipes and redirects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Pipes and redirects task?",
+        "options": [
+          "Ignore Pipes and redirects and guess the output",
+          "Use Pipes and redirects correctly and verify the result",
+          "Memorize syntax without testing Pipes and redirects",
+          "Apply Pipes and redirects only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Pipes and redirects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pipes and redirects; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Pipes and redirects and check your understanding. Apply Pipes and redirects to a small, concrete problem and verify the result. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 28,
+      "title": "Processes checkpoint",
+      "type": "quiz",
+      "topic": "Processes",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Processes within Linux / Shell.",
+      "explanation": "Confirm you understand Processes before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Processes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Processes?",
+        "options": [
+          "Ignore Processes and guess the output",
+          "Memorize syntax without testing Processes",
+          "Apply Processes only on desktop devices",
+          "Processes: The operating system powering servers, containers, Android, and supercomputers"
+        ],
+        "answer": 3,
+        "why": "Processes: The operating system powering servers, containers, Android, and supercomputers"
+      },
+      "hint": "Re-read the lesson on Processes; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Processes before moving on. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 29,
+      "title": "Meet Package managers",
+      "type": "video",
+      "topic": "Package managers",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Package managers within Linux / Shell.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Package managers. The operating system powering servers, containers, Android, and supercomputers.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Package managers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Package managers?",
+        "options": [
+          "Ignore Package managers and guess the output",
+          "Memorize syntax without testing Package managers",
+          "Package managers: The operating system powering servers, containers, Android, and supercomputers",
+          "Apply Package managers only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Package managers: The operating system powering servers, containers, Android, and supercomputers"
+      },
+      "hint": "Re-read the lesson on Package managers; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Package managers. The operating system powering servers, containers, Android, and supercomputers. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 30,
+      "title": "See Shell navigation work",
+      "type": "simulation",
+      "topic": "Shell navigation",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Shell navigation within Linux / Shell.",
+      "explanation": "Interact with the visual simulation to observe Shell navigation step by step. Open the Interactive command walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Shell navigation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Shell navigation simulation demonstrate?",
+        "options": [
+          "Use Shell navigation correctly and verify the result",
+          "Ignore Shell navigation and guess the output",
+          "Memorize syntax without testing Shell navigation",
+          "Apply Shell navigation only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Shell navigation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Shell navigation; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Shell navigation step by step. Open the Interactive command walkthrough below and observe the behavior. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 12,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 31,
+      "title": "Your first Commands example",
+      "type": "live example",
+      "topic": "Commands",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Commands within Linux / Shell.",
+      "explanation": "Run and edit a real example of Commands in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the Commands example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Commands?",
+        "options": [
+          "Ignore Commands and guess the output",
+          "Memorize syntax without testing Commands",
+          "Use Commands correctly and verify the result",
+          "Apply Commands only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Commands correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Commands; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Commands in the live playground. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 14,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 32,
+      "title": "files in the real world",
+      "type": "real world",
+      "topic": "files",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply files within Linux / Shell.",
+      "explanation": "Connect files to how real engineering teams use it in production. Deploying a web app almost always means running commands on a Linux machine.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does files solve in production?",
+        "options": [
+          "Use files correctly and verify the result",
+          "Ignore files and guess the output",
+          "Memorize syntax without testing files",
+          "Apply files only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on files; look at the key idea example and the simulation.",
+      "solution": "Connect files to how real engineering teams use it in production. Deploying a web app almost always means running commands on a Linux machine. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 16,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 33,
+      "title": "Spot the permissions mistake",
+      "type": "bug hunt",
+      "topic": "permissions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply permissions within Linux / Shell.",
+      "explanation": "Find and fix a classic mistake developers make with permissions. Classic pitfall: Committing secrets to the repository.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the permissions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the permissions example?",
+        "options": [
+          "Ignore permissions and guess the output",
+          "Memorize syntax without testing permissions",
+          "Use permissions correctly and verify the result",
+          "Apply permissions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use permissions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on permissions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with permissions. Classic pitfall: Committing secrets to the repository. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 18,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 34,
+      "title": "Practice: pipes",
+      "type": "practice",
+      "topic": "pipes",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply pipes within Linux / Shell.",
+      "explanation": "Solve a hands-on task using pipes and check your understanding. Apply pipes to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the pipes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for pipes?",
+        "options": [
+          "Use pipes correctly and verify the result",
+          "Ignore pipes and guess the output",
+          "Memorize syntax without testing pipes",
+          "Apply pipes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use pipes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on pipes; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using pipes and check your understanding. Apply pipes to a small, concrete problem and verify the result. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 20,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 35,
+      "title": "scripting checkpoint",
+      "type": "quiz",
+      "topic": "scripting",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply scripting within Linux / Shell.",
+      "explanation": "Confirm you understand scripting before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh"
+      },
+      "task": "Try the scripting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes scripting?",
+        "options": [
+          "Ignore scripting and guess the output",
+          "Memorize syntax without testing scripting",
+          "scripting: The operating system powering servers, containers, Android, and supercomputers",
+          "Apply scripting only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "scripting: The operating system powering servers, containers, Android, and supercomputers"
+      },
+      "hint": "Re-read the lesson on scripting; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand scripting before moving on. ls -la\ncd project\ngrep -R 'TODO' .\nchmod +x run.sh",
+      "xp": 22,
+      "commonMistake": "Not pinning dependency versions"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Pipes and redirects?",
+      "options": [
+        "Ignore Pipes and redirects and guess the output",
+        "Memorize syntax without testing Pipes and redirects",
+        "Pipes and redirects: The operating system powering servers, containers, Android, and supercomputers",
+        "Apply Pipes and redirects only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Pipes and redirects: The operating system powering servers, containers, Android, and supercomputers"
+    },
+    {
+      "question": "Which best describes pipes?",
+      "options": [
+        "Ignore pipes and guess the output",
+        "pipes: The operating system powering servers, containers, Android, and supercomputers",
+        "Memorize syntax without testing pipes",
+        "Apply pipes only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "pipes: The operating system powering servers, containers, Android, and supercomputers"
+    },
+    {
+      "question": "Which statement about Commands is true?",
+      "options": [
+        "Commands: The operating system powering servers, containers, Android, and supercomputers",
+        "Ignore Commands and guess the output",
+        "Memorize syntax without testing Commands",
+        "Apply Commands only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Commands: The operating system powering servers, containers, Android, and supercomputers"
+    },
+    {
+      "question": "What is a key property of Processes?",
+      "options": [
+        "Ignore Processes and guess the output",
+        "Memorize syntax without testing Processes",
+        "Apply Processes only on desktop devices",
+        "Processes: The operating system powering servers, containers, Android, and supercomputers"
+      ],
+      "answer": 3,
+      "why": "Processes: The operating system powering servers, containers, Android, and supercomputers"
+    },
+    {
+      "question": "Which best describes scripting?",
+      "options": [
+        "Ignore scripting and guess the output",
+        "Memorize syntax without testing scripting",
+        "scripting: The operating system powering servers, containers, Android, and supercomputers",
+        "Apply scripting only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "scripting: The operating system powering servers, containers, Android, and supercomputers"
+    }
+  ]
+}

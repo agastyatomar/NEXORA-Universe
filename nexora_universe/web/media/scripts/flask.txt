@@ -1,0 +1,5 @@
+Concept 74, Flask. Minimal Python web framework for small services and APIs.
+Why it matters: Prototypes and microservices start with a few Flask routes.
+You'll learn: Routes, templates, APIs, small apps, Request/response, Blueprints, Extensions.
+Here is Flask in action. @app.route('/api/hi'), def hi(): return {'ok': True}
+Live web request: Browser → DNS → Server. After you complete Flask, install the next concept: nexora install angular

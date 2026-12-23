@@ -1,0 +1,1708 @@
+{
+  "id": "c",
+  "seq": 31,
+  "phase": 3,
+  "name": "C",
+  "category": "Backend",
+  "priority": "P1",
+  "plannedLevels": 50,
+  "nextId": "cpp",
+  "nextName": "C++",
+  "summary": "Low-level procedural programming with direct memory access via pointers.",
+  "whyItMatters": "Operating systems, drivers, and embedded firmware are written in C.",
+  "tagline": "Low-level procedural programming with direct memory access via pointers.",
+  "topics": [
+    "Syntax",
+    "memory",
+    "pointers",
+    "structs",
+    "compilation",
+    "Arrays and strings",
+    "malloc and free",
+    "Memory safety"
+  ],
+  "objectives": [
+    "Understand Syntax",
+    "Understand memory",
+    "Understand pointers",
+    "Understand structs",
+    "Understand compilation",
+    "Understand Arrays and strings"
+  ],
+  "prerequisites": [
+    "Package Managers (npm/pip)"
+  ],
+  "codeExample": "int x = 42; int *p = &x; printf(\"%d\", *p);",
+  "simulation": {
+    "type": "memory",
+    "title": "Stack, heap & pointer visualizer"
+  },
+  "video": {
+    "file": "./media/videos/c.mp4",
+    "poster": "./media/posters/c.png",
+    "captions": "./media/captions/c.vtt",
+    "scriptFile": "./media/scripts/c.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #31  ·  PHASE 3 · ADVANCED",
+        "title": "C",
+        "body": "Low-level procedural programming with direct memory access via pointers.",
+        "foot": "50 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use C",
+        "body": "Operating systems, drivers, and embedded firmware are written in C.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Syntax",
+          "memory",
+          "pointers",
+          "structs",
+          "compilation",
+          "Arrays and strings",
+          "malloc and free"
+        ],
+        "foot": "Study one concept at a time · 50 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "C in action",
+        "body": "int x = 42; int *p = &x; printf(\"%d\", *p);",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Stack, heap & pointer visualizer",
+        "body": "After you complete C, install the next concept:",
+        "foot": "nexora install cpp"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 31, C. Low-level procedural programming with direct memory access via pointers."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Operating systems, drivers, and embedded firmware are written in C."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Syntax, memory, pointers, structs, compilation, Arrays and strings, malloc and free."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is C in action. int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Stack, heap & pointer visualizer. After you complete C, install the next concept: nexora install cpp"
+      }
+    ],
+    "script": "Concept 31, C. Low-level procedural programming with direct memory access via pointers.\nWhy it matters: Operating systems, drivers, and embedded firmware are written in C.\nYou'll learn: Syntax, memory, pointers, structs, compilation, Arrays and strings, malloc and free.\nHere is C in action. int x = 42; int *p = &x; printf(\"%d\", *p);\nStack, heap & pointer visualizer. After you complete C, install the next concept: nexora install cpp"
+  },
+  "research": [
+    {
+      "title": "cppreference — C",
+      "url": "https://en.cppreference.com/w/c",
+      "note": "Canonical reference for C"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within C.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Low-level procedural programming with direct memory access via pointers.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Syntax?",
+        "options": [
+          "Syntax: Low-level procedural programming with direct memory access via pointers",
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Syntax: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Low-level procedural programming with direct memory access via pointers. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See memory work",
+      "type": "simulation",
+      "topic": "memory",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply memory within C.",
+      "explanation": "Interact with the visual simulation to observe memory step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust memory?",
+        "options": [
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Use memory correctly and verify the result",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe memory step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first pointers example",
+      "type": "live example",
+      "topic": "pointers",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply pointers within C.",
+      "explanation": "Run and edit a real example of pointers in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the pointers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the pointers example produce?",
+        "options": [
+          "Use pointers correctly and verify the result",
+          "Ignore pointers and guess the output",
+          "Memorize syntax without testing pointers",
+          "Apply pointers only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use pointers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on pointers; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of pointers in the live playground. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "structs in the real world",
+      "type": "real world",
+      "topic": "structs",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply structs within C.",
+      "explanation": "Connect structs to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the structs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on structs?",
+        "options": [
+          "Ignore structs and guess the output",
+          "Memorize syntax without testing structs",
+          "Use structs correctly and verify the result",
+          "Apply structs only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use structs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on structs; look at the key idea example and the simulation.",
+      "solution": "Connect structs to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the compilation mistake",
+      "type": "bug hunt",
+      "topic": "compilation",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply compilation within C.",
+      "explanation": "Find and fix a classic mistake developers make with compilation. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the compilation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles compilation?",
+        "options": [
+          "Use compilation correctly and verify the result",
+          "Ignore compilation and guess the output",
+          "Memorize syntax without testing compilation",
+          "Apply compilation only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use compilation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on compilation; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with compilation. Classic pitfall: Forgetting to handle errors and timeouts. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Arrays and strings",
+      "type": "practice",
+      "topic": "Arrays and strings",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Arrays and strings within C.",
+      "explanation": "Solve a hands-on task using Arrays and strings and check your understanding. Apply Arrays and strings to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Arrays and strings example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Arrays and strings task?",
+        "options": [
+          "Ignore Arrays and strings and guess the output",
+          "Memorize syntax without testing Arrays and strings",
+          "Use Arrays and strings correctly and verify the result",
+          "Apply Arrays and strings only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Arrays and strings correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays and strings; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Arrays and strings and check your understanding. Apply Arrays and strings to a small, concrete problem and verify the result. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "malloc and free checkpoint",
+      "type": "quiz",
+      "topic": "malloc and free",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply malloc and free within C.",
+      "explanation": "Confirm you understand malloc and free before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the malloc and free example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of malloc and free?",
+        "options": [
+          "malloc and free: Low-level procedural programming with direct memory access via pointers",
+          "Ignore malloc and free and guess the output",
+          "Memorize syntax without testing malloc and free",
+          "Apply malloc and free only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "malloc and free: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on malloc and free; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand malloc and free before moving on. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Memory safety",
+      "type": "video",
+      "topic": "Memory safety",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Memory safety within C.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Memory safety. Low-level procedural programming with direct memory access via pointers.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Memory safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Memory safety?",
+        "options": [
+          "Ignore Memory safety and guess the output",
+          "Memorize syntax without testing Memory safety",
+          "Apply Memory safety only on desktop devices",
+          "Memory safety: Low-level procedural programming with direct memory access via pointers"
+        ],
+        "answer": 3,
+        "why": "Memory safety: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on Memory safety; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Memory safety. Low-level procedural programming with direct memory access via pointers. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Syntax work",
+      "type": "simulation",
+      "topic": "Syntax",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax within C.",
+      "explanation": "Interact with the visual simulation to observe Syntax step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Syntax simulation demonstrate?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Use Syntax correctly and verify the result",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Syntax step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first memory example",
+      "type": "live example",
+      "topic": "memory",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply memory within C.",
+      "explanation": "Run and edit a real example of memory in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements memory?",
+        "options": [
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices",
+          "Use memory correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of memory in the live playground. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "pointers in the real world",
+      "type": "real world",
+      "topic": "pointers",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply pointers within C.",
+      "explanation": "Connect pointers to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the pointers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does pointers solve in production?",
+        "options": [
+          "Ignore pointers and guess the output",
+          "Use pointers correctly and verify the result",
+          "Memorize syntax without testing pointers",
+          "Apply pointers only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use pointers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on pointers; look at the key idea example and the simulation.",
+      "solution": "Connect pointers to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the structs mistake",
+      "type": "bug hunt",
+      "topic": "structs",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply structs within C.",
+      "explanation": "Find and fix a classic mistake developers make with structs. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the structs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the structs example?",
+        "options": [
+          "Ignore structs and guess the output",
+          "Memorize syntax without testing structs",
+          "Apply structs only on desktop devices",
+          "Use structs correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use structs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on structs; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with structs. Classic pitfall: Trusting client input without validation. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: compilation",
+      "type": "practice",
+      "topic": "compilation",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply compilation within C.",
+      "explanation": "Solve a hands-on task using compilation and check your understanding. Apply compilation to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the compilation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for compilation?",
+        "options": [
+          "Ignore compilation and guess the output",
+          "Use compilation correctly and verify the result",
+          "Memorize syntax without testing compilation",
+          "Apply compilation only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use compilation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on compilation; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using compilation and check your understanding. Apply compilation to a small, concrete problem and verify the result. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Arrays and strings checkpoint",
+      "type": "quiz",
+      "topic": "Arrays and strings",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays and strings within C.",
+      "explanation": "Confirm you understand Arrays and strings before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Arrays and strings example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Arrays and strings?",
+        "options": [
+          "Ignore Arrays and strings and guess the output",
+          "Memorize syntax without testing Arrays and strings",
+          "Apply Arrays and strings only on desktop devices",
+          "Arrays and strings: Low-level procedural programming with direct memory access via pointers"
+        ],
+        "answer": 3,
+        "why": "Arrays and strings: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on Arrays and strings; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Arrays and strings before moving on. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet malloc and free",
+      "type": "video",
+      "topic": "malloc and free",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply malloc and free within C.",
+      "explanation": "Watch the focused concept lesson to build the mental model of malloc and free. Low-level procedural programming with direct memory access via pointers.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the malloc and free example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe malloc and free?",
+        "options": [
+          "Ignore malloc and free and guess the output",
+          "Memorize syntax without testing malloc and free",
+          "malloc and free: Low-level procedural programming with direct memory access via pointers",
+          "Apply malloc and free only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "malloc and free: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on malloc and free; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of malloc and free. Low-level procedural programming with direct memory access via pointers. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See Memory safety work",
+      "type": "simulation",
+      "topic": "Memory safety",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Memory safety within C.",
+      "explanation": "Interact with the visual simulation to observe Memory safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Memory safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Memory safety?",
+        "options": [
+          "Use Memory safety correctly and verify the result",
+          "Ignore Memory safety and guess the output",
+          "Memorize syntax without testing Memory safety",
+          "Apply Memory safety only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Memory safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Memory safety; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Memory safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first Syntax example",
+      "type": "live example",
+      "topic": "Syntax",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax within C.",
+      "explanation": "Run and edit a real example of Syntax in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Syntax result?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Use Syntax correctly and verify the result",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Syntax in the live playground. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "memory in the real world",
+      "type": "real world",
+      "topic": "memory",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply memory within C.",
+      "explanation": "Connect memory to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is memory commonly used?",
+        "options": [
+          "Use memory correctly and verify the result",
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Connect memory to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the pointers mistake",
+      "type": "bug hunt",
+      "topic": "pointers",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply pointers within C.",
+      "explanation": "Find and fix a classic mistake developers make with pointers. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the pointers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this pointers mistake?",
+        "options": [
+          "Ignore pointers and guess the output",
+          "Memorize syntax without testing pointers",
+          "Use pointers correctly and verify the result",
+          "Apply pointers only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use pointers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on pointers; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with pointers. Classic pitfall: Blocking the event loop with heavy synchronous work. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: structs",
+      "type": "practice",
+      "topic": "structs",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply structs within C.",
+      "explanation": "Solve a hands-on task using structs and check your understanding. Apply structs to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the structs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your structs solution?",
+        "options": [
+          "Use structs correctly and verify the result",
+          "Ignore structs and guess the output",
+          "Memorize syntax without testing structs",
+          "Apply structs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use structs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on structs; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using structs and check your understanding. Apply structs to a small, concrete problem and verify the result. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 21,
+      "title": "compilation checkpoint",
+      "type": "quiz",
+      "topic": "compilation",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply compilation within C.",
+      "explanation": "Confirm you understand compilation before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the compilation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about compilation is true?",
+        "options": [
+          "Ignore compilation and guess the output",
+          "Memorize syntax without testing compilation",
+          "compilation: Low-level procedural programming with direct memory access via pointers",
+          "Apply compilation only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "compilation: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on compilation; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand compilation before moving on. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 22,
+      "title": "Meet Arrays and strings",
+      "type": "video",
+      "topic": "Arrays and strings",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays and strings within C.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Arrays and strings. Low-level procedural programming with direct memory access via pointers.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Arrays and strings example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Arrays and strings?",
+        "options": [
+          "Ignore Arrays and strings and guess the output",
+          "Arrays and strings: Low-level procedural programming with direct memory access via pointers",
+          "Memorize syntax without testing Arrays and strings",
+          "Apply Arrays and strings only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Arrays and strings: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on Arrays and strings; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Arrays and strings. Low-level procedural programming with direct memory access via pointers. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 23,
+      "title": "See malloc and free work",
+      "type": "simulation",
+      "topic": "malloc and free",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply malloc and free within C.",
+      "explanation": "Interact with the visual simulation to observe malloc and free step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the malloc and free example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust malloc and free?",
+        "options": [
+          "Ignore malloc and free and guess the output",
+          "Memorize syntax without testing malloc and free",
+          "Apply malloc and free only on desktop devices",
+          "Use malloc and free correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use malloc and free correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on malloc and free; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe malloc and free step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 24,
+      "title": "Your first Memory safety example",
+      "type": "live example",
+      "topic": "Memory safety",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Memory safety within C.",
+      "explanation": "Run and edit a real example of Memory safety in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Memory safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Memory safety example produce?",
+        "options": [
+          "Ignore Memory safety and guess the output",
+          "Use Memory safety correctly and verify the result",
+          "Memorize syntax without testing Memory safety",
+          "Apply Memory safety only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Memory safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Memory safety; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Memory safety in the live playground. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 25,
+      "title": "Syntax in the real world",
+      "type": "real world",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within C.",
+      "explanation": "Connect Syntax to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Use Syntax correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Connect Syntax to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 26,
+      "title": "Spot the memory mistake",
+      "type": "bug hunt",
+      "topic": "memory",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply memory within C.",
+      "explanation": "Find and fix a classic mistake developers make with memory. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles memory?",
+        "options": [
+          "Ignore memory and guess the output",
+          "Use memory correctly and verify the result",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with memory. Classic pitfall: Forgetting to handle errors and timeouts. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 27,
+      "title": "Practice: pointers",
+      "type": "practice",
+      "topic": "pointers",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply pointers within C.",
+      "explanation": "Solve a hands-on task using pointers and check your understanding. Apply pointers to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the pointers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the pointers task?",
+        "options": [
+          "Ignore pointers and guess the output",
+          "Memorize syntax without testing pointers",
+          "Apply pointers only on desktop devices",
+          "Use pointers correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use pointers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on pointers; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using pointers and check your understanding. Apply pointers to a small, concrete problem and verify the result. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 28,
+      "title": "structs checkpoint",
+      "type": "quiz",
+      "topic": "structs",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply structs within C.",
+      "explanation": "Confirm you understand structs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the structs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of structs?",
+        "options": [
+          "Ignore structs and guess the output",
+          "structs: Low-level procedural programming with direct memory access via pointers",
+          "Memorize syntax without testing structs",
+          "Apply structs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "structs: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on structs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand structs before moving on. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 29,
+      "title": "Meet compilation",
+      "type": "video",
+      "topic": "compilation",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply compilation within C.",
+      "explanation": "Watch the focused concept lesson to build the mental model of compilation. Low-level procedural programming with direct memory access via pointers.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the compilation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use compilation?",
+        "options": [
+          "compilation: Low-level procedural programming with direct memory access via pointers",
+          "Ignore compilation and guess the output",
+          "Memorize syntax without testing compilation",
+          "Apply compilation only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "compilation: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on compilation; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of compilation. Low-level procedural programming with direct memory access via pointers. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 30,
+      "title": "See Arrays and strings work",
+      "type": "simulation",
+      "topic": "Arrays and strings",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Arrays and strings within C.",
+      "explanation": "Interact with the visual simulation to observe Arrays and strings step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Arrays and strings example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Arrays and strings simulation demonstrate?",
+        "options": [
+          "Ignore Arrays and strings and guess the output",
+          "Memorize syntax without testing Arrays and strings",
+          "Use Arrays and strings correctly and verify the result",
+          "Apply Arrays and strings only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Arrays and strings correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays and strings; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Arrays and strings step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 31,
+      "title": "Your first malloc and free example",
+      "type": "live example",
+      "topic": "malloc and free",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply malloc and free within C.",
+      "explanation": "Run and edit a real example of malloc and free in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the malloc and free example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements malloc and free?",
+        "options": [
+          "Use malloc and free correctly and verify the result",
+          "Ignore malloc and free and guess the output",
+          "Memorize syntax without testing malloc and free",
+          "Apply malloc and free only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use malloc and free correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on malloc and free; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of malloc and free in the live playground. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 32,
+      "title": "Memory safety in the real world",
+      "type": "real world",
+      "topic": "Memory safety",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Memory safety within C.",
+      "explanation": "Connect Memory safety to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Memory safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Memory safety solve in production?",
+        "options": [
+          "Ignore Memory safety and guess the output",
+          "Memorize syntax without testing Memory safety",
+          "Use Memory safety correctly and verify the result",
+          "Apply Memory safety only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Memory safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Memory safety; look at the key idea example and the simulation.",
+      "solution": "Connect Memory safety to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 33,
+      "title": "Spot the Syntax mistake",
+      "type": "bug hunt",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax within C.",
+      "explanation": "Find and fix a classic mistake developers make with Syntax. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Syntax example?",
+        "options": [
+          "Use Syntax correctly and verify the result",
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Syntax. Classic pitfall: Trusting client input without validation. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 34,
+      "title": "Practice: memory",
+      "type": "practice",
+      "topic": "memory",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply memory within C.",
+      "explanation": "Solve a hands-on task using memory and check your understanding. Apply memory to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for memory?",
+        "options": [
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Use memory correctly and verify the result",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using memory and check your understanding. Apply memory to a small, concrete problem and verify the result. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 35,
+      "title": "pointers checkpoint",
+      "type": "quiz",
+      "topic": "pointers",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply pointers within C.",
+      "explanation": "Confirm you understand pointers before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the pointers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes pointers?",
+        "options": [
+          "pointers: Low-level procedural programming with direct memory access via pointers",
+          "Ignore pointers and guess the output",
+          "Memorize syntax without testing pointers",
+          "Apply pointers only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "pointers: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on pointers; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand pointers before moving on. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 36,
+      "title": "Meet structs",
+      "type": "video",
+      "topic": "structs",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply structs within C.",
+      "explanation": "Watch the focused concept lesson to build the mental model of structs. Low-level procedural programming with direct memory access via pointers.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the structs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe structs?",
+        "options": [
+          "Ignore structs and guess the output",
+          "Memorize syntax without testing structs",
+          "Apply structs only on desktop devices",
+          "structs: Low-level procedural programming with direct memory access via pointers"
+        ],
+        "answer": 3,
+        "why": "structs: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on structs; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of structs. Low-level procedural programming with direct memory access via pointers. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 37,
+      "title": "See compilation work",
+      "type": "simulation",
+      "topic": "compilation",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply compilation within C.",
+      "explanation": "Interact with the visual simulation to observe compilation step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the compilation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using compilation?",
+        "options": [
+          "Ignore compilation and guess the output",
+          "Use compilation correctly and verify the result",
+          "Memorize syntax without testing compilation",
+          "Apply compilation only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use compilation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on compilation; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe compilation step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 38,
+      "title": "Your first Arrays and strings example",
+      "type": "live example",
+      "topic": "Arrays and strings",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Arrays and strings within C.",
+      "explanation": "Run and edit a real example of Arrays and strings in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Arrays and strings example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Arrays and strings result?",
+        "options": [
+          "Ignore Arrays and strings and guess the output",
+          "Memorize syntax without testing Arrays and strings",
+          "Apply Arrays and strings only on desktop devices",
+          "Use Arrays and strings correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Arrays and strings correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays and strings; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Arrays and strings in the live playground. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 39,
+      "title": "malloc and free in the real world",
+      "type": "real world",
+      "topic": "malloc and free",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply malloc and free within C.",
+      "explanation": "Connect malloc and free to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the malloc and free example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is malloc and free commonly used?",
+        "options": [
+          "Ignore malloc and free and guess the output",
+          "Use malloc and free correctly and verify the result",
+          "Memorize syntax without testing malloc and free",
+          "Apply malloc and free only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use malloc and free correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on malloc and free; look at the key idea example and the simulation.",
+      "solution": "Connect malloc and free to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 40,
+      "title": "Spot the Memory safety mistake",
+      "type": "bug hunt",
+      "topic": "Memory safety",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Memory safety within C.",
+      "explanation": "Find and fix a classic mistake developers make with Memory safety. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Memory safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Memory safety mistake?",
+        "options": [
+          "Ignore Memory safety and guess the output",
+          "Memorize syntax without testing Memory safety",
+          "Apply Memory safety only on desktop devices",
+          "Use Memory safety correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Memory safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Memory safety; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Memory safety. Classic pitfall: Blocking the event loop with heavy synchronous work. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 41,
+      "title": "Practice: Syntax",
+      "type": "practice",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax within C.",
+      "explanation": "Solve a hands-on task using Syntax and check your understanding. Apply Syntax to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Syntax solution?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Use Syntax correctly and verify the result",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Syntax and check your understanding. Apply Syntax to a small, concrete problem and verify the result. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 42,
+      "title": "memory checkpoint",
+      "type": "quiz",
+      "topic": "memory",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply memory within C.",
+      "explanation": "Confirm you understand memory before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about memory is true?",
+        "options": [
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices",
+          "memory: Low-level procedural programming with direct memory access via pointers"
+        ],
+        "answer": 3,
+        "why": "memory: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand memory before moving on. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 43,
+      "title": "Meet pointers",
+      "type": "video",
+      "topic": "pointers",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply pointers within C.",
+      "explanation": "Watch the focused concept lesson to build the mental model of pointers. Low-level procedural programming with direct memory access via pointers.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the pointers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of pointers?",
+        "options": [
+          "Ignore pointers and guess the output",
+          "Memorize syntax without testing pointers",
+          "pointers: Low-level procedural programming with direct memory access via pointers",
+          "Apply pointers only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "pointers: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on pointers; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of pointers. Low-level procedural programming with direct memory access via pointers. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 44,
+      "title": "See structs work",
+      "type": "simulation",
+      "topic": "structs",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply structs within C.",
+      "explanation": "Interact with the visual simulation to observe structs step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the structs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust structs?",
+        "options": [
+          "Use structs correctly and verify the result",
+          "Ignore structs and guess the output",
+          "Memorize syntax without testing structs",
+          "Apply structs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use structs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on structs; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe structs step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 45,
+      "title": "Your first compilation example",
+      "type": "live example",
+      "topic": "compilation",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply compilation within C.",
+      "explanation": "Run and edit a real example of compilation in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the compilation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the compilation example produce?",
+        "options": [
+          "Ignore compilation and guess the output",
+          "Memorize syntax without testing compilation",
+          "Use compilation correctly and verify the result",
+          "Apply compilation only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use compilation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on compilation; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of compilation in the live playground. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 46,
+      "title": "Arrays and strings in the real world",
+      "type": "real world",
+      "topic": "Arrays and strings",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays and strings within C.",
+      "explanation": "Connect Arrays and strings to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Arrays and strings example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Arrays and strings?",
+        "options": [
+          "Use Arrays and strings correctly and verify the result",
+          "Ignore Arrays and strings and guess the output",
+          "Memorize syntax without testing Arrays and strings",
+          "Apply Arrays and strings only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Arrays and strings correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays and strings; look at the key idea example and the simulation.",
+      "solution": "Connect Arrays and strings to how real engineering teams use it in production. Operating systems, drivers, and embedded firmware are written in C. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 47,
+      "title": "Spot the malloc and free mistake",
+      "type": "bug hunt",
+      "topic": "malloc and free",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply malloc and free within C.",
+      "explanation": "Find and fix a classic mistake developers make with malloc and free. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the malloc and free example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles malloc and free?",
+        "options": [
+          "Ignore malloc and free and guess the output",
+          "Memorize syntax without testing malloc and free",
+          "Use malloc and free correctly and verify the result",
+          "Apply malloc and free only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use malloc and free correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on malloc and free; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with malloc and free. Classic pitfall: Forgetting to handle errors and timeouts. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 48,
+      "title": "Practice: Memory safety",
+      "type": "practice",
+      "topic": "Memory safety",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Memory safety within C.",
+      "explanation": "Solve a hands-on task using Memory safety and check your understanding. Apply Memory safety to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Memory safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Memory safety task?",
+        "options": [
+          "Use Memory safety correctly and verify the result",
+          "Ignore Memory safety and guess the output",
+          "Memorize syntax without testing Memory safety",
+          "Apply Memory safety only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Memory safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Memory safety; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Memory safety and check your understanding. Apply Memory safety to a small, concrete problem and verify the result. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 49,
+      "title": "Syntax checkpoint",
+      "type": "quiz",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within C.",
+      "explanation": "Confirm you understand Syntax before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Syntax: Low-level procedural programming with direct memory access via pointers",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Syntax: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Syntax before moving on. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 50,
+      "title": "Meet memory",
+      "type": "video",
+      "topic": "memory",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply memory within C.",
+      "explanation": "Watch the focused concept lesson to build the mental model of memory. Low-level procedural programming with direct memory access via pointers.",
+      "example": {
+        "lang": "text",
+        "code": "int x = 42; int *p = &x; printf(\"%d\", *p);"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use memory?",
+        "options": [
+          "Ignore memory and guess the output",
+          "memory: Low-level procedural programming with direct memory access via pointers",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "memory: Low-level procedural programming with direct memory access via pointers"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of memory. Low-level procedural programming with direct memory access via pointers. int x = 42; int *p = &x; printf(\"%d\", *p);",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of malloc and free?",
+      "options": [
+        "malloc and free: Low-level procedural programming with direct memory access via pointers",
+        "Ignore malloc and free and guess the output",
+        "Memorize syntax without testing malloc and free",
+        "Apply malloc and free only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "malloc and free: Low-level procedural programming with direct memory access via pointers"
+    },
+    {
+      "question": "Which best describes Arrays and strings?",
+      "options": [
+        "Ignore Arrays and strings and guess the output",
+        "Memorize syntax without testing Arrays and strings",
+        "Apply Arrays and strings only on desktop devices",
+        "Arrays and strings: Low-level procedural programming with direct memory access via pointers"
+      ],
+      "answer": 3,
+      "why": "Arrays and strings: Low-level procedural programming with direct memory access via pointers"
+    },
+    {
+      "question": "Which statement about compilation is true?",
+      "options": [
+        "Ignore compilation and guess the output",
+        "Memorize syntax without testing compilation",
+        "compilation: Low-level procedural programming with direct memory access via pointers",
+        "Apply compilation only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "compilation: Low-level procedural programming with direct memory access via pointers"
+    },
+    {
+      "question": "What is a key property of structs?",
+      "options": [
+        "Ignore structs and guess the output",
+        "structs: Low-level procedural programming with direct memory access via pointers",
+        "Memorize syntax without testing structs",
+        "Apply structs only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "structs: Low-level procedural programming with direct memory access via pointers"
+    },
+    {
+      "question": "Which best describes pointers?",
+      "options": [
+        "pointers: Low-level procedural programming with direct memory access via pointers",
+        "Ignore pointers and guess the output",
+        "Memorize syntax without testing pointers",
+        "Apply pointers only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "pointers: Low-level procedural programming with direct memory access via pointers"
+    },
+    {
+      "question": "Which statement about memory is true?",
+      "options": [
+        "Ignore memory and guess the output",
+        "Memorize syntax without testing memory",
+        "Apply memory only on desktop devices",
+        "memory: Low-level procedural programming with direct memory access via pointers"
+      ],
+      "answer": 3,
+      "why": "memory: Low-level procedural programming with direct memory access via pointers"
+    },
+    {
+      "question": "What is a key property of Syntax?",
+      "options": [
+        "Ignore Syntax and guess the output",
+        "Memorize syntax without testing Syntax",
+        "Syntax: Low-level procedural programming with direct memory access via pointers",
+        "Apply Syntax only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Syntax: Low-level procedural programming with direct memory access via pointers"
+    }
+  ]
+}

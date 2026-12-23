@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 61, Go (Golang). Simple, fast, statically typed language built for concurrency and services.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Syntax, goroutines, channels, HTTP, tooling, Packages, Interfaces.
+
+00:00:15.000 --> 00:00:20.000
+Here is Go (Golang) in action. go func() { ch <- result }(); v := <-ch
+
+00:00:20.000 --> 00:00:25.000
+Stack, heap & pointer visualizer. After you complete Go (Golang), install the next concept: nexora install rust

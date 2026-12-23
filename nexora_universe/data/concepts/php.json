@@ -1,0 +1,1241 @@
+{
+  "id": "php",
+  "seq": 64,
+  "phase": 4,
+  "name": "PHP",
+  "category": "Backend",
+  "priority": "P2",
+  "plannedLevels": 35,
+  "nextId": "ruby",
+  "nextName": "Ruby",
+  "summary": "Server-side scripting language that powers a large share of the web.",
+  "whyItMatters": "WordPress and many content sites render pages with PHP.",
+  "tagline": "Server-side scripting language that powers a large share of the web.",
+  "topics": [
+    "Syntax",
+    "forms",
+    "sessions",
+    "OOP",
+    "Laravel basics",
+    "Forms and superglobals",
+    "Composer",
+    "Security"
+  ],
+  "objectives": [
+    "Understand Syntax",
+    "Understand forms",
+    "Understand sessions",
+    "Understand OOP",
+    "Understand Laravel basics",
+    "Understand Forms and superglobals"
+  ],
+  "prerequisites": [
+    "C#"
+  ],
+  "codeExample": "echo htmlspecialchars($_GET['name']);",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/php.mp4",
+    "poster": "./media/posters/php.png",
+    "captions": "./media/captions/php.vtt",
+    "scriptFile": "./media/scripts/php.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #64  ·  PHASE 4 · PROFESSIONAL",
+        "title": "PHP",
+        "body": "Server-side scripting language that powers a large share of the web.",
+        "foot": "35 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use PHP",
+        "body": "WordPress and many content sites render pages with PHP.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Syntax",
+          "forms",
+          "sessions",
+          "OOP",
+          "Laravel basics",
+          "Forms and superglobals",
+          "Composer"
+        ],
+        "foot": "Study one concept at a time · 35 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "PHP in action",
+        "body": "echo htmlspecialchars($_GET['name']);",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete PHP, install the next concept:",
+        "foot": "nexora install ruby"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 64, PHP. Server-side scripting language that powers a large share of the web."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: WordPress and many content sites render pages with PHP."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Syntax, forms, sessions, OOP, Laravel basics, Forms and superglobals, Composer."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is PHP in action. echo htmlspecialchars($_GET['name']);"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete PHP, install the next concept: nexora install ruby"
+      }
+    ],
+    "script": "Concept 64, PHP. Server-side scripting language that powers a large share of the web.\nWhy it matters: WordPress and many content sites render pages with PHP.\nYou'll learn: Syntax, forms, sessions, OOP, Laravel basics, Forms and superglobals, Composer.\nHere is PHP in action. echo htmlspecialchars($_GET['name']);\nLive web request: Browser → DNS → Server. After you complete PHP, install the next concept: nexora install ruby"
+  },
+  "research": [
+    {
+      "title": "MDN Server-side Programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_server-side",
+      "note": "Canonical reference for PHP"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "note": "Canonical reference for PHP"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within PHP.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Server-side scripting language that powers a large share of the web.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Syntax: Server-side scripting language that powers a large share of the web",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Syntax: Server-side scripting language that powers a large share of the web"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Server-side scripting language that powers a large share of the web. echo htmlspecialchars($_GET['name']);",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See forms work",
+      "type": "simulation",
+      "topic": "forms",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply forms within PHP.",
+      "explanation": "Interact with the visual simulation to observe forms step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust forms?",
+        "options": [
+          "Ignore forms and guess the output",
+          "Memorize syntax without testing forms",
+          "Apply forms only on desktop devices",
+          "Use forms correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on forms; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe forms step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. echo htmlspecialchars($_GET['name']);",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first sessions example",
+      "type": "live example",
+      "topic": "sessions",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply sessions within PHP.",
+      "explanation": "Run and edit a real example of sessions in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the sessions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the sessions example produce?",
+        "options": [
+          "Ignore sessions and guess the output",
+          "Use sessions correctly and verify the result",
+          "Memorize syntax without testing sessions",
+          "Apply sessions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use sessions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on sessions; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of sessions in the live playground. echo htmlspecialchars($_GET['name']);",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "OOP in the real world",
+      "type": "real world",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within PHP.",
+      "explanation": "Connect OOP to how real engineering teams use it in production. WordPress and many content sites render pages with PHP.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on OOP?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices",
+          "Use OOP correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Connect OOP to how real engineering teams use it in production. WordPress and many content sites render pages with PHP. echo htmlspecialchars($_GET['name']);",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Laravel basics mistake",
+      "type": "bug hunt",
+      "topic": "Laravel basics",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Laravel basics within PHP.",
+      "explanation": "Find and fix a classic mistake developers make with Laravel basics. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Laravel basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Laravel basics?",
+        "options": [
+          "Ignore Laravel basics and guess the output",
+          "Use Laravel basics correctly and verify the result",
+          "Memorize syntax without testing Laravel basics",
+          "Apply Laravel basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Laravel basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Laravel basics; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Laravel basics. Classic pitfall: Forgetting to handle errors and timeouts. echo htmlspecialchars($_GET['name']);",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Forms and superglobals",
+      "type": "practice",
+      "topic": "Forms and superglobals",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Forms and superglobals within PHP.",
+      "explanation": "Solve a hands-on task using Forms and superglobals and check your understanding. Apply Forms and superglobals to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Forms and superglobals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Forms and superglobals task?",
+        "options": [
+          "Ignore Forms and superglobals and guess the output",
+          "Memorize syntax without testing Forms and superglobals",
+          "Apply Forms and superglobals only on desktop devices",
+          "Use Forms and superglobals correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Forms and superglobals correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Forms and superglobals; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Forms and superglobals and check your understanding. Apply Forms and superglobals to a small, concrete problem and verify the result. echo htmlspecialchars($_GET['name']);",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Composer checkpoint",
+      "type": "quiz",
+      "topic": "Composer",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Composer within PHP.",
+      "explanation": "Confirm you understand Composer before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Composer example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Composer?",
+        "options": [
+          "Ignore Composer and guess the output",
+          "Composer: Server-side scripting language that powers a large share of the web",
+          "Memorize syntax without testing Composer",
+          "Apply Composer only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Composer: Server-side scripting language that powers a large share of the web"
+      },
+      "hint": "Re-read the lesson on Composer; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Composer before moving on. echo htmlspecialchars($_GET['name']);",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Security",
+      "type": "video",
+      "topic": "Security",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Security within PHP.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Security. Server-side scripting language that powers a large share of the web.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Security example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Security?",
+        "options": [
+          "Security: Server-side scripting language that powers a large share of the web",
+          "Ignore Security and guess the output",
+          "Memorize syntax without testing Security",
+          "Apply Security only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Security: Server-side scripting language that powers a large share of the web"
+      },
+      "hint": "Re-read the lesson on Security; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Security. Server-side scripting language that powers a large share of the web. echo htmlspecialchars($_GET['name']);",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Syntax work",
+      "type": "simulation",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax within PHP.",
+      "explanation": "Interact with the visual simulation to observe Syntax step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Syntax simulation demonstrate?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Use Syntax correctly and verify the result",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Syntax step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. echo htmlspecialchars($_GET['name']);",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first forms example",
+      "type": "live example",
+      "topic": "forms",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply forms within PHP.",
+      "explanation": "Run and edit a real example of forms in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements forms?",
+        "options": [
+          "Use forms correctly and verify the result",
+          "Ignore forms and guess the output",
+          "Memorize syntax without testing forms",
+          "Apply forms only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on forms; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of forms in the live playground. echo htmlspecialchars($_GET['name']);",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "sessions in the real world",
+      "type": "real world",
+      "topic": "sessions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply sessions within PHP.",
+      "explanation": "Connect sessions to how real engineering teams use it in production. WordPress and many content sites render pages with PHP.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the sessions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does sessions solve in production?",
+        "options": [
+          "Ignore sessions and guess the output",
+          "Memorize syntax without testing sessions",
+          "Use sessions correctly and verify the result",
+          "Apply sessions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use sessions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on sessions; look at the key idea example and the simulation.",
+      "solution": "Connect sessions to how real engineering teams use it in production. WordPress and many content sites render pages with PHP. echo htmlspecialchars($_GET['name']);",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the OOP mistake",
+      "type": "bug hunt",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply OOP within PHP.",
+      "explanation": "Find and fix a classic mistake developers make with OOP. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the OOP example?",
+        "options": [
+          "Use OOP correctly and verify the result",
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with OOP. Classic pitfall: Trusting client input without validation. echo htmlspecialchars($_GET['name']);",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Laravel basics",
+      "type": "practice",
+      "topic": "Laravel basics",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Laravel basics within PHP.",
+      "explanation": "Solve a hands-on task using Laravel basics and check your understanding. Apply Laravel basics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Laravel basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Laravel basics?",
+        "options": [
+          "Ignore Laravel basics and guess the output",
+          "Memorize syntax without testing Laravel basics",
+          "Use Laravel basics correctly and verify the result",
+          "Apply Laravel basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Laravel basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Laravel basics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Laravel basics and check your understanding. Apply Laravel basics to a small, concrete problem and verify the result. echo htmlspecialchars($_GET['name']);",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Forms and superglobals checkpoint",
+      "type": "quiz",
+      "topic": "Forms and superglobals",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Forms and superglobals within PHP.",
+      "explanation": "Confirm you understand Forms and superglobals before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Forms and superglobals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Forms and superglobals?",
+        "options": [
+          "Forms and superglobals: Server-side scripting language that powers a large share of the web",
+          "Ignore Forms and superglobals and guess the output",
+          "Memorize syntax without testing Forms and superglobals",
+          "Apply Forms and superglobals only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Forms and superglobals: Server-side scripting language that powers a large share of the web"
+      },
+      "hint": "Re-read the lesson on Forms and superglobals; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Forms and superglobals before moving on. echo htmlspecialchars($_GET['name']);",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Composer",
+      "type": "video",
+      "topic": "Composer",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Composer within PHP.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Composer. Server-side scripting language that powers a large share of the web.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Composer example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Composer?",
+        "options": [
+          "Ignore Composer and guess the output",
+          "Memorize syntax without testing Composer",
+          "Apply Composer only on desktop devices",
+          "Composer: Server-side scripting language that powers a large share of the web"
+        ],
+        "answer": 3,
+        "why": "Composer: Server-side scripting language that powers a large share of the web"
+      },
+      "hint": "Re-read the lesson on Composer; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Composer. Server-side scripting language that powers a large share of the web. echo htmlspecialchars($_GET['name']);",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See Security work",
+      "type": "simulation",
+      "topic": "Security",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Security within PHP.",
+      "explanation": "Interact with the visual simulation to observe Security step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Security example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Security?",
+        "options": [
+          "Ignore Security and guess the output",
+          "Use Security correctly and verify the result",
+          "Memorize syntax without testing Security",
+          "Apply Security only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Security correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Security; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Security step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. echo htmlspecialchars($_GET['name']);",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first Syntax example",
+      "type": "live example",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax within PHP.",
+      "explanation": "Run and edit a real example of Syntax in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Syntax result?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Use Syntax correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Syntax in the live playground. echo htmlspecialchars($_GET['name']);",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "forms in the real world",
+      "type": "real world",
+      "topic": "forms",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply forms within PHP.",
+      "explanation": "Connect forms to how real engineering teams use it in production. WordPress and many content sites render pages with PHP.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is forms commonly used?",
+        "options": [
+          "Ignore forms and guess the output",
+          "Use forms correctly and verify the result",
+          "Memorize syntax without testing forms",
+          "Apply forms only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on forms; look at the key idea example and the simulation.",
+      "solution": "Connect forms to how real engineering teams use it in production. WordPress and many content sites render pages with PHP. echo htmlspecialchars($_GET['name']);",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the sessions mistake",
+      "type": "bug hunt",
+      "topic": "sessions",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply sessions within PHP.",
+      "explanation": "Find and fix a classic mistake developers make with sessions. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the sessions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this sessions mistake?",
+        "options": [
+          "Ignore sessions and guess the output",
+          "Memorize syntax without testing sessions",
+          "Apply sessions only on desktop devices",
+          "Use sessions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use sessions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on sessions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with sessions. Classic pitfall: Blocking the event loop with heavy synchronous work. echo htmlspecialchars($_GET['name']);",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: OOP",
+      "type": "practice",
+      "topic": "OOP",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply OOP within PHP.",
+      "explanation": "Solve a hands-on task using OOP and check your understanding. Apply OOP to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your OOP solution?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Use OOP correctly and verify the result",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using OOP and check your understanding. Apply OOP to a small, concrete problem and verify the result. echo htmlspecialchars($_GET['name']);",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 21,
+      "title": "Laravel basics checkpoint",
+      "type": "quiz",
+      "topic": "Laravel basics",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Laravel basics within PHP.",
+      "explanation": "Confirm you understand Laravel basics before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Laravel basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Laravel basics is true?",
+        "options": [
+          "Ignore Laravel basics and guess the output",
+          "Memorize syntax without testing Laravel basics",
+          "Apply Laravel basics only on desktop devices",
+          "Laravel basics: Server-side scripting language that powers a large share of the web"
+        ],
+        "answer": 3,
+        "why": "Laravel basics: Server-side scripting language that powers a large share of the web"
+      },
+      "hint": "Re-read the lesson on Laravel basics; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Laravel basics before moving on. echo htmlspecialchars($_GET['name']);",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 22,
+      "title": "Meet Forms and superglobals",
+      "type": "video",
+      "topic": "Forms and superglobals",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Forms and superglobals within PHP.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Forms and superglobals. Server-side scripting language that powers a large share of the web.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Forms and superglobals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Forms and superglobals?",
+        "options": [
+          "Ignore Forms and superglobals and guess the output",
+          "Memorize syntax without testing Forms and superglobals",
+          "Forms and superglobals: Server-side scripting language that powers a large share of the web",
+          "Apply Forms and superglobals only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Forms and superglobals: Server-side scripting language that powers a large share of the web"
+      },
+      "hint": "Re-read the lesson on Forms and superglobals; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Forms and superglobals. Server-side scripting language that powers a large share of the web. echo htmlspecialchars($_GET['name']);",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 23,
+      "title": "See Composer work",
+      "type": "simulation",
+      "topic": "Composer",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Composer within PHP.",
+      "explanation": "Interact with the visual simulation to observe Composer step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Composer example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Composer?",
+        "options": [
+          "Use Composer correctly and verify the result",
+          "Ignore Composer and guess the output",
+          "Memorize syntax without testing Composer",
+          "Apply Composer only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Composer correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Composer; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Composer step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. echo htmlspecialchars($_GET['name']);",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 24,
+      "title": "Your first Security example",
+      "type": "live example",
+      "topic": "Security",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Security within PHP.",
+      "explanation": "Run and edit a real example of Security in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Security example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Security example produce?",
+        "options": [
+          "Ignore Security and guess the output",
+          "Memorize syntax without testing Security",
+          "Use Security correctly and verify the result",
+          "Apply Security only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Security correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Security; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Security in the live playground. echo htmlspecialchars($_GET['name']);",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 25,
+      "title": "Syntax in the real world",
+      "type": "real world",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within PHP.",
+      "explanation": "Connect Syntax to how real engineering teams use it in production. WordPress and many content sites render pages with PHP.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Syntax?",
+        "options": [
+          "Use Syntax correctly and verify the result",
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Connect Syntax to how real engineering teams use it in production. WordPress and many content sites render pages with PHP. echo htmlspecialchars($_GET['name']);",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 26,
+      "title": "Spot the forms mistake",
+      "type": "bug hunt",
+      "topic": "forms",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply forms within PHP.",
+      "explanation": "Find and fix a classic mistake developers make with forms. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles forms?",
+        "options": [
+          "Ignore forms and guess the output",
+          "Memorize syntax without testing forms",
+          "Use forms correctly and verify the result",
+          "Apply forms only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on forms; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with forms. Classic pitfall: Forgetting to handle errors and timeouts. echo htmlspecialchars($_GET['name']);",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 27,
+      "title": "Practice: sessions",
+      "type": "practice",
+      "topic": "sessions",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply sessions within PHP.",
+      "explanation": "Solve a hands-on task using sessions and check your understanding. Apply sessions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the sessions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the sessions task?",
+        "options": [
+          "Use sessions correctly and verify the result",
+          "Ignore sessions and guess the output",
+          "Memorize syntax without testing sessions",
+          "Apply sessions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use sessions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on sessions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using sessions and check your understanding. Apply sessions to a small, concrete problem and verify the result. echo htmlspecialchars($_GET['name']);",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 28,
+      "title": "OOP checkpoint",
+      "type": "quiz",
+      "topic": "OOP",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within PHP.",
+      "explanation": "Confirm you understand OOP before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of OOP?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "OOP: Server-side scripting language that powers a large share of the web",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "OOP: Server-side scripting language that powers a large share of the web"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand OOP before moving on. echo htmlspecialchars($_GET['name']);",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 29,
+      "title": "Meet Laravel basics",
+      "type": "video",
+      "topic": "Laravel basics",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Laravel basics within PHP.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Laravel basics. Server-side scripting language that powers a large share of the web.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Laravel basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Laravel basics?",
+        "options": [
+          "Ignore Laravel basics and guess the output",
+          "Laravel basics: Server-side scripting language that powers a large share of the web",
+          "Memorize syntax without testing Laravel basics",
+          "Apply Laravel basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Laravel basics: Server-side scripting language that powers a large share of the web"
+      },
+      "hint": "Re-read the lesson on Laravel basics; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Laravel basics. Server-side scripting language that powers a large share of the web. echo htmlspecialchars($_GET['name']);",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 30,
+      "title": "See Forms and superglobals work",
+      "type": "simulation",
+      "topic": "Forms and superglobals",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Forms and superglobals within PHP.",
+      "explanation": "Interact with the visual simulation to observe Forms and superglobals step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Forms and superglobals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Forms and superglobals simulation demonstrate?",
+        "options": [
+          "Ignore Forms and superglobals and guess the output",
+          "Memorize syntax without testing Forms and superglobals",
+          "Apply Forms and superglobals only on desktop devices",
+          "Use Forms and superglobals correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Forms and superglobals correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Forms and superglobals; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Forms and superglobals step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. echo htmlspecialchars($_GET['name']);",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 31,
+      "title": "Your first Composer example",
+      "type": "live example",
+      "topic": "Composer",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Composer within PHP.",
+      "explanation": "Run and edit a real example of Composer in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Composer example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Composer?",
+        "options": [
+          "Ignore Composer and guess the output",
+          "Use Composer correctly and verify the result",
+          "Memorize syntax without testing Composer",
+          "Apply Composer only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Composer correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Composer; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Composer in the live playground. echo htmlspecialchars($_GET['name']);",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 32,
+      "title": "Security in the real world",
+      "type": "real world",
+      "topic": "Security",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Security within PHP.",
+      "explanation": "Connect Security to how real engineering teams use it in production. WordPress and many content sites render pages with PHP.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Security example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Security solve in production?",
+        "options": [
+          "Ignore Security and guess the output",
+          "Memorize syntax without testing Security",
+          "Apply Security only on desktop devices",
+          "Use Security correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Security correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Security; look at the key idea example and the simulation.",
+      "solution": "Connect Security to how real engineering teams use it in production. WordPress and many content sites render pages with PHP. echo htmlspecialchars($_GET['name']);",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 33,
+      "title": "Spot the Syntax mistake",
+      "type": "bug hunt",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax within PHP.",
+      "explanation": "Find and fix a classic mistake developers make with Syntax. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Syntax example?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Use Syntax correctly and verify the result",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Syntax. Classic pitfall: Trusting client input without validation. echo htmlspecialchars($_GET['name']);",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 34,
+      "title": "Practice: forms",
+      "type": "practice",
+      "topic": "forms",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply forms within PHP.",
+      "explanation": "Solve a hands-on task using forms and check your understanding. Apply forms to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for forms?",
+        "options": [
+          "Ignore forms and guess the output",
+          "Memorize syntax without testing forms",
+          "Apply forms only on desktop devices",
+          "Use forms correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on forms; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using forms and check your understanding. Apply forms to a small, concrete problem and verify the result. echo htmlspecialchars($_GET['name']);",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 35,
+      "title": "sessions checkpoint",
+      "type": "quiz",
+      "topic": "sessions",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply sessions within PHP.",
+      "explanation": "Confirm you understand sessions before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "echo htmlspecialchars($_GET['name']);"
+      },
+      "task": "Try the sessions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes sessions?",
+        "options": [
+          "Ignore sessions and guess the output",
+          "sessions: Server-side scripting language that powers a large share of the web",
+          "Memorize syntax without testing sessions",
+          "Apply sessions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "sessions: Server-side scripting language that powers a large share of the web"
+      },
+      "hint": "Re-read the lesson on sessions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand sessions before moving on. echo htmlspecialchars($_GET['name']);",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Composer?",
+      "options": [
+        "Ignore Composer and guess the output",
+        "Composer: Server-side scripting language that powers a large share of the web",
+        "Memorize syntax without testing Composer",
+        "Apply Composer only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Composer: Server-side scripting language that powers a large share of the web"
+    },
+    {
+      "question": "Which best describes Forms and superglobals?",
+      "options": [
+        "Forms and superglobals: Server-side scripting language that powers a large share of the web",
+        "Ignore Forms and superglobals and guess the output",
+        "Memorize syntax without testing Forms and superglobals",
+        "Apply Forms and superglobals only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Forms and superglobals: Server-side scripting language that powers a large share of the web"
+    },
+    {
+      "question": "Which statement about Laravel basics is true?",
+      "options": [
+        "Ignore Laravel basics and guess the output",
+        "Memorize syntax without testing Laravel basics",
+        "Apply Laravel basics only on desktop devices",
+        "Laravel basics: Server-side scripting language that powers a large share of the web"
+      ],
+      "answer": 3,
+      "why": "Laravel basics: Server-side scripting language that powers a large share of the web"
+    },
+    {
+      "question": "What is a key property of OOP?",
+      "options": [
+        "Ignore OOP and guess the output",
+        "Memorize syntax without testing OOP",
+        "OOP: Server-side scripting language that powers a large share of the web",
+        "Apply OOP only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "OOP: Server-side scripting language that powers a large share of the web"
+    },
+    {
+      "question": "Which best describes sessions?",
+      "options": [
+        "Ignore sessions and guess the output",
+        "sessions: Server-side scripting language that powers a large share of the web",
+        "Memorize syntax without testing sessions",
+        "Apply sessions only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "sessions: Server-side scripting language that powers a large share of the web"
+    }
+  ]
+}

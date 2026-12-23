@@ -1,0 +1,5 @@
+Concept 25, Data Structures. Organized ways to store data for fast access and manipulation.
+Why it matters: Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.
+You'll learn: Arrays, linked lists, stacks, queues, trees, graphs, heaps.
+Here is Data Structures in action. stack.push('edit'); stack.pop(); // undo
+Algorithm & sorting bar visualizer. After you complete Data Structures, install the next concept: nexora install algorithms

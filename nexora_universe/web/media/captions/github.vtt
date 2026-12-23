@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 8, GitHub. Host Git repos, review pull requests, and automate workflows with the community.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Open-source projects accept fixes through issues and pull requests on GitHub.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: PRs, issues, actions, collaboration, Repositories, Pull requests, Code review.
+
+00:00:15.000 --> 00:00:20.000
+Here is GitHub in action. git push origin main, # Open a PR → review → merge
+
+00:00:20.000 --> 00:00:25.000
+Interactive commit & branch graph. After you complete GitHub, install the next concept: nexora install linux

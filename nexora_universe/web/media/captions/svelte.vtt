@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 76, Svelte. Compiler-based UI framework that ships tiny, direct DOM updates.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Svelte apps avoid virtual-DOM overhead by compiling reactivity away.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Reactivity, components, stores, transitions, Compilation.
+
+00:00:15.000 --> 00:00:20.000
+Here is Svelte in action. let count = 0; // $: doubled = count * 2
+
+00:00:20.000 --> 00:00:25.000
+Live HTML/DOM preview. After you complete Svelte, install the next concept: nexora install bootstrap

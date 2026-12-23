@@ -1,0 +1,5 @@
+Concept 113, XML. Markup language for structured, self-describing documents.
+Why it matters: Config files, SVG, and enterprise integrations still use XML.
+You'll learn: Structure, XPath basics, usage, Elements and attributes, Namespaces, XPath, Schemas.
+Here is XML in action. <book><title>NEXORA</title></book>
+Structured data inspector. After you complete XML, install the next concept: nexora install graphql

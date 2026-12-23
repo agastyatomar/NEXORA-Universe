@@ -1,0 +1,5 @@
+Concept 88, Cloud Fundamentals. Rent compute, storage, and networking on demand instead of owning servers.
+Why it matters: Startups scale from 10 to 10 million users without buying hardware.
+You'll learn: IaaS/PaaS/SaaS, regions, scaling, storage, Object storage, Cost models.
+Here is Cloud Fundamentals in action. IaaS (VMs) · PaaS (managed apps) · SaaS (software)
+Container & image layer flow. After you complete Cloud Fundamentals, install the next concept: nexora install aws

@@ -1,0 +1,5 @@
+Concept 46, Auth & Identity. Prove identity (authentication) and grant permissions (authorization).
+Why it matters: Login sessions, JWTs, and OAuth let users access only their own data.
+You'll learn: Sessions, JWT, OAuth, MFA concepts, Cookies, MFA, Password storage.
+Here is Auth & Identity in action. Authorization: Bearer <token>
+Request threat & defense simulator. After you complete Auth & Identity, install the next concept: nexora install api-auth

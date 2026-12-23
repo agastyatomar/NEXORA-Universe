@@ -1,0 +1,608 @@
+{
+  "id": "sqlite",
+  "seq": 19,
+  "phase": 2,
+  "name": "SQLite",
+  "category": "Database",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "nodejs",
+  "nextName": "Node.js",
+  "summary": "A zero-configuration database stored in a single file inside your app.",
+  "whyItMatters": "Android apps, browsers, and desktop tools use SQLite for local offline data.",
+  "tagline": "A zero-configuration database stored in a single file inside your app.",
+  "topics": [
+    "Embedded DB",
+    "schema",
+    "queries",
+    "app usage",
+    "Creating tables",
+    "Transactions",
+    "App integration",
+    "Offline sync"
+  ],
+  "objectives": [
+    "Understand Embedded DB",
+    "Understand schema",
+    "Understand queries",
+    "Understand app usage",
+    "Understand Creating tables",
+    "Understand Transactions"
+  ],
+  "prerequisites": [
+    "MySQL"
+  ],
+  "codeExample": "sqlite3 app.db 'SELECT * FROM progress;'",
+  "simulation": {
+    "type": "sql",
+    "title": "Live SQL query runner (toy database)"
+  },
+  "video": {
+    "file": "./media/videos/sqlite.mp4",
+    "poster": "./media/posters/sqlite.png",
+    "captions": "./media/captions/sqlite.vtt",
+    "scriptFile": "./media/scripts/sqlite.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #19  ·  PHASE 2 · INTERMEDIATE",
+        "title": "SQLite",
+        "body": "A zero-configuration database stored in a single file inside your app.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use SQLite",
+        "body": "Android apps, browsers, and desktop tools use SQLite for local offline data.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Embedded DB",
+          "schema",
+          "queries",
+          "app usage",
+          "Creating tables",
+          "Transactions",
+          "App integration"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "SQLite in action",
+        "body": "sqlite3 app.db 'SELECT * FROM progress;'",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live SQL query runner (toy database)",
+        "body": "After you complete SQLite, install the next concept:",
+        "foot": "nexora install nodejs"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 19, SQLite. A zero-configuration database stored in a single file inside your app."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Android apps, browsers, and desktop tools use SQLite for local offline data."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Embedded DB, schema, queries, app usage, Creating tables, Transactions, App integration."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is SQLite in action. sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live SQL query runner (toy database). After you complete SQLite, install the next concept: nexora install nodejs"
+      }
+    ],
+    "script": "Concept 19, SQLite. A zero-configuration database stored in a single file inside your app.\nWhy it matters: Android apps, browsers, and desktop tools use SQLite for local offline data.\nYou'll learn: Embedded DB, schema, queries, app usage, Creating tables, Transactions, App integration.\nHere is SQLite in action. sqlite3 app.db 'SELECT * FROM progress;'\nLive SQL query runner (toy database). After you complete SQLite, install the next concept: nexora install nodejs"
+  },
+  "research": [
+    {
+      "title": "SQLBolt — Interactive SQL Lessons",
+      "url": "https://sqlbolt.com/",
+      "note": "Canonical reference for SQLite"
+    },
+    {
+      "title": "Use The Index, Luke — SQL Performance",
+      "url": "https://use-the-index-luke.com/",
+      "note": "Canonical reference for SQLite"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Embedded DB",
+      "type": "video",
+      "topic": "Embedded DB",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Embedded DB within SQLite.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Embedded DB. A zero-configuration database stored in a single file inside your app.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the Embedded DB example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Embedded DB?",
+        "options": [
+          "Embedded DB: A zero-configuration database stored in a single file inside your app",
+          "Ignore Embedded DB and guess the output",
+          "Memorize syntax without testing Embedded DB",
+          "Apply Embedded DB only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Embedded DB: A zero-configuration database stored in a single file inside your app"
+      },
+      "hint": "Re-read the lesson on Embedded DB; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Embedded DB. A zero-configuration database stored in a single file inside your app. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 10,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 2,
+      "title": "See schema work",
+      "type": "simulation",
+      "topic": "schema",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply schema within SQLite.",
+      "explanation": "Interact with the visual simulation to observe schema step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the schema example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust schema?",
+        "options": [
+          "Ignore schema and guess the output",
+          "Memorize syntax without testing schema",
+          "Use schema correctly and verify the result",
+          "Apply schema only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use schema correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on schema; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe schema step by step. Open the Live SQL query runner (toy database) below and observe the behavior. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 12,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 3,
+      "title": "Your first queries example",
+      "type": "live example",
+      "topic": "queries",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply queries within SQLite.",
+      "explanation": "Run and edit a real example of queries in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the queries example produce?",
+        "options": [
+          "Use queries correctly and verify the result",
+          "Ignore queries and guess the output",
+          "Memorize syntax without testing queries",
+          "Apply queries only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use queries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on queries; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of queries in the live playground. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 14,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 4,
+      "title": "app usage in the real world",
+      "type": "real world",
+      "topic": "app usage",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply app usage within SQLite.",
+      "explanation": "Connect app usage to how real engineering teams use it in production. Android apps, browsers, and desktop tools use SQLite for local offline data.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the app usage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on app usage?",
+        "options": [
+          "Ignore app usage and guess the output",
+          "Memorize syntax without testing app usage",
+          "Use app usage correctly and verify the result",
+          "Apply app usage only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use app usage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on app usage; look at the key idea example and the simulation.",
+      "solution": "Connect app usage to how real engineering teams use it in production. Android apps, browsers, and desktop tools use SQLite for local offline data. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 16,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Creating tables mistake",
+      "type": "bug hunt",
+      "topic": "Creating tables",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Creating tables within SQLite.",
+      "explanation": "Find and fix a classic mistake developers make with Creating tables. Classic pitfall: Not using transactions for multi-step writes.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the Creating tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Creating tables?",
+        "options": [
+          "Use Creating tables correctly and verify the result",
+          "Ignore Creating tables and guess the output",
+          "Memorize syntax without testing Creating tables",
+          "Apply Creating tables only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Creating tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Creating tables; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Creating tables. Classic pitfall: Not using transactions for multi-step writes. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 18,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Transactions",
+      "type": "practice",
+      "topic": "Transactions",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Transactions within SQLite.",
+      "explanation": "Solve a hands-on task using Transactions and check your understanding. Apply Transactions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the Transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Transactions task?",
+        "options": [
+          "Ignore Transactions and guess the output",
+          "Memorize syntax without testing Transactions",
+          "Use Transactions correctly and verify the result",
+          "Apply Transactions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Transactions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transactions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Transactions and check your understanding. Apply Transactions to a small, concrete problem and verify the result. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 20,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 7,
+      "title": "App integration checkpoint",
+      "type": "quiz",
+      "topic": "App integration",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply App integration within SQLite.",
+      "explanation": "Confirm you understand App integration before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the App integration example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of App integration?",
+        "options": [
+          "App integration: A zero-configuration database stored in a single file inside your app",
+          "Ignore App integration and guess the output",
+          "Memorize syntax without testing App integration",
+          "Apply App integration only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "App integration: A zero-configuration database stored in a single file inside your app"
+      },
+      "hint": "Re-read the lesson on App integration; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand App integration before moving on. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 22,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 8,
+      "title": "Meet Offline sync",
+      "type": "video",
+      "topic": "Offline sync",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Offline sync within SQLite.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Offline sync. A zero-configuration database stored in a single file inside your app.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the Offline sync example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Offline sync?",
+        "options": [
+          "Ignore Offline sync and guess the output",
+          "Memorize syntax without testing Offline sync",
+          "Apply Offline sync only on desktop devices",
+          "Offline sync: A zero-configuration database stored in a single file inside your app"
+        ],
+        "answer": 3,
+        "why": "Offline sync: A zero-configuration database stored in a single file inside your app"
+      },
+      "hint": "Re-read the lesson on Offline sync; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Offline sync. A zero-configuration database stored in a single file inside your app. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 10,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 9,
+      "title": "See Embedded DB work",
+      "type": "simulation",
+      "topic": "Embedded DB",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Embedded DB within SQLite.",
+      "explanation": "Interact with the visual simulation to observe Embedded DB step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the Embedded DB example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Embedded DB simulation demonstrate?",
+        "options": [
+          "Ignore Embedded DB and guess the output",
+          "Use Embedded DB correctly and verify the result",
+          "Memorize syntax without testing Embedded DB",
+          "Apply Embedded DB only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Embedded DB correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Embedded DB; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Embedded DB step by step. Open the Live SQL query runner (toy database) below and observe the behavior. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 12,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 10,
+      "title": "Your first schema example",
+      "type": "live example",
+      "topic": "schema",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply schema within SQLite.",
+      "explanation": "Run and edit a real example of schema in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the schema example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements schema?",
+        "options": [
+          "Ignore schema and guess the output",
+          "Memorize syntax without testing schema",
+          "Apply schema only on desktop devices",
+          "Use schema correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use schema correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on schema; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of schema in the live playground. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 14,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 11,
+      "title": "queries in the real world",
+      "type": "real world",
+      "topic": "queries",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply queries within SQLite.",
+      "explanation": "Connect queries to how real engineering teams use it in production. Android apps, browsers, and desktop tools use SQLite for local offline data.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does queries solve in production?",
+        "options": [
+          "Ignore queries and guess the output",
+          "Use queries correctly and verify the result",
+          "Memorize syntax without testing queries",
+          "Apply queries only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use queries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on queries; look at the key idea example and the simulation.",
+      "solution": "Connect queries to how real engineering teams use it in production. Android apps, browsers, and desktop tools use SQLite for local offline data. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 16,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 12,
+      "title": "Spot the app usage mistake",
+      "type": "bug hunt",
+      "topic": "app usage",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply app usage within SQLite.",
+      "explanation": "Find and fix a classic mistake developers make with app usage. Classic pitfall: Forgetting an index on a frequently filtered column.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the app usage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the app usage example?",
+        "options": [
+          "Ignore app usage and guess the output",
+          "Memorize syntax without testing app usage",
+          "Apply app usage only on desktop devices",
+          "Use app usage correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use app usage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on app usage; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with app usage. Classic pitfall: Forgetting an index on a frequently filtered column. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 18,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Creating tables",
+      "type": "practice",
+      "topic": "Creating tables",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Creating tables within SQLite.",
+      "explanation": "Solve a hands-on task using Creating tables and check your understanding. Apply Creating tables to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the Creating tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Creating tables?",
+        "options": [
+          "Ignore Creating tables and guess the output",
+          "Use Creating tables correctly and verify the result",
+          "Memorize syntax without testing Creating tables",
+          "Apply Creating tables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Creating tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Creating tables; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Creating tables and check your understanding. Apply Creating tables to a small, concrete problem and verify the result. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 20,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 14,
+      "title": "Transactions checkpoint",
+      "type": "quiz",
+      "topic": "Transactions",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Transactions within SQLite.",
+      "explanation": "Confirm you understand Transactions before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the Transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Transactions?",
+        "options": [
+          "Ignore Transactions and guess the output",
+          "Memorize syntax without testing Transactions",
+          "Apply Transactions only on desktop devices",
+          "Transactions: A zero-configuration database stored in a single file inside your app"
+        ],
+        "answer": 3,
+        "why": "Transactions: A zero-configuration database stored in a single file inside your app"
+      },
+      "hint": "Re-read the lesson on Transactions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Transactions before moving on. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 22,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 15,
+      "title": "Meet App integration",
+      "type": "video",
+      "topic": "App integration",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply App integration within SQLite.",
+      "explanation": "Watch the focused concept lesson to build the mental model of App integration. A zero-configuration database stored in a single file inside your app.",
+      "example": {
+        "lang": "text",
+        "code": "sqlite3 app.db 'SELECT * FROM progress;'"
+      },
+      "task": "Try the App integration example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe App integration?",
+        "options": [
+          "Ignore App integration and guess the output",
+          "Memorize syntax without testing App integration",
+          "App integration: A zero-configuration database stored in a single file inside your app",
+          "Apply App integration only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "App integration: A zero-configuration database stored in a single file inside your app"
+      },
+      "hint": "Re-read the lesson on App integration; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of App integration. A zero-configuration database stored in a single file inside your app. sqlite3 app.db 'SELECT * FROM progress;'",
+      "xp": 10,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of App integration?",
+      "options": [
+        "App integration: A zero-configuration database stored in a single file inside your app",
+        "Ignore App integration and guess the output",
+        "Memorize syntax without testing App integration",
+        "Apply App integration only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "App integration: A zero-configuration database stored in a single file inside your app"
+    },
+    {
+      "question": "Which best describes Transactions?",
+      "options": [
+        "Ignore Transactions and guess the output",
+        "Memorize syntax without testing Transactions",
+        "Apply Transactions only on desktop devices",
+        "Transactions: A zero-configuration database stored in a single file inside your app"
+      ],
+      "answer": 3,
+      "why": "Transactions: A zero-configuration database stored in a single file inside your app"
+    }
+  ]
+}

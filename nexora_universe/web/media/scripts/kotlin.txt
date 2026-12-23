@@ -1,0 +1,5 @@
+Concept 67, Kotlin. Modern, null-safe language for Android, backend, and multiplatform.
+Why it matters: Android's preferred language and Spring backend services use Kotlin.
+You'll learn: Syntax, null safety, OOP, Android basics, Data classes, Coroutines, Extension functions.
+Here is Kotlin in action. val name: String? = null, val len = name?.length ?: 0
+Stack, heap & pointer visualizer. After you complete Kotlin, install the next concept: nexora install swift

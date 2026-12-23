@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 70, R. Language and environment built for statistics and data analysis.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Researchers and analysts use R for statistical modeling and plots.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Data analysis, vectors, data frames, plots, Base plotting,  Packages, Statistics.
+
+00:00:15.000 --> 00:00:20.000
+Here is R in action. summary(mtcars); plot(mtcars$wt, mtcars$mpg)
+
+00:00:20.000 --> 00:00:25.000
+Complexity / metrics chart. After you complete R, install the next concept: nexora install dart

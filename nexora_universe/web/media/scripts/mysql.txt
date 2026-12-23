@@ -1,0 +1,5 @@
+Concept 18, MySQL. A widely deployed relational database for web applications.
+Why it matters: WordPress, e-commerce sites, and classic LAMP stacks run on MySQL.
+You'll learn: Schema, queries, indexes, relations, Installation, Data types, CRUD.
+Here is MySQL in action. CREATE TABLE notes (id INT AUTO_INCREMENT PRIMARY KEY, body TEXT);
+Live SQL query runner (toy database). After you complete MySQL, install the next concept: nexora install sqlite

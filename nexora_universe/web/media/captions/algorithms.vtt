@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 26, Algorithms. Step-by-step procedures to solve problems efficiently.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Search, sorting, routing, compression, and recommendations are algorithms.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Sorting, searching, recursion, greedy, DP, graph algos, complexity.
+
+00:00:15.000 --> 00:00:20.000
+Here is Algorithms in action. [38,12,45,7].sort((a,b)=>a-b) // [7,12,38,45]
+
+00:00:20.000 --> 00:00:25.000
+Algorithm & sorting bar visualizer. After you complete Algorithms, install the next concept: nexora install big-o

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 11, Boolean Logic. True/false logic that drives every condition, search filter, and circuit.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: An 'if logged in AND has permission' check is an AND gate in your code.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: AND/OR/NOT, truth tables, gates, AND / OR / NOT, De Morgan's laws, Short-circuit evaluation, Logic gates.
+
+00:00:15.000 --> 00:00:20.000
+Here is Boolean Logic in action. true && false  // false, true || false  // true, !true          // false
+
+00:00:20.000 --> 00:00:25.000
+Boolean logic gate tester. After you complete Boolean Logic, install the next concept: nexora install json-yaml

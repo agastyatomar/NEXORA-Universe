@@ -1,0 +1,605 @@
+{
+  "id": "bootstrap",
+  "seq": 77,
+  "phase": 4,
+  "name": "Bootstrap",
+  "category": "Frontend",
+  "priority": "P3",
+  "plannedLevels": 15,
+  "nextId": "jquery",
+  "nextName": "jQuery",
+  "summary": "Classic component kit for responsive grids and UI widgets.",
+  "whyItMatters": "Admin panels and prototypes use Bootstrap's grid and utility classes.",
+  "tagline": "Classic component kit for responsive grids and UI widgets.",
+  "topics": [
+    "Grid",
+    "components",
+    "utilities",
+    "responsive UI",
+    "Responsive breakpoints",
+    "Theming"
+  ],
+  "objectives": [
+    "Understand Grid",
+    "Understand components",
+    "Understand utilities",
+    "Understand responsive UI",
+    "Understand Responsive breakpoints",
+    "Understand Theming"
+  ],
+  "prerequisites": [
+    "Svelte"
+  ],
+  "codeExample": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+  "simulation": {
+    "type": "css",
+    "title": "Live layout & style sandbox"
+  },
+  "video": {
+    "file": "./media/videos/bootstrap.mp4",
+    "poster": "./media/posters/bootstrap.png",
+    "captions": "./media/captions/bootstrap.vtt",
+    "scriptFile": "./media/scripts/bootstrap.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #77  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Bootstrap",
+        "body": "Classic component kit for responsive grids and UI widgets.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Bootstrap",
+        "body": "Admin panels and prototypes use Bootstrap's grid and utility classes.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Grid",
+          "components",
+          "utilities",
+          "responsive UI",
+          "Responsive breakpoints",
+          "Theming"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Bootstrap in action",
+        "body": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live layout & style sandbox",
+        "body": "After you complete Bootstrap, install the next concept:",
+        "foot": "nexora install jquery"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 77, Bootstrap. Classic component kit for responsive grids and UI widgets."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Admin panels and prototypes use Bootstrap's grid and utility classes."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Grid, components, utilities, responsive UI, Responsive breakpoints, Theming."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Bootstrap in action. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live layout & style sandbox. After you complete Bootstrap, install the next concept: nexora install jquery"
+      }
+    ],
+    "script": "Concept 77, Bootstrap. Classic component kit for responsive grids and UI widgets.\nWhy it matters: Admin panels and prototypes use Bootstrap's grid and utility classes.\nYou'll learn: Grid, components, utilities, responsive UI, Responsive breakpoints, Theming.\nHere is Bootstrap in action. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>\nLive layout & style sandbox. After you complete Bootstrap, install the next concept: nexora install jquery"
+  },
+  "research": [
+    {
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web",
+      "note": "Canonical reference for Bootstrap"
+    },
+    {
+      "title": "web.dev — Learn",
+      "url": "https://web.dev/learn/",
+      "note": "Canonical reference for Bootstrap"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Grid",
+      "type": "video",
+      "topic": "Grid",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Grid within Bootstrap.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Grid. Classic component kit for responsive grids and UI widgets.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the Grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Grid?",
+        "options": [
+          "Ignore Grid and guess the output",
+          "Memorize syntax without testing Grid",
+          "Grid: Classic component kit for responsive grids and UI widgets",
+          "Apply Grid only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Grid: Classic component kit for responsive grids and UI widgets"
+      },
+      "hint": "Re-read the lesson on Grid; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Grid. Classic component kit for responsive grids and UI widgets. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 10,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 2,
+      "title": "See components work",
+      "type": "simulation",
+      "topic": "components",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply components within Bootstrap.",
+      "explanation": "Interact with the visual simulation to observe components step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust components?",
+        "options": [
+          "Use components correctly and verify the result",
+          "Ignore components and guess the output",
+          "Memorize syntax without testing components",
+          "Apply components only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use components correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on components; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe components step by step. Open the Live layout & style sandbox below and observe the behavior. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 12,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 3,
+      "title": "Your first utilities example",
+      "type": "live example",
+      "topic": "utilities",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply utilities within Bootstrap.",
+      "explanation": "Run and edit a real example of utilities in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the utilities example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the utilities example produce?",
+        "options": [
+          "Ignore utilities and guess the output",
+          "Memorize syntax without testing utilities",
+          "Use utilities correctly and verify the result",
+          "Apply utilities only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use utilities correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on utilities; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of utilities in the live playground. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 14,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 4,
+      "title": "responsive UI in the real world",
+      "type": "real world",
+      "topic": "responsive UI",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply responsive UI within Bootstrap.",
+      "explanation": "Connect responsive UI to how real engineering teams use it in production. Admin panels and prototypes use Bootstrap's grid and utility classes.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the responsive UI example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on responsive UI?",
+        "options": [
+          "Use responsive UI correctly and verify the result",
+          "Ignore responsive UI and guess the output",
+          "Memorize syntax without testing responsive UI",
+          "Apply responsive UI only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use responsive UI correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on responsive UI; look at the key idea example and the simulation.",
+      "solution": "Connect responsive UI to how real engineering teams use it in production. Admin panels and prototypes use Bootstrap's grid and utility classes. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 16,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Responsive breakpoints mistake",
+      "type": "bug hunt",
+      "topic": "Responsive breakpoints",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Responsive breakpoints within Bootstrap.",
+      "explanation": "Find and fix a classic mistake developers make with Responsive breakpoints. Classic pitfall: Assuming desktop width and skipping responsive checks.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the Responsive breakpoints example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Responsive breakpoints?",
+        "options": [
+          "Ignore Responsive breakpoints and guess the output",
+          "Memorize syntax without testing Responsive breakpoints",
+          "Use Responsive breakpoints correctly and verify the result",
+          "Apply Responsive breakpoints only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Responsive breakpoints correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Responsive breakpoints; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Responsive breakpoints. Classic pitfall: Assuming desktop width and skipping responsive checks. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 18,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Theming",
+      "type": "practice",
+      "topic": "Theming",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Theming within Bootstrap.",
+      "explanation": "Solve a hands-on task using Theming and check your understanding. Apply Theming to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the Theming example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Theming task?",
+        "options": [
+          "Use Theming correctly and verify the result",
+          "Ignore Theming and guess the output",
+          "Memorize syntax without testing Theming",
+          "Apply Theming only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Theming correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Theming; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Theming and check your understanding. Apply Theming to a small, concrete problem and verify the result. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 20,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 7,
+      "title": "Grid checkpoint",
+      "type": "quiz",
+      "topic": "Grid",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Grid within Bootstrap.",
+      "explanation": "Confirm you understand Grid before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the Grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Grid?",
+        "options": [
+          "Ignore Grid and guess the output",
+          "Memorize syntax without testing Grid",
+          "Grid: Classic component kit for responsive grids and UI widgets",
+          "Apply Grid only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Grid: Classic component kit for responsive grids and UI widgets"
+      },
+      "hint": "Re-read the lesson on Grid; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Grid before moving on. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 22,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 8,
+      "title": "Meet components",
+      "type": "video",
+      "topic": "components",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply components within Bootstrap.",
+      "explanation": "Watch the focused concept lesson to build the mental model of components. Classic component kit for responsive grids and UI widgets.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use components?",
+        "options": [
+          "Ignore components and guess the output",
+          "components: Classic component kit for responsive grids and UI widgets",
+          "Memorize syntax without testing components",
+          "Apply components only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "components: Classic component kit for responsive grids and UI widgets"
+      },
+      "hint": "Re-read the lesson on components; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of components. Classic component kit for responsive grids and UI widgets. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 10,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 9,
+      "title": "See utilities work",
+      "type": "simulation",
+      "topic": "utilities",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply utilities within Bootstrap.",
+      "explanation": "Interact with the visual simulation to observe utilities step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the utilities example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the utilities simulation demonstrate?",
+        "options": [
+          "Ignore utilities and guess the output",
+          "Memorize syntax without testing utilities",
+          "Apply utilities only on desktop devices",
+          "Use utilities correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use utilities correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on utilities; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe utilities step by step. Open the Live layout & style sandbox below and observe the behavior. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 12,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 10,
+      "title": "Your first responsive UI example",
+      "type": "live example",
+      "topic": "responsive UI",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply responsive UI within Bootstrap.",
+      "explanation": "Run and edit a real example of responsive UI in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the responsive UI example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements responsive UI?",
+        "options": [
+          "Ignore responsive UI and guess the output",
+          "Use responsive UI correctly and verify the result",
+          "Memorize syntax without testing responsive UI",
+          "Apply responsive UI only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use responsive UI correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on responsive UI; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of responsive UI in the live playground. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 14,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 11,
+      "title": "Responsive breakpoints in the real world",
+      "type": "real world",
+      "topic": "Responsive breakpoints",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Responsive breakpoints within Bootstrap.",
+      "explanation": "Connect Responsive breakpoints to how real engineering teams use it in production. Admin panels and prototypes use Bootstrap's grid and utility classes.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the Responsive breakpoints example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Responsive breakpoints solve in production?",
+        "options": [
+          "Ignore Responsive breakpoints and guess the output",
+          "Memorize syntax without testing Responsive breakpoints",
+          "Apply Responsive breakpoints only on desktop devices",
+          "Use Responsive breakpoints correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Responsive breakpoints correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Responsive breakpoints; look at the key idea example and the simulation.",
+      "solution": "Connect Responsive breakpoints to how real engineering teams use it in production. Admin panels and prototypes use Bootstrap's grid and utility classes. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 16,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Theming mistake",
+      "type": "bug hunt",
+      "topic": "Theming",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Theming within Bootstrap.",
+      "explanation": "Find and fix a classic mistake developers make with Theming. Classic pitfall: Mutating state directly instead of updating it immutably.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the Theming example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Theming example?",
+        "options": [
+          "Ignore Theming and guess the output",
+          "Use Theming correctly and verify the result",
+          "Memorize syntax without testing Theming",
+          "Apply Theming only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Theming correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Theming; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Theming. Classic pitfall: Mutating state directly instead of updating it immutably. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 18,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Grid",
+      "type": "practice",
+      "topic": "Grid",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Grid within Bootstrap.",
+      "explanation": "Solve a hands-on task using Grid and check your understanding. Apply Grid to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the Grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Grid?",
+        "options": [
+          "Ignore Grid and guess the output",
+          "Memorize syntax without testing Grid",
+          "Apply Grid only on desktop devices",
+          "Use Grid correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Grid correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Grid; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Grid and check your understanding. Apply Grid to a small, concrete problem and verify the result. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 20,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 14,
+      "title": "components checkpoint",
+      "type": "quiz",
+      "topic": "components",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply components within Bootstrap.",
+      "explanation": "Confirm you understand components before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes components?",
+        "options": [
+          "Ignore components and guess the output",
+          "components: Classic component kit for responsive grids and UI widgets",
+          "Memorize syntax without testing components",
+          "Apply components only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "components: Classic component kit for responsive grids and UI widgets"
+      },
+      "hint": "Re-read the lesson on components; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand components before moving on. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 22,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 15,
+      "title": "Meet utilities",
+      "type": "video",
+      "topic": "utilities",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply utilities within Bootstrap.",
+      "explanation": "Watch the focused concept lesson to build the mental model of utilities. Classic component kit for responsive grids and UI widgets.",
+      "example": {
+        "lang": "text",
+        "code": "<div class=\"row\"><div class=\"col-md-6\">Half</div></div>"
+      },
+      "task": "Try the utilities example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe utilities?",
+        "options": [
+          "utilities: Classic component kit for responsive grids and UI widgets",
+          "Ignore utilities and guess the output",
+          "Memorize syntax without testing utilities",
+          "Apply utilities only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "utilities: Classic component kit for responsive grids and UI widgets"
+      },
+      "hint": "Re-read the lesson on utilities; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of utilities. Classic component kit for responsive grids and UI widgets. <div class=\"row\"><div class=\"col-md-6\">Half</div></div>",
+      "xp": 10,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Grid?",
+      "options": [
+        "Ignore Grid and guess the output",
+        "Memorize syntax without testing Grid",
+        "Grid: Classic component kit for responsive grids and UI widgets",
+        "Apply Grid only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Grid: Classic component kit for responsive grids and UI widgets"
+    },
+    {
+      "question": "Which best describes components?",
+      "options": [
+        "Ignore components and guess the output",
+        "components: Classic component kit for responsive grids and UI widgets",
+        "Memorize syntax without testing components",
+        "Apply components only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "components: Classic component kit for responsive grids and UI widgets"
+    }
+  ]
+}

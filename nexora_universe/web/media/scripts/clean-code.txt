@@ -1,0 +1,5 @@
+Concept 59, Clean Code & Refactoring. Write code humans can read, change, and trust.
+Why it matters: Clear names and small functions cut bugs and onboarding time.
+You'll learn: Naming, functions, smells, refactors, Small functions, Comments, DRY.
+Here is Clean Code & Refactoring in action. function calculateTotal(items) { /* one clear job */ }
+Error trace & breakpoint walkthrough. After you complete Clean Code & Refactoring, install the next concept: nexora install build-projects

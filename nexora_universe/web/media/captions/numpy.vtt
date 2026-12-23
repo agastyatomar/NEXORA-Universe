@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 95, NumPy. Fast numeric arrays and vectorized math for Python.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: All scientific Python libraries build on NumPy's ndarray.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Arrays, operations, broadcasting, ndarray, Vectorization, Indexing, Linear algebra.
+
+00:00:15.000 --> 00:00:20.000
+Here is NumPy in action. import numpy as np, a = np.array([1,2,3]) * 2  # [2,4,6]
+
+00:00:20.000 --> 00:00:25.000
+Complexity / metrics chart. After you complete NumPy, install the next concept: nexora install pandas

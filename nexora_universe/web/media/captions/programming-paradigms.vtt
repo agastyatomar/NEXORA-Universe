@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 84, Programming Paradigms. Different ways to structure programs: OOP, functional, procedural, event-driven.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Choosing the right paradigm simplifies state, concurrency, and reuse.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: OOP, functional, procedural, event-driven, Object-oriented, Declarative, Choosing a paradigm.
+
+00:00:15.000 --> 00:00:20.000
+Here is Programming Paradigms in action. OOP: objects · FP: pure functions · Event-driven: reactions
+
+00:00:20.000 --> 00:00:25.000
+Structured data inspector. After you complete Programming Paradigms, install the next concept: nexora install grpc

@@ -1,0 +1,1081 @@
+{
+  "id": "interview-prep",
+  "seq": 111,
+  "phase": 4,
+  "name": "Interview Prep (Coding)",
+  "category": "Career",
+  "priority": "P2",
+  "plannedLevels": 30,
+  "nextId": "open-source",
+  "nextName": "Open Source & Collaboration",
+  "summary": "Practice algorithmic patterns and clear communication for interviews.",
+  "whyItMatters": "Coding interviews test arrays, trees, graphs, DP, and reasoning.",
+  "tagline": "Practice algorithmic patterns and clear communication for interviews.",
+  "topics": [
+    "Patterns",
+    "DSA drills",
+    "explanations",
+    "Arrays/two pointers",
+    "Sliding window",
+    "Trees",
+    "Graphs",
+    "DP",
+    "Complexity talk"
+  ],
+  "objectives": [
+    "Understand Patterns",
+    "Understand DSA drills",
+    "Understand explanations",
+    "Understand Arrays/two pointers",
+    "Understand Sliding window",
+    "Understand Trees"
+  ],
+  "prerequisites": [
+    "MATLAB/Octave Basics"
+  ],
+  "codeExample": "Clarify → Plan → Code → Test → Optimize",
+  "simulation": {
+    "type": "sort",
+    "title": "Algorithm & sorting bar visualizer"
+  },
+  "video": {
+    "file": "./media/videos/interview-prep.mp4",
+    "poster": "./media/posters/interview-prep.png",
+    "captions": "./media/captions/interview-prep.vtt",
+    "scriptFile": "./media/scripts/interview-prep.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #111  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Interview Prep (Coding)",
+        "body": "Practice algorithmic patterns and clear communication for interviews.",
+        "foot": "30 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Interview Prep (Coding)",
+        "body": "Coding interviews test arrays, trees, graphs, DP, and reasoning.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Patterns",
+          "DSA drills",
+          "explanations",
+          "Arrays/two pointers",
+          "Sliding window",
+          "Trees",
+          "Graphs"
+        ],
+        "foot": "Study one concept at a time · 30 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Interview Prep (Coding) in action",
+        "body": "Clarify → Plan → Code → Test → Optimize",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Algorithm & sorting bar visualizer",
+        "body": "After you complete Interview Prep (Coding), install the next concept:",
+        "foot": "nexora install open-source"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 111, Interview Prep (Coding). Practice algorithmic patterns and clear communication for interviews."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Coding interviews test arrays, trees, graphs, DP, and reasoning."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Patterns, DSA drills, explanations, Arrays/two pointers, Sliding window, Trees, Graphs."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Interview Prep (Coding) in action. Clarify → Plan → Code → Test → Optimize"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Algorithm & sorting bar visualizer. After you complete Interview Prep (Coding), install the next concept: nexora install open-source"
+      }
+    ],
+    "script": "Concept 111, Interview Prep (Coding). Practice algorithmic patterns and clear communication for interviews.\nWhy it matters: Coding interviews test arrays, trees, graphs, DP, and reasoning.\nYou'll learn: Patterns, DSA drills, explanations, Arrays/two pointers, Sliding window, Trees, Graphs.\nHere is Interview Prep (Coding) in action. Clarify → Plan → Code → Test → Optimize\nAlgorithm & sorting bar visualizer. After you complete Interview Prep (Coding), install the next concept: nexora install open-source"
+  },
+  "research": [
+    {
+      "title": "GitHub Docs — Collaborate",
+      "url": "https://docs.github.com/en/get-started",
+      "note": "Canonical reference for Interview Prep (Coding)"
+    },
+    {
+      "title": "MDN — Getting started with the Web",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started",
+      "note": "Canonical reference for Interview Prep (Coding)"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Patterns",
+      "type": "video",
+      "topic": "Patterns",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Patterns within Interview Prep (Coding).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Patterns. Practice algorithmic patterns and clear communication for interviews.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Patterns example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Patterns?",
+        "options": [
+          "Patterns: Practice algorithmic patterns and clear communication for interviews",
+          "Ignore Patterns and guess the output",
+          "Memorize syntax without testing Patterns",
+          "Apply Patterns only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Patterns: Practice algorithmic patterns and clear communication for interviews"
+      },
+      "hint": "Re-read the lesson on Patterns; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Patterns. Practice algorithmic patterns and clear communication for interviews. Clarify → Plan → Code → Test → Optimize",
+      "xp": 10,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 2,
+      "title": "See DSA drills work",
+      "type": "simulation",
+      "topic": "DSA drills",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply DSA drills within Interview Prep (Coding).",
+      "explanation": "Interact with the visual simulation to observe DSA drills step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the DSA drills example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust DSA drills?",
+        "options": [
+          "Ignore DSA drills and guess the output",
+          "Memorize syntax without testing DSA drills",
+          "Use DSA drills correctly and verify the result",
+          "Apply DSA drills only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use DSA drills correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DSA drills; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe DSA drills step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. Clarify → Plan → Code → Test → Optimize",
+      "xp": 12,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 3,
+      "title": "Your first explanations example",
+      "type": "live example",
+      "topic": "explanations",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply explanations within Interview Prep (Coding).",
+      "explanation": "Run and edit a real example of explanations in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the explanations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the explanations example produce?",
+        "options": [
+          "Use explanations correctly and verify the result",
+          "Ignore explanations and guess the output",
+          "Memorize syntax without testing explanations",
+          "Apply explanations only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use explanations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on explanations; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of explanations in the live playground. Clarify → Plan → Code → Test → Optimize",
+      "xp": 14,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 4,
+      "title": "Arrays/two pointers in the real world",
+      "type": "real world",
+      "topic": "Arrays/two pointers",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays/two pointers within Interview Prep (Coding).",
+      "explanation": "Connect Arrays/two pointers to how real engineering teams use it in production. Coding interviews test arrays, trees, graphs, DP, and reasoning.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Arrays/two pointers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Arrays/two pointers?",
+        "options": [
+          "Ignore Arrays/two pointers and guess the output",
+          "Memorize syntax without testing Arrays/two pointers",
+          "Use Arrays/two pointers correctly and verify the result",
+          "Apply Arrays/two pointers only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Arrays/two pointers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays/two pointers; look at the key idea example and the simulation.",
+      "solution": "Connect Arrays/two pointers to how real engineering teams use it in production. Coding interviews test arrays, trees, graphs, DP, and reasoning. Clarify → Plan → Code → Test → Optimize",
+      "xp": 16,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Sliding window mistake",
+      "type": "bug hunt",
+      "topic": "Sliding window",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Sliding window within Interview Prep (Coding).",
+      "explanation": "Find and fix a classic mistake developers make with Sliding window. Classic pitfall: Not testing the solution before submitting.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Sliding window example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Sliding window?",
+        "options": [
+          "Use Sliding window correctly and verify the result",
+          "Ignore Sliding window and guess the output",
+          "Memorize syntax without testing Sliding window",
+          "Apply Sliding window only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Sliding window correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Sliding window; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Sliding window. Classic pitfall: Not testing the solution before submitting. Clarify → Plan → Code → Test → Optimize",
+      "xp": 18,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Trees",
+      "type": "practice",
+      "topic": "Trees",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Trees within Interview Prep (Coding).",
+      "explanation": "Solve a hands-on task using Trees and check your understanding. Apply Trees to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Trees example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Trees task?",
+        "options": [
+          "Ignore Trees and guess the output",
+          "Memorize syntax without testing Trees",
+          "Use Trees correctly and verify the result",
+          "Apply Trees only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Trees correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Trees; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Trees and check your understanding. Apply Trees to a small, concrete problem and verify the result. Clarify → Plan → Code → Test → Optimize",
+      "xp": 20,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 7,
+      "title": "Graphs checkpoint",
+      "type": "quiz",
+      "topic": "Graphs",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Graphs within Interview Prep (Coding).",
+      "explanation": "Confirm you understand Graphs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Graphs?",
+        "options": [
+          "Graphs: Practice algorithmic patterns and clear communication for interviews",
+          "Ignore Graphs and guess the output",
+          "Memorize syntax without testing Graphs",
+          "Apply Graphs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Graphs: Practice algorithmic patterns and clear communication for interviews"
+      },
+      "hint": "Re-read the lesson on Graphs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Graphs before moving on. Clarify → Plan → Code → Test → Optimize",
+      "xp": 22,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 8,
+      "title": "Meet DP",
+      "type": "video",
+      "topic": "DP",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply DP within Interview Prep (Coding).",
+      "explanation": "Watch the focused concept lesson to build the mental model of DP. Practice algorithmic patterns and clear communication for interviews.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the DP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use DP?",
+        "options": [
+          "Ignore DP and guess the output",
+          "Memorize syntax without testing DP",
+          "Apply DP only on desktop devices",
+          "DP: Practice algorithmic patterns and clear communication for interviews"
+        ],
+        "answer": 3,
+        "why": "DP: Practice algorithmic patterns and clear communication for interviews"
+      },
+      "hint": "Re-read the lesson on DP; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of DP. Practice algorithmic patterns and clear communication for interviews. Clarify → Plan → Code → Test → Optimize",
+      "xp": 10,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 9,
+      "title": "See Complexity talk work",
+      "type": "simulation",
+      "topic": "Complexity talk",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Complexity talk within Interview Prep (Coding).",
+      "explanation": "Interact with the visual simulation to observe Complexity talk step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Complexity talk example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Complexity talk simulation demonstrate?",
+        "options": [
+          "Ignore Complexity talk and guess the output",
+          "Use Complexity talk correctly and verify the result",
+          "Memorize syntax without testing Complexity talk",
+          "Apply Complexity talk only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Complexity talk correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Complexity talk; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Complexity talk step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. Clarify → Plan → Code → Test → Optimize",
+      "xp": 12,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 10,
+      "title": "Your first Patterns example",
+      "type": "live example",
+      "topic": "Patterns",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Patterns within Interview Prep (Coding).",
+      "explanation": "Run and edit a real example of Patterns in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Patterns example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Patterns?",
+        "options": [
+          "Ignore Patterns and guess the output",
+          "Memorize syntax without testing Patterns",
+          "Apply Patterns only on desktop devices",
+          "Use Patterns correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Patterns correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Patterns; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Patterns in the live playground. Clarify → Plan → Code → Test → Optimize",
+      "xp": 14,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 11,
+      "title": "DSA drills in the real world",
+      "type": "real world",
+      "topic": "DSA drills",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply DSA drills within Interview Prep (Coding).",
+      "explanation": "Connect DSA drills to how real engineering teams use it in production. Coding interviews test arrays, trees, graphs, DP, and reasoning.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the DSA drills example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does DSA drills solve in production?",
+        "options": [
+          "Ignore DSA drills and guess the output",
+          "Use DSA drills correctly and verify the result",
+          "Memorize syntax without testing DSA drills",
+          "Apply DSA drills only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use DSA drills correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DSA drills; look at the key idea example and the simulation.",
+      "solution": "Connect DSA drills to how real engineering teams use it in production. Coding interviews test arrays, trees, graphs, DP, and reasoning. Clarify → Plan → Code → Test → Optimize",
+      "xp": 16,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 12,
+      "title": "Spot the explanations mistake",
+      "type": "bug hunt",
+      "topic": "explanations",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply explanations within Interview Prep (Coding).",
+      "explanation": "Find and fix a classic mistake developers make with explanations. Classic pitfall:  memorizing without building.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the explanations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the explanations example?",
+        "options": [
+          "Ignore explanations and guess the output",
+          "Memorize syntax without testing explanations",
+          "Apply explanations only on desktop devices",
+          "Use explanations correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use explanations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on explanations; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with explanations. Classic pitfall:  memorizing without building. Clarify → Plan → Code → Test → Optimize",
+      "xp": 18,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Arrays/two pointers",
+      "type": "practice",
+      "topic": "Arrays/two pointers",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Arrays/two pointers within Interview Prep (Coding).",
+      "explanation": "Solve a hands-on task using Arrays/two pointers and check your understanding. Apply Arrays/two pointers to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Arrays/two pointers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Arrays/two pointers?",
+        "options": [
+          "Ignore Arrays/two pointers and guess the output",
+          "Use Arrays/two pointers correctly and verify the result",
+          "Memorize syntax without testing Arrays/two pointers",
+          "Apply Arrays/two pointers only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Arrays/two pointers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays/two pointers; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Arrays/two pointers and check your understanding. Apply Arrays/two pointers to a small, concrete problem and verify the result. Clarify → Plan → Code → Test → Optimize",
+      "xp": 20,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 14,
+      "title": "Sliding window checkpoint",
+      "type": "quiz",
+      "topic": "Sliding window",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Sliding window within Interview Prep (Coding).",
+      "explanation": "Confirm you understand Sliding window before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Sliding window example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Sliding window?",
+        "options": [
+          "Ignore Sliding window and guess the output",
+          "Memorize syntax without testing Sliding window",
+          "Apply Sliding window only on desktop devices",
+          "Sliding window: Practice algorithmic patterns and clear communication for interviews"
+        ],
+        "answer": 3,
+        "why": "Sliding window: Practice algorithmic patterns and clear communication for interviews"
+      },
+      "hint": "Re-read the lesson on Sliding window; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Sliding window before moving on. Clarify → Plan → Code → Test → Optimize",
+      "xp": 22,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 15,
+      "title": "Meet Trees",
+      "type": "video",
+      "topic": "Trees",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Trees within Interview Prep (Coding).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Trees. Practice algorithmic patterns and clear communication for interviews.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Trees example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Trees?",
+        "options": [
+          "Ignore Trees and guess the output",
+          "Memorize syntax without testing Trees",
+          "Trees: Practice algorithmic patterns and clear communication for interviews",
+          "Apply Trees only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Trees: Practice algorithmic patterns and clear communication for interviews"
+      },
+      "hint": "Re-read the lesson on Trees; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Trees. Practice algorithmic patterns and clear communication for interviews. Clarify → Plan → Code → Test → Optimize",
+      "xp": 10,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 16,
+      "title": "See Graphs work",
+      "type": "simulation",
+      "topic": "Graphs",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Graphs within Interview Prep (Coding).",
+      "explanation": "Interact with the visual simulation to observe Graphs step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Graphs?",
+        "options": [
+          "Use Graphs correctly and verify the result",
+          "Ignore Graphs and guess the output",
+          "Memorize syntax without testing Graphs",
+          "Apply Graphs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Graphs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Graphs; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Graphs step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. Clarify → Plan → Code → Test → Optimize",
+      "xp": 12,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 17,
+      "title": "Your first DP example",
+      "type": "live example",
+      "topic": "DP",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply DP within Interview Prep (Coding).",
+      "explanation": "Run and edit a real example of DP in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the DP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the DP result?",
+        "options": [
+          "Ignore DP and guess the output",
+          "Memorize syntax without testing DP",
+          "Use DP correctly and verify the result",
+          "Apply DP only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use DP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DP; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of DP in the live playground. Clarify → Plan → Code → Test → Optimize",
+      "xp": 14,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 18,
+      "title": "Complexity talk in the real world",
+      "type": "real world",
+      "topic": "Complexity talk",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Complexity talk within Interview Prep (Coding).",
+      "explanation": "Connect Complexity talk to how real engineering teams use it in production. Coding interviews test arrays, trees, graphs, DP, and reasoning.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Complexity talk example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Complexity talk commonly used?",
+        "options": [
+          "Use Complexity talk correctly and verify the result",
+          "Ignore Complexity talk and guess the output",
+          "Memorize syntax without testing Complexity talk",
+          "Apply Complexity talk only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Complexity talk correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Complexity talk; look at the key idea example and the simulation.",
+      "solution": "Connect Complexity talk to how real engineering teams use it in production. Coding interviews test arrays, trees, graphs, DP, and reasoning. Clarify → Plan → Code → Test → Optimize",
+      "xp": 16,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Patterns mistake",
+      "type": "bug hunt",
+      "topic": "Patterns",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Patterns within Interview Prep (Coding).",
+      "explanation": "Find and fix a classic mistake developers make with Patterns. Classic pitfall: Skipping documentation and communication.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Patterns example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Patterns mistake?",
+        "options": [
+          "Ignore Patterns and guess the output",
+          "Memorize syntax without testing Patterns",
+          "Use Patterns correctly and verify the result",
+          "Apply Patterns only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Patterns correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Patterns; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Patterns. Classic pitfall: Skipping documentation and communication. Clarify → Plan → Code → Test → Optimize",
+      "xp": 18,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 20,
+      "title": "Practice: DSA drills",
+      "type": "practice",
+      "topic": "DSA drills",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply DSA drills within Interview Prep (Coding).",
+      "explanation": "Solve a hands-on task using DSA drills and check your understanding. Apply DSA drills to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the DSA drills example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your DSA drills solution?",
+        "options": [
+          "Use DSA drills correctly and verify the result",
+          "Ignore DSA drills and guess the output",
+          "Memorize syntax without testing DSA drills",
+          "Apply DSA drills only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use DSA drills correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DSA drills; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using DSA drills and check your understanding. Apply DSA drills to a small, concrete problem and verify the result. Clarify → Plan → Code → Test → Optimize",
+      "xp": 20,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 21,
+      "title": "explanations checkpoint",
+      "type": "quiz",
+      "topic": "explanations",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply explanations within Interview Prep (Coding).",
+      "explanation": "Confirm you understand explanations before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the explanations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about explanations is true?",
+        "options": [
+          "Ignore explanations and guess the output",
+          "Memorize syntax without testing explanations",
+          "explanations: Practice algorithmic patterns and clear communication for interviews",
+          "Apply explanations only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "explanations: Practice algorithmic patterns and clear communication for interviews"
+      },
+      "hint": "Re-read the lesson on explanations; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand explanations before moving on. Clarify → Plan → Code → Test → Optimize",
+      "xp": 22,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 22,
+      "title": "Meet Arrays/two pointers",
+      "type": "video",
+      "topic": "Arrays/two pointers",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays/two pointers within Interview Prep (Coding).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Arrays/two pointers. Practice algorithmic patterns and clear communication for interviews.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Arrays/two pointers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Arrays/two pointers?",
+        "options": [
+          "Ignore Arrays/two pointers and guess the output",
+          "Arrays/two pointers: Practice algorithmic patterns and clear communication for interviews",
+          "Memorize syntax without testing Arrays/two pointers",
+          "Apply Arrays/two pointers only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Arrays/two pointers: Practice algorithmic patterns and clear communication for interviews"
+      },
+      "hint": "Re-read the lesson on Arrays/two pointers; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Arrays/two pointers. Practice algorithmic patterns and clear communication for interviews. Clarify → Plan → Code → Test → Optimize",
+      "xp": 10,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 23,
+      "title": "See Sliding window work",
+      "type": "simulation",
+      "topic": "Sliding window",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Sliding window within Interview Prep (Coding).",
+      "explanation": "Interact with the visual simulation to observe Sliding window step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Sliding window example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Sliding window?",
+        "options": [
+          "Ignore Sliding window and guess the output",
+          "Memorize syntax without testing Sliding window",
+          "Apply Sliding window only on desktop devices",
+          "Use Sliding window correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Sliding window correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Sliding window; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Sliding window step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. Clarify → Plan → Code → Test → Optimize",
+      "xp": 12,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 24,
+      "title": "Your first Trees example",
+      "type": "live example",
+      "topic": "Trees",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Trees within Interview Prep (Coding).",
+      "explanation": "Run and edit a real example of Trees in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Trees example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Trees example produce?",
+        "options": [
+          "Ignore Trees and guess the output",
+          "Use Trees correctly and verify the result",
+          "Memorize syntax without testing Trees",
+          "Apply Trees only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Trees correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Trees; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Trees in the live playground. Clarify → Plan → Code → Test → Optimize",
+      "xp": 14,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 25,
+      "title": "Graphs in the real world",
+      "type": "real world",
+      "topic": "Graphs",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Graphs within Interview Prep (Coding).",
+      "explanation": "Connect Graphs to how real engineering teams use it in production. Coding interviews test arrays, trees, graphs, DP, and reasoning.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Graphs?",
+        "options": [
+          "Ignore Graphs and guess the output",
+          "Memorize syntax without testing Graphs",
+          "Apply Graphs only on desktop devices",
+          "Use Graphs correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Graphs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Graphs; look at the key idea example and the simulation.",
+      "solution": "Connect Graphs to how real engineering teams use it in production. Coding interviews test arrays, trees, graphs, DP, and reasoning. Clarify → Plan → Code → Test → Optimize",
+      "xp": 16,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 26,
+      "title": "Spot the DP mistake",
+      "type": "bug hunt",
+      "topic": "DP",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply DP within Interview Prep (Coding).",
+      "explanation": "Find and fix a classic mistake developers make with DP. Classic pitfall: Not testing the solution before submitting.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the DP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles DP?",
+        "options": [
+          "Ignore DP and guess the output",
+          "Use DP correctly and verify the result",
+          "Memorize syntax without testing DP",
+          "Apply DP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use DP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DP; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with DP. Classic pitfall: Not testing the solution before submitting. Clarify → Plan → Code → Test → Optimize",
+      "xp": 18,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Complexity talk",
+      "type": "practice",
+      "topic": "Complexity talk",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Complexity talk within Interview Prep (Coding).",
+      "explanation": "Solve a hands-on task using Complexity talk and check your understanding. Apply Complexity talk to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Complexity talk example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Complexity talk task?",
+        "options": [
+          "Ignore Complexity talk and guess the output",
+          "Memorize syntax without testing Complexity talk",
+          "Apply Complexity talk only on desktop devices",
+          "Use Complexity talk correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Complexity talk correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Complexity talk; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Complexity talk and check your understanding. Apply Complexity talk to a small, concrete problem and verify the result. Clarify → Plan → Code → Test → Optimize",
+      "xp": 20,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 28,
+      "title": "Patterns checkpoint",
+      "type": "quiz",
+      "topic": "Patterns",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Patterns within Interview Prep (Coding).",
+      "explanation": "Confirm you understand Patterns before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the Patterns example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Patterns?",
+        "options": [
+          "Ignore Patterns and guess the output",
+          "Patterns: Practice algorithmic patterns and clear communication for interviews",
+          "Memorize syntax without testing Patterns",
+          "Apply Patterns only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Patterns: Practice algorithmic patterns and clear communication for interviews"
+      },
+      "hint": "Re-read the lesson on Patterns; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Patterns before moving on. Clarify → Plan → Code → Test → Optimize",
+      "xp": 22,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 29,
+      "title": "Meet DSA drills",
+      "type": "video",
+      "topic": "DSA drills",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply DSA drills within Interview Prep (Coding).",
+      "explanation": "Watch the focused concept lesson to build the mental model of DSA drills. Practice algorithmic patterns and clear communication for interviews.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the DSA drills example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use DSA drills?",
+        "options": [
+          "DSA drills: Practice algorithmic patterns and clear communication for interviews",
+          "Ignore DSA drills and guess the output",
+          "Memorize syntax without testing DSA drills",
+          "Apply DSA drills only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "DSA drills: Practice algorithmic patterns and clear communication for interviews"
+      },
+      "hint": "Re-read the lesson on DSA drills; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of DSA drills. Practice algorithmic patterns and clear communication for interviews. Clarify → Plan → Code → Test → Optimize",
+      "xp": 10,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 30,
+      "title": "See explanations work",
+      "type": "simulation",
+      "topic": "explanations",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply explanations within Interview Prep (Coding).",
+      "explanation": "Interact with the visual simulation to observe explanations step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Clarify → Plan → Code → Test → Optimize"
+      },
+      "task": "Try the explanations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the explanations simulation demonstrate?",
+        "options": [
+          "Ignore explanations and guess the output",
+          "Memorize syntax without testing explanations",
+          "Use explanations correctly and verify the result",
+          "Apply explanations only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use explanations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on explanations; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe explanations step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. Clarify → Plan → Code → Test → Optimize",
+      "xp": 12,
+      "commonMistake": " memorizing without building"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Graphs?",
+      "options": [
+        "Graphs: Practice algorithmic patterns and clear communication for interviews",
+        "Ignore Graphs and guess the output",
+        "Memorize syntax without testing Graphs",
+        "Apply Graphs only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Graphs: Practice algorithmic patterns and clear communication for interviews"
+    },
+    {
+      "question": "Which best describes Sliding window?",
+      "options": [
+        "Ignore Sliding window and guess the output",
+        "Memorize syntax without testing Sliding window",
+        "Apply Sliding window only on desktop devices",
+        "Sliding window: Practice algorithmic patterns and clear communication for interviews"
+      ],
+      "answer": 3,
+      "why": "Sliding window: Practice algorithmic patterns and clear communication for interviews"
+    },
+    {
+      "question": "Which statement about explanations is true?",
+      "options": [
+        "Ignore explanations and guess the output",
+        "Memorize syntax without testing explanations",
+        "explanations: Practice algorithmic patterns and clear communication for interviews",
+        "Apply explanations only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "explanations: Practice algorithmic patterns and clear communication for interviews"
+    },
+    {
+      "question": "What is a key property of Patterns?",
+      "options": [
+        "Ignore Patterns and guess the output",
+        "Patterns: Practice algorithmic patterns and clear communication for interviews",
+        "Memorize syntax without testing Patterns",
+        "Apply Patterns only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Patterns: Practice algorithmic patterns and clear communication for interviews"
+    }
+  ]
+}

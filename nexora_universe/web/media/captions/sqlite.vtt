@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 19, SQLite. A zero-configuration database stored in a single file inside your app.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Android apps, browsers, and desktop tools use SQLite for local offline data.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Embedded DB, schema, queries, app usage, Creating tables, Transactions, App integration.
+
+00:00:15.000 --> 00:00:20.000
+Here is SQLite in action. sqlite3 app.db 'SELECT * FROM progress;'
+
+00:00:20.000 --> 00:00:25.000
+Live SQL query runner (toy database). After you complete SQLite, install the next concept: nexora install nodejs

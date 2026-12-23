@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 5, JavaScript. The language that makes web pages interactive and runs on servers too.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Button clicks, live search, animations, and API calls are all JavaScript.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Basics to advanced, DOM, events, async, ES6+, modules, APIs.
+
+00:00:15.000 --> 00:00:20.000
+Here is JavaScript in action. const name = 'NEXORA';, console.log(`Hello, ${name}!`);
+
+00:00:20.000 --> 00:00:25.000
+Live JavaScript runner. After you complete JavaScript, install the next concept: nexora install devtools

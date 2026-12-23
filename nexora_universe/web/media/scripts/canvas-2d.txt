@@ -1,0 +1,5 @@
+Concept 57, Canvas 2D. Draw graphics, charts, and animations directly in the browser.
+Why it matters: Games, visualizers, and image editors render onto a 2D canvas.
+You'll learn: Drawing, animation, interaction, Coordinates, Shapes, Colors, Text.
+Here is Canvas 2D in action. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);
+Algorithm & sorting bar visualizer. After you complete Canvas 2D, install the next concept: nexora install web-animation

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 21, Express.js. Minimal Node.js framework for routing, middleware, and REST APIs.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Most Node REST services start with Express routes and middleware chains.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Routing, middleware, REST APIs, auth basics, errors, Request/response, REST endpoints.
+
+00:00:15.000 --> 00:00:20.000
+Here is Express.js in action. app.get('/api/levels', (req, res) => res.json(levels));
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete Express.js, install the next concept: nexora install http-apis

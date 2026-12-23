@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 69, Scala. Combines object-oriented and functional programming on the JVM.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Data pipelines with Spark are written in Scala.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: FP + JVM basics, Immutability, Case classes, Collections, Pattern matching, FP + OOP.
+
+00:00:15.000 --> 00:00:20.000
+Here is Scala in action. val evens = nums.filter(_ % 2 == 0).map(_ * 2)
+
+00:00:20.000 --> 00:00:25.000
+Live JavaScript runner. After you complete Scala, install the next concept: nexora install r

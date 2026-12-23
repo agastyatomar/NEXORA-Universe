@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-0f766e)](LICENSE)
 [![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux%20%7C%20Android%20%7C%20iOS%20%7C%20PWA-0f766e)](README.md)
 
-**NEXORA Universe** is a local-first, offline-ready learning platform for **every computer concept**: 120+ languages & technologies, 2,797+ planned levels, short video lessons, live runnable examples, real simulations (packets, sorting, requests, memory), charts, practice missions, and a hand-crafted UI that feels like a tool built by engineers, not a template.
+**NEXORA Universe** is a local-first, offline-ready learning platform for **every computer concept**: 120 languages & technologies, **2,797 complete levels**, **120 real MP4 lesson videos** (with posters, captions, and narration scripts), live runnable examples, **20 interactive simulations** (packets, sorting, bits, logic gates, SQL, regex, complexity charts, memory, security), research links to primary docs, practice missions, and a hand-crafted UI that feels like a tool built by engineers, not a template.
 
 It works **everywhere** — Mac, Windows, Linux, Android, iOS, and any modern browser as an installable **PWA**. It is built for **first-time learners** and **professional developers / IDE power users** alike.
 
@@ -114,21 +114,29 @@ The service worker caches the app shell so it is **offline-ready**. All learning
 | `nexora setup --phase 1` | Optional bulk install of a phase (`1`, `2`, `3`, `4`, or `all`) |
 | `nexora --version` | Show version |
 
-Local HTTP API (only when serving on `127.0.0.1`): `GET /data/state.json`, `POST /api/complete`, `POST /api/install`, `POST /api/install-next` — so buttons in the UI perform real installs on disk.
+Local HTTP API (only when serving on `127.0.0.1`): `GET /data/state.json`, `GET /api/concept/<id>`, `POST /api/complete`, `POST /api/install`, `POST /api/install-next`, `POST /api/level-done` — so buttons in the UI perform real installs and level progress on disk.
 
 ---
 
 ## ✨ What you get
 
-- **Short video lessons** — focused explanations of the *why* and *how*, not walls of text.
+### Every one of the 120 concepts ships complete — nothing is a placeholder
+
+Open any concept (`#/learn/<id>`) and you get five full tabs:
+
+| Tab | What's inside |
+|---|---|
+| **🎬 Video lesson** | A real 25-second H.264 MP4 (5 chapters: concept, why it matters, roadmap, key example, next step), poster image, WebVTT captions, downloadable MP4, optional voice narration, clickable chapter timeline, and full written narration script. |
+| **🗂️ Levels** | Every planned level (6–90 per concept, **2,797 total**) with a topic, format (video / simulation / live example / real world / bug hunt / practice / quiz), objective, explanation, runnable example, hands-on task, graded quick check, hint, solution, XP, and common mistake. Progress and XP save on disk. |
+| **⚡ Live lab** | An interactive simulation matched to the concept: Browser → DNS → Server request flow, Bubble Sort bars, bit toggler, logic-gate truth table, live SQL runner, regex tester, Big-O growth chart, HTML/CSS/JS sandbox, memory/security/Git/terminal/mobile step flows, and more. |
+| **📚 Research** | Curated links to canonical primary docs, RFCs, standards, and free courses (219 links across the catalog), plus an engineer's research method and a complete topic dossier. |
+| **✅ Checkpoint** | Concept quiz, one-click **Mark concept complete ✓**, and the exact next install command. |
+
 - **Live code playground** — real editable JavaScript / HTML with instant output (edit, break, fix).
-- **Real simulations** — watch a web request travel Browser → DNS → Server, watch Bubble Sort step-by-step with bars, and more.
-- **Charts & visualizers** — make complexity, memory, data, and system flows visible.
-- **Practice missions & checkpoints** — quizzes, bug hunts, and hands-on drills.
 - **Learning paths** — Absolute Beginner, Web Developer, CS Foundations, Backend/APIs, Pro/Interview.
 - **120 concepts in 4 phases** — Basic → Intermediate → Advanced → Professional.
 - **Hand-crafted UI** — calm, readable, light/dark themes, responsive from phone to desktop, no generic AI template look.
-- **Local-first & offline-ready PWA** — works on your machine; no account, no lock-in.
+- **Local-first & offline-ready PWA** — works on your machine; lesson videos and packs cache on first view for offline study. No account, no lock-in.
 - **Beginner + Pro friendly** — plain-English first steps, plus deep systems/architecture content and a live playground for experienced devs.
 
 ### Phase overview
@@ -305,18 +313,28 @@ NEXORA-Universe/
 │   ├── __init__.py          # package version
 │   ├── __main__.py          # python -m nexora_universe
 │   ├── cli.py               # CLI + local HTTP server + safe local API
-│   ├── state.py             # one-by-one install/completion state
+│   ├── state.py             # one-by-one install/completion + level XP state
 │   ├── data/
 │   │   ├── catalog.json     # 120 concepts, phases, order, commands
-│   │   └── phases/phase{1..4}.json
+│   │   ├── phases/phase{1..4}.json
+│   │   └── concepts/        # 120 full concept packs (levels, video, research)
 │   └── web/                 # PWA (no framework, no build step)
 │       ├── index.html
 │       ├── manifest.webmanifest
-│       ├── sw.js            # offline service worker
+│       ├── sw.js            # offline service worker + media cache
 │       ├── icons/icon.svg
 │       ├── css/style.css
 │       ├── js/app.js        # router, ladder, catalog, playground, simulation
-│       └── data/catalog.json
+│       ├── js/learn.js      # concept player: video, levels, live lab, research, quiz
+│       ├── data/catalog.json
+│       ├── data/concepts/   # 120 concept packs for the browser
+│       └── media/
+│           ├── videos/      # 120 H.264 MP4 lessons (25s, 5 chapters)
+│           ├── posters/     # 120 PNG posters
+│           ├── captions/    # 120 WebVTT caption files
+│           └── scripts/     # 120 narration scripts
+├── scripts/build_content.py # deterministic content + video generator
+├── scripts/concept_facts.py # curated per-concept facts & examples
 ├── scripts/install.sh       # curl/wget one-liner installer
 ├── pyproject.toml           # pip install nexora-universe
 ├── MANIFEST.in
@@ -340,7 +358,7 @@ NEXORA-Universe/
 
 ## 🚧 Roadmap
 
-This release ships the **one-by-one concept ladder, full 120-concept catalog, learning paths, live playground, real request/algorithm simulations, PWA + local CLI installer** for every device. Content is authored in phases: Phase 1 (Basic) first, then Phase 2 → 3 → 4, with each concept containing video lessons, live examples, simulations, and practice missions.
+This release ships **everything for all 120 concepts**: the one-by-one ladder, 2,797 complete levels, 120 MP4 lesson videos with captions/voice/poster/scripts, 20 interactive simulation types, 219 research links, learning paths, live playground, PWA offline caching, and the local CLI installer for every device. Install concepts in order (1 → 120) so you learn one at a time; the full library is already included locally. Future releases will expand per-concept lesson depth, additional languages, and translated audio/captions.
 
 ---
 

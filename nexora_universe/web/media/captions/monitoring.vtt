@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 115, Monitoring & Logging. Observe systems with logs, metrics, and alerts before users notice.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Dashboards and alerts catch rising error rates and latency early.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Logs, metrics, alerts basics, Traces, Dashboards, Alerts, SLOs.
+
+00:00:15.000 --> 00:00:20.000
+Here is Monitoring & Logging in action. log → metric → dashboard → alert → on-call
+
+00:00:20.000 --> 00:00:25.000
+Complexity / metrics chart. After you complete Monitoring & Logging, install the next concept: nexora install secure-coding

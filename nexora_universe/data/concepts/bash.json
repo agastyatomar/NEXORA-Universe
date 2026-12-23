@@ -1,0 +1,759 @@
+{
+  "id": "bash",
+  "seq": 40,
+  "phase": 3,
+  "name": "Bash Scripting",
+  "category": "DevOps",
+  "priority": "P2",
+  "plannedLevels": 20,
+  "nextId": "docker",
+  "nextName": "Docker",
+  "summary": "Automating repetitive terminal tasks with shell scripts.",
+  "whyItMatters": "Backup scripts, deployments, and CI jobs are written in Bash.",
+  "tagline": "Automating repetitive terminal tasks with shell scripts.",
+  "topics": [
+    "Scripts",
+    "variables",
+    "loops",
+    "cron basics",
+    "Loops and conditions",
+    "Functions",
+    "Pipes",
+    "Cron",
+    "Exit codes"
+  ],
+  "objectives": [
+    "Understand Scripts",
+    "Understand variables",
+    "Understand loops",
+    "Understand cron basics",
+    "Understand Loops and conditions",
+    "Understand Functions"
+  ],
+  "prerequisites": [
+    "WebSockets"
+  ],
+  "codeExample": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+  "simulation": {
+    "type": "terminal",
+    "title": "Interactive command walkthrough"
+  },
+  "video": {
+    "file": "./media/videos/bash.mp4",
+    "poster": "./media/posters/bash.png",
+    "captions": "./media/captions/bash.vtt",
+    "scriptFile": "./media/scripts/bash.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #40  ·  PHASE 3 · ADVANCED",
+        "title": "Bash Scripting",
+        "body": "Automating repetitive terminal tasks with shell scripts.",
+        "foot": "20 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Bash Scripting",
+        "body": "Backup scripts, deployments, and CI jobs are written in Bash.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Scripts",
+          "variables",
+          "loops",
+          "cron basics",
+          "Loops and conditions",
+          "Functions",
+          "Pipes"
+        ],
+        "foot": "Study one concept at a time · 20 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Bash Scripting in action",
+        "body": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Interactive command walkthrough",
+        "body": "After you complete Bash Scripting, install the next concept:",
+        "foot": "nexora install docker"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 40, Bash Scripting. Automating repetitive terminal tasks with shell scripts."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Backup scripts, deployments, and CI jobs are written in Bash."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Scripts, variables, loops, cron basics, Loops and conditions, Functions, Pipes."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Bash Scripting in action. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Interactive command walkthrough. After you complete Bash Scripting, install the next concept: nexora install docker"
+      }
+    ],
+    "script": "Concept 40, Bash Scripting. Automating repetitive terminal tasks with shell scripts.\nWhy it matters: Backup scripts, deployments, and CI jobs are written in Bash.\nYou'll learn: Scripts, variables, loops, cron basics, Loops and conditions, Functions, Pipes.\nHere is Bash Scripting in action. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done\nInteractive command walkthrough. After you complete Bash Scripting, install the next concept: nexora install docker"
+  },
+  "research": [
+    {
+      "title": "Docker Documentation",
+      "url": "https://docs.docker.com/",
+      "note": "Canonical reference for Bash Scripting"
+    },
+    {
+      "title": "GitHub Actions Docs",
+      "url": "https://docs.github.com/en/actions",
+      "note": "Canonical reference for Bash Scripting"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Scripts",
+      "type": "video",
+      "topic": "Scripts",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Scripts within Bash Scripting.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Scripts. Automating repetitive terminal tasks with shell scripts.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Scripts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Scripts?",
+        "options": [
+          "Ignore Scripts and guess the output",
+          "Scripts: Automating repetitive terminal tasks with shell scripts",
+          "Memorize syntax without testing Scripts",
+          "Apply Scripts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Scripts: Automating repetitive terminal tasks with shell scripts"
+      },
+      "hint": "Re-read the lesson on Scripts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Scripts. Automating repetitive terminal tasks with shell scripts. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 2,
+      "title": "See variables work",
+      "type": "simulation",
+      "topic": "variables",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply variables within Bash Scripting.",
+      "explanation": "Interact with the visual simulation to observe variables step by step. Open the Interactive command walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the variables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust variables?",
+        "options": [
+          "Ignore variables and guess the output",
+          "Memorize syntax without testing variables",
+          "Apply variables only on desktop devices",
+          "Use variables correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use variables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on variables; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe variables step by step. Open the Interactive command walkthrough below and observe the behavior. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 3,
+      "title": "Your first loops example",
+      "type": "live example",
+      "topic": "loops",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply loops within Bash Scripting.",
+      "explanation": "Run and edit a real example of loops in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the loops example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the loops example produce?",
+        "options": [
+          "Ignore loops and guess the output",
+          "Use loops correctly and verify the result",
+          "Memorize syntax without testing loops",
+          "Apply loops only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use loops correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on loops; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of loops in the live playground. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 4,
+      "title": "cron basics in the real world",
+      "type": "real world",
+      "topic": "cron basics",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply cron basics within Bash Scripting.",
+      "explanation": "Connect cron basics to how real engineering teams use it in production. Backup scripts, deployments, and CI jobs are written in Bash.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the cron basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on cron basics?",
+        "options": [
+          "Ignore cron basics and guess the output",
+          "Memorize syntax without testing cron basics",
+          "Apply cron basics only on desktop devices",
+          "Use cron basics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use cron basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on cron basics; look at the key idea example and the simulation.",
+      "solution": "Connect cron basics to how real engineering teams use it in production. Backup scripts, deployments, and CI jobs are written in Bash. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Loops and conditions mistake",
+      "type": "bug hunt",
+      "topic": "Loops and conditions",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Loops and conditions within Bash Scripting.",
+      "explanation": "Find and fix a classic mistake developers make with Loops and conditions. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Loops and conditions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Loops and conditions?",
+        "options": [
+          "Ignore Loops and conditions and guess the output",
+          "Use Loops and conditions correctly and verify the result",
+          "Memorize syntax without testing Loops and conditions",
+          "Apply Loops and conditions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Loops and conditions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Loops and conditions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Loops and conditions. Classic pitfall: Not pinning dependency versions. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Functions",
+      "type": "practice",
+      "topic": "Functions",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Functions within Bash Scripting.",
+      "explanation": "Solve a hands-on task using Functions and check your understanding. Apply Functions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Functions task?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices",
+          "Use Functions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Functions and check your understanding. Apply Functions to a small, concrete problem and verify the result. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 7,
+      "title": "Pipes checkpoint",
+      "type": "quiz",
+      "topic": "Pipes",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Pipes within Bash Scripting.",
+      "explanation": "Confirm you understand Pipes before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Pipes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Pipes?",
+        "options": [
+          "Ignore Pipes and guess the output",
+          "Pipes: Automating repetitive terminal tasks with shell scripts",
+          "Memorize syntax without testing Pipes",
+          "Apply Pipes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Pipes: Automating repetitive terminal tasks with shell scripts"
+      },
+      "hint": "Re-read the lesson on Pipes; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Pipes before moving on. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 8,
+      "title": "Meet Cron",
+      "type": "video",
+      "topic": "Cron",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Cron within Bash Scripting.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Cron. Automating repetitive terminal tasks with shell scripts.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Cron example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Cron?",
+        "options": [
+          "Cron: Automating repetitive terminal tasks with shell scripts",
+          "Ignore Cron and guess the output",
+          "Memorize syntax without testing Cron",
+          "Apply Cron only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Cron: Automating repetitive terminal tasks with shell scripts"
+      },
+      "hint": "Re-read the lesson on Cron; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Cron. Automating repetitive terminal tasks with shell scripts. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 9,
+      "title": "See Exit codes work",
+      "type": "simulation",
+      "topic": "Exit codes",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Exit codes within Bash Scripting.",
+      "explanation": "Interact with the visual simulation to observe Exit codes step by step. Open the Interactive command walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Exit codes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Exit codes simulation demonstrate?",
+        "options": [
+          "Ignore Exit codes and guess the output",
+          "Memorize syntax without testing Exit codes",
+          "Use Exit codes correctly and verify the result",
+          "Apply Exit codes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Exit codes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Exit codes; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Exit codes step by step. Open the Interactive command walkthrough below and observe the behavior. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 12,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 10,
+      "title": "Your first Scripts example",
+      "type": "live example",
+      "topic": "Scripts",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Scripts within Bash Scripting.",
+      "explanation": "Run and edit a real example of Scripts in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Scripts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Scripts?",
+        "options": [
+          "Use Scripts correctly and verify the result",
+          "Ignore Scripts and guess the output",
+          "Memorize syntax without testing Scripts",
+          "Apply Scripts only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Scripts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Scripts; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Scripts in the live playground. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 14,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 11,
+      "title": "variables in the real world",
+      "type": "real world",
+      "topic": "variables",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply variables within Bash Scripting.",
+      "explanation": "Connect variables to how real engineering teams use it in production. Backup scripts, deployments, and CI jobs are written in Bash.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the variables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does variables solve in production?",
+        "options": [
+          "Ignore variables and guess the output",
+          "Memorize syntax without testing variables",
+          "Use variables correctly and verify the result",
+          "Apply variables only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use variables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on variables; look at the key idea example and the simulation.",
+      "solution": "Connect variables to how real engineering teams use it in production. Backup scripts, deployments, and CI jobs are written in Bash. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 16,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 12,
+      "title": "Spot the loops mistake",
+      "type": "bug hunt",
+      "topic": "loops",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply loops within Bash Scripting.",
+      "explanation": "Find and fix a classic mistake developers make with loops. Classic pitfall: Committing secrets to the repository.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the loops example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the loops example?",
+        "options": [
+          "Use loops correctly and verify the result",
+          "Ignore loops and guess the output",
+          "Memorize syntax without testing loops",
+          "Apply loops only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use loops correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on loops; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with loops. Classic pitfall: Committing secrets to the repository. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 18,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 13,
+      "title": "Practice: cron basics",
+      "type": "practice",
+      "topic": "cron basics",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply cron basics within Bash Scripting.",
+      "explanation": "Solve a hands-on task using cron basics and check your understanding. Apply cron basics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the cron basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for cron basics?",
+        "options": [
+          "Ignore cron basics and guess the output",
+          "Memorize syntax without testing cron basics",
+          "Use cron basics correctly and verify the result",
+          "Apply cron basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use cron basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on cron basics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using cron basics and check your understanding. Apply cron basics to a small, concrete problem and verify the result. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 20,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 14,
+      "title": "Loops and conditions checkpoint",
+      "type": "quiz",
+      "topic": "Loops and conditions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Loops and conditions within Bash Scripting.",
+      "explanation": "Confirm you understand Loops and conditions before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Loops and conditions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Loops and conditions?",
+        "options": [
+          "Loops and conditions: Automating repetitive terminal tasks with shell scripts",
+          "Ignore Loops and conditions and guess the output",
+          "Memorize syntax without testing Loops and conditions",
+          "Apply Loops and conditions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Loops and conditions: Automating repetitive terminal tasks with shell scripts"
+      },
+      "hint": "Re-read the lesson on Loops and conditions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Loops and conditions before moving on. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 22,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 15,
+      "title": "Meet Functions",
+      "type": "video",
+      "topic": "Functions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Functions within Bash Scripting.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Functions. Automating repetitive terminal tasks with shell scripts.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Functions?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices",
+          "Functions: Automating repetitive terminal tasks with shell scripts"
+        ],
+        "answer": 3,
+        "why": "Functions: Automating repetitive terminal tasks with shell scripts"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Functions. Automating repetitive terminal tasks with shell scripts. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 10,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 16,
+      "title": "See Pipes work",
+      "type": "simulation",
+      "topic": "Pipes",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Pipes within Bash Scripting.",
+      "explanation": "Interact with the visual simulation to observe Pipes step by step. Open the Interactive command walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Pipes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Pipes?",
+        "options": [
+          "Ignore Pipes and guess the output",
+          "Use Pipes correctly and verify the result",
+          "Memorize syntax without testing Pipes",
+          "Apply Pipes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Pipes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pipes; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Pipes step by step. Open the Interactive command walkthrough below and observe the behavior. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 12,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 17,
+      "title": "Your first Cron example",
+      "type": "live example",
+      "topic": "Cron",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Cron within Bash Scripting.",
+      "explanation": "Run and edit a real example of Cron in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Cron example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Cron result?",
+        "options": [
+          "Ignore Cron and guess the output",
+          "Memorize syntax without testing Cron",
+          "Apply Cron only on desktop devices",
+          "Use Cron correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Cron correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Cron; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Cron in the live playground. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 14,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 18,
+      "title": "Exit codes in the real world",
+      "type": "real world",
+      "topic": "Exit codes",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Exit codes within Bash Scripting.",
+      "explanation": "Connect Exit codes to how real engineering teams use it in production. Backup scripts, deployments, and CI jobs are written in Bash.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Exit codes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Exit codes commonly used?",
+        "options": [
+          "Ignore Exit codes and guess the output",
+          "Use Exit codes correctly and verify the result",
+          "Memorize syntax without testing Exit codes",
+          "Apply Exit codes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Exit codes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Exit codes; look at the key idea example and the simulation.",
+      "solution": "Connect Exit codes to how real engineering teams use it in production. Backup scripts, deployments, and CI jobs are written in Bash. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 16,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Scripts mistake",
+      "type": "bug hunt",
+      "topic": "Scripts",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Scripts within Bash Scripting.",
+      "explanation": "Find and fix a classic mistake developers make with Scripts. Classic pitfall: Building different images for dev and prod.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the Scripts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Scripts mistake?",
+        "options": [
+          "Ignore Scripts and guess the output",
+          "Memorize syntax without testing Scripts",
+          "Apply Scripts only on desktop devices",
+          "Use Scripts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Scripts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Scripts; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Scripts. Classic pitfall: Building different images for dev and prod. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 18,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 20,
+      "title": "Practice: variables",
+      "type": "practice",
+      "topic": "variables",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply variables within Bash Scripting.",
+      "explanation": "Solve a hands-on task using variables and check your understanding. Apply variables to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done"
+      },
+      "task": "Try the variables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your variables solution?",
+        "options": [
+          "Ignore variables and guess the output",
+          "Use variables correctly and verify the result",
+          "Memorize syntax without testing variables",
+          "Apply variables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use variables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on variables; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using variables and check your understanding. Apply variables to a small, concrete problem and verify the result. for f in *.jpg; do convert \"$f\" \"${f%.jpg}.webp\"; done",
+      "xp": 20,
+      "commonMistake": "Not pinning dependency versions"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Pipes?",
+      "options": [
+        "Ignore Pipes and guess the output",
+        "Pipes: Automating repetitive terminal tasks with shell scripts",
+        "Memorize syntax without testing Pipes",
+        "Apply Pipes only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Pipes: Automating repetitive terminal tasks with shell scripts"
+    },
+    {
+      "question": "Which best describes Loops and conditions?",
+      "options": [
+        "Loops and conditions: Automating repetitive terminal tasks with shell scripts",
+        "Ignore Loops and conditions and guess the output",
+        "Memorize syntax without testing Loops and conditions",
+        "Apply Loops and conditions only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Loops and conditions: Automating repetitive terminal tasks with shell scripts"
+    }
+  ]
+}

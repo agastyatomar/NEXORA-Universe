@@ -1,0 +1,5 @@
+Concept 72, Spring Boot. Production-ready Java framework for REST services and microservices.
+Why it matters: Enterprise backends use Spring Boot for DI, JPA, and security.
+You'll learn: REST, DI, JPA basics, services, Dependency injection, Auto-configuration, REST controllers.
+Here is Spring Boot in action. @RestController class Api { @GetMapping("/hi") String hi(){ return "Hi"; } }
+Live web request: Browser → DNS → Server. After you complete Spring Boot, install the next concept: nexora install django

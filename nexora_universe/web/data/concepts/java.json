@@ -1,0 +1,2020 @@
+{
+  "id": "java",
+  "seq": 33,
+  "phase": 3,
+  "name": "Java",
+  "category": "Backend",
+  "priority": "P1",
+  "plannedLevels": 60,
+  "nextId": "computer-architecture",
+  "nextName": "Computer Architecture",
+  "summary": "A statically typed, JVM-based language used across enterprise and Android.",
+  "whyItMatters": "Banking backends, Android apps, and large services run on the JVM.",
+  "tagline": "A statically typed, JVM-based language used across enterprise and Android.",
+  "topics": [
+    "Core Java",
+    "OOP",
+    "collections",
+    "JVM basics",
+    "concurrency intro",
+    "Classes and objects",
+    "Interfaces",
+    "Exceptions",
+    "Threads intro"
+  ],
+  "objectives": [
+    "Understand Core Java",
+    "Understand OOP",
+    "Understand collections",
+    "Understand JVM basics",
+    "Understand concurrency intro",
+    "Understand Classes and objects"
+  ],
+  "prerequisites": [
+    "C++"
+  ],
+  "codeExample": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+  "simulation": {
+    "type": "memory",
+    "title": "Stack, heap & pointer visualizer"
+  },
+  "video": {
+    "file": "./media/videos/java.mp4",
+    "poster": "./media/posters/java.png",
+    "captions": "./media/captions/java.vtt",
+    "scriptFile": "./media/scripts/java.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #33  ·  PHASE 3 · ADVANCED",
+        "title": "Java",
+        "body": "A statically typed, JVM-based language used across enterprise and Android.",
+        "foot": "60 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Java",
+        "body": "Banking backends, Android apps, and large services run on the JVM.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Core Java",
+          "OOP",
+          "collections",
+          "JVM basics",
+          "concurrency intro",
+          "Classes and objects",
+          "Interfaces"
+        ],
+        "foot": "Study one concept at a time · 60 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Java in action",
+        "body": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Stack, heap & pointer visualizer",
+        "body": "After you complete Java, install the next concept:",
+        "foot": "nexora install computer-architecture"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 33, Java. A statically typed, JVM-based language used across enterprise and Android."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Banking backends, Android apps, and large services run on the JVM."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Core Java, OOP, collections, JVM basics, concurrency intro, Classes and objects, Interfaces."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Java in action. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Stack, heap & pointer visualizer. After you complete Java, install the next concept: nexora install computer-architecture"
+      }
+    ],
+    "script": "Concept 33, Java. A statically typed, JVM-based language used across enterprise and Android.\nWhy it matters: Banking backends, Android apps, and large services run on the JVM.\nYou'll learn: Core Java, OOP, collections, JVM basics, concurrency intro, Classes and objects, Interfaces.\nHere is Java in action. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }\nStack, heap & pointer visualizer. After you complete Java, install the next concept: nexora install computer-architecture"
+  },
+  "research": [
+    {
+      "title": "The Java Tutorials",
+      "url": "https://docs.oracle.com/javase/tutorial/",
+      "note": "Canonical reference for Java"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Core Java",
+      "type": "video",
+      "topic": "Core Java",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Core Java within Java.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Core Java. A statically typed, JVM-based language used across enterprise and Android.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Core Java example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Core Java?",
+        "options": [
+          "Ignore Core Java and guess the output",
+          "Memorize syntax without testing Core Java",
+          "Core Java: A statically typed, JVM-based language used across enterprise and Android",
+          "Apply Core Java only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Core Java: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on Core Java; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Core Java. A statically typed, JVM-based language used across enterprise and Android. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See OOP work",
+      "type": "simulation",
+      "topic": "OOP",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply OOP within Java.",
+      "explanation": "Interact with the visual simulation to observe OOP step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust OOP?",
+        "options": [
+          "Use OOP correctly and verify the result",
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe OOP step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first collections example",
+      "type": "live example",
+      "topic": "collections",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply collections within Java.",
+      "explanation": "Run and edit a real example of collections in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the collections example produce?",
+        "options": [
+          "Ignore collections and guess the output",
+          "Memorize syntax without testing collections",
+          "Use collections correctly and verify the result",
+          "Apply collections only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on collections; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of collections in the live playground. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "JVM basics in the real world",
+      "type": "real world",
+      "topic": "JVM basics",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply JVM basics within Java.",
+      "explanation": "Connect JVM basics to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the JVM basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on JVM basics?",
+        "options": [
+          "Use JVM basics correctly and verify the result",
+          "Ignore JVM basics and guess the output",
+          "Memorize syntax without testing JVM basics",
+          "Apply JVM basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use JVM basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JVM basics; look at the key idea example and the simulation.",
+      "solution": "Connect JVM basics to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the concurrency intro mistake",
+      "type": "bug hunt",
+      "topic": "concurrency intro",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply concurrency intro within Java.",
+      "explanation": "Find and fix a classic mistake developers make with concurrency intro. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the concurrency intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles concurrency intro?",
+        "options": [
+          "Ignore concurrency intro and guess the output",
+          "Memorize syntax without testing concurrency intro",
+          "Use concurrency intro correctly and verify the result",
+          "Apply concurrency intro only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use concurrency intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on concurrency intro; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with concurrency intro. Classic pitfall: Forgetting to handle errors and timeouts. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Classes and objects",
+      "type": "practice",
+      "topic": "Classes and objects",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Classes and objects within Java.",
+      "explanation": "Solve a hands-on task using Classes and objects and check your understanding. Apply Classes and objects to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Classes and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Classes and objects task?",
+        "options": [
+          "Use Classes and objects correctly and verify the result",
+          "Ignore Classes and objects and guess the output",
+          "Memorize syntax without testing Classes and objects",
+          "Apply Classes and objects only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Classes and objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Classes and objects; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Classes and objects and check your understanding. Apply Classes and objects to a small, concrete problem and verify the result. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Interfaces checkpoint",
+      "type": "quiz",
+      "topic": "Interfaces",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Interfaces within Java.",
+      "explanation": "Confirm you understand Interfaces before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Interfaces?",
+        "options": [
+          "Ignore Interfaces and guess the output",
+          "Memorize syntax without testing Interfaces",
+          "Interfaces: A statically typed, JVM-based language used across enterprise and Android",
+          "Apply Interfaces only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Interfaces: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on Interfaces; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Interfaces before moving on. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Exceptions",
+      "type": "video",
+      "topic": "Exceptions",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Exceptions within Java.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Exceptions. A statically typed, JVM-based language used across enterprise and Android.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Exceptions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Exceptions?",
+        "options": [
+          "Ignore Exceptions and guess the output",
+          "Exceptions: A statically typed, JVM-based language used across enterprise and Android",
+          "Memorize syntax without testing Exceptions",
+          "Apply Exceptions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Exceptions: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on Exceptions; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Exceptions. A statically typed, JVM-based language used across enterprise and Android. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Threads intro work",
+      "type": "simulation",
+      "topic": "Threads intro",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Threads intro within Java.",
+      "explanation": "Interact with the visual simulation to observe Threads intro step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Threads intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Threads intro simulation demonstrate?",
+        "options": [
+          "Ignore Threads intro and guess the output",
+          "Memorize syntax without testing Threads intro",
+          "Apply Threads intro only on desktop devices",
+          "Use Threads intro correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Threads intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Threads intro; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Threads intro step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first Core Java example",
+      "type": "live example",
+      "topic": "Core Java",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Core Java within Java.",
+      "explanation": "Run and edit a real example of Core Java in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Core Java example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Core Java?",
+        "options": [
+          "Ignore Core Java and guess the output",
+          "Use Core Java correctly and verify the result",
+          "Memorize syntax without testing Core Java",
+          "Apply Core Java only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Core Java correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Core Java; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Core Java in the live playground. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "OOP in the real world",
+      "type": "real world",
+      "topic": "OOP",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within Java.",
+      "explanation": "Connect OOP to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does OOP solve in production?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices",
+          "Use OOP correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Connect OOP to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the collections mistake",
+      "type": "bug hunt",
+      "topic": "collections",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply collections within Java.",
+      "explanation": "Find and fix a classic mistake developers make with collections. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the collections example?",
+        "options": [
+          "Ignore collections and guess the output",
+          "Use collections correctly and verify the result",
+          "Memorize syntax without testing collections",
+          "Apply collections only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on collections; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with collections. Classic pitfall: Trusting client input without validation. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: JVM basics",
+      "type": "practice",
+      "topic": "JVM basics",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply JVM basics within Java.",
+      "explanation": "Solve a hands-on task using JVM basics and check your understanding. Apply JVM basics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the JVM basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for JVM basics?",
+        "options": [
+          "Ignore JVM basics and guess the output",
+          "Memorize syntax without testing JVM basics",
+          "Apply JVM basics only on desktop devices",
+          "Use JVM basics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use JVM basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JVM basics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using JVM basics and check your understanding. Apply JVM basics to a small, concrete problem and verify the result. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "concurrency intro checkpoint",
+      "type": "quiz",
+      "topic": "concurrency intro",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply concurrency intro within Java.",
+      "explanation": "Confirm you understand concurrency intro before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the concurrency intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes concurrency intro?",
+        "options": [
+          "Ignore concurrency intro and guess the output",
+          "concurrency intro: A statically typed, JVM-based language used across enterprise and Android",
+          "Memorize syntax without testing concurrency intro",
+          "Apply concurrency intro only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "concurrency intro: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on concurrency intro; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand concurrency intro before moving on. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Classes and objects",
+      "type": "video",
+      "topic": "Classes and objects",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Classes and objects within Java.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Classes and objects. A statically typed, JVM-based language used across enterprise and Android.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Classes and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Classes and objects?",
+        "options": [
+          "Classes and objects: A statically typed, JVM-based language used across enterprise and Android",
+          "Ignore Classes and objects and guess the output",
+          "Memorize syntax without testing Classes and objects",
+          "Apply Classes and objects only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Classes and objects: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on Classes and objects; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Classes and objects. A statically typed, JVM-based language used across enterprise and Android. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See Interfaces work",
+      "type": "simulation",
+      "topic": "Interfaces",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Interfaces within Java.",
+      "explanation": "Interact with the visual simulation to observe Interfaces step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Interfaces?",
+        "options": [
+          "Ignore Interfaces and guess the output",
+          "Memorize syntax without testing Interfaces",
+          "Use Interfaces correctly and verify the result",
+          "Apply Interfaces only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Interfaces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Interfaces; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Interfaces step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first Exceptions example",
+      "type": "live example",
+      "topic": "Exceptions",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Exceptions within Java.",
+      "explanation": "Run and edit a real example of Exceptions in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Exceptions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Exceptions result?",
+        "options": [
+          "Use Exceptions correctly and verify the result",
+          "Ignore Exceptions and guess the output",
+          "Memorize syntax without testing Exceptions",
+          "Apply Exceptions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Exceptions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Exceptions; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Exceptions in the live playground. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "Threads intro in the real world",
+      "type": "real world",
+      "topic": "Threads intro",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Threads intro within Java.",
+      "explanation": "Connect Threads intro to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Threads intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Threads intro commonly used?",
+        "options": [
+          "Ignore Threads intro and guess the output",
+          "Memorize syntax without testing Threads intro",
+          "Use Threads intro correctly and verify the result",
+          "Apply Threads intro only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Threads intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Threads intro; look at the key idea example and the simulation.",
+      "solution": "Connect Threads intro to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Core Java mistake",
+      "type": "bug hunt",
+      "topic": "Core Java",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Core Java within Java.",
+      "explanation": "Find and fix a classic mistake developers make with Core Java. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Core Java example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Core Java mistake?",
+        "options": [
+          "Use Core Java correctly and verify the result",
+          "Ignore Core Java and guess the output",
+          "Memorize syntax without testing Core Java",
+          "Apply Core Java only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Core Java correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Core Java; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Core Java. Classic pitfall: Blocking the event loop with heavy synchronous work. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: OOP",
+      "type": "practice",
+      "topic": "OOP",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply OOP within Java.",
+      "explanation": "Solve a hands-on task using OOP and check your understanding. Apply OOP to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your OOP solution?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Use OOP correctly and verify the result",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using OOP and check your understanding. Apply OOP to a small, concrete problem and verify the result. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 21,
+      "title": "collections checkpoint",
+      "type": "quiz",
+      "topic": "collections",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply collections within Java.",
+      "explanation": "Confirm you understand collections before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about collections is true?",
+        "options": [
+          "collections: A statically typed, JVM-based language used across enterprise and Android",
+          "Ignore collections and guess the output",
+          "Memorize syntax without testing collections",
+          "Apply collections only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "collections: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on collections; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand collections before moving on. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 22,
+      "title": "Meet JVM basics",
+      "type": "video",
+      "topic": "JVM basics",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply JVM basics within Java.",
+      "explanation": "Watch the focused concept lesson to build the mental model of JVM basics. A statically typed, JVM-based language used across enterprise and Android.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the JVM basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of JVM basics?",
+        "options": [
+          "Ignore JVM basics and guess the output",
+          "Memorize syntax without testing JVM basics",
+          "Apply JVM basics only on desktop devices",
+          "JVM basics: A statically typed, JVM-based language used across enterprise and Android"
+        ],
+        "answer": 3,
+        "why": "JVM basics: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on JVM basics; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of JVM basics. A statically typed, JVM-based language used across enterprise and Android. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 23,
+      "title": "See concurrency intro work",
+      "type": "simulation",
+      "topic": "concurrency intro",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply concurrency intro within Java.",
+      "explanation": "Interact with the visual simulation to observe concurrency intro step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the concurrency intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust concurrency intro?",
+        "options": [
+          "Ignore concurrency intro and guess the output",
+          "Use concurrency intro correctly and verify the result",
+          "Memorize syntax without testing concurrency intro",
+          "Apply concurrency intro only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use concurrency intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on concurrency intro; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe concurrency intro step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 24,
+      "title": "Your first Classes and objects example",
+      "type": "live example",
+      "topic": "Classes and objects",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Classes and objects within Java.",
+      "explanation": "Run and edit a real example of Classes and objects in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Classes and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Classes and objects example produce?",
+        "options": [
+          "Ignore Classes and objects and guess the output",
+          "Memorize syntax without testing Classes and objects",
+          "Apply Classes and objects only on desktop devices",
+          "Use Classes and objects correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Classes and objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Classes and objects; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Classes and objects in the live playground. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 25,
+      "title": "Interfaces in the real world",
+      "type": "real world",
+      "topic": "Interfaces",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Interfaces within Java.",
+      "explanation": "Connect Interfaces to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Interfaces?",
+        "options": [
+          "Ignore Interfaces and guess the output",
+          "Use Interfaces correctly and verify the result",
+          "Memorize syntax without testing Interfaces",
+          "Apply Interfaces only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Interfaces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Interfaces; look at the key idea example and the simulation.",
+      "solution": "Connect Interfaces to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 26,
+      "title": "Spot the Exceptions mistake",
+      "type": "bug hunt",
+      "topic": "Exceptions",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Exceptions within Java.",
+      "explanation": "Find and fix a classic mistake developers make with Exceptions. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Exceptions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Exceptions?",
+        "options": [
+          "Ignore Exceptions and guess the output",
+          "Memorize syntax without testing Exceptions",
+          "Apply Exceptions only on desktop devices",
+          "Use Exceptions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Exceptions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Exceptions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Exceptions. Classic pitfall: Forgetting to handle errors and timeouts. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Threads intro",
+      "type": "practice",
+      "topic": "Threads intro",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Threads intro within Java.",
+      "explanation": "Solve a hands-on task using Threads intro and check your understanding. Apply Threads intro to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Threads intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Threads intro task?",
+        "options": [
+          "Ignore Threads intro and guess the output",
+          "Use Threads intro correctly and verify the result",
+          "Memorize syntax without testing Threads intro",
+          "Apply Threads intro only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Threads intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Threads intro; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Threads intro and check your understanding. Apply Threads intro to a small, concrete problem and verify the result. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 28,
+      "title": "Core Java checkpoint",
+      "type": "quiz",
+      "topic": "Core Java",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Core Java within Java.",
+      "explanation": "Confirm you understand Core Java before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Core Java example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Core Java?",
+        "options": [
+          "Ignore Core Java and guess the output",
+          "Memorize syntax without testing Core Java",
+          "Apply Core Java only on desktop devices",
+          "Core Java: A statically typed, JVM-based language used across enterprise and Android"
+        ],
+        "answer": 3,
+        "why": "Core Java: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on Core Java; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Core Java before moving on. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 29,
+      "title": "Meet OOP",
+      "type": "video",
+      "topic": "OOP",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within Java.",
+      "explanation": "Watch the focused concept lesson to build the mental model of OOP. A statically typed, JVM-based language used across enterprise and Android.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use OOP?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "OOP: A statically typed, JVM-based language used across enterprise and Android",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "OOP: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of OOP. A statically typed, JVM-based language used across enterprise and Android. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 30,
+      "title": "See collections work",
+      "type": "simulation",
+      "topic": "collections",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply collections within Java.",
+      "explanation": "Interact with the visual simulation to observe collections step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the collections simulation demonstrate?",
+        "options": [
+          "Use collections correctly and verify the result",
+          "Ignore collections and guess the output",
+          "Memorize syntax without testing collections",
+          "Apply collections only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on collections; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe collections step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 31,
+      "title": "Your first JVM basics example",
+      "type": "live example",
+      "topic": "JVM basics",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply JVM basics within Java.",
+      "explanation": "Run and edit a real example of JVM basics in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the JVM basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements JVM basics?",
+        "options": [
+          "Ignore JVM basics and guess the output",
+          "Memorize syntax without testing JVM basics",
+          "Use JVM basics correctly and verify the result",
+          "Apply JVM basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use JVM basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JVM basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of JVM basics in the live playground. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 32,
+      "title": "concurrency intro in the real world",
+      "type": "real world",
+      "topic": "concurrency intro",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply concurrency intro within Java.",
+      "explanation": "Connect concurrency intro to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the concurrency intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does concurrency intro solve in production?",
+        "options": [
+          "Use concurrency intro correctly and verify the result",
+          "Ignore concurrency intro and guess the output",
+          "Memorize syntax without testing concurrency intro",
+          "Apply concurrency intro only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use concurrency intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on concurrency intro; look at the key idea example and the simulation.",
+      "solution": "Connect concurrency intro to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 33,
+      "title": "Spot the Classes and objects mistake",
+      "type": "bug hunt",
+      "topic": "Classes and objects",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Classes and objects within Java.",
+      "explanation": "Find and fix a classic mistake developers make with Classes and objects. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Classes and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Classes and objects example?",
+        "options": [
+          "Ignore Classes and objects and guess the output",
+          "Memorize syntax without testing Classes and objects",
+          "Use Classes and objects correctly and verify the result",
+          "Apply Classes and objects only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Classes and objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Classes and objects; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Classes and objects. Classic pitfall: Trusting client input without validation. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 34,
+      "title": "Practice: Interfaces",
+      "type": "practice",
+      "topic": "Interfaces",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Interfaces within Java.",
+      "explanation": "Solve a hands-on task using Interfaces and check your understanding. Apply Interfaces to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Interfaces?",
+        "options": [
+          "Use Interfaces correctly and verify the result",
+          "Ignore Interfaces and guess the output",
+          "Memorize syntax without testing Interfaces",
+          "Apply Interfaces only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Interfaces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Interfaces; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Interfaces and check your understanding. Apply Interfaces to a small, concrete problem and verify the result. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 35,
+      "title": "Exceptions checkpoint",
+      "type": "quiz",
+      "topic": "Exceptions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Exceptions within Java.",
+      "explanation": "Confirm you understand Exceptions before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Exceptions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Exceptions?",
+        "options": [
+          "Ignore Exceptions and guess the output",
+          "Memorize syntax without testing Exceptions",
+          "Exceptions: A statically typed, JVM-based language used across enterprise and Android",
+          "Apply Exceptions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Exceptions: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on Exceptions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Exceptions before moving on. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 36,
+      "title": "Meet Threads intro",
+      "type": "video",
+      "topic": "Threads intro",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Threads intro within Java.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Threads intro. A statically typed, JVM-based language used across enterprise and Android.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Threads intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Threads intro?",
+        "options": [
+          "Ignore Threads intro and guess the output",
+          "Threads intro: A statically typed, JVM-based language used across enterprise and Android",
+          "Memorize syntax without testing Threads intro",
+          "Apply Threads intro only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Threads intro: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on Threads intro; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Threads intro. A statically typed, JVM-based language used across enterprise and Android. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 37,
+      "title": "See Core Java work",
+      "type": "simulation",
+      "topic": "Core Java",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Core Java within Java.",
+      "explanation": "Interact with the visual simulation to observe Core Java step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Core Java example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Core Java?",
+        "options": [
+          "Ignore Core Java and guess the output",
+          "Memorize syntax without testing Core Java",
+          "Apply Core Java only on desktop devices",
+          "Use Core Java correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Core Java correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Core Java; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Core Java step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 38,
+      "title": "Your first OOP example",
+      "type": "live example",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply OOP within Java.",
+      "explanation": "Run and edit a real example of OOP in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the OOP result?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Use OOP correctly and verify the result",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of OOP in the live playground. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 39,
+      "title": "collections in the real world",
+      "type": "real world",
+      "topic": "collections",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply collections within Java.",
+      "explanation": "Connect collections to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is collections commonly used?",
+        "options": [
+          "Ignore collections and guess the output",
+          "Memorize syntax without testing collections",
+          "Apply collections only on desktop devices",
+          "Use collections correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on collections; look at the key idea example and the simulation.",
+      "solution": "Connect collections to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 40,
+      "title": "Spot the JVM basics mistake",
+      "type": "bug hunt",
+      "topic": "JVM basics",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply JVM basics within Java.",
+      "explanation": "Find and fix a classic mistake developers make with JVM basics. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the JVM basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this JVM basics mistake?",
+        "options": [
+          "Ignore JVM basics and guess the output",
+          "Use JVM basics correctly and verify the result",
+          "Memorize syntax without testing JVM basics",
+          "Apply JVM basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use JVM basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JVM basics; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with JVM basics. Classic pitfall: Blocking the event loop with heavy synchronous work. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 41,
+      "title": "Practice: concurrency intro",
+      "type": "practice",
+      "topic": "concurrency intro",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply concurrency intro within Java.",
+      "explanation": "Solve a hands-on task using concurrency intro and check your understanding. Apply concurrency intro to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the concurrency intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your concurrency intro solution?",
+        "options": [
+          "Ignore concurrency intro and guess the output",
+          "Memorize syntax without testing concurrency intro",
+          "Apply concurrency intro only on desktop devices",
+          "Use concurrency intro correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use concurrency intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on concurrency intro; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using concurrency intro and check your understanding. Apply concurrency intro to a small, concrete problem and verify the result. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 42,
+      "title": "Classes and objects checkpoint",
+      "type": "quiz",
+      "topic": "Classes and objects",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Classes and objects within Java.",
+      "explanation": "Confirm you understand Classes and objects before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Classes and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Classes and objects is true?",
+        "options": [
+          "Ignore Classes and objects and guess the output",
+          "Classes and objects: A statically typed, JVM-based language used across enterprise and Android",
+          "Memorize syntax without testing Classes and objects",
+          "Apply Classes and objects only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Classes and objects: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on Classes and objects; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Classes and objects before moving on. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 43,
+      "title": "Meet Interfaces",
+      "type": "video",
+      "topic": "Interfaces",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Interfaces within Java.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Interfaces. A statically typed, JVM-based language used across enterprise and Android.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Interfaces?",
+        "options": [
+          "Interfaces: A statically typed, JVM-based language used across enterprise and Android",
+          "Ignore Interfaces and guess the output",
+          "Memorize syntax without testing Interfaces",
+          "Apply Interfaces only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Interfaces: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on Interfaces; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Interfaces. A statically typed, JVM-based language used across enterprise and Android. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 44,
+      "title": "See Exceptions work",
+      "type": "simulation",
+      "topic": "Exceptions",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Exceptions within Java.",
+      "explanation": "Interact with the visual simulation to observe Exceptions step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Exceptions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Exceptions?",
+        "options": [
+          "Ignore Exceptions and guess the output",
+          "Memorize syntax without testing Exceptions",
+          "Use Exceptions correctly and verify the result",
+          "Apply Exceptions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Exceptions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Exceptions; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Exceptions step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 45,
+      "title": "Your first Threads intro example",
+      "type": "live example",
+      "topic": "Threads intro",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Threads intro within Java.",
+      "explanation": "Run and edit a real example of Threads intro in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Threads intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Threads intro example produce?",
+        "options": [
+          "Use Threads intro correctly and verify the result",
+          "Ignore Threads intro and guess the output",
+          "Memorize syntax without testing Threads intro",
+          "Apply Threads intro only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Threads intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Threads intro; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Threads intro in the live playground. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 46,
+      "title": "Core Java in the real world",
+      "type": "real world",
+      "topic": "Core Java",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Core Java within Java.",
+      "explanation": "Connect Core Java to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Core Java example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Core Java?",
+        "options": [
+          "Ignore Core Java and guess the output",
+          "Memorize syntax without testing Core Java",
+          "Use Core Java correctly and verify the result",
+          "Apply Core Java only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Core Java correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Core Java; look at the key idea example and the simulation.",
+      "solution": "Connect Core Java to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 47,
+      "title": "Spot the OOP mistake",
+      "type": "bug hunt",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply OOP within Java.",
+      "explanation": "Find and fix a classic mistake developers make with OOP. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles OOP?",
+        "options": [
+          "Use OOP correctly and verify the result",
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with OOP. Classic pitfall: Forgetting to handle errors and timeouts. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 48,
+      "title": "Practice: collections",
+      "type": "practice",
+      "topic": "collections",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply collections within Java.",
+      "explanation": "Solve a hands-on task using collections and check your understanding. Apply collections to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the collections task?",
+        "options": [
+          "Ignore collections and guess the output",
+          "Memorize syntax without testing collections",
+          "Use collections correctly and verify the result",
+          "Apply collections only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on collections; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using collections and check your understanding. Apply collections to a small, concrete problem and verify the result. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 49,
+      "title": "JVM basics checkpoint",
+      "type": "quiz",
+      "topic": "JVM basics",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply JVM basics within Java.",
+      "explanation": "Confirm you understand JVM basics before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the JVM basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of JVM basics?",
+        "options": [
+          "JVM basics: A statically typed, JVM-based language used across enterprise and Android",
+          "Ignore JVM basics and guess the output",
+          "Memorize syntax without testing JVM basics",
+          "Apply JVM basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "JVM basics: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on JVM basics; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand JVM basics before moving on. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 50,
+      "title": "Meet concurrency intro",
+      "type": "video",
+      "topic": "concurrency intro",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply concurrency intro within Java.",
+      "explanation": "Watch the focused concept lesson to build the mental model of concurrency intro. A statically typed, JVM-based language used across enterprise and Android.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the concurrency intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use concurrency intro?",
+        "options": [
+          "Ignore concurrency intro and guess the output",
+          "Memorize syntax without testing concurrency intro",
+          "Apply concurrency intro only on desktop devices",
+          "concurrency intro: A statically typed, JVM-based language used across enterprise and Android"
+        ],
+        "answer": 3,
+        "why": "concurrency intro: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on concurrency intro; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of concurrency intro. A statically typed, JVM-based language used across enterprise and Android. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 51,
+      "title": "See Classes and objects work",
+      "type": "simulation",
+      "topic": "Classes and objects",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Classes and objects within Java.",
+      "explanation": "Interact with the visual simulation to observe Classes and objects step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Classes and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Classes and objects simulation demonstrate?",
+        "options": [
+          "Ignore Classes and objects and guess the output",
+          "Use Classes and objects correctly and verify the result",
+          "Memorize syntax without testing Classes and objects",
+          "Apply Classes and objects only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Classes and objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Classes and objects; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Classes and objects step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 52,
+      "title": "Your first Interfaces example",
+      "type": "live example",
+      "topic": "Interfaces",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Interfaces within Java.",
+      "explanation": "Run and edit a real example of Interfaces in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Interfaces?",
+        "options": [
+          "Ignore Interfaces and guess the output",
+          "Memorize syntax without testing Interfaces",
+          "Apply Interfaces only on desktop devices",
+          "Use Interfaces correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Interfaces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Interfaces; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Interfaces in the live playground. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 53,
+      "title": "Exceptions in the real world",
+      "type": "real world",
+      "topic": "Exceptions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Exceptions within Java.",
+      "explanation": "Connect Exceptions to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Exceptions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Exceptions solve in production?",
+        "options": [
+          "Ignore Exceptions and guess the output",
+          "Use Exceptions correctly and verify the result",
+          "Memorize syntax without testing Exceptions",
+          "Apply Exceptions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Exceptions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Exceptions; look at the key idea example and the simulation.",
+      "solution": "Connect Exceptions to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 54,
+      "title": "Spot the Threads intro mistake",
+      "type": "bug hunt",
+      "topic": "Threads intro",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Threads intro within Java.",
+      "explanation": "Find and fix a classic mistake developers make with Threads intro. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Threads intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Threads intro example?",
+        "options": [
+          "Ignore Threads intro and guess the output",
+          "Memorize syntax without testing Threads intro",
+          "Apply Threads intro only on desktop devices",
+          "Use Threads intro correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Threads intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Threads intro; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Threads intro. Classic pitfall: Trusting client input without validation. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 55,
+      "title": "Practice: Core Java",
+      "type": "practice",
+      "topic": "Core Java",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Core Java within Java.",
+      "explanation": "Solve a hands-on task using Core Java and check your understanding. Apply Core Java to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Core Java example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Core Java?",
+        "options": [
+          "Ignore Core Java and guess the output",
+          "Use Core Java correctly and verify the result",
+          "Memorize syntax without testing Core Java",
+          "Apply Core Java only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Core Java correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Core Java; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Core Java and check your understanding. Apply Core Java to a small, concrete problem and verify the result. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 56,
+      "title": "OOP checkpoint",
+      "type": "quiz",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply OOP within Java.",
+      "explanation": "Confirm you understand OOP before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes OOP?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices",
+          "OOP: A statically typed, JVM-based language used across enterprise and Android"
+        ],
+        "answer": 3,
+        "why": "OOP: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand OOP before moving on. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 57,
+      "title": "Meet collections",
+      "type": "video",
+      "topic": "collections",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply collections within Java.",
+      "explanation": "Watch the focused concept lesson to build the mental model of collections. A statically typed, JVM-based language used across enterprise and Android.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe collections?",
+        "options": [
+          "Ignore collections and guess the output",
+          "Memorize syntax without testing collections",
+          "collections: A statically typed, JVM-based language used across enterprise and Android",
+          "Apply collections only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "collections: A statically typed, JVM-based language used across enterprise and Android"
+      },
+      "hint": "Re-read the lesson on collections; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of collections. A statically typed, JVM-based language used across enterprise and Android. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 58,
+      "title": "See JVM basics work",
+      "type": "simulation",
+      "topic": "JVM basics",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply JVM basics within Java.",
+      "explanation": "Interact with the visual simulation to observe JVM basics step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the JVM basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using JVM basics?",
+        "options": [
+          "Use JVM basics correctly and verify the result",
+          "Ignore JVM basics and guess the output",
+          "Memorize syntax without testing JVM basics",
+          "Apply JVM basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use JVM basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JVM basics; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe JVM basics step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 59,
+      "title": "Your first concurrency intro example",
+      "type": "live example",
+      "topic": "concurrency intro",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply concurrency intro within Java.",
+      "explanation": "Run and edit a real example of concurrency intro in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the concurrency intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the concurrency intro result?",
+        "options": [
+          "Ignore concurrency intro and guess the output",
+          "Memorize syntax without testing concurrency intro",
+          "Use concurrency intro correctly and verify the result",
+          "Apply concurrency intro only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use concurrency intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on concurrency intro; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of concurrency intro in the live playground. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 60,
+      "title": "Classes and objects in the real world",
+      "type": "real world",
+      "topic": "Classes and objects",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Classes and objects within Java.",
+      "explanation": "Connect Classes and objects to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM.",
+      "example": {
+        "lang": "text",
+        "code": "public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }"
+      },
+      "task": "Try the Classes and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Classes and objects commonly used?",
+        "options": [
+          "Use Classes and objects correctly and verify the result",
+          "Ignore Classes and objects and guess the output",
+          "Memorize syntax without testing Classes and objects",
+          "Apply Classes and objects only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Classes and objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Classes and objects; look at the key idea example and the simulation.",
+      "solution": "Connect Classes and objects to how real engineering teams use it in production. Banking backends, Android apps, and large services run on the JVM. public class App { public static void main(String[] a) { System.out.println(\"Hi\"); } }",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Interfaces?",
+      "options": [
+        "Ignore Interfaces and guess the output",
+        "Memorize syntax without testing Interfaces",
+        "Interfaces: A statically typed, JVM-based language used across enterprise and Android",
+        "Apply Interfaces only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Interfaces: A statically typed, JVM-based language used across enterprise and Android"
+    },
+    {
+      "question": "Which best describes concurrency intro?",
+      "options": [
+        "Ignore concurrency intro and guess the output",
+        "concurrency intro: A statically typed, JVM-based language used across enterprise and Android",
+        "Memorize syntax without testing concurrency intro",
+        "Apply concurrency intro only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "concurrency intro: A statically typed, JVM-based language used across enterprise and Android"
+    },
+    {
+      "question": "Which statement about collections is true?",
+      "options": [
+        "collections: A statically typed, JVM-based language used across enterprise and Android",
+        "Ignore collections and guess the output",
+        "Memorize syntax without testing collections",
+        "Apply collections only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "collections: A statically typed, JVM-based language used across enterprise and Android"
+    },
+    {
+      "question": "What is a key property of Core Java?",
+      "options": [
+        "Ignore Core Java and guess the output",
+        "Memorize syntax without testing Core Java",
+        "Apply Core Java only on desktop devices",
+        "Core Java: A statically typed, JVM-based language used across enterprise and Android"
+      ],
+      "answer": 3,
+      "why": "Core Java: A statically typed, JVM-based language used across enterprise and Android"
+    },
+    {
+      "question": "Which best describes Exceptions?",
+      "options": [
+        "Ignore Exceptions and guess the output",
+        "Memorize syntax without testing Exceptions",
+        "Exceptions: A statically typed, JVM-based language used across enterprise and Android",
+        "Apply Exceptions only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Exceptions: A statically typed, JVM-based language used across enterprise and Android"
+    },
+    {
+      "question": "Which statement about Classes and objects is true?",
+      "options": [
+        "Ignore Classes and objects and guess the output",
+        "Classes and objects: A statically typed, JVM-based language used across enterprise and Android",
+        "Memorize syntax without testing Classes and objects",
+        "Apply Classes and objects only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Classes and objects: A statically typed, JVM-based language used across enterprise and Android"
+    },
+    {
+      "question": "What is a key property of JVM basics?",
+      "options": [
+        "JVM basics: A statically typed, JVM-based language used across enterprise and Android",
+        "Ignore JVM basics and guess the output",
+        "Memorize syntax without testing JVM basics",
+        "Apply JVM basics only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "JVM basics: A statically typed, JVM-based language used across enterprise and Android"
+    },
+    {
+      "question": "Which best describes OOP?",
+      "options": [
+        "Ignore OOP and guess the output",
+        "Memorize syntax without testing OOP",
+        "Apply OOP only on desktop devices",
+        "OOP: A statically typed, JVM-based language used across enterprise and Android"
+      ],
+      "answer": 3,
+      "why": "OOP: A statically typed, JVM-based language used across enterprise and Android"
+    }
+  ]
+}

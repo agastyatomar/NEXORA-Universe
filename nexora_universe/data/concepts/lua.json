@@ -1,0 +1,446 @@
+{
+  "id": "lua",
+  "seq": 106,
+  "phase": 4,
+  "name": "Lua",
+  "category": "Other Languages",
+  "priority": "P3",
+  "plannedLevels": 10,
+  "nextId": "haskell",
+  "nextName": "Haskell Basics",
+  "summary": "Lightweight scripting language embedded in games and apps.",
+  "whyItMatters": "Roblox, Neovim, and game engines script behavior with Lua.",
+  "tagline": "Lightweight scripting language embedded in games and apps.",
+  "topics": [
+    "Syntax",
+    "tables",
+    "scripting for games",
+    "Functions",
+    "Metatables",
+    "Coroutines",
+    "Embedding"
+  ],
+  "objectives": [
+    "Understand Syntax",
+    "Understand tables",
+    "Understand scripting for games",
+    "Understand Functions",
+    "Understand Metatables",
+    "Understand Coroutines"
+  ],
+  "prerequisites": [
+    "Assembly Basics"
+  ],
+  "codeExample": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+  "simulation": {
+    "type": "js",
+    "title": "Live JavaScript runner"
+  },
+  "video": {
+    "file": "./media/videos/lua.mp4",
+    "poster": "./media/posters/lua.png",
+    "captions": "./media/captions/lua.vtt",
+    "scriptFile": "./media/scripts/lua.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #106  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Lua",
+        "body": "Lightweight scripting language embedded in games and apps.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Lua",
+        "body": "Roblox, Neovim, and game engines script behavior with Lua.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Syntax",
+          "tables",
+          "scripting for games",
+          "Functions",
+          "Metatables",
+          "Coroutines",
+          "Embedding"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Lua in action",
+        "body": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live JavaScript runner",
+        "body": "After you complete Lua, install the next concept:",
+        "foot": "nexora install haskell"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 106, Lua. Lightweight scripting language embedded in games and apps."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Roblox, Neovim, and game engines script behavior with Lua."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Syntax, tables, scripting for games, Functions, Metatables, Coroutines, Embedding."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Lua in action. local t = {1,2,3}, for i,v in ipairs(t) do print(v) end"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live JavaScript runner. After you complete Lua, install the next concept: nexora install haskell"
+      }
+    ],
+    "script": "Concept 106, Lua. Lightweight scripting language embedded in games and apps.\nWhy it matters: Roblox, Neovim, and game engines script behavior with Lua.\nYou'll learn: Syntax, tables, scripting for games, Functions, Metatables, Coroutines, Embedding.\nHere is Lua in action. local t = {1,2,3}, for i,v in ipairs(t) do print(v) end\nLive JavaScript runner. After you complete Lua, install the next concept: nexora install haskell"
+  },
+  "research": [
+    {
+      "title": "Rosetta Code",
+      "url": "https://rosettacode.org/wiki/Rosetta_Code",
+      "note": "Canonical reference for Lua"
+    },
+    {
+      "title": "Learn X in Y Minutes",
+      "url": "https://learnxinyminutes.com/",
+      "note": "Canonical reference for Lua"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Lua.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Lightweight scripting language embedded in games and apps.",
+      "example": {
+        "lang": "code",
+        "code": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Syntax: Lightweight scripting language embedded in games and apps"
+        ],
+        "answer": 3,
+        "why": "Syntax: Lightweight scripting language embedded in games and apps"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Lightweight scripting language embedded in games and apps. local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+      "xp": 10,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 2,
+      "title": "See tables work",
+      "type": "simulation",
+      "topic": "tables",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply tables within Lua.",
+      "explanation": "Interact with the visual simulation to observe tables step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end"
+      },
+      "task": "Try the tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust tables?",
+        "options": [
+          "Ignore tables and guess the output",
+          "Use tables correctly and verify the result",
+          "Memorize syntax without testing tables",
+          "Apply tables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tables; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe tables step by step. Open the Live JavaScript runner below and observe the behavior. local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+      "xp": 12,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 3,
+      "title": "Your first scripting for games example",
+      "type": "live example",
+      "topic": "scripting for games",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply scripting for games within Lua.",
+      "explanation": "Run and edit a real example of scripting for games in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end"
+      },
+      "task": "Try the scripting for games example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the scripting for games example produce?",
+        "options": [
+          "Ignore scripting for games and guess the output",
+          "Memorize syntax without testing scripting for games",
+          "Apply scripting for games only on desktop devices",
+          "Use scripting for games correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use scripting for games correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripting for games; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of scripting for games in the live playground. local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+      "xp": 14,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 4,
+      "title": "Functions in the real world",
+      "type": "real world",
+      "topic": "Functions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Functions within Lua.",
+      "explanation": "Connect Functions to how real engineering teams use it in production. Roblox, Neovim, and game engines script behavior with Lua.",
+      "example": {
+        "lang": "code",
+        "code": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Functions?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Use Functions correctly and verify the result",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Connect Functions to how real engineering teams use it in production. Roblox, Neovim, and game engines script behavior with Lua. local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+      "xp": 16,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Metatables mistake",
+      "type": "bug hunt",
+      "topic": "Metatables",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Metatables within Lua.",
+      "explanation": "Find and fix a classic mistake developers make with Metatables. Classic pitfall: Forgetting memory or ownership rules.",
+      "example": {
+        "lang": "code",
+        "code": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end"
+      },
+      "task": "Try the Metatables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Metatables?",
+        "options": [
+          "Ignore Metatables and guess the output",
+          "Memorize syntax without testing Metatables",
+          "Apply Metatables only on desktop devices",
+          "Use Metatables correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Metatables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Metatables; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Metatables. Classic pitfall: Forgetting memory or ownership rules. local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+      "xp": 18,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Coroutines",
+      "type": "practice",
+      "topic": "Coroutines",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Coroutines within Lua.",
+      "explanation": "Solve a hands-on task using Coroutines and check your understanding. Apply Coroutines to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end"
+      },
+      "task": "Try the Coroutines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Coroutines task?",
+        "options": [
+          "Ignore Coroutines and guess the output",
+          "Use Coroutines correctly and verify the result",
+          "Memorize syntax without testing Coroutines",
+          "Apply Coroutines only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Coroutines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Coroutines; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Coroutines and check your understanding. Apply Coroutines to a small, concrete problem and verify the result. local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+      "xp": 20,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 7,
+      "title": "Embedding checkpoint",
+      "type": "quiz",
+      "topic": "Embedding",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Embedding within Lua.",
+      "explanation": "Confirm you understand Embedding before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end"
+      },
+      "task": "Try the Embedding example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Embedding?",
+        "options": [
+          "Ignore Embedding and guess the output",
+          "Memorize syntax without testing Embedding",
+          "Apply Embedding only on desktop devices",
+          "Embedding: Lightweight scripting language embedded in games and apps"
+        ],
+        "answer": 3,
+        "why": "Embedding: Lightweight scripting language embedded in games and apps"
+      },
+      "hint": "Re-read the lesson on Embedding; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Embedding before moving on. local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+      "xp": 22,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 8,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Lua.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Lightweight scripting language embedded in games and apps.",
+      "example": {
+        "lang": "code",
+        "code": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Syntax: Lightweight scripting language embedded in games and apps",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Syntax: Lightweight scripting language embedded in games and apps"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Lightweight scripting language embedded in games and apps. local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+      "xp": 10,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 9,
+      "title": "See tables work",
+      "type": "simulation",
+      "topic": "tables",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply tables within Lua.",
+      "explanation": "Interact with the visual simulation to observe tables step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end"
+      },
+      "task": "Try the tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the tables simulation demonstrate?",
+        "options": [
+          "Use tables correctly and verify the result",
+          "Ignore tables and guess the output",
+          "Memorize syntax without testing tables",
+          "Apply tables only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tables; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe tables step by step. Open the Live JavaScript runner below and observe the behavior. local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+      "xp": 12,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 10,
+      "title": "Your first scripting for games example",
+      "type": "live example",
+      "topic": "scripting for games",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply scripting for games within Lua.",
+      "explanation": "Run and edit a real example of scripting for games in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end"
+      },
+      "task": "Try the scripting for games example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements scripting for games?",
+        "options": [
+          "Ignore scripting for games and guess the output",
+          "Memorize syntax without testing scripting for games",
+          "Use scripting for games correctly and verify the result",
+          "Apply scripting for games only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use scripting for games correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripting for games; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of scripting for games in the live playground. local t = {1,2,3}\nfor i,v in ipairs(t) do print(v) end",
+      "xp": 14,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Embedding?",
+      "options": [
+        "Ignore Embedding and guess the output",
+        "Memorize syntax without testing Embedding",
+        "Apply Embedding only on desktop devices",
+        "Embedding: Lightweight scripting language embedded in games and apps"
+      ],
+      "answer": 3,
+      "why": "Embedding: Lightweight scripting language embedded in games and apps"
+    }
+  ]
+}

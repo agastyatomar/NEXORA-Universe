@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 106, Lua. Lightweight scripting language embedded in games and apps.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Roblox, Neovim, and game engines script behavior with Lua.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Syntax, tables, scripting for games, Functions, Metatables, Coroutines, Embedding.
+
+00:00:15.000 --> 00:00:20.000
+Here is Lua in action. local t = {1,2,3}, for i,v in ipairs(t) do print(v) end
+
+00:00:20.000 --> 00:00:25.000
+Live JavaScript runner. After you complete Lua, install the next concept: nexora install haskell

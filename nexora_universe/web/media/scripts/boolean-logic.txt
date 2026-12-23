@@ -1,0 +1,5 @@
+Concept 11, Boolean Logic. True/false logic that drives every condition, search filter, and circuit.
+Why it matters: An 'if logged in AND has permission' check is an AND gate in your code.
+You'll learn: AND/OR/NOT, truth tables, gates, AND / OR / NOT, De Morgan's laws, Short-circuit evaluation, Logic gates.
+Here is Boolean Logic in action. true && false  // false, true || false  // true, !true          // false
+Boolean logic gate tester. After you complete Boolean Logic, install the next concept: nexora install json-yaml

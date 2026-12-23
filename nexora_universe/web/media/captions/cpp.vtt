@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 32, C++. C plus objects, RAII, and the STL for high-performance software.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Game engines, browsers, and trading systems use C++ for speed.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: OOP, STL, memory, patterns, performance basics, Classes, RAII.
+
+00:00:15.000 --> 00:00:20.000
+Here is C++ in action. std::vector<int> v{3,1,2}; std::sort(v.begin(), v.end());
+
+00:00:20.000 --> 00:00:25.000
+Stack, heap & pointer visualizer. After you complete C++, install the next concept: nexora install java

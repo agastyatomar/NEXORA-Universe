@@ -1,0 +1,609 @@
+{
+  "id": "cryptography",
+  "seq": 45,
+  "phase": 3,
+  "name": "Cryptography Basics",
+  "category": "Security",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "auth",
+  "nextName": "Auth & Identity",
+  "summary": "Use hashing, encryption, and signatures to protect data.",
+  "whyItMatters": "HTTPS, password hashes, and software signatures all rely on crypto primitives.",
+  "tagline": "Use hashing, encryption, and signatures to protect data.",
+  "topics": [
+    "Hashing",
+    "encryption",
+    "HTTPS",
+    "signatures",
+    "Symmetric encryption",
+    "Public-key crypto",
+    "TLS/HTTPS",
+    "Digital signatures",
+    "Salting"
+  ],
+  "objectives": [
+    "Understand Hashing",
+    "Understand encryption",
+    "Understand HTTPS",
+    "Understand signatures",
+    "Understand Symmetric encryption",
+    "Understand Public-key crypto"
+  ],
+  "prerequisites": [
+    "Web Security"
+  ],
+  "codeExample": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+  "simulation": {
+    "type": "security",
+    "title": "Request threat & defense simulator"
+  },
+  "video": {
+    "file": "./media/videos/cryptography.mp4",
+    "poster": "./media/posters/cryptography.png",
+    "captions": "./media/captions/cryptography.vtt",
+    "scriptFile": "./media/scripts/cryptography.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #45  ·  PHASE 3 · ADVANCED",
+        "title": "Cryptography Basics",
+        "body": "Use hashing, encryption, and signatures to protect data.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Cryptography Basics",
+        "body": "HTTPS, password hashes, and software signatures all rely on crypto primitives.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Hashing",
+          "encryption",
+          "HTTPS",
+          "signatures",
+          "Symmetric encryption",
+          "Public-key crypto",
+          "TLS/HTTPS"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Cryptography Basics in action",
+        "body": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Request threat & defense simulator",
+        "body": "After you complete Cryptography Basics, install the next concept:",
+        "foot": "nexora install auth"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 45, Cryptography Basics. Use hashing, encryption, and signatures to protect data."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: HTTPS, password hashes, and software signatures all rely on crypto primitives."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Hashing, encryption, HTTPS, signatures, Symmetric encryption, Public-key crypto, TLS/HTTPS."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Cryptography Basics in action. SHA-256('hello') → 2cf24dba..., // hash ≠ encrypt"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Request threat & defense simulator. After you complete Cryptography Basics, install the next concept: nexora install auth"
+      }
+    ],
+    "script": "Concept 45, Cryptography Basics. Use hashing, encryption, and signatures to protect data.\nWhy it matters: HTTPS, password hashes, and software signatures all rely on crypto primitives.\nYou'll learn: Hashing, encryption, HTTPS, signatures, Symmetric encryption, Public-key crypto, TLS/HTTPS.\nHere is Cryptography Basics in action. SHA-256('hello') → 2cf24dba..., // hash ≠ encrypt\nRequest threat & defense simulator. After you complete Cryptography Basics, install the next concept: nexora install auth"
+  },
+  "research": [
+    {
+      "title": "RFC 8446 — TLS 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446",
+      "note": "Canonical reference for Cryptography Basics"
+    },
+    {
+      "title": "NIST Hash Functions",
+      "url": "https://csrc.nist.gov/projects/hash-functions",
+      "note": "Canonical reference for Cryptography Basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Hashing",
+      "type": "video",
+      "topic": "Hashing",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Hashing within Cryptography Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Hashing. Use hashing, encryption, and signatures to protect data.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the Hashing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Hashing?",
+        "options": [
+          "Ignore Hashing and guess the output",
+          "Memorize syntax without testing Hashing",
+          "Hashing: Use hashing, encryption, and signatures to protect data",
+          "Apply Hashing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Hashing: Use hashing, encryption, and signatures to protect data"
+      },
+      "hint": "Re-read the lesson on Hashing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Hashing. Use hashing, encryption, and signatures to protect data. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 10,
+      "commonMistake": "Rolling your own crypto instead of standard libraries"
+    },
+    {
+      "num": 2,
+      "title": "See encryption work",
+      "type": "simulation",
+      "topic": "encryption",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply encryption within Cryptography Basics.",
+      "explanation": "Interact with the visual simulation to observe encryption step by step. Open the Request threat & defense simulator below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the encryption example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust encryption?",
+        "options": [
+          "Use encryption correctly and verify the result",
+          "Ignore encryption and guess the output",
+          "Memorize syntax without testing encryption",
+          "Apply encryption only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use encryption correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on encryption; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe encryption step by step. Open the Request threat & defense simulator below and observe the behavior. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 12,
+      "commonMistake": "Using broad permissions instead of least privilege"
+    },
+    {
+      "num": 3,
+      "title": "Your first HTTPS example",
+      "type": "live example",
+      "topic": "HTTPS",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply HTTPS within Cryptography Basics.",
+      "explanation": "Run and edit a real example of HTTPS in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the HTTPS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the HTTPS example produce?",
+        "options": [
+          "Ignore HTTPS and guess the output",
+          "Memorize syntax without testing HTTPS",
+          "Use HTTPS correctly and verify the result",
+          "Apply HTTPS only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use HTTPS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on HTTPS; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of HTTPS in the live playground. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 14,
+      "commonMistake": "Trusting user input or hiding secrets in client code"
+    },
+    {
+      "num": 4,
+      "title": "signatures in the real world",
+      "type": "real world",
+      "topic": "signatures",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply signatures within Cryptography Basics.",
+      "explanation": "Connect signatures to how real engineering teams use it in production. HTTPS, password hashes, and software signatures all rely on crypto primitives.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the signatures example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on signatures?",
+        "options": [
+          "Use signatures correctly and verify the result",
+          "Ignore signatures and guess the output",
+          "Memorize syntax without testing signatures",
+          "Apply signatures only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use signatures correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on signatures; look at the key idea example and the simulation.",
+      "solution": "Connect signatures to how real engineering teams use it in production. HTTPS, password hashes, and software signatures all rely on crypto primitives. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 16,
+      "commonMistake": "Rolling your own crypto instead of standard libraries"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Symmetric encryption mistake",
+      "type": "bug hunt",
+      "topic": "Symmetric encryption",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Symmetric encryption within Cryptography Basics.",
+      "explanation": "Find and fix a classic mistake developers make with Symmetric encryption. Classic pitfall: Using broad permissions instead of least privilege.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the Symmetric encryption example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Symmetric encryption?",
+        "options": [
+          "Ignore Symmetric encryption and guess the output",
+          "Memorize syntax without testing Symmetric encryption",
+          "Use Symmetric encryption correctly and verify the result",
+          "Apply Symmetric encryption only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Symmetric encryption correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Symmetric encryption; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Symmetric encryption. Classic pitfall: Using broad permissions instead of least privilege. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 18,
+      "commonMistake": "Using broad permissions instead of least privilege"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Public-key crypto",
+      "type": "practice",
+      "topic": "Public-key crypto",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Public-key crypto within Cryptography Basics.",
+      "explanation": "Solve a hands-on task using Public-key crypto and check your understanding. Apply Public-key crypto to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the Public-key crypto example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Public-key crypto task?",
+        "options": [
+          "Use Public-key crypto correctly and verify the result",
+          "Ignore Public-key crypto and guess the output",
+          "Memorize syntax without testing Public-key crypto",
+          "Apply Public-key crypto only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Public-key crypto correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Public-key crypto; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Public-key crypto and check your understanding. Apply Public-key crypto to a small, concrete problem and verify the result. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 20,
+      "commonMistake": "Trusting user input or hiding secrets in client code"
+    },
+    {
+      "num": 7,
+      "title": "TLS/HTTPS checkpoint",
+      "type": "quiz",
+      "topic": "TLS/HTTPS",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply TLS/HTTPS within Cryptography Basics.",
+      "explanation": "Confirm you understand TLS/HTTPS before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the TLS/HTTPS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of TLS/HTTPS?",
+        "options": [
+          "Ignore TLS/HTTPS and guess the output",
+          "Memorize syntax without testing TLS/HTTPS",
+          "TLS/HTTPS: Use hashing, encryption, and signatures to protect data",
+          "Apply TLS/HTTPS only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "TLS/HTTPS: Use hashing, encryption, and signatures to protect data"
+      },
+      "hint": "Re-read the lesson on TLS/HTTPS; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand TLS/HTTPS before moving on. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 22,
+      "commonMistake": "Rolling your own crypto instead of standard libraries"
+    },
+    {
+      "num": 8,
+      "title": "Meet Digital signatures",
+      "type": "video",
+      "topic": "Digital signatures",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Digital signatures within Cryptography Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Digital signatures. Use hashing, encryption, and signatures to protect data.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the Digital signatures example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Digital signatures?",
+        "options": [
+          "Ignore Digital signatures and guess the output",
+          "Digital signatures: Use hashing, encryption, and signatures to protect data",
+          "Memorize syntax without testing Digital signatures",
+          "Apply Digital signatures only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Digital signatures: Use hashing, encryption, and signatures to protect data"
+      },
+      "hint": "Re-read the lesson on Digital signatures; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Digital signatures. Use hashing, encryption, and signatures to protect data. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 10,
+      "commonMistake": "Using broad permissions instead of least privilege"
+    },
+    {
+      "num": 9,
+      "title": "See Salting work",
+      "type": "simulation",
+      "topic": "Salting",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Salting within Cryptography Basics.",
+      "explanation": "Interact with the visual simulation to observe Salting step by step. Open the Request threat & defense simulator below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the Salting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Salting simulation demonstrate?",
+        "options": [
+          "Ignore Salting and guess the output",
+          "Memorize syntax without testing Salting",
+          "Apply Salting only on desktop devices",
+          "Use Salting correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Salting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Salting; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Salting step by step. Open the Request threat & defense simulator below and observe the behavior. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 12,
+      "commonMistake": "Trusting user input or hiding secrets in client code"
+    },
+    {
+      "num": 10,
+      "title": "Your first Hashing example",
+      "type": "live example",
+      "topic": "Hashing",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Hashing within Cryptography Basics.",
+      "explanation": "Run and edit a real example of Hashing in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the Hashing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Hashing?",
+        "options": [
+          "Ignore Hashing and guess the output",
+          "Use Hashing correctly and verify the result",
+          "Memorize syntax without testing Hashing",
+          "Apply Hashing only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Hashing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Hashing; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Hashing in the live playground. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 14,
+      "commonMistake": "Rolling your own crypto instead of standard libraries"
+    },
+    {
+      "num": 11,
+      "title": "encryption in the real world",
+      "type": "real world",
+      "topic": "encryption",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply encryption within Cryptography Basics.",
+      "explanation": "Connect encryption to how real engineering teams use it in production. HTTPS, password hashes, and software signatures all rely on crypto primitives.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the encryption example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does encryption solve in production?",
+        "options": [
+          "Ignore encryption and guess the output",
+          "Memorize syntax without testing encryption",
+          "Apply encryption only on desktop devices",
+          "Use encryption correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use encryption correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on encryption; look at the key idea example and the simulation.",
+      "solution": "Connect encryption to how real engineering teams use it in production. HTTPS, password hashes, and software signatures all rely on crypto primitives. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 16,
+      "commonMistake": "Using broad permissions instead of least privilege"
+    },
+    {
+      "num": 12,
+      "title": "Spot the HTTPS mistake",
+      "type": "bug hunt",
+      "topic": "HTTPS",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply HTTPS within Cryptography Basics.",
+      "explanation": "Find and fix a classic mistake developers make with HTTPS. Classic pitfall: Trusting user input or hiding secrets in client code.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the HTTPS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the HTTPS example?",
+        "options": [
+          "Ignore HTTPS and guess the output",
+          "Use HTTPS correctly and verify the result",
+          "Memorize syntax without testing HTTPS",
+          "Apply HTTPS only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use HTTPS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on HTTPS; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with HTTPS. Classic pitfall: Trusting user input or hiding secrets in client code. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 18,
+      "commonMistake": "Trusting user input or hiding secrets in client code"
+    },
+    {
+      "num": 13,
+      "title": "Practice: signatures",
+      "type": "practice",
+      "topic": "signatures",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply signatures within Cryptography Basics.",
+      "explanation": "Solve a hands-on task using signatures and check your understanding. Apply signatures to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the signatures example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for signatures?",
+        "options": [
+          "Ignore signatures and guess the output",
+          "Memorize syntax without testing signatures",
+          "Apply signatures only on desktop devices",
+          "Use signatures correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use signatures correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on signatures; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using signatures and check your understanding. Apply signatures to a small, concrete problem and verify the result. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 20,
+      "commonMistake": "Rolling your own crypto instead of standard libraries"
+    },
+    {
+      "num": 14,
+      "title": "Symmetric encryption checkpoint",
+      "type": "quiz",
+      "topic": "Symmetric encryption",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Symmetric encryption within Cryptography Basics.",
+      "explanation": "Confirm you understand Symmetric encryption before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the Symmetric encryption example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Symmetric encryption?",
+        "options": [
+          "Ignore Symmetric encryption and guess the output",
+          "Symmetric encryption: Use hashing, encryption, and signatures to protect data",
+          "Memorize syntax without testing Symmetric encryption",
+          "Apply Symmetric encryption only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Symmetric encryption: Use hashing, encryption, and signatures to protect data"
+      },
+      "hint": "Re-read the lesson on Symmetric encryption; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Symmetric encryption before moving on. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 22,
+      "commonMistake": "Using broad permissions instead of least privilege"
+    },
+    {
+      "num": 15,
+      "title": "Meet Public-key crypto",
+      "type": "video",
+      "topic": "Public-key crypto",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Public-key crypto within Cryptography Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Public-key crypto. Use hashing, encryption, and signatures to protect data.",
+      "example": {
+        "lang": "text",
+        "code": "SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt"
+      },
+      "task": "Try the Public-key crypto example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Public-key crypto?",
+        "options": [
+          "Public-key crypto: Use hashing, encryption, and signatures to protect data",
+          "Ignore Public-key crypto and guess the output",
+          "Memorize syntax without testing Public-key crypto",
+          "Apply Public-key crypto only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Public-key crypto: Use hashing, encryption, and signatures to protect data"
+      },
+      "hint": "Re-read the lesson on Public-key crypto; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Public-key crypto. Use hashing, encryption, and signatures to protect data. SHA-256('hello') → 2cf24dba...\n// hash ≠ encrypt",
+      "xp": 10,
+      "commonMistake": "Trusting user input or hiding secrets in client code"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of TLS/HTTPS?",
+      "options": [
+        "Ignore TLS/HTTPS and guess the output",
+        "Memorize syntax without testing TLS/HTTPS",
+        "TLS/HTTPS: Use hashing, encryption, and signatures to protect data",
+        "Apply TLS/HTTPS only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "TLS/HTTPS: Use hashing, encryption, and signatures to protect data"
+    },
+    {
+      "question": "Which best describes Symmetric encryption?",
+      "options": [
+        "Ignore Symmetric encryption and guess the output",
+        "Symmetric encryption: Use hashing, encryption, and signatures to protect data",
+        "Memorize syntax without testing Symmetric encryption",
+        "Apply Symmetric encryption only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Symmetric encryption: Use hashing, encryption, and signatures to protect data"
+    }
+  ]
+}

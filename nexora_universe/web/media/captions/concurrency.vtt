@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 36, Concurrency & Parallelism. Running multiple tasks safely without races or corruption.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Servers handle thousands of users at once using threads, async, or actors.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Threads, async, race conditions, locks, Async/await, Deadlocks, Atomic operations.
+
+00:00:15.000 --> 00:00:20.000
+Here is Concurrency & Parallelism in action. lock.acquire(); counter += 1; lock.release();
+
+00:00:20.000 --> 00:00:25.000
+Stack, heap & pointer visualizer. After you complete Concurrency & Parallelism, install the next concept: nexora install memory-management

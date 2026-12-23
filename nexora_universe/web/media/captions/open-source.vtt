@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 112, Open Source & Collaboration. Contribute to and collaborate on software built in the open.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Filing issues, submitting PRs, and writing docs are core OSS skills.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Issues, PRs, reviews, docs, Finding issues, Fork and PR, Code review.
+
+00:00:15.000 --> 00:00:20.000
+Here is Open Source & Collaboration in action. fork → branch → commit → PR → review
+
+00:00:20.000 --> 00:00:25.000
+Interactive commit & branch graph. After you complete Open Source & Collaboration, install the next concept: nexora install xml

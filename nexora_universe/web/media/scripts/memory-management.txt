@@ -1,0 +1,5 @@
+Concept 37, Memory Management. Stack, heap, garbage collection, and avoiding leaks.
+Why it matters: A forgotten reference in a long-running server slowly eats RAM until it crashes.
+You'll learn: Stack/heap, GC, leaks, pointers concept, Stack vs heap, Pointers/references, Garbage collection.
+Here is Memory Management in action. stack: locals (fast) · heap: objects (dynamic) → GC
+Stack, heap & pointer visualizer. After you complete Memory Management, install the next concept: nexora install networking

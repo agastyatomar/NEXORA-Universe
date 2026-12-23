@@ -1,0 +1,2031 @@
+{
+  "id": "html",
+  "seq": 3,
+  "phase": 1,
+  "name": "HTML",
+  "category": "Web Foundations",
+  "priority": "P1",
+  "plannedLevels": 60,
+  "nextId": "css",
+  "nextName": "CSS",
+  "summary": "The structure of every web page: elements, attributes, and semantic meaning.",
+  "whyItMatters": "Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+  "tagline": "The structure of every web page: elements, attributes, and semantic meaning.",
+  "topics": [
+    "Tags",
+    "semantic HTML",
+    "forms",
+    "tables",
+    "media",
+    "accessibility",
+    "SEO basics",
+    "SVG/canvas intro",
+    "Tags and elements",
+    "Attributes",
+    "Headings and text",
+    "Links and images",
+    "Lists and tables",
+    "Forms and inputs",
+    "Accessibility basics"
+  ],
+  "objectives": [
+    "Understand Tags",
+    "Understand semantic HTML",
+    "Understand forms",
+    "Understand tables",
+    "Understand media",
+    "Understand accessibility"
+  ],
+  "prerequisites": [
+    "How the Internet Works"
+  ],
+  "codeExample": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+  "simulation": {
+    "type": "dom",
+    "title": "Live HTML/DOM preview"
+  },
+  "video": {
+    "file": "./media/videos/html.mp4",
+    "poster": "./media/posters/html.png",
+    "captions": "./media/captions/html.vtt",
+    "scriptFile": "./media/scripts/html.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #3  ·  PHASE 1 · BASIC",
+        "title": "HTML",
+        "body": "The structure of every web page: elements, attributes, and semantic meaning.",
+        "foot": "60 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use HTML",
+        "body": "Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Tags",
+          "semantic HTML",
+          "forms",
+          "tables",
+          "media",
+          "accessibility",
+          "SEO basics"
+        ],
+        "foot": "Study one concept at a time · 60 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "HTML in action",
+        "body": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live HTML/DOM preview",
+        "body": "After you complete HTML, install the next concept:",
+        "foot": "nexora install css"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 3, HTML. The structure of every web page: elements, attributes, and semantic meaning."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Tags, semantic HTML, forms, tables, media, accessibility, SEO basics."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is HTML in action. <h1>Hello NEXORA</h1>, <p>Learn by building.</p>, <button>Try it</button>"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live HTML/DOM preview. After you complete HTML, install the next concept: nexora install css"
+      }
+    ],
+    "script": "Concept 3, HTML. The structure of every web page: elements, attributes, and semantic meaning.\nWhy it matters: Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.\nYou'll learn: Tags, semantic HTML, forms, tables, media, accessibility, SEO basics.\nHere is HTML in action. <h1>Hello NEXORA</h1>, <p>Learn by building.</p>, <button>Try it</button>\nLive HTML/DOM preview. After you complete HTML, install the next concept: nexora install css"
+  },
+  "research": [
+    {
+      "title": "MDN — HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "note": "Canonical reference for HTML"
+    },
+    {
+      "title": "WHATWG HTML Living Standard",
+      "url": "https://html.spec.whatwg.org/multipage/",
+      "note": "Canonical reference for HTML"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Tags",
+      "type": "video",
+      "topic": "Tags",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Tags within HTML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Tags. The structure of every web page: elements, attributes, and semantic meaning.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Tags example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Tags?",
+        "options": [
+          "Tags: The structure of every web page: elements, attributes, and semantic meaning",
+          "Ignore Tags and guess the output",
+          "Memorize syntax without testing Tags",
+          "Apply Tags only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Tags: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on Tags; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Tags. The structure of every web page: elements, attributes, and semantic meaning. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 2,
+      "title": "See semantic HTML work",
+      "type": "simulation",
+      "topic": "semantic HTML",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply semantic HTML within HTML.",
+      "explanation": "Interact with the visual simulation to observe semantic HTML step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the semantic HTML example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust semantic HTML?",
+        "options": [
+          "Ignore semantic HTML and guess the output",
+          "Memorize syntax without testing semantic HTML",
+          "Use semantic HTML correctly and verify the result",
+          "Apply semantic HTML only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use semantic HTML correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on semantic HTML; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe semantic HTML step by step. Open the Live HTML/DOM preview below and observe the behavior. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 3,
+      "title": "Your first forms example",
+      "type": "live example",
+      "topic": "forms",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply forms within HTML.",
+      "explanation": "Run and edit a real example of forms in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the forms example produce?",
+        "options": [
+          "Use forms correctly and verify the result",
+          "Ignore forms and guess the output",
+          "Memorize syntax without testing forms",
+          "Apply forms only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on forms; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of forms in the live playground. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 4,
+      "title": "tables in the real world",
+      "type": "real world",
+      "topic": "tables",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply tables within HTML.",
+      "explanation": "Connect tables to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on tables?",
+        "options": [
+          "Ignore tables and guess the output",
+          "Memorize syntax without testing tables",
+          "Use tables correctly and verify the result",
+          "Apply tables only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tables; look at the key idea example and the simulation.",
+      "solution": "Connect tables to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 5,
+      "title": "Spot the media mistake",
+      "type": "bug hunt",
+      "topic": "media",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply media within HTML.",
+      "explanation": "Find and fix a classic mistake developers make with media. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the media example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles media?",
+        "options": [
+          "Use media correctly and verify the result",
+          "Ignore media and guess the output",
+          "Memorize syntax without testing media",
+          "Apply media only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use media correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on media; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with media. Classic pitfall: Ignoring mobile viewport and relative units. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 6,
+      "title": "Practice: accessibility",
+      "type": "practice",
+      "topic": "accessibility",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply accessibility within HTML.",
+      "explanation": "Solve a hands-on task using accessibility and check your understanding. Apply accessibility to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the accessibility example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the accessibility task?",
+        "options": [
+          "Ignore accessibility and guess the output",
+          "Memorize syntax without testing accessibility",
+          "Use accessibility correctly and verify the result",
+          "Apply accessibility only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use accessibility correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on accessibility; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using accessibility and check your understanding. Apply accessibility to a small, concrete problem and verify the result. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 7,
+      "title": "SEO basics checkpoint",
+      "type": "quiz",
+      "topic": "SEO basics",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply SEO basics within HTML.",
+      "explanation": "Confirm you understand SEO basics before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the SEO basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of SEO basics?",
+        "options": [
+          "SEO basics: The structure of every web page: elements, attributes, and semantic meaning",
+          "Ignore SEO basics and guess the output",
+          "Memorize syntax without testing SEO basics",
+          "Apply SEO basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "SEO basics: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on SEO basics; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand SEO basics before moving on. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 8,
+      "title": "Meet SVG/canvas intro",
+      "type": "video",
+      "topic": "SVG/canvas intro",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply SVG/canvas intro within HTML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of SVG/canvas intro. The structure of every web page: elements, attributes, and semantic meaning.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the SVG/canvas intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use SVG/canvas intro?",
+        "options": [
+          "Ignore SVG/canvas intro and guess the output",
+          "Memorize syntax without testing SVG/canvas intro",
+          "Apply SVG/canvas intro only on desktop devices",
+          "SVG/canvas intro: The structure of every web page: elements, attributes, and semantic meaning"
+        ],
+        "answer": 3,
+        "why": "SVG/canvas intro: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on SVG/canvas intro; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of SVG/canvas intro. The structure of every web page: elements, attributes, and semantic meaning. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 9,
+      "title": "See Tags and elements work",
+      "type": "simulation",
+      "topic": "Tags and elements",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Tags and elements within HTML.",
+      "explanation": "Interact with the visual simulation to observe Tags and elements step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Tags and elements example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Tags and elements simulation demonstrate?",
+        "options": [
+          "Ignore Tags and elements and guess the output",
+          "Use Tags and elements correctly and verify the result",
+          "Memorize syntax without testing Tags and elements",
+          "Apply Tags and elements only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Tags and elements correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Tags and elements; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Tags and elements step by step. Open the Live HTML/DOM preview below and observe the behavior. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 10,
+      "title": "Your first Attributes example",
+      "type": "live example",
+      "topic": "Attributes",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Attributes within HTML.",
+      "explanation": "Run and edit a real example of Attributes in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Attributes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Attributes?",
+        "options": [
+          "Ignore Attributes and guess the output",
+          "Memorize syntax without testing Attributes",
+          "Apply Attributes only on desktop devices",
+          "Use Attributes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Attributes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Attributes; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Attributes in the live playground. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 11,
+      "title": "Headings and text in the real world",
+      "type": "real world",
+      "topic": "Headings and text",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Headings and text within HTML.",
+      "explanation": "Connect Headings and text to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Headings and text example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Headings and text solve in production?",
+        "options": [
+          "Ignore Headings and text and guess the output",
+          "Use Headings and text correctly and verify the result",
+          "Memorize syntax without testing Headings and text",
+          "Apply Headings and text only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Headings and text correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Headings and text; look at the key idea example and the simulation.",
+      "solution": "Connect Headings and text to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Links and images mistake",
+      "type": "bug hunt",
+      "topic": "Links and images",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Links and images within HTML.",
+      "explanation": "Find and fix a classic mistake developers make with Links and images. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Links and images example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Links and images example?",
+        "options": [
+          "Ignore Links and images and guess the output",
+          "Memorize syntax without testing Links and images",
+          "Apply Links and images only on desktop devices",
+          "Use Links and images correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Links and images correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Links and images; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Links and images. Classic pitfall: Forgetting to close or nest tags correctly. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Lists and tables",
+      "type": "practice",
+      "topic": "Lists and tables",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Lists and tables within HTML.",
+      "explanation": "Solve a hands-on task using Lists and tables and check your understanding. Apply Lists and tables to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Lists and tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Lists and tables?",
+        "options": [
+          "Ignore Lists and tables and guess the output",
+          "Use Lists and tables correctly and verify the result",
+          "Memorize syntax without testing Lists and tables",
+          "Apply Lists and tables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Lists and tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Lists and tables; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Lists and tables and check your understanding. Apply Lists and tables to a small, concrete problem and verify the result. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 14,
+      "title": "Forms and inputs checkpoint",
+      "type": "quiz",
+      "topic": "Forms and inputs",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Forms and inputs within HTML.",
+      "explanation": "Confirm you understand Forms and inputs before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Forms and inputs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Forms and inputs?",
+        "options": [
+          "Ignore Forms and inputs and guess the output",
+          "Memorize syntax without testing Forms and inputs",
+          "Apply Forms and inputs only on desktop devices",
+          "Forms and inputs: The structure of every web page: elements, attributes, and semantic meaning"
+        ],
+        "answer": 3,
+        "why": "Forms and inputs: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on Forms and inputs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Forms and inputs before moving on. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 15,
+      "title": "Meet Accessibility basics",
+      "type": "video",
+      "topic": "Accessibility basics",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Accessibility basics within HTML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Accessibility basics. The structure of every web page: elements, attributes, and semantic meaning.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Accessibility basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Accessibility basics?",
+        "options": [
+          "Ignore Accessibility basics and guess the output",
+          "Memorize syntax without testing Accessibility basics",
+          "Accessibility basics: The structure of every web page: elements, attributes, and semantic meaning",
+          "Apply Accessibility basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Accessibility basics: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on Accessibility basics; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Accessibility basics. The structure of every web page: elements, attributes, and semantic meaning. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 16,
+      "title": "See Tags work",
+      "type": "simulation",
+      "topic": "Tags",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Tags within HTML.",
+      "explanation": "Interact with the visual simulation to observe Tags step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Tags example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Tags?",
+        "options": [
+          "Use Tags correctly and verify the result",
+          "Ignore Tags and guess the output",
+          "Memorize syntax without testing Tags",
+          "Apply Tags only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Tags correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Tags; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Tags step by step. Open the Live HTML/DOM preview below and observe the behavior. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 17,
+      "title": "Your first semantic HTML example",
+      "type": "live example",
+      "topic": "semantic HTML",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply semantic HTML within HTML.",
+      "explanation": "Run and edit a real example of semantic HTML in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the semantic HTML example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the semantic HTML result?",
+        "options": [
+          "Ignore semantic HTML and guess the output",
+          "Memorize syntax without testing semantic HTML",
+          "Use semantic HTML correctly and verify the result",
+          "Apply semantic HTML only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use semantic HTML correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on semantic HTML; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of semantic HTML in the live playground. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 18,
+      "title": "forms in the real world",
+      "type": "real world",
+      "topic": "forms",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply forms within HTML.",
+      "explanation": "Connect forms to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is forms commonly used?",
+        "options": [
+          "Use forms correctly and verify the result",
+          "Ignore forms and guess the output",
+          "Memorize syntax without testing forms",
+          "Apply forms only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on forms; look at the key idea example and the simulation.",
+      "solution": "Connect forms to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 19,
+      "title": "Spot the tables mistake",
+      "type": "bug hunt",
+      "topic": "tables",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply tables within HTML.",
+      "explanation": "Find and fix a classic mistake developers make with tables. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this tables mistake?",
+        "options": [
+          "Ignore tables and guess the output",
+          "Memorize syntax without testing tables",
+          "Use tables correctly and verify the result",
+          "Apply tables only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tables; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with tables. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 20,
+      "title": "Practice: media",
+      "type": "practice",
+      "topic": "media",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply media within HTML.",
+      "explanation": "Solve a hands-on task using media and check your understanding. Apply media to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the media example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your media solution?",
+        "options": [
+          "Use media correctly and verify the result",
+          "Ignore media and guess the output",
+          "Memorize syntax without testing media",
+          "Apply media only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use media correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on media; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using media and check your understanding. Apply media to a small, concrete problem and verify the result. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 21,
+      "title": "accessibility checkpoint",
+      "type": "quiz",
+      "topic": "accessibility",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply accessibility within HTML.",
+      "explanation": "Confirm you understand accessibility before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the accessibility example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about accessibility is true?",
+        "options": [
+          "Ignore accessibility and guess the output",
+          "Memorize syntax without testing accessibility",
+          "accessibility: The structure of every web page: elements, attributes, and semantic meaning",
+          "Apply accessibility only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "accessibility: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on accessibility; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand accessibility before moving on. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 22,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 22,
+      "title": "Meet SEO basics",
+      "type": "video",
+      "topic": "SEO basics",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply SEO basics within HTML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of SEO basics. The structure of every web page: elements, attributes, and semantic meaning.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the SEO basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of SEO basics?",
+        "options": [
+          "Ignore SEO basics and guess the output",
+          "SEO basics: The structure of every web page: elements, attributes, and semantic meaning",
+          "Memorize syntax without testing SEO basics",
+          "Apply SEO basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "SEO basics: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on SEO basics; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of SEO basics. The structure of every web page: elements, attributes, and semantic meaning. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 23,
+      "title": "See SVG/canvas intro work",
+      "type": "simulation",
+      "topic": "SVG/canvas intro",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply SVG/canvas intro within HTML.",
+      "explanation": "Interact with the visual simulation to observe SVG/canvas intro step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the SVG/canvas intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust SVG/canvas intro?",
+        "options": [
+          "Ignore SVG/canvas intro and guess the output",
+          "Memorize syntax without testing SVG/canvas intro",
+          "Apply SVG/canvas intro only on desktop devices",
+          "Use SVG/canvas intro correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use SVG/canvas intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SVG/canvas intro; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe SVG/canvas intro step by step. Open the Live HTML/DOM preview below and observe the behavior. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 24,
+      "title": "Your first Tags and elements example",
+      "type": "live example",
+      "topic": "Tags and elements",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Tags and elements within HTML.",
+      "explanation": "Run and edit a real example of Tags and elements in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Tags and elements example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Tags and elements example produce?",
+        "options": [
+          "Ignore Tags and elements and guess the output",
+          "Use Tags and elements correctly and verify the result",
+          "Memorize syntax without testing Tags and elements",
+          "Apply Tags and elements only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Tags and elements correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Tags and elements; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Tags and elements in the live playground. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 25,
+      "title": "Attributes in the real world",
+      "type": "real world",
+      "topic": "Attributes",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Attributes within HTML.",
+      "explanation": "Connect Attributes to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Attributes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Attributes?",
+        "options": [
+          "Ignore Attributes and guess the output",
+          "Memorize syntax without testing Attributes",
+          "Apply Attributes only on desktop devices",
+          "Use Attributes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Attributes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Attributes; look at the key idea example and the simulation.",
+      "solution": "Connect Attributes to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 26,
+      "title": "Spot the Headings and text mistake",
+      "type": "bug hunt",
+      "topic": "Headings and text",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Headings and text within HTML.",
+      "explanation": "Find and fix a classic mistake developers make with Headings and text. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Headings and text example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Headings and text?",
+        "options": [
+          "Ignore Headings and text and guess the output",
+          "Use Headings and text correctly and verify the result",
+          "Memorize syntax without testing Headings and text",
+          "Apply Headings and text only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Headings and text correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Headings and text; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Headings and text. Classic pitfall: Ignoring mobile viewport and relative units. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Links and images",
+      "type": "practice",
+      "topic": "Links and images",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Links and images within HTML.",
+      "explanation": "Solve a hands-on task using Links and images and check your understanding. Apply Links and images to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Links and images example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Links and images task?",
+        "options": [
+          "Ignore Links and images and guess the output",
+          "Memorize syntax without testing Links and images",
+          "Apply Links and images only on desktop devices",
+          "Use Links and images correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Links and images correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Links and images; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Links and images and check your understanding. Apply Links and images to a small, concrete problem and verify the result. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 28,
+      "title": "Lists and tables checkpoint",
+      "type": "quiz",
+      "topic": "Lists and tables",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Lists and tables within HTML.",
+      "explanation": "Confirm you understand Lists and tables before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Lists and tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Lists and tables?",
+        "options": [
+          "Ignore Lists and tables and guess the output",
+          "Lists and tables: The structure of every web page: elements, attributes, and semantic meaning",
+          "Memorize syntax without testing Lists and tables",
+          "Apply Lists and tables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Lists and tables: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on Lists and tables; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Lists and tables before moving on. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 29,
+      "title": "Meet Forms and inputs",
+      "type": "video",
+      "topic": "Forms and inputs",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Forms and inputs within HTML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Forms and inputs. The structure of every web page: elements, attributes, and semantic meaning.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Forms and inputs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Forms and inputs?",
+        "options": [
+          "Forms and inputs: The structure of every web page: elements, attributes, and semantic meaning",
+          "Ignore Forms and inputs and guess the output",
+          "Memorize syntax without testing Forms and inputs",
+          "Apply Forms and inputs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Forms and inputs: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on Forms and inputs; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Forms and inputs. The structure of every web page: elements, attributes, and semantic meaning. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 30,
+      "title": "See Accessibility basics work",
+      "type": "simulation",
+      "topic": "Accessibility basics",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Accessibility basics within HTML.",
+      "explanation": "Interact with the visual simulation to observe Accessibility basics step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Accessibility basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Accessibility basics simulation demonstrate?",
+        "options": [
+          "Ignore Accessibility basics and guess the output",
+          "Memorize syntax without testing Accessibility basics",
+          "Use Accessibility basics correctly and verify the result",
+          "Apply Accessibility basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Accessibility basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Accessibility basics; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Accessibility basics step by step. Open the Live HTML/DOM preview below and observe the behavior. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 31,
+      "title": "Your first Tags example",
+      "type": "live example",
+      "topic": "Tags",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Tags within HTML.",
+      "explanation": "Run and edit a real example of Tags in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Tags example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Tags?",
+        "options": [
+          "Use Tags correctly and verify the result",
+          "Ignore Tags and guess the output",
+          "Memorize syntax without testing Tags",
+          "Apply Tags only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Tags correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Tags; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Tags in the live playground. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 32,
+      "title": "semantic HTML in the real world",
+      "type": "real world",
+      "topic": "semantic HTML",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply semantic HTML within HTML.",
+      "explanation": "Connect semantic HTML to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the semantic HTML example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does semantic HTML solve in production?",
+        "options": [
+          "Ignore semantic HTML and guess the output",
+          "Memorize syntax without testing semantic HTML",
+          "Use semantic HTML correctly and verify the result",
+          "Apply semantic HTML only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use semantic HTML correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on semantic HTML; look at the key idea example and the simulation.",
+      "solution": "Connect semantic HTML to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 33,
+      "title": "Spot the forms mistake",
+      "type": "bug hunt",
+      "topic": "forms",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply forms within HTML.",
+      "explanation": "Find and fix a classic mistake developers make with forms. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the forms example?",
+        "options": [
+          "Use forms correctly and verify the result",
+          "Ignore forms and guess the output",
+          "Memorize syntax without testing forms",
+          "Apply forms only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on forms; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with forms. Classic pitfall: Forgetting to close or nest tags correctly. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 34,
+      "title": "Practice: tables",
+      "type": "practice",
+      "topic": "tables",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply tables within HTML.",
+      "explanation": "Solve a hands-on task using tables and check your understanding. Apply tables to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for tables?",
+        "options": [
+          "Ignore tables and guess the output",
+          "Memorize syntax without testing tables",
+          "Use tables correctly and verify the result",
+          "Apply tables only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tables; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using tables and check your understanding. Apply tables to a small, concrete problem and verify the result. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 35,
+      "title": "media checkpoint",
+      "type": "quiz",
+      "topic": "media",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply media within HTML.",
+      "explanation": "Confirm you understand media before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the media example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes media?",
+        "options": [
+          "media: The structure of every web page: elements, attributes, and semantic meaning",
+          "Ignore media and guess the output",
+          "Memorize syntax without testing media",
+          "Apply media only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "media: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on media; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand media before moving on. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 36,
+      "title": "Meet accessibility",
+      "type": "video",
+      "topic": "accessibility",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply accessibility within HTML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of accessibility. The structure of every web page: elements, attributes, and semantic meaning.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the accessibility example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe accessibility?",
+        "options": [
+          "Ignore accessibility and guess the output",
+          "Memorize syntax without testing accessibility",
+          "Apply accessibility only on desktop devices",
+          "accessibility: The structure of every web page: elements, attributes, and semantic meaning"
+        ],
+        "answer": 3,
+        "why": "accessibility: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on accessibility; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of accessibility. The structure of every web page: elements, attributes, and semantic meaning. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 37,
+      "title": "See SEO basics work",
+      "type": "simulation",
+      "topic": "SEO basics",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply SEO basics within HTML.",
+      "explanation": "Interact with the visual simulation to observe SEO basics step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the SEO basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using SEO basics?",
+        "options": [
+          "Ignore SEO basics and guess the output",
+          "Use SEO basics correctly and verify the result",
+          "Memorize syntax without testing SEO basics",
+          "Apply SEO basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use SEO basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SEO basics; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe SEO basics step by step. Open the Live HTML/DOM preview below and observe the behavior. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 38,
+      "title": "Your first SVG/canvas intro example",
+      "type": "live example",
+      "topic": "SVG/canvas intro",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply SVG/canvas intro within HTML.",
+      "explanation": "Run and edit a real example of SVG/canvas intro in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the SVG/canvas intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the SVG/canvas intro result?",
+        "options": [
+          "Ignore SVG/canvas intro and guess the output",
+          "Memorize syntax without testing SVG/canvas intro",
+          "Apply SVG/canvas intro only on desktop devices",
+          "Use SVG/canvas intro correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use SVG/canvas intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SVG/canvas intro; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of SVG/canvas intro in the live playground. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 39,
+      "title": "Tags and elements in the real world",
+      "type": "real world",
+      "topic": "Tags and elements",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Tags and elements within HTML.",
+      "explanation": "Connect Tags and elements to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Tags and elements example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Tags and elements commonly used?",
+        "options": [
+          "Ignore Tags and elements and guess the output",
+          "Use Tags and elements correctly and verify the result",
+          "Memorize syntax without testing Tags and elements",
+          "Apply Tags and elements only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Tags and elements correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Tags and elements; look at the key idea example and the simulation.",
+      "solution": "Connect Tags and elements to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 40,
+      "title": "Spot the Attributes mistake",
+      "type": "bug hunt",
+      "topic": "Attributes",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Attributes within HTML.",
+      "explanation": "Find and fix a classic mistake developers make with Attributes. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Attributes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Attributes mistake?",
+        "options": [
+          "Ignore Attributes and guess the output",
+          "Memorize syntax without testing Attributes",
+          "Apply Attributes only on desktop devices",
+          "Use Attributes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Attributes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Attributes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Attributes. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 41,
+      "title": "Practice: Headings and text",
+      "type": "practice",
+      "topic": "Headings and text",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Headings and text within HTML.",
+      "explanation": "Solve a hands-on task using Headings and text and check your understanding. Apply Headings and text to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Headings and text example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Headings and text solution?",
+        "options": [
+          "Ignore Headings and text and guess the output",
+          "Use Headings and text correctly and verify the result",
+          "Memorize syntax without testing Headings and text",
+          "Apply Headings and text only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Headings and text correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Headings and text; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Headings and text and check your understanding. Apply Headings and text to a small, concrete problem and verify the result. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 42,
+      "title": "Links and images checkpoint",
+      "type": "quiz",
+      "topic": "Links and images",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Links and images within HTML.",
+      "explanation": "Confirm you understand Links and images before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Links and images example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Links and images is true?",
+        "options": [
+          "Ignore Links and images and guess the output",
+          "Memorize syntax without testing Links and images",
+          "Apply Links and images only on desktop devices",
+          "Links and images: The structure of every web page: elements, attributes, and semantic meaning"
+        ],
+        "answer": 3,
+        "why": "Links and images: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on Links and images; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Links and images before moving on. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 22,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 43,
+      "title": "Meet Lists and tables",
+      "type": "video",
+      "topic": "Lists and tables",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Lists and tables within HTML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Lists and tables. The structure of every web page: elements, attributes, and semantic meaning.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Lists and tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Lists and tables?",
+        "options": [
+          "Ignore Lists and tables and guess the output",
+          "Memorize syntax without testing Lists and tables",
+          "Lists and tables: The structure of every web page: elements, attributes, and semantic meaning",
+          "Apply Lists and tables only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Lists and tables: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on Lists and tables; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Lists and tables. The structure of every web page: elements, attributes, and semantic meaning. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 44,
+      "title": "See Forms and inputs work",
+      "type": "simulation",
+      "topic": "Forms and inputs",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Forms and inputs within HTML.",
+      "explanation": "Interact with the visual simulation to observe Forms and inputs step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Forms and inputs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Forms and inputs?",
+        "options": [
+          "Use Forms and inputs correctly and verify the result",
+          "Ignore Forms and inputs and guess the output",
+          "Memorize syntax without testing Forms and inputs",
+          "Apply Forms and inputs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Forms and inputs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Forms and inputs; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Forms and inputs step by step. Open the Live HTML/DOM preview below and observe the behavior. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 45,
+      "title": "Your first Accessibility basics example",
+      "type": "live example",
+      "topic": "Accessibility basics",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Accessibility basics within HTML.",
+      "explanation": "Run and edit a real example of Accessibility basics in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Accessibility basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Accessibility basics example produce?",
+        "options": [
+          "Ignore Accessibility basics and guess the output",
+          "Memorize syntax without testing Accessibility basics",
+          "Use Accessibility basics correctly and verify the result",
+          "Apply Accessibility basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Accessibility basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Accessibility basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Accessibility basics in the live playground. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 46,
+      "title": "Tags in the real world",
+      "type": "real world",
+      "topic": "Tags",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Tags within HTML.",
+      "explanation": "Connect Tags to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Tags example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Tags?",
+        "options": [
+          "Use Tags correctly and verify the result",
+          "Ignore Tags and guess the output",
+          "Memorize syntax without testing Tags",
+          "Apply Tags only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Tags correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Tags; look at the key idea example and the simulation.",
+      "solution": "Connect Tags to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 47,
+      "title": "Spot the semantic HTML mistake",
+      "type": "bug hunt",
+      "topic": "semantic HTML",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply semantic HTML within HTML.",
+      "explanation": "Find and fix a classic mistake developers make with semantic HTML. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the semantic HTML example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles semantic HTML?",
+        "options": [
+          "Ignore semantic HTML and guess the output",
+          "Memorize syntax without testing semantic HTML",
+          "Use semantic HTML correctly and verify the result",
+          "Apply semantic HTML only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use semantic HTML correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on semantic HTML; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with semantic HTML. Classic pitfall: Ignoring mobile viewport and relative units. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 48,
+      "title": "Practice: forms",
+      "type": "practice",
+      "topic": "forms",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply forms within HTML.",
+      "explanation": "Solve a hands-on task using forms and check your understanding. Apply forms to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the forms task?",
+        "options": [
+          "Use forms correctly and verify the result",
+          "Ignore forms and guess the output",
+          "Memorize syntax without testing forms",
+          "Apply forms only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on forms; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using forms and check your understanding. Apply forms to a small, concrete problem and verify the result. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 49,
+      "title": "tables checkpoint",
+      "type": "quiz",
+      "topic": "tables",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply tables within HTML.",
+      "explanation": "Confirm you understand tables before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of tables?",
+        "options": [
+          "Ignore tables and guess the output",
+          "Memorize syntax without testing tables",
+          "tables: The structure of every web page: elements, attributes, and semantic meaning",
+          "Apply tables only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "tables: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on tables; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand tables before moving on. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 50,
+      "title": "Meet media",
+      "type": "video",
+      "topic": "media",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply media within HTML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of media. The structure of every web page: elements, attributes, and semantic meaning.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the media example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use media?",
+        "options": [
+          "Ignore media and guess the output",
+          "media: The structure of every web page: elements, attributes, and semantic meaning",
+          "Memorize syntax without testing media",
+          "Apply media only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "media: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on media; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of media. The structure of every web page: elements, attributes, and semantic meaning. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 51,
+      "title": "See accessibility work",
+      "type": "simulation",
+      "topic": "accessibility",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply accessibility within HTML.",
+      "explanation": "Interact with the visual simulation to observe accessibility step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the accessibility example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the accessibility simulation demonstrate?",
+        "options": [
+          "Ignore accessibility and guess the output",
+          "Memorize syntax without testing accessibility",
+          "Apply accessibility only on desktop devices",
+          "Use accessibility correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use accessibility correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on accessibility; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe accessibility step by step. Open the Live HTML/DOM preview below and observe the behavior. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 52,
+      "title": "Your first SEO basics example",
+      "type": "live example",
+      "topic": "SEO basics",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply SEO basics within HTML.",
+      "explanation": "Run and edit a real example of SEO basics in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the SEO basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements SEO basics?",
+        "options": [
+          "Ignore SEO basics and guess the output",
+          "Use SEO basics correctly and verify the result",
+          "Memorize syntax without testing SEO basics",
+          "Apply SEO basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use SEO basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SEO basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of SEO basics in the live playground. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 53,
+      "title": "SVG/canvas intro in the real world",
+      "type": "real world",
+      "topic": "SVG/canvas intro",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply SVG/canvas intro within HTML.",
+      "explanation": "Connect SVG/canvas intro to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the SVG/canvas intro example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does SVG/canvas intro solve in production?",
+        "options": [
+          "Ignore SVG/canvas intro and guess the output",
+          "Memorize syntax without testing SVG/canvas intro",
+          "Apply SVG/canvas intro only on desktop devices",
+          "Use SVG/canvas intro correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use SVG/canvas intro correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SVG/canvas intro; look at the key idea example and the simulation.",
+      "solution": "Connect SVG/canvas intro to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 54,
+      "title": "Spot the Tags and elements mistake",
+      "type": "bug hunt",
+      "topic": "Tags and elements",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Tags and elements within HTML.",
+      "explanation": "Find and fix a classic mistake developers make with Tags and elements. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Tags and elements example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Tags and elements example?",
+        "options": [
+          "Ignore Tags and elements and guess the output",
+          "Use Tags and elements correctly and verify the result",
+          "Memorize syntax without testing Tags and elements",
+          "Apply Tags and elements only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Tags and elements correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Tags and elements; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Tags and elements. Classic pitfall: Forgetting to close or nest tags correctly. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 55,
+      "title": "Practice: Attributes",
+      "type": "practice",
+      "topic": "Attributes",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Attributes within HTML.",
+      "explanation": "Solve a hands-on task using Attributes and check your understanding. Apply Attributes to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Attributes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Attributes?",
+        "options": [
+          "Ignore Attributes and guess the output",
+          "Memorize syntax without testing Attributes",
+          "Apply Attributes only on desktop devices",
+          "Use Attributes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Attributes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Attributes; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Attributes and check your understanding. Apply Attributes to a small, concrete problem and verify the result. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 56,
+      "title": "Headings and text checkpoint",
+      "type": "quiz",
+      "topic": "Headings and text",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Headings and text within HTML.",
+      "explanation": "Confirm you understand Headings and text before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Headings and text example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Headings and text?",
+        "options": [
+          "Ignore Headings and text and guess the output",
+          "Headings and text: The structure of every web page: elements, attributes, and semantic meaning",
+          "Memorize syntax without testing Headings and text",
+          "Apply Headings and text only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Headings and text: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on Headings and text; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Headings and text before moving on. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 57,
+      "title": "Meet Links and images",
+      "type": "video",
+      "topic": "Links and images",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Links and images within HTML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Links and images. The structure of every web page: elements, attributes, and semantic meaning.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Links and images example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Links and images?",
+        "options": [
+          "Links and images: The structure of every web page: elements, attributes, and semantic meaning",
+          "Ignore Links and images and guess the output",
+          "Memorize syntax without testing Links and images",
+          "Apply Links and images only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Links and images: The structure of every web page: elements, attributes, and semantic meaning"
+      },
+      "hint": "Re-read the lesson on Links and images; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Links and images. The structure of every web page: elements, attributes, and semantic meaning. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 58,
+      "title": "See Lists and tables work",
+      "type": "simulation",
+      "topic": "Lists and tables",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Lists and tables within HTML.",
+      "explanation": "Interact with the visual simulation to observe Lists and tables step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Lists and tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Lists and tables?",
+        "options": [
+          "Ignore Lists and tables and guess the output",
+          "Memorize syntax without testing Lists and tables",
+          "Use Lists and tables correctly and verify the result",
+          "Apply Lists and tables only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Lists and tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Lists and tables; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Lists and tables step by step. Open the Live HTML/DOM preview below and observe the behavior. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 59,
+      "title": "Your first Forms and inputs example",
+      "type": "live example",
+      "topic": "Forms and inputs",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Forms and inputs within HTML.",
+      "explanation": "Run and edit a real example of Forms and inputs in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Forms and inputs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Forms and inputs result?",
+        "options": [
+          "Use Forms and inputs correctly and verify the result",
+          "Ignore Forms and inputs and guess the output",
+          "Memorize syntax without testing Forms and inputs",
+          "Apply Forms and inputs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Forms and inputs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Forms and inputs; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Forms and inputs in the live playground. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 60,
+      "title": "Accessibility basics in the real world",
+      "type": "real world",
+      "topic": "Accessibility basics",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Accessibility basics within HTML.",
+      "explanation": "Connect Accessibility basics to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.",
+      "example": {
+        "lang": "code",
+        "code": "<h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>"
+      },
+      "task": "Try the Accessibility basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Accessibility basics commonly used?",
+        "options": [
+          "Ignore Accessibility basics and guess the output",
+          "Memorize syntax without testing Accessibility basics",
+          "Use Accessibility basics correctly and verify the result",
+          "Apply Accessibility basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Accessibility basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Accessibility basics; look at the key idea example and the simulation.",
+      "solution": "Connect Accessibility basics to how real engineering teams use it in production. Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons. <h1>Hello NEXORA</h1>\n<p>Learn by building.</p>\n<button>Try it</button>",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of SEO basics?",
+      "options": [
+        "SEO basics: The structure of every web page: elements, attributes, and semantic meaning",
+        "Ignore SEO basics and guess the output",
+        "Memorize syntax without testing SEO basics",
+        "Apply SEO basics only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "SEO basics: The structure of every web page: elements, attributes, and semantic meaning"
+    },
+    {
+      "question": "Which best describes Forms and inputs?",
+      "options": [
+        "Ignore Forms and inputs and guess the output",
+        "Memorize syntax without testing Forms and inputs",
+        "Apply Forms and inputs only on desktop devices",
+        "Forms and inputs: The structure of every web page: elements, attributes, and semantic meaning"
+      ],
+      "answer": 3,
+      "why": "Forms and inputs: The structure of every web page: elements, attributes, and semantic meaning"
+    },
+    {
+      "question": "Which statement about accessibility is true?",
+      "options": [
+        "Ignore accessibility and guess the output",
+        "Memorize syntax without testing accessibility",
+        "accessibility: The structure of every web page: elements, attributes, and semantic meaning",
+        "Apply accessibility only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "accessibility: The structure of every web page: elements, attributes, and semantic meaning"
+    },
+    {
+      "question": "What is a key property of Lists and tables?",
+      "options": [
+        "Ignore Lists and tables and guess the output",
+        "Lists and tables: The structure of every web page: elements, attributes, and semantic meaning",
+        "Memorize syntax without testing Lists and tables",
+        "Apply Lists and tables only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Lists and tables: The structure of every web page: elements, attributes, and semantic meaning"
+    },
+    {
+      "question": "Which best describes media?",
+      "options": [
+        "media: The structure of every web page: elements, attributes, and semantic meaning",
+        "Ignore media and guess the output",
+        "Memorize syntax without testing media",
+        "Apply media only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "media: The structure of every web page: elements, attributes, and semantic meaning"
+    },
+    {
+      "question": "Which statement about Links and images is true?",
+      "options": [
+        "Ignore Links and images and guess the output",
+        "Memorize syntax without testing Links and images",
+        "Apply Links and images only on desktop devices",
+        "Links and images: The structure of every web page: elements, attributes, and semantic meaning"
+      ],
+      "answer": 3,
+      "why": "Links and images: The structure of every web page: elements, attributes, and semantic meaning"
+    },
+    {
+      "question": "What is a key property of tables?",
+      "options": [
+        "Ignore tables and guess the output",
+        "Memorize syntax without testing tables",
+        "tables: The structure of every web page: elements, attributes, and semantic meaning",
+        "Apply tables only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "tables: The structure of every web page: elements, attributes, and semantic meaning"
+    },
+    {
+      "question": "Which best describes Headings and text?",
+      "options": [
+        "Ignore Headings and text and guess the output",
+        "Headings and text: The structure of every web page: elements, attributes, and semantic meaning",
+        "Memorize syntax without testing Headings and text",
+        "Apply Headings and text only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Headings and text: The structure of every web page: elements, attributes, and semantic meaning"
+    }
+  ]
+}

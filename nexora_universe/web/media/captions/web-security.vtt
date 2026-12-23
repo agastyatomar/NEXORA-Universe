@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 44, Web Security. Defend web apps against XSS, CSRF, SQL injection, and broken auth.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Unescaped user input can steal sessions or drop entire tables.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: XSS, CSRF, SQLi, CORS, auth, OWASP Top 10, SQL injection.
+
+00:00:15.000 --> 00:00:20.000
+Here is Web Security in action. const safe = escapeHtml(userInput); // never trust input
+
+00:00:20.000 --> 00:00:25.000
+Request threat & defense simulator. After you complete Web Security, install the next concept: nexora install cryptography

@@ -1,0 +1,5 @@
+Concept 27, Big-O / Complexity. How to describe runtime and memory growth as input grows.
+Why it matters: Choosing an O(n log n) sort over O(n²) matters when sorting millions of rows.
+You'll learn: Time/space complexity, tradeoffs, analysis, Constant time, Linear time, Logarithmic, Quadratic.
+Here is Big-O / Complexity in action. O(1) hash lookup · O(n) scan · O(n²) nested loops
+Complexity / metrics chart. After you complete Big-O / Complexity, install the next concept: nexora install testing

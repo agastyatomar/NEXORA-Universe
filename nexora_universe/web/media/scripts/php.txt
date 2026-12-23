@@ -1,0 +1,5 @@
+Concept 64, PHP. Server-side scripting language that powers a large share of the web.
+Why it matters: WordPress and many content sites render pages with PHP.
+You'll learn: Syntax, forms, sessions, OOP, Laravel basics, Forms and superglobals, Composer.
+Here is PHP in action. echo htmlspecialchars($_GET['name']);
+Live web request: Browser → DNS → Server. After you complete PHP, install the next concept: nexora install ruby

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 7, Git. Track every change to your code and collaborate without losing work.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Teams use branches and commits to ship features safely and roll back bugs.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Commits, branches, merge, rebase, conflicts, workflows, Init and status.
+
+00:00:15.000 --> 00:00:20.000
+Here is Git in action. git init, git add ., git commit -m 'start lesson', git branch feature
+
+00:00:20.000 --> 00:00:25.000
+Interactive commit & branch graph. After you complete Git, install the next concept: nexora install github

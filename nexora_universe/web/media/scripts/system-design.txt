@@ -1,0 +1,5 @@
+Concept 99, System Design Basics. Architect systems that stay fast, reliable, and cheap at scale.
+Why it matters: Designing a URL shortener or chat service involves caches, queues, and shards.
+You'll learn: Scalability, load balancing, caching, queues, Sharding, Availability.
+Here is System Design Basics in action. client → CDN → load balancer → app → cache + DB
+Live web request: Browser → DNS → Server. After you complete System Design Basics, install the next concept: nexora install api-design

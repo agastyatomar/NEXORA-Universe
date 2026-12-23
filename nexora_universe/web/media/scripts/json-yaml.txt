@@ -1,0 +1,5 @@
+Concept 12, JSON & YAML. Lightweight data formats for configs, APIs, and automation files.
+Why it matters: API responses, package manifests, and CI pipelines are written in JSON or YAML.
+You'll learn: Structure, parsing, schemas, use cases, JSON syntax, Objects and arrays, YAML indentation.
+Here is JSON & YAML in action. {"name": "NEXORA", "levels": 2797}
+Structured data inspector. After you complete JSON & YAML, install the next concept: nexora install regex

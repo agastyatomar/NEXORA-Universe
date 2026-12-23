@@ -1,0 +1,1082 @@
+{
+  "id": "git",
+  "seq": 7,
+  "phase": 1,
+  "name": "Git",
+  "category": "DevOps",
+  "priority": "P1",
+  "plannedLevels": 30,
+  "nextId": "github",
+  "nextName": "GitHub",
+  "summary": "Track every change to your code and collaborate without losing work.",
+  "whyItMatters": "Teams use branches and commits to ship features safely and roll back bugs.",
+  "tagline": "Track every change to your code and collaborate without losing work.",
+  "topics": [
+    "Commits",
+    "branches",
+    "merge",
+    "rebase",
+    "conflicts",
+    "workflows",
+    "Init and status",
+    "Add and commit",
+    "History and revert",
+    "Stash"
+  ],
+  "objectives": [
+    "Understand Commits",
+    "Understand branches",
+    "Understand merge",
+    "Understand rebase",
+    "Understand conflicts",
+    "Understand workflows"
+  ],
+  "prerequisites": [
+    "VS Code / Dev Tools"
+  ],
+  "codeExample": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+  "simulation": {
+    "type": "git",
+    "title": "Interactive commit & branch graph"
+  },
+  "video": {
+    "file": "./media/videos/git.mp4",
+    "poster": "./media/posters/git.png",
+    "captions": "./media/captions/git.vtt",
+    "scriptFile": "./media/scripts/git.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #7  ·  PHASE 1 · BASIC",
+        "title": "Git",
+        "body": "Track every change to your code and collaborate without losing work.",
+        "foot": "30 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Git",
+        "body": "Teams use branches and commits to ship features safely and roll back bugs.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Commits",
+          "branches",
+          "merge",
+          "rebase",
+          "conflicts",
+          "workflows",
+          "Init and status"
+        ],
+        "foot": "Study one concept at a time · 30 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Git in action",
+        "body": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Interactive commit & branch graph",
+        "body": "After you complete Git, install the next concept:",
+        "foot": "nexora install github"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 7, Git. Track every change to your code and collaborate without losing work."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Teams use branches and commits to ship features safely and roll back bugs."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Commits, branches, merge, rebase, conflicts, workflows, Init and status."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Git in action. git init, git add ., git commit -m 'start lesson', git branch feature"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Interactive commit & branch graph. After you complete Git, install the next concept: nexora install github"
+      }
+    ],
+    "script": "Concept 7, Git. Track every change to your code and collaborate without losing work.\nWhy it matters: Teams use branches and commits to ship features safely and roll back bugs.\nYou'll learn: Commits, branches, merge, rebase, conflicts, workflows, Init and status.\nHere is Git in action. git init, git add ., git commit -m 'start lesson', git branch feature\nInteractive commit & branch graph. After you complete Git, install the next concept: nexora install github"
+  },
+  "research": [
+    {
+      "title": "Pro Git (free book)",
+      "url": "https://git-scm.com/book/en/v2",
+      "note": "Canonical reference for Git"
+    },
+    {
+      "title": "GitHub Git Cheat Sheet",
+      "url": "https://education.github.com/git-cheat-sheet-education.pdf",
+      "note": "Canonical reference for Git"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Commits",
+      "type": "video",
+      "topic": "Commits",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Commits within Git.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Commits. Track every change to your code and collaborate without losing work.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Commits example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Commits?",
+        "options": [
+          "Commits: Track every change to your code and collaborate without losing work",
+          "Ignore Commits and guess the output",
+          "Memorize syntax without testing Commits",
+          "Apply Commits only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Commits: Track every change to your code and collaborate without losing work"
+      },
+      "hint": "Re-read the lesson on Commits; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Commits. Track every change to your code and collaborate without losing work. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 2,
+      "title": "See branches work",
+      "type": "simulation",
+      "topic": "branches",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply branches within Git.",
+      "explanation": "Interact with the visual simulation to observe branches step by step. Open the Interactive commit & branch graph below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the branches example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust branches?",
+        "options": [
+          "Ignore branches and guess the output",
+          "Memorize syntax without testing branches",
+          "Use branches correctly and verify the result",
+          "Apply branches only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use branches correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on branches; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe branches step by step. Open the Interactive commit & branch graph below and observe the behavior. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 3,
+      "title": "Your first merge example",
+      "type": "live example",
+      "topic": "merge",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply merge within Git.",
+      "explanation": "Run and edit a real example of merge in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the merge example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the merge example produce?",
+        "options": [
+          "Use merge correctly and verify the result",
+          "Ignore merge and guess the output",
+          "Memorize syntax without testing merge",
+          "Apply merge only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use merge correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on merge; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of merge in the live playground. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 4,
+      "title": "rebase in the real world",
+      "type": "real world",
+      "topic": "rebase",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply rebase within Git.",
+      "explanation": "Connect rebase to how real engineering teams use it in production. Teams use branches and commits to ship features safely and roll back bugs.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the rebase example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on rebase?",
+        "options": [
+          "Ignore rebase and guess the output",
+          "Memorize syntax without testing rebase",
+          "Use rebase correctly and verify the result",
+          "Apply rebase only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use rebase correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on rebase; look at the key idea example and the simulation.",
+      "solution": "Connect rebase to how real engineering teams use it in production. Teams use branches and commits to ship features safely and roll back bugs. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 5,
+      "title": "Spot the conflicts mistake",
+      "type": "bug hunt",
+      "topic": "conflicts",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply conflicts within Git.",
+      "explanation": "Find and fix a classic mistake developers make with conflicts. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the conflicts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles conflicts?",
+        "options": [
+          "Use conflicts correctly and verify the result",
+          "Ignore conflicts and guess the output",
+          "Memorize syntax without testing conflicts",
+          "Apply conflicts only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use conflicts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on conflicts; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with conflicts. Classic pitfall: Not pinning dependency versions. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 6,
+      "title": "Practice: workflows",
+      "type": "practice",
+      "topic": "workflows",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply workflows within Git.",
+      "explanation": "Solve a hands-on task using workflows and check your understanding. Apply workflows to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the workflows example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the workflows task?",
+        "options": [
+          "Ignore workflows and guess the output",
+          "Memorize syntax without testing workflows",
+          "Use workflows correctly and verify the result",
+          "Apply workflows only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use workflows correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on workflows; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using workflows and check your understanding. Apply workflows to a small, concrete problem and verify the result. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 7,
+      "title": "Init and status checkpoint",
+      "type": "quiz",
+      "topic": "Init and status",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Init and status within Git.",
+      "explanation": "Confirm you understand Init and status before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Init and status example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Init and status?",
+        "options": [
+          "Init and status: Track every change to your code and collaborate without losing work",
+          "Ignore Init and status and guess the output",
+          "Memorize syntax without testing Init and status",
+          "Apply Init and status only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Init and status: Track every change to your code and collaborate without losing work"
+      },
+      "hint": "Re-read the lesson on Init and status; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Init and status before moving on. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 8,
+      "title": "Meet Add and commit",
+      "type": "video",
+      "topic": "Add and commit",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Add and commit within Git.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Add and commit. Track every change to your code and collaborate without losing work.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Add and commit example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Add and commit?",
+        "options": [
+          "Ignore Add and commit and guess the output",
+          "Memorize syntax without testing Add and commit",
+          "Apply Add and commit only on desktop devices",
+          "Add and commit: Track every change to your code and collaborate without losing work"
+        ],
+        "answer": 3,
+        "why": "Add and commit: Track every change to your code and collaborate without losing work"
+      },
+      "hint": "Re-read the lesson on Add and commit; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Add and commit. Track every change to your code and collaborate without losing work. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 9,
+      "title": "See History and revert work",
+      "type": "simulation",
+      "topic": "History and revert",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply History and revert within Git.",
+      "explanation": "Interact with the visual simulation to observe History and revert step by step. Open the Interactive commit & branch graph below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the History and revert example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the History and revert simulation demonstrate?",
+        "options": [
+          "Ignore History and revert and guess the output",
+          "Use History and revert correctly and verify the result",
+          "Memorize syntax without testing History and revert",
+          "Apply History and revert only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use History and revert correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on History and revert; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe History and revert step by step. Open the Interactive commit & branch graph below and observe the behavior. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 12,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 10,
+      "title": "Your first Stash example",
+      "type": "live example",
+      "topic": "Stash",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Stash within Git.",
+      "explanation": "Run and edit a real example of Stash in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Stash example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Stash?",
+        "options": [
+          "Ignore Stash and guess the output",
+          "Memorize syntax without testing Stash",
+          "Apply Stash only on desktop devices",
+          "Use Stash correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Stash correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Stash; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Stash in the live playground. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 14,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 11,
+      "title": "Commits in the real world",
+      "type": "real world",
+      "topic": "Commits",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Commits within Git.",
+      "explanation": "Connect Commits to how real engineering teams use it in production. Teams use branches and commits to ship features safely and roll back bugs.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Commits example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Commits solve in production?",
+        "options": [
+          "Ignore Commits and guess the output",
+          "Use Commits correctly and verify the result",
+          "Memorize syntax without testing Commits",
+          "Apply Commits only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Commits correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Commits; look at the key idea example and the simulation.",
+      "solution": "Connect Commits to how real engineering teams use it in production. Teams use branches and commits to ship features safely and roll back bugs. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 16,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 12,
+      "title": "Spot the branches mistake",
+      "type": "bug hunt",
+      "topic": "branches",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply branches within Git.",
+      "explanation": "Find and fix a classic mistake developers make with branches. Classic pitfall: Committing secrets to the repository.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the branches example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the branches example?",
+        "options": [
+          "Ignore branches and guess the output",
+          "Memorize syntax without testing branches",
+          "Apply branches only on desktop devices",
+          "Use branches correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use branches correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on branches; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with branches. Classic pitfall: Committing secrets to the repository. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 18,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 13,
+      "title": "Practice: merge",
+      "type": "practice",
+      "topic": "merge",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply merge within Git.",
+      "explanation": "Solve a hands-on task using merge and check your understanding. Apply merge to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the merge example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for merge?",
+        "options": [
+          "Ignore merge and guess the output",
+          "Use merge correctly and verify the result",
+          "Memorize syntax without testing merge",
+          "Apply merge only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use merge correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on merge; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using merge and check your understanding. Apply merge to a small, concrete problem and verify the result. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 20,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 14,
+      "title": "rebase checkpoint",
+      "type": "quiz",
+      "topic": "rebase",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply rebase within Git.",
+      "explanation": "Confirm you understand rebase before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the rebase example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes rebase?",
+        "options": [
+          "Ignore rebase and guess the output",
+          "Memorize syntax without testing rebase",
+          "Apply rebase only on desktop devices",
+          "rebase: Track every change to your code and collaborate without losing work"
+        ],
+        "answer": 3,
+        "why": "rebase: Track every change to your code and collaborate without losing work"
+      },
+      "hint": "Re-read the lesson on rebase; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand rebase before moving on. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 22,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 15,
+      "title": "Meet conflicts",
+      "type": "video",
+      "topic": "conflicts",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply conflicts within Git.",
+      "explanation": "Watch the focused concept lesson to build the mental model of conflicts. Track every change to your code and collaborate without losing work.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the conflicts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe conflicts?",
+        "options": [
+          "Ignore conflicts and guess the output",
+          "Memorize syntax without testing conflicts",
+          "conflicts: Track every change to your code and collaborate without losing work",
+          "Apply conflicts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "conflicts: Track every change to your code and collaborate without losing work"
+      },
+      "hint": "Re-read the lesson on conflicts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of conflicts. Track every change to your code and collaborate without losing work. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 10,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 16,
+      "title": "See workflows work",
+      "type": "simulation",
+      "topic": "workflows",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply workflows within Git.",
+      "explanation": "Interact with the visual simulation to observe workflows step by step. Open the Interactive commit & branch graph below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the workflows example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using workflows?",
+        "options": [
+          "Use workflows correctly and verify the result",
+          "Ignore workflows and guess the output",
+          "Memorize syntax without testing workflows",
+          "Apply workflows only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use workflows correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on workflows; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe workflows step by step. Open the Interactive commit & branch graph below and observe the behavior. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 12,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 17,
+      "title": "Your first Init and status example",
+      "type": "live example",
+      "topic": "Init and status",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Init and status within Git.",
+      "explanation": "Run and edit a real example of Init and status in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Init and status example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Init and status result?",
+        "options": [
+          "Ignore Init and status and guess the output",
+          "Memorize syntax without testing Init and status",
+          "Use Init and status correctly and verify the result",
+          "Apply Init and status only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Init and status correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Init and status; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Init and status in the live playground. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 14,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 18,
+      "title": "Add and commit in the real world",
+      "type": "real world",
+      "topic": "Add and commit",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Add and commit within Git.",
+      "explanation": "Connect Add and commit to how real engineering teams use it in production. Teams use branches and commits to ship features safely and roll back bugs.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Add and commit example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Add and commit commonly used?",
+        "options": [
+          "Use Add and commit correctly and verify the result",
+          "Ignore Add and commit and guess the output",
+          "Memorize syntax without testing Add and commit",
+          "Apply Add and commit only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Add and commit correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Add and commit; look at the key idea example and the simulation.",
+      "solution": "Connect Add and commit to how real engineering teams use it in production. Teams use branches and commits to ship features safely and roll back bugs. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 16,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 19,
+      "title": "Spot the History and revert mistake",
+      "type": "bug hunt",
+      "topic": "History and revert",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply History and revert within Git.",
+      "explanation": "Find and fix a classic mistake developers make with History and revert. Classic pitfall: Building different images for dev and prod.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the History and revert example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this History and revert mistake?",
+        "options": [
+          "Ignore History and revert and guess the output",
+          "Memorize syntax without testing History and revert",
+          "Use History and revert correctly and verify the result",
+          "Apply History and revert only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use History and revert correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on History and revert; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with History and revert. Classic pitfall: Building different images for dev and prod. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 18,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Stash",
+      "type": "practice",
+      "topic": "Stash",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Stash within Git.",
+      "explanation": "Solve a hands-on task using Stash and check your understanding. Apply Stash to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Stash example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Stash solution?",
+        "options": [
+          "Use Stash correctly and verify the result",
+          "Ignore Stash and guess the output",
+          "Memorize syntax without testing Stash",
+          "Apply Stash only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Stash correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Stash; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Stash and check your understanding. Apply Stash to a small, concrete problem and verify the result. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 20,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 21,
+      "title": "Commits checkpoint",
+      "type": "quiz",
+      "topic": "Commits",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Commits within Git.",
+      "explanation": "Confirm you understand Commits before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Commits example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Commits is true?",
+        "options": [
+          "Ignore Commits and guess the output",
+          "Memorize syntax without testing Commits",
+          "Commits: Track every change to your code and collaborate without losing work",
+          "Apply Commits only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Commits: Track every change to your code and collaborate without losing work"
+      },
+      "hint": "Re-read the lesson on Commits; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Commits before moving on. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 22,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 22,
+      "title": "Meet branches",
+      "type": "video",
+      "topic": "branches",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply branches within Git.",
+      "explanation": "Watch the focused concept lesson to build the mental model of branches. Track every change to your code and collaborate without losing work.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the branches example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of branches?",
+        "options": [
+          "Ignore branches and guess the output",
+          "branches: Track every change to your code and collaborate without losing work",
+          "Memorize syntax without testing branches",
+          "Apply branches only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "branches: Track every change to your code and collaborate without losing work"
+      },
+      "hint": "Re-read the lesson on branches; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of branches. Track every change to your code and collaborate without losing work. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 23,
+      "title": "See merge work",
+      "type": "simulation",
+      "topic": "merge",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply merge within Git.",
+      "explanation": "Interact with the visual simulation to observe merge step by step. Open the Interactive commit & branch graph below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the merge example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust merge?",
+        "options": [
+          "Ignore merge and guess the output",
+          "Memorize syntax without testing merge",
+          "Apply merge only on desktop devices",
+          "Use merge correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use merge correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on merge; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe merge step by step. Open the Interactive commit & branch graph below and observe the behavior. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 24,
+      "title": "Your first rebase example",
+      "type": "live example",
+      "topic": "rebase",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply rebase within Git.",
+      "explanation": "Run and edit a real example of rebase in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the rebase example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the rebase example produce?",
+        "options": [
+          "Ignore rebase and guess the output",
+          "Use rebase correctly and verify the result",
+          "Memorize syntax without testing rebase",
+          "Apply rebase only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use rebase correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on rebase; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of rebase in the live playground. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 25,
+      "title": "conflicts in the real world",
+      "type": "real world",
+      "topic": "conflicts",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply conflicts within Git.",
+      "explanation": "Connect conflicts to how real engineering teams use it in production. Teams use branches and commits to ship features safely and roll back bugs.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the conflicts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on conflicts?",
+        "options": [
+          "Ignore conflicts and guess the output",
+          "Memorize syntax without testing conflicts",
+          "Apply conflicts only on desktop devices",
+          "Use conflicts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use conflicts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on conflicts; look at the key idea example and the simulation.",
+      "solution": "Connect conflicts to how real engineering teams use it in production. Teams use branches and commits to ship features safely and roll back bugs. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 26,
+      "title": "Spot the workflows mistake",
+      "type": "bug hunt",
+      "topic": "workflows",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply workflows within Git.",
+      "explanation": "Find and fix a classic mistake developers make with workflows. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the workflows example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles workflows?",
+        "options": [
+          "Ignore workflows and guess the output",
+          "Use workflows correctly and verify the result",
+          "Memorize syntax without testing workflows",
+          "Apply workflows only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use workflows correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on workflows; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with workflows. Classic pitfall: Not pinning dependency versions. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Init and status",
+      "type": "practice",
+      "topic": "Init and status",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Init and status within Git.",
+      "explanation": "Solve a hands-on task using Init and status and check your understanding. Apply Init and status to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Init and status example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Init and status task?",
+        "options": [
+          "Ignore Init and status and guess the output",
+          "Memorize syntax without testing Init and status",
+          "Apply Init and status only on desktop devices",
+          "Use Init and status correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Init and status correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Init and status; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Init and status and check your understanding. Apply Init and status to a small, concrete problem and verify the result. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 28,
+      "title": "Add and commit checkpoint",
+      "type": "quiz",
+      "topic": "Add and commit",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Add and commit within Git.",
+      "explanation": "Confirm you understand Add and commit before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Add and commit example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Add and commit?",
+        "options": [
+          "Ignore Add and commit and guess the output",
+          "Add and commit: Track every change to your code and collaborate without losing work",
+          "Memorize syntax without testing Add and commit",
+          "Apply Add and commit only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Add and commit: Track every change to your code and collaborate without losing work"
+      },
+      "hint": "Re-read the lesson on Add and commit; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Add and commit before moving on. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 29,
+      "title": "Meet History and revert",
+      "type": "video",
+      "topic": "History and revert",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply History and revert within Git.",
+      "explanation": "Watch the focused concept lesson to build the mental model of History and revert. Track every change to your code and collaborate without losing work.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the History and revert example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use History and revert?",
+        "options": [
+          "History and revert: Track every change to your code and collaborate without losing work",
+          "Ignore History and revert and guess the output",
+          "Memorize syntax without testing History and revert",
+          "Apply History and revert only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "History and revert: Track every change to your code and collaborate without losing work"
+      },
+      "hint": "Re-read the lesson on History and revert; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of History and revert. Track every change to your code and collaborate without losing work. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 30,
+      "title": "See Stash work",
+      "type": "simulation",
+      "topic": "Stash",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Stash within Git.",
+      "explanation": "Interact with the visual simulation to observe Stash step by step. Open the Interactive commit & branch graph below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature"
+      },
+      "task": "Try the Stash example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Stash simulation demonstrate?",
+        "options": [
+          "Ignore Stash and guess the output",
+          "Memorize syntax without testing Stash",
+          "Use Stash correctly and verify the result",
+          "Apply Stash only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Stash correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Stash; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Stash step by step. Open the Interactive commit & branch graph below and observe the behavior. git init\ngit add .\ngit commit -m 'start lesson'\ngit branch feature",
+      "xp": 12,
+      "commonMistake": "Committing secrets to the repository"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Init and status?",
+      "options": [
+        "Init and status: Track every change to your code and collaborate without losing work",
+        "Ignore Init and status and guess the output",
+        "Memorize syntax without testing Init and status",
+        "Apply Init and status only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Init and status: Track every change to your code and collaborate without losing work"
+    },
+    {
+      "question": "Which best describes rebase?",
+      "options": [
+        "Ignore rebase and guess the output",
+        "Memorize syntax without testing rebase",
+        "Apply rebase only on desktop devices",
+        "rebase: Track every change to your code and collaborate without losing work"
+      ],
+      "answer": 3,
+      "why": "rebase: Track every change to your code and collaborate without losing work"
+    },
+    {
+      "question": "Which statement about Commits is true?",
+      "options": [
+        "Ignore Commits and guess the output",
+        "Memorize syntax without testing Commits",
+        "Commits: Track every change to your code and collaborate without losing work",
+        "Apply Commits only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Commits: Track every change to your code and collaborate without losing work"
+    },
+    {
+      "question": "What is a key property of Add and commit?",
+      "options": [
+        "Ignore Add and commit and guess the output",
+        "Add and commit: Track every change to your code and collaborate without losing work",
+        "Memorize syntax without testing Add and commit",
+        "Apply Add and commit only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Add and commit: Track every change to your code and collaborate without losing work"
+    }
+  ]
+}

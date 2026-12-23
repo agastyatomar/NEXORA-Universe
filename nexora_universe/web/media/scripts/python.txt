@@ -1,0 +1,5 @@
+Concept 14, Python. A readable, general-purpose language for scripting, backend, data, and AI.
+Why it matters: Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.
+You'll learn: Syntax to advanced, OOP, modules, files, virtual env, scripting, Syntax.
+Here is Python in action. def greet(name):,     return f'Hello, {name}!', print(greet('NEXORA'))
+Live JavaScript runner. After you complete Python, install the next concept: nexora install typescript

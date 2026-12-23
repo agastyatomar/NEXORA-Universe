@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 68, Swift. Safe, fast language for iOS, macOS, and server-side Swift.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Every iPhone app is built with Swift and SwiftUI or UIKit.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Syntax, optionals, structs, iOS basics, Value types, Protocols, Generics.
+
+00:00:15.000 --> 00:00:20.000
+Here is Swift in action. let name: String? = nil, print(name ?? 'guest')
+
+00:00:20.000 --> 00:00:25.000
+Stack, heap & pointer visualizer. After you complete Swift, install the next concept: nexora install scala

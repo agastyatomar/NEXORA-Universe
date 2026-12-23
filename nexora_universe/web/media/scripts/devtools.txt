@@ -1,0 +1,5 @@
+Concept 6, VS Code / Dev Tools. Browser and editor tools for inspecting, debugging, and profiling code.
+Why it matters: Developers inspect network failures, console errors, and layout boxes in DevTools every day.
+You'll learn: Editor, debugger, devtools, workflow, Console, Elements inspector, Network tab.
+Here is VS Code / Dev Tools in action. console.log('state:', { user, count });, // Breakpoint → inspect call stack
+Error trace & breakpoint walkthrough. After you complete VS Code / Dev Tools, install the next concept: nexora install git

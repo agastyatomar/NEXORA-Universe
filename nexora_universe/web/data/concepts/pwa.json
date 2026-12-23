@@ -1,0 +1,448 @@
+{
+  "id": "pwa",
+  "seq": 56,
+  "phase": 3,
+  "name": "PWA / Offline Apps",
+  "category": "Web",
+  "priority": "P2",
+  "plannedLevels": 10,
+  "nextId": "canvas-2d",
+  "nextName": "Canvas 2D",
+  "summary": "Web apps that install like native apps and work offline.",
+  "whyItMatters": "NEXORA Universe itself is a PWA: manifest + service worker + offline cache.",
+  "tagline": "Web apps that install like native apps and work offline.",
+  "topics": [
+    "Manifest",
+    "service worker",
+    "caching",
+    "Web app manifest",
+    "Service workers",
+    "Cache strategies",
+    "Install prompt",
+    "Offline fallback",
+    "Updates"
+  ],
+  "objectives": [
+    "Understand Manifest",
+    "Understand service worker",
+    "Understand caching",
+    "Understand Web app manifest",
+    "Understand Service workers",
+    "Understand Cache strategies"
+  ],
+  "prerequisites": [
+    "State Management"
+  ],
+  "codeExample": "manifest.webmanifest + sw.js → installable offline app",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/pwa.mp4",
+    "poster": "./media/posters/pwa.png",
+    "captions": "./media/captions/pwa.vtt",
+    "scriptFile": "./media/scripts/pwa.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #56  ·  PHASE 3 · ADVANCED",
+        "title": "PWA / Offline Apps",
+        "body": "Web apps that install like native apps and work offline.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use PWA / Offline Apps",
+        "body": "NEXORA Universe itself is a PWA: manifest + service worker + offline cache.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Manifest",
+          "service worker",
+          "caching",
+          "Web app manifest",
+          "Service workers",
+          "Cache strategies",
+          "Install prompt"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "PWA / Offline Apps in action",
+        "body": "manifest.webmanifest + sw.js → installable offline app",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete PWA / Offline Apps, install the next concept:",
+        "foot": "nexora install canvas-2d"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 56, PWA / Offline Apps. Web apps that install like native apps and work offline."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: NEXORA Universe itself is a PWA: manifest + service worker + offline cache."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Manifest, service worker, caching, Web app manifest, Service workers, Cache strategies, Install prompt."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is PWA / Offline Apps in action. manifest.webmanifest + sw.js → installable offline app"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete PWA / Offline Apps, install the next concept: nexora install canvas-2d"
+      }
+    ],
+    "script": "Concept 56, PWA / Offline Apps. Web apps that install like native apps and work offline.\nWhy it matters: NEXORA Universe itself is a PWA: manifest + service worker + offline cache.\nYou'll learn: Manifest, service worker, caching, Web app manifest, Service workers, Cache strategies, Install prompt.\nHere is PWA / Offline Apps in action. manifest.webmanifest + sw.js → installable offline app\nLive web request: Browser → DNS → Server. After you complete PWA / Offline Apps, install the next concept: nexora install canvas-2d"
+  },
+  "research": [
+    {
+      "title": "MDN — Progressive Web Apps",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps",
+      "note": "Canonical reference for PWA / Offline Apps"
+    },
+    {
+      "title": "web.dev — PWA",
+      "url": "https://web.dev/explore/progressive-web-apps",
+      "note": "Canonical reference for PWA / Offline Apps"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Manifest",
+      "type": "video",
+      "topic": "Manifest",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Manifest within PWA / Offline Apps.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Manifest. Web apps that install like native apps and work offline.",
+      "example": {
+        "lang": "text",
+        "code": "manifest.webmanifest + sw.js → installable offline app"
+      },
+      "task": "Try the Manifest example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Manifest?",
+        "options": [
+          "Ignore Manifest and guess the output",
+          "Manifest: Web apps that install like native apps and work offline",
+          "Memorize syntax without testing Manifest",
+          "Apply Manifest only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Manifest: Web apps that install like native apps and work offline"
+      },
+      "hint": "Re-read the lesson on Manifest; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Manifest. Web apps that install like native apps and work offline. manifest.webmanifest + sw.js → installable offline app",
+      "xp": 10,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 2,
+      "title": "See service worker work",
+      "type": "simulation",
+      "topic": "service worker",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply service worker within PWA / Offline Apps.",
+      "explanation": "Interact with the visual simulation to observe service worker step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "manifest.webmanifest + sw.js → installable offline app"
+      },
+      "task": "Try the service worker example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust service worker?",
+        "options": [
+          "Ignore service worker and guess the output",
+          "Memorize syntax without testing service worker",
+          "Apply service worker only on desktop devices",
+          "Use service worker correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use service worker correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on service worker; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe service worker step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. manifest.webmanifest + sw.js → installable offline app",
+      "xp": 12,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 3,
+      "title": "Your first caching example",
+      "type": "live example",
+      "topic": "caching",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply caching within PWA / Offline Apps.",
+      "explanation": "Run and edit a real example of caching in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "manifest.webmanifest + sw.js → installable offline app"
+      },
+      "task": "Try the caching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the caching example produce?",
+        "options": [
+          "Ignore caching and guess the output",
+          "Use caching correctly and verify the result",
+          "Memorize syntax without testing caching",
+          "Apply caching only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use caching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on caching; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of caching in the live playground. manifest.webmanifest + sw.js → installable offline app",
+      "xp": 14,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 4,
+      "title": "Web app manifest in the real world",
+      "type": "real world",
+      "topic": "Web app manifest",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Web app manifest within PWA / Offline Apps.",
+      "explanation": "Connect Web app manifest to how real engineering teams use it in production. NEXORA Universe itself is a PWA: manifest + service worker + offline cache.",
+      "example": {
+        "lang": "text",
+        "code": "manifest.webmanifest + sw.js → installable offline app"
+      },
+      "task": "Try the Web app manifest example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Web app manifest?",
+        "options": [
+          "Ignore Web app manifest and guess the output",
+          "Memorize syntax without testing Web app manifest",
+          "Apply Web app manifest only on desktop devices",
+          "Use Web app manifest correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Web app manifest correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Web app manifest; look at the key idea example and the simulation.",
+      "solution": "Connect Web app manifest to how real engineering teams use it in production. NEXORA Universe itself is a PWA: manifest + service worker + offline cache. manifest.webmanifest + sw.js → installable offline app",
+      "xp": 16,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Service workers mistake",
+      "type": "bug hunt",
+      "topic": "Service workers",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Service workers within PWA / Offline Apps.",
+      "explanation": "Find and fix a classic mistake developers make with Service workers. Classic pitfall: Trusting client-side checks alone.",
+      "example": {
+        "lang": "text",
+        "code": "manifest.webmanifest + sw.js → installable offline app"
+      },
+      "task": "Try the Service workers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Service workers?",
+        "options": [
+          "Ignore Service workers and guess the output",
+          "Use Service workers correctly and verify the result",
+          "Memorize syntax without testing Service workers",
+          "Apply Service workers only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Service workers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Service workers; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Service workers. Classic pitfall: Trusting client-side checks alone. manifest.webmanifest + sw.js → installable offline app",
+      "xp": 18,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Cache strategies",
+      "type": "practice",
+      "topic": "Cache strategies",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Cache strategies within PWA / Offline Apps.",
+      "explanation": "Solve a hands-on task using Cache strategies and check your understanding. Apply Cache strategies to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "manifest.webmanifest + sw.js → installable offline app"
+      },
+      "task": "Try the Cache strategies example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Cache strategies task?",
+        "options": [
+          "Ignore Cache strategies and guess the output",
+          "Memorize syntax without testing Cache strategies",
+          "Apply Cache strategies only on desktop devices",
+          "Use Cache strategies correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Cache strategies correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Cache strategies; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Cache strategies and check your understanding. Apply Cache strategies to a small, concrete problem and verify the result. manifest.webmanifest + sw.js → installable offline app",
+      "xp": 20,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 7,
+      "title": "Install prompt checkpoint",
+      "type": "quiz",
+      "topic": "Install prompt",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Install prompt within PWA / Offline Apps.",
+      "explanation": "Confirm you understand Install prompt before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "manifest.webmanifest + sw.js → installable offline app"
+      },
+      "task": "Try the Install prompt example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Install prompt?",
+        "options": [
+          "Ignore Install prompt and guess the output",
+          "Install prompt: Web apps that install like native apps and work offline",
+          "Memorize syntax without testing Install prompt",
+          "Apply Install prompt only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Install prompt: Web apps that install like native apps and work offline"
+      },
+      "hint": "Re-read the lesson on Install prompt; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Install prompt before moving on. manifest.webmanifest + sw.js → installable offline app",
+      "xp": 22,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 8,
+      "title": "Meet Offline fallback",
+      "type": "video",
+      "topic": "Offline fallback",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Offline fallback within PWA / Offline Apps.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Offline fallback. Web apps that install like native apps and work offline.",
+      "example": {
+        "lang": "text",
+        "code": "manifest.webmanifest + sw.js → installable offline app"
+      },
+      "task": "Try the Offline fallback example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Offline fallback?",
+        "options": [
+          "Offline fallback: Web apps that install like native apps and work offline",
+          "Ignore Offline fallback and guess the output",
+          "Memorize syntax without testing Offline fallback",
+          "Apply Offline fallback only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Offline fallback: Web apps that install like native apps and work offline"
+      },
+      "hint": "Re-read the lesson on Offline fallback; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Offline fallback. Web apps that install like native apps and work offline. manifest.webmanifest + sw.js → installable offline app",
+      "xp": 10,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 9,
+      "title": "See Updates work",
+      "type": "simulation",
+      "topic": "Updates",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Updates within PWA / Offline Apps.",
+      "explanation": "Interact with the visual simulation to observe Updates step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "manifest.webmanifest + sw.js → installable offline app"
+      },
+      "task": "Try the Updates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Updates simulation demonstrate?",
+        "options": [
+          "Ignore Updates and guess the output",
+          "Memorize syntax without testing Updates",
+          "Use Updates correctly and verify the result",
+          "Apply Updates only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Updates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Updates; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Updates step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. manifest.webmanifest + sw.js → installable offline app",
+      "xp": 12,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 10,
+      "title": "Your first Manifest example",
+      "type": "live example",
+      "topic": "Manifest",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Manifest within PWA / Offline Apps.",
+      "explanation": "Run and edit a real example of Manifest in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "manifest.webmanifest + sw.js → installable offline app"
+      },
+      "task": "Try the Manifest example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Manifest?",
+        "options": [
+          "Use Manifest correctly and verify the result",
+          "Ignore Manifest and guess the output",
+          "Memorize syntax without testing Manifest",
+          "Apply Manifest only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Manifest correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Manifest; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Manifest in the live playground. manifest.webmanifest + sw.js → installable offline app",
+      "xp": 14,
+      "commonMistake": "Loading huge assets without optimization"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Install prompt?",
+      "options": [
+        "Ignore Install prompt and guess the output",
+        "Install prompt: Web apps that install like native apps and work offline",
+        "Memorize syntax without testing Install prompt",
+        "Apply Install prompt only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Install prompt: Web apps that install like native apps and work offline"
+    }
+  ]
+}

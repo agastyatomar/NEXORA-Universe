@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 28, Testing. Verify code behaves correctly and keep it correct as it changes.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Automated test suites guard every release of real production software.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Unit, integration, e2e, TDD basics, Unit tests, Integration tests, Assertions.
+
+00:00:15.000 --> 00:00:20.000
+Here is Testing in action. assert(add(2, 3) === 5);
+
+00:00:20.000 --> 00:00:25.000
+Error trace & breakpoint walkthrough. After you complete Testing, install the next concept: nexora install debugging

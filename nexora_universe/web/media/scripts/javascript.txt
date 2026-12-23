@@ -1,0 +1,5 @@
+Concept 5, JavaScript. The language that makes web pages interactive and runs on servers too.
+Why it matters: Button clicks, live search, animations, and API calls are all JavaScript.
+You'll learn: Basics to advanced, DOM, events, async, ES6+, modules, APIs.
+Here is JavaScript in action. const name = 'NEXORA';, console.log(`Hello, ${name}!`);
+Live JavaScript runner. After you complete JavaScript, install the next concept: nexora install devtools

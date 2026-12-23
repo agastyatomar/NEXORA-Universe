@@ -1,0 +1,5 @@
+Concept 16, SQL. The language for asking questions of relational databases.
+Why it matters: Every app with orders, users, or analytics queries its data with SQL.
+You'll learn: SELECT, WHERE, JOIN, GROUP BY, indexes, subqueries, WHERE and ORDER BY.
+Here is SQL in action. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;
+Live SQL query runner (toy database). After you complete SQL, install the next concept: nexora install db-design

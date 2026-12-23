@@ -1,0 +1,5 @@
+Concept 116, Secure Coding Practices. Build safety into every line: validate input, protect secrets, fail safely.
+Why it matters: Parameterized queries and output escaping prevent most web vulnerabilities.
+You'll learn: Validation, secrets, least privilege, Input validation, Output encoding, Dependencies, Error handling.
+Here is Secure Coding Practices in action. const safe = sanitize(input); // never trust external data
+Request threat & defense simulator. After you complete Secure Coding Practices, install the next concept: nexora install sql-analytics

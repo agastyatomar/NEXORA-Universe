@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 47, API Authentication. Secure API calls with keys, tokens, scopes, and rotation.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Third-party integrations use scoped API keys that can be revoked safely.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: API keys, OAuth, JWT flows, Bearer tokens, Scopes, Key rotation, Rate limits.
+
+00:00:15.000 --> 00:00:20.000
+Here is API Authentication in action. X-API-Key: ****, # never commit keys to Git
+
+00:00:20.000 --> 00:00:25.000
+Request threat & defense simulator. After you complete API Authentication, install the next concept: nexora install postgresql

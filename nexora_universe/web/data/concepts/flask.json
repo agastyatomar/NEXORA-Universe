@@ -1,0 +1,758 @@
+{
+  "id": "flask",
+  "seq": 74,
+  "phase": 4,
+  "name": "Flask",
+  "category": "Backend",
+  "priority": "P2",
+  "plannedLevels": 20,
+  "nextId": "angular",
+  "nextName": "Angular",
+  "summary": "Minimal Python web framework for small services and APIs.",
+  "whyItMatters": "Prototypes and microservices start with a few Flask routes.",
+  "tagline": "Minimal Python web framework for small services and APIs.",
+  "topics": [
+    "Routes",
+    "templates",
+    "APIs",
+    "small apps",
+    "Request/response",
+    "Blueprints",
+    "Extensions",
+    "Deployment"
+  ],
+  "objectives": [
+    "Understand Routes",
+    "Understand templates",
+    "Understand APIs",
+    "Understand small apps",
+    "Understand Request/response",
+    "Understand Blueprints"
+  ],
+  "prerequisites": [
+    "Django"
+  ],
+  "codeExample": "@app.route('/api/hi')\ndef hi(): return {'ok': True}",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/flask.mp4",
+    "poster": "./media/posters/flask.png",
+    "captions": "./media/captions/flask.vtt",
+    "scriptFile": "./media/scripts/flask.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #74  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Flask",
+        "body": "Minimal Python web framework for small services and APIs.",
+        "foot": "20 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Flask",
+        "body": "Prototypes and microservices start with a few Flask routes.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Routes",
+          "templates",
+          "APIs",
+          "small apps",
+          "Request/response",
+          "Blueprints",
+          "Extensions"
+        ],
+        "foot": "Study one concept at a time · 20 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Flask in action",
+        "body": "@app.route('/api/hi')\ndef hi(): return {'ok': True}",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete Flask, install the next concept:",
+        "foot": "nexora install angular"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 74, Flask. Minimal Python web framework for small services and APIs."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Prototypes and microservices start with a few Flask routes."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Routes, templates, APIs, small apps, Request/response, Blueprints, Extensions."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Flask in action. @app.route('/api/hi'), def hi(): return {'ok': True}"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete Flask, install the next concept: nexora install angular"
+      }
+    ],
+    "script": "Concept 74, Flask. Minimal Python web framework for small services and APIs.\nWhy it matters: Prototypes and microservices start with a few Flask routes.\nYou'll learn: Routes, templates, APIs, small apps, Request/response, Blueprints, Extensions.\nHere is Flask in action. @app.route('/api/hi'), def hi(): return {'ok': True}\nLive web request: Browser → DNS → Server. After you complete Flask, install the next concept: nexora install angular"
+  },
+  "research": [
+    {
+      "title": "MDN Server-side Programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_server-side",
+      "note": "Canonical reference for Flask"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "note": "Canonical reference for Flask"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Routes",
+      "type": "video",
+      "topic": "Routes",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Routes within Flask.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Routes. Minimal Python web framework for small services and APIs.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Routes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Routes?",
+        "options": [
+          "Ignore Routes and guess the output",
+          "Memorize syntax without testing Routes",
+          "Apply Routes only on desktop devices",
+          "Routes: Minimal Python web framework for small services and APIs"
+        ],
+        "answer": 3,
+        "why": "Routes: Minimal Python web framework for small services and APIs"
+      },
+      "hint": "Re-read the lesson on Routes; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Routes. Minimal Python web framework for small services and APIs. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See templates work",
+      "type": "simulation",
+      "topic": "templates",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply templates within Flask.",
+      "explanation": "Interact with the visual simulation to observe templates step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the templates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust templates?",
+        "options": [
+          "Ignore templates and guess the output",
+          "Use templates correctly and verify the result",
+          "Memorize syntax without testing templates",
+          "Apply templates only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use templates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on templates; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe templates step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first APIs example",
+      "type": "live example",
+      "topic": "APIs",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply APIs within Flask.",
+      "explanation": "Run and edit a real example of APIs in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the APIs example produce?",
+        "options": [
+          "Ignore APIs and guess the output",
+          "Memorize syntax without testing APIs",
+          "Apply APIs only on desktop devices",
+          "Use APIs correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use APIs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on APIs; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of APIs in the live playground. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "small apps in the real world",
+      "type": "real world",
+      "topic": "small apps",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply small apps within Flask.",
+      "explanation": "Connect small apps to how real engineering teams use it in production. Prototypes and microservices start with a few Flask routes.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the small apps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on small apps?",
+        "options": [
+          "Ignore small apps and guess the output",
+          "Use small apps correctly and verify the result",
+          "Memorize syntax without testing small apps",
+          "Apply small apps only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use small apps correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on small apps; look at the key idea example and the simulation.",
+      "solution": "Connect small apps to how real engineering teams use it in production. Prototypes and microservices start with a few Flask routes. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Request/response mistake",
+      "type": "bug hunt",
+      "topic": "Request/response",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Request/response within Flask.",
+      "explanation": "Find and fix a classic mistake developers make with Request/response. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Request/response example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Request/response?",
+        "options": [
+          "Ignore Request/response and guess the output",
+          "Memorize syntax without testing Request/response",
+          "Apply Request/response only on desktop devices",
+          "Use Request/response correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Request/response correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Request/response; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Request/response. Classic pitfall: Forgetting to handle errors and timeouts. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Blueprints",
+      "type": "practice",
+      "topic": "Blueprints",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Blueprints within Flask.",
+      "explanation": "Solve a hands-on task using Blueprints and check your understanding. Apply Blueprints to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Blueprints example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Blueprints task?",
+        "options": [
+          "Ignore Blueprints and guess the output",
+          "Use Blueprints correctly and verify the result",
+          "Memorize syntax without testing Blueprints",
+          "Apply Blueprints only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Blueprints correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Blueprints; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Blueprints and check your understanding. Apply Blueprints to a small, concrete problem and verify the result. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Extensions checkpoint",
+      "type": "quiz",
+      "topic": "Extensions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Extensions within Flask.",
+      "explanation": "Confirm you understand Extensions before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Extensions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Extensions?",
+        "options": [
+          "Ignore Extensions and guess the output",
+          "Memorize syntax without testing Extensions",
+          "Apply Extensions only on desktop devices",
+          "Extensions: Minimal Python web framework for small services and APIs"
+        ],
+        "answer": 3,
+        "why": "Extensions: Minimal Python web framework for small services and APIs"
+      },
+      "hint": "Re-read the lesson on Extensions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Extensions before moving on. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Deployment",
+      "type": "video",
+      "topic": "Deployment",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Deployment within Flask.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Deployment. Minimal Python web framework for small services and APIs.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Deployment example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Deployment?",
+        "options": [
+          "Ignore Deployment and guess the output",
+          "Memorize syntax without testing Deployment",
+          "Deployment: Minimal Python web framework for small services and APIs",
+          "Apply Deployment only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Deployment: Minimal Python web framework for small services and APIs"
+      },
+      "hint": "Re-read the lesson on Deployment; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Deployment. Minimal Python web framework for small services and APIs. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Routes work",
+      "type": "simulation",
+      "topic": "Routes",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Routes within Flask.",
+      "explanation": "Interact with the visual simulation to observe Routes step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Routes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Routes simulation demonstrate?",
+        "options": [
+          "Use Routes correctly and verify the result",
+          "Ignore Routes and guess the output",
+          "Memorize syntax without testing Routes",
+          "Apply Routes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Routes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routes; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Routes step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first templates example",
+      "type": "live example",
+      "topic": "templates",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply templates within Flask.",
+      "explanation": "Run and edit a real example of templates in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the templates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements templates?",
+        "options": [
+          "Ignore templates and guess the output",
+          "Memorize syntax without testing templates",
+          "Use templates correctly and verify the result",
+          "Apply templates only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use templates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on templates; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of templates in the live playground. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "APIs in the real world",
+      "type": "real world",
+      "topic": "APIs",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply APIs within Flask.",
+      "explanation": "Connect APIs to how real engineering teams use it in production. Prototypes and microservices start with a few Flask routes.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does APIs solve in production?",
+        "options": [
+          "Use APIs correctly and verify the result",
+          "Ignore APIs and guess the output",
+          "Memorize syntax without testing APIs",
+          "Apply APIs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use APIs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on APIs; look at the key idea example and the simulation.",
+      "solution": "Connect APIs to how real engineering teams use it in production. Prototypes and microservices start with a few Flask routes. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the small apps mistake",
+      "type": "bug hunt",
+      "topic": "small apps",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply small apps within Flask.",
+      "explanation": "Find and fix a classic mistake developers make with small apps. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the small apps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the small apps example?",
+        "options": [
+          "Ignore small apps and guess the output",
+          "Memorize syntax without testing small apps",
+          "Use small apps correctly and verify the result",
+          "Apply small apps only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use small apps correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on small apps; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with small apps. Classic pitfall: Trusting client input without validation. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Request/response",
+      "type": "practice",
+      "topic": "Request/response",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Request/response within Flask.",
+      "explanation": "Solve a hands-on task using Request/response and check your understanding. Apply Request/response to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Request/response example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Request/response?",
+        "options": [
+          "Use Request/response correctly and verify the result",
+          "Ignore Request/response and guess the output",
+          "Memorize syntax without testing Request/response",
+          "Apply Request/response only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Request/response correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Request/response; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Request/response and check your understanding. Apply Request/response to a small, concrete problem and verify the result. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Blueprints checkpoint",
+      "type": "quiz",
+      "topic": "Blueprints",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Blueprints within Flask.",
+      "explanation": "Confirm you understand Blueprints before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Blueprints example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Blueprints?",
+        "options": [
+          "Ignore Blueprints and guess the output",
+          "Memorize syntax without testing Blueprints",
+          "Blueprints: Minimal Python web framework for small services and APIs",
+          "Apply Blueprints only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Blueprints: Minimal Python web framework for small services and APIs"
+      },
+      "hint": "Re-read the lesson on Blueprints; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Blueprints before moving on. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Extensions",
+      "type": "video",
+      "topic": "Extensions",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Extensions within Flask.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Extensions. Minimal Python web framework for small services and APIs.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Extensions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Extensions?",
+        "options": [
+          "Ignore Extensions and guess the output",
+          "Extensions: Minimal Python web framework for small services and APIs",
+          "Memorize syntax without testing Extensions",
+          "Apply Extensions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Extensions: Minimal Python web framework for small services and APIs"
+      },
+      "hint": "Re-read the lesson on Extensions; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Extensions. Minimal Python web framework for small services and APIs. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See Deployment work",
+      "type": "simulation",
+      "topic": "Deployment",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Deployment within Flask.",
+      "explanation": "Interact with the visual simulation to observe Deployment step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Deployment example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Deployment?",
+        "options": [
+          "Ignore Deployment and guess the output",
+          "Memorize syntax without testing Deployment",
+          "Apply Deployment only on desktop devices",
+          "Use Deployment correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Deployment correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Deployment; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Deployment step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first Routes example",
+      "type": "live example",
+      "topic": "Routes",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Routes within Flask.",
+      "explanation": "Run and edit a real example of Routes in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the Routes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Routes result?",
+        "options": [
+          "Ignore Routes and guess the output",
+          "Use Routes correctly and verify the result",
+          "Memorize syntax without testing Routes",
+          "Apply Routes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Routes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routes; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Routes in the live playground. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "templates in the real world",
+      "type": "real world",
+      "topic": "templates",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply templates within Flask.",
+      "explanation": "Connect templates to how real engineering teams use it in production. Prototypes and microservices start with a few Flask routes.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the templates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is templates commonly used?",
+        "options": [
+          "Ignore templates and guess the output",
+          "Memorize syntax without testing templates",
+          "Apply templates only on desktop devices",
+          "Use templates correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use templates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on templates; look at the key idea example and the simulation.",
+      "solution": "Connect templates to how real engineering teams use it in production. Prototypes and microservices start with a few Flask routes. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the APIs mistake",
+      "type": "bug hunt",
+      "topic": "APIs",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply APIs within Flask.",
+      "explanation": "Find and fix a classic mistake developers make with APIs. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this APIs mistake?",
+        "options": [
+          "Ignore APIs and guess the output",
+          "Use APIs correctly and verify the result",
+          "Memorize syntax without testing APIs",
+          "Apply APIs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use APIs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on APIs; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with APIs. Classic pitfall: Blocking the event loop with heavy synchronous work. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: small apps",
+      "type": "practice",
+      "topic": "small apps",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply small apps within Flask.",
+      "explanation": "Solve a hands-on task using small apps and check your understanding. Apply small apps to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "@app.route('/api/hi')\ndef hi(): return {'ok': True}"
+      },
+      "task": "Try the small apps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your small apps solution?",
+        "options": [
+          "Ignore small apps and guess the output",
+          "Memorize syntax without testing small apps",
+          "Apply small apps only on desktop devices",
+          "Use small apps correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use small apps correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on small apps; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using small apps and check your understanding. Apply small apps to a small, concrete problem and verify the result. @app.route('/api/hi')\ndef hi(): return {'ok': True}",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Extensions?",
+      "options": [
+        "Ignore Extensions and guess the output",
+        "Memorize syntax without testing Extensions",
+        "Apply Extensions only on desktop devices",
+        "Extensions: Minimal Python web framework for small services and APIs"
+      ],
+      "answer": 3,
+      "why": "Extensions: Minimal Python web framework for small services and APIs"
+    },
+    {
+      "question": "Which best describes Blueprints?",
+      "options": [
+        "Ignore Blueprints and guess the output",
+        "Memorize syntax without testing Blueprints",
+        "Blueprints: Minimal Python web framework for small services and APIs",
+        "Apply Blueprints only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Blueprints: Minimal Python web framework for small services and APIs"
+    }
+  ]
+}

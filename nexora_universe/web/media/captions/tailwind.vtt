@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 24, Tailwind CSS. Utility-first CSS for building consistent designs fast.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Modern product teams style entire apps with small utility classes.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Utility-first styling, responsive, components, theming, Utility classes, Spacing and sizing, Responsive prefixes.
+
+00:00:15.000 --> 00:00:20.000
+Here is Tailwind CSS in action. <div class="p-4 rounded-xl bg-teal-700 text-white">Hi</div>
+
+00:00:20.000 --> 00:00:25.000
+Live layout & style sandbox. After you complete Tailwind CSS, install the next concept: nexora install data-structures

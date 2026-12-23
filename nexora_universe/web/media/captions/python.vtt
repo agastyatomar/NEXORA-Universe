@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 14, Python. A readable, general-purpose language for scripting, backend, data, and AI.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Automation scripts, APIs, and machine-learning pipelines are commonly written in Python.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Syntax to advanced, OOP, modules, files, virtual env, scripting, Syntax.
+
+00:00:15.000 --> 00:00:20.000
+Here is Python in action. def greet(name):,     return f'Hello, {name}!', print(greet('NEXORA'))
+
+00:00:20.000 --> 00:00:25.000
+Live JavaScript runner. After you complete Python, install the next concept: nexora install typescript

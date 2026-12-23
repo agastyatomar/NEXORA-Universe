@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 65, Ruby. Expressive dynamic language built for developer happiness.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Ruby on Rails startups use Ruby for rapid product development.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Syntax, OOP, blocks, gems, Objects, Modules, Mixins.
+
+00:00:15.000 --> 00:00:20.000
+Here is Ruby in action. users.select { |u| u.xp > 100 }.map(&:name)
+
+00:00:20.000 --> 00:00:25.000
+Live JavaScript runner. After you complete Ruby, install the next concept: nexora install rails

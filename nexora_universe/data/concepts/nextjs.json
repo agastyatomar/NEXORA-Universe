@@ -1,0 +1,1081 @@
+{
+  "id": "nextjs",
+  "seq": 53,
+  "phase": 3,
+  "name": "Next.js",
+  "category": "Frontend",
+  "priority": "P2",
+  "plannedLevels": 30,
+  "nextId": "vue",
+  "nextName": "Vue.js",
+  "summary": "React framework with file routing, SSR/SSG, and API routes.",
+  "whyItMatters": "Content sites and SaaS apps use Next.js for fast first paint and SEO.",
+  "tagline": "React framework with file routing, SSR/SSG, and API routes.",
+  "topics": [
+    "Routing",
+    "SSR/SSG",
+    "data fetching",
+    "API routes",
+    "deployment concepts",
+    "App router",
+    "Server components",
+    "SSR vs SSG",
+    "Deployment"
+  ],
+  "objectives": [
+    "Understand Routing",
+    "Understand SSR/SSG",
+    "Understand data fetching",
+    "Understand API routes",
+    "Understand deployment concepts",
+    "Understand App router"
+  ],
+  "prerequisites": [
+    "SEO & Web Performance"
+  ],
+  "codeExample": "app/dashboard/page.tsx → /dashboard",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/nextjs.mp4",
+    "poster": "./media/posters/nextjs.png",
+    "captions": "./media/captions/nextjs.vtt",
+    "scriptFile": "./media/scripts/nextjs.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #53  ·  PHASE 3 · ADVANCED",
+        "title": "Next.js",
+        "body": "React framework with file routing, SSR/SSG, and API routes.",
+        "foot": "30 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Next.js",
+        "body": "Content sites and SaaS apps use Next.js for fast first paint and SEO.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Routing",
+          "SSR/SSG",
+          "data fetching",
+          "API routes",
+          "deployment concepts",
+          "App router",
+          "Server components"
+        ],
+        "foot": "Study one concept at a time · 30 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Next.js in action",
+        "body": "app/dashboard/page.tsx → /dashboard",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete Next.js, install the next concept:",
+        "foot": "nexora install vue"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 53, Next.js. React framework with file routing, SSR/SSG, and API routes."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Content sites and SaaS apps use Next.js for fast first paint and SEO."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Routing, SSR/SSG, data fetching, API routes, deployment concepts, App router, Server components."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Next.js in action. app/dashboard/page.tsx → /dashboard"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete Next.js, install the next concept: nexora install vue"
+      }
+    ],
+    "script": "Concept 53, Next.js. React framework with file routing, SSR/SSG, and API routes.\nWhy it matters: Content sites and SaaS apps use Next.js for fast first paint and SEO.\nYou'll learn: Routing, SSR/SSG, data fetching, API routes, deployment concepts, App router, Server components.\nHere is Next.js in action. app/dashboard/page.tsx → /dashboard\nLive web request: Browser → DNS → Server. After you complete Next.js, install the next concept: nexora install vue"
+  },
+  "research": [
+    {
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web",
+      "note": "Canonical reference for Next.js"
+    },
+    {
+      "title": "web.dev — Learn",
+      "url": "https://web.dev/learn/",
+      "note": "Canonical reference for Next.js"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Routing",
+      "type": "video",
+      "topic": "Routing",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Routing within Next.js.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Routing. React framework with file routing, SSR/SSG, and API routes.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Routing?",
+        "options": [
+          "Ignore Routing and guess the output",
+          "Memorize syntax without testing Routing",
+          "Routing: React framework with file routing, SSR/SSG, and API routes",
+          "Apply Routing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Routing: React framework with file routing, SSR/SSG, and API routes"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Routing. React framework with file routing, SSR/SSG, and API routes. app/dashboard/page.tsx → /dashboard",
+      "xp": 10,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 2,
+      "title": "See SSR/SSG work",
+      "type": "simulation",
+      "topic": "SSR/SSG",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply SSR/SSG within Next.js.",
+      "explanation": "Interact with the visual simulation to observe SSR/SSG step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the SSR/SSG example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust SSR/SSG?",
+        "options": [
+          "Use SSR/SSG correctly and verify the result",
+          "Ignore SSR/SSG and guess the output",
+          "Memorize syntax without testing SSR/SSG",
+          "Apply SSR/SSG only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use SSR/SSG correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SSR/SSG; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe SSR/SSG step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. app/dashboard/page.tsx → /dashboard",
+      "xp": 12,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 3,
+      "title": "Your first data fetching example",
+      "type": "live example",
+      "topic": "data fetching",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply data fetching within Next.js.",
+      "explanation": "Run and edit a real example of data fetching in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the data fetching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the data fetching example produce?",
+        "options": [
+          "Ignore data fetching and guess the output",
+          "Memorize syntax without testing data fetching",
+          "Use data fetching correctly and verify the result",
+          "Apply data fetching only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use data fetching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on data fetching; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of data fetching in the live playground. app/dashboard/page.tsx → /dashboard",
+      "xp": 14,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 4,
+      "title": "API routes in the real world",
+      "type": "real world",
+      "topic": "API routes",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply API routes within Next.js.",
+      "explanation": "Connect API routes to how real engineering teams use it in production. Content sites and SaaS apps use Next.js for fast first paint and SEO.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the API routes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on API routes?",
+        "options": [
+          "Use API routes correctly and verify the result",
+          "Ignore API routes and guess the output",
+          "Memorize syntax without testing API routes",
+          "Apply API routes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use API routes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on API routes; look at the key idea example and the simulation.",
+      "solution": "Connect API routes to how real engineering teams use it in production. Content sites and SaaS apps use Next.js for fast first paint and SEO. app/dashboard/page.tsx → /dashboard",
+      "xp": 16,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 5,
+      "title": "Spot the deployment concepts mistake",
+      "type": "bug hunt",
+      "topic": "deployment concepts",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply deployment concepts within Next.js.",
+      "explanation": "Find and fix a classic mistake developers make with deployment concepts. Classic pitfall: Assuming desktop width and skipping responsive checks.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the deployment concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles deployment concepts?",
+        "options": [
+          "Ignore deployment concepts and guess the output",
+          "Memorize syntax without testing deployment concepts",
+          "Use deployment concepts correctly and verify the result",
+          "Apply deployment concepts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use deployment concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on deployment concepts; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with deployment concepts. Classic pitfall: Assuming desktop width and skipping responsive checks. app/dashboard/page.tsx → /dashboard",
+      "xp": 18,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 6,
+      "title": "Practice: App router",
+      "type": "practice",
+      "topic": "App router",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply App router within Next.js.",
+      "explanation": "Solve a hands-on task using App router and check your understanding. Apply App router to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the App router example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the App router task?",
+        "options": [
+          "Use App router correctly and verify the result",
+          "Ignore App router and guess the output",
+          "Memorize syntax without testing App router",
+          "Apply App router only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use App router correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on App router; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using App router and check your understanding. Apply App router to a small, concrete problem and verify the result. app/dashboard/page.tsx → /dashboard",
+      "xp": 20,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 7,
+      "title": "Server components checkpoint",
+      "type": "quiz",
+      "topic": "Server components",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Server components within Next.js.",
+      "explanation": "Confirm you understand Server components before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the Server components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Server components?",
+        "options": [
+          "Ignore Server components and guess the output",
+          "Memorize syntax without testing Server components",
+          "Server components: React framework with file routing, SSR/SSG, and API routes",
+          "Apply Server components only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Server components: React framework with file routing, SSR/SSG, and API routes"
+      },
+      "hint": "Re-read the lesson on Server components; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Server components before moving on. app/dashboard/page.tsx → /dashboard",
+      "xp": 22,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 8,
+      "title": "Meet SSR vs SSG",
+      "type": "video",
+      "topic": "SSR vs SSG",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply SSR vs SSG within Next.js.",
+      "explanation": "Watch the focused concept lesson to build the mental model of SSR vs SSG. React framework with file routing, SSR/SSG, and API routes.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the SSR vs SSG example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use SSR vs SSG?",
+        "options": [
+          "Ignore SSR vs SSG and guess the output",
+          "SSR vs SSG: React framework with file routing, SSR/SSG, and API routes",
+          "Memorize syntax without testing SSR vs SSG",
+          "Apply SSR vs SSG only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "SSR vs SSG: React framework with file routing, SSR/SSG, and API routes"
+      },
+      "hint": "Re-read the lesson on SSR vs SSG; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of SSR vs SSG. React framework with file routing, SSR/SSG, and API routes. app/dashboard/page.tsx → /dashboard",
+      "xp": 10,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 9,
+      "title": "See Deployment work",
+      "type": "simulation",
+      "topic": "Deployment",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Deployment within Next.js.",
+      "explanation": "Interact with the visual simulation to observe Deployment step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the Deployment example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Deployment simulation demonstrate?",
+        "options": [
+          "Ignore Deployment and guess the output",
+          "Memorize syntax without testing Deployment",
+          "Apply Deployment only on desktop devices",
+          "Use Deployment correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Deployment correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Deployment; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Deployment step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. app/dashboard/page.tsx → /dashboard",
+      "xp": 12,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 10,
+      "title": "Your first Routing example",
+      "type": "live example",
+      "topic": "Routing",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Routing within Next.js.",
+      "explanation": "Run and edit a real example of Routing in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Routing?",
+        "options": [
+          "Ignore Routing and guess the output",
+          "Use Routing correctly and verify the result",
+          "Memorize syntax without testing Routing",
+          "Apply Routing only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Routing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Routing in the live playground. app/dashboard/page.tsx → /dashboard",
+      "xp": 14,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 11,
+      "title": "SSR/SSG in the real world",
+      "type": "real world",
+      "topic": "SSR/SSG",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply SSR/SSG within Next.js.",
+      "explanation": "Connect SSR/SSG to how real engineering teams use it in production. Content sites and SaaS apps use Next.js for fast first paint and SEO.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the SSR/SSG example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does SSR/SSG solve in production?",
+        "options": [
+          "Ignore SSR/SSG and guess the output",
+          "Memorize syntax without testing SSR/SSG",
+          "Apply SSR/SSG only on desktop devices",
+          "Use SSR/SSG correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use SSR/SSG correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SSR/SSG; look at the key idea example and the simulation.",
+      "solution": "Connect SSR/SSG to how real engineering teams use it in production. Content sites and SaaS apps use Next.js for fast first paint and SEO. app/dashboard/page.tsx → /dashboard",
+      "xp": 16,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 12,
+      "title": "Spot the data fetching mistake",
+      "type": "bug hunt",
+      "topic": "data fetching",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply data fetching within Next.js.",
+      "explanation": "Find and fix a classic mistake developers make with data fetching. Classic pitfall: Mutating state directly instead of updating it immutably.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the data fetching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the data fetching example?",
+        "options": [
+          "Ignore data fetching and guess the output",
+          "Use data fetching correctly and verify the result",
+          "Memorize syntax without testing data fetching",
+          "Apply data fetching only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use data fetching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on data fetching; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with data fetching. Classic pitfall: Mutating state directly instead of updating it immutably. app/dashboard/page.tsx → /dashboard",
+      "xp": 18,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 13,
+      "title": "Practice: API routes",
+      "type": "practice",
+      "topic": "API routes",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply API routes within Next.js.",
+      "explanation": "Solve a hands-on task using API routes and check your understanding. Apply API routes to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the API routes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for API routes?",
+        "options": [
+          "Ignore API routes and guess the output",
+          "Memorize syntax without testing API routes",
+          "Apply API routes only on desktop devices",
+          "Use API routes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use API routes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on API routes; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using API routes and check your understanding. Apply API routes to a small, concrete problem and verify the result. app/dashboard/page.tsx → /dashboard",
+      "xp": 20,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 14,
+      "title": "deployment concepts checkpoint",
+      "type": "quiz",
+      "topic": "deployment concepts",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply deployment concepts within Next.js.",
+      "explanation": "Confirm you understand deployment concepts before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the deployment concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes deployment concepts?",
+        "options": [
+          "Ignore deployment concepts and guess the output",
+          "deployment concepts: React framework with file routing, SSR/SSG, and API routes",
+          "Memorize syntax without testing deployment concepts",
+          "Apply deployment concepts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "deployment concepts: React framework with file routing, SSR/SSG, and API routes"
+      },
+      "hint": "Re-read the lesson on deployment concepts; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand deployment concepts before moving on. app/dashboard/page.tsx → /dashboard",
+      "xp": 22,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 15,
+      "title": "Meet App router",
+      "type": "video",
+      "topic": "App router",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply App router within Next.js.",
+      "explanation": "Watch the focused concept lesson to build the mental model of App router. React framework with file routing, SSR/SSG, and API routes.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the App router example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe App router?",
+        "options": [
+          "App router: React framework with file routing, SSR/SSG, and API routes",
+          "Ignore App router and guess the output",
+          "Memorize syntax without testing App router",
+          "Apply App router only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "App router: React framework with file routing, SSR/SSG, and API routes"
+      },
+      "hint": "Re-read the lesson on App router; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of App router. React framework with file routing, SSR/SSG, and API routes. app/dashboard/page.tsx → /dashboard",
+      "xp": 10,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 16,
+      "title": "See Server components work",
+      "type": "simulation",
+      "topic": "Server components",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Server components within Next.js.",
+      "explanation": "Interact with the visual simulation to observe Server components step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the Server components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Server components?",
+        "options": [
+          "Ignore Server components and guess the output",
+          "Memorize syntax without testing Server components",
+          "Use Server components correctly and verify the result",
+          "Apply Server components only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Server components correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Server components; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Server components step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. app/dashboard/page.tsx → /dashboard",
+      "xp": 12,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 17,
+      "title": "Your first SSR vs SSG example",
+      "type": "live example",
+      "topic": "SSR vs SSG",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply SSR vs SSG within Next.js.",
+      "explanation": "Run and edit a real example of SSR vs SSG in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the SSR vs SSG example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the SSR vs SSG result?",
+        "options": [
+          "Use SSR vs SSG correctly and verify the result",
+          "Ignore SSR vs SSG and guess the output",
+          "Memorize syntax without testing SSR vs SSG",
+          "Apply SSR vs SSG only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use SSR vs SSG correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SSR vs SSG; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of SSR vs SSG in the live playground. app/dashboard/page.tsx → /dashboard",
+      "xp": 14,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 18,
+      "title": "Deployment in the real world",
+      "type": "real world",
+      "topic": "Deployment",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Deployment within Next.js.",
+      "explanation": "Connect Deployment to how real engineering teams use it in production. Content sites and SaaS apps use Next.js for fast first paint and SEO.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the Deployment example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Deployment commonly used?",
+        "options": [
+          "Ignore Deployment and guess the output",
+          "Memorize syntax without testing Deployment",
+          "Use Deployment correctly and verify the result",
+          "Apply Deployment only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Deployment correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Deployment; look at the key idea example and the simulation.",
+      "solution": "Connect Deployment to how real engineering teams use it in production. Content sites and SaaS apps use Next.js for fast first paint and SEO. app/dashboard/page.tsx → /dashboard",
+      "xp": 16,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Routing mistake",
+      "type": "bug hunt",
+      "topic": "Routing",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Routing within Next.js.",
+      "explanation": "Find and fix a classic mistake developers make with Routing. Classic pitfall: Forgetting keys in lists or cleanup in effects.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Routing mistake?",
+        "options": [
+          "Use Routing correctly and verify the result",
+          "Ignore Routing and guess the output",
+          "Memorize syntax without testing Routing",
+          "Apply Routing only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Routing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Routing. Classic pitfall: Forgetting keys in lists or cleanup in effects. app/dashboard/page.tsx → /dashboard",
+      "xp": 18,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 20,
+      "title": "Practice: SSR/SSG",
+      "type": "practice",
+      "topic": "SSR/SSG",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply SSR/SSG within Next.js.",
+      "explanation": "Solve a hands-on task using SSR/SSG and check your understanding. Apply SSR/SSG to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the SSR/SSG example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your SSR/SSG solution?",
+        "options": [
+          "Ignore SSR/SSG and guess the output",
+          "Memorize syntax without testing SSR/SSG",
+          "Use SSR/SSG correctly and verify the result",
+          "Apply SSR/SSG only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use SSR/SSG correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SSR/SSG; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using SSR/SSG and check your understanding. Apply SSR/SSG to a small, concrete problem and verify the result. app/dashboard/page.tsx → /dashboard",
+      "xp": 20,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 21,
+      "title": "data fetching checkpoint",
+      "type": "quiz",
+      "topic": "data fetching",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply data fetching within Next.js.",
+      "explanation": "Confirm you understand data fetching before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the data fetching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about data fetching is true?",
+        "options": [
+          "data fetching: React framework with file routing, SSR/SSG, and API routes",
+          "Ignore data fetching and guess the output",
+          "Memorize syntax without testing data fetching",
+          "Apply data fetching only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "data fetching: React framework with file routing, SSR/SSG, and API routes"
+      },
+      "hint": "Re-read the lesson on data fetching; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand data fetching before moving on. app/dashboard/page.tsx → /dashboard",
+      "xp": 22,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 22,
+      "title": "Meet API routes",
+      "type": "video",
+      "topic": "API routes",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply API routes within Next.js.",
+      "explanation": "Watch the focused concept lesson to build the mental model of API routes. React framework with file routing, SSR/SSG, and API routes.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the API routes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of API routes?",
+        "options": [
+          "Ignore API routes and guess the output",
+          "Memorize syntax without testing API routes",
+          "Apply API routes only on desktop devices",
+          "API routes: React framework with file routing, SSR/SSG, and API routes"
+        ],
+        "answer": 3,
+        "why": "API routes: React framework with file routing, SSR/SSG, and API routes"
+      },
+      "hint": "Re-read the lesson on API routes; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of API routes. React framework with file routing, SSR/SSG, and API routes. app/dashboard/page.tsx → /dashboard",
+      "xp": 10,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 23,
+      "title": "See deployment concepts work",
+      "type": "simulation",
+      "topic": "deployment concepts",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply deployment concepts within Next.js.",
+      "explanation": "Interact with the visual simulation to observe deployment concepts step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the deployment concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust deployment concepts?",
+        "options": [
+          "Ignore deployment concepts and guess the output",
+          "Use deployment concepts correctly and verify the result",
+          "Memorize syntax without testing deployment concepts",
+          "Apply deployment concepts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use deployment concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on deployment concepts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe deployment concepts step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. app/dashboard/page.tsx → /dashboard",
+      "xp": 12,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 24,
+      "title": "Your first App router example",
+      "type": "live example",
+      "topic": "App router",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply App router within Next.js.",
+      "explanation": "Run and edit a real example of App router in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the App router example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the App router example produce?",
+        "options": [
+          "Ignore App router and guess the output",
+          "Memorize syntax without testing App router",
+          "Apply App router only on desktop devices",
+          "Use App router correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use App router correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on App router; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of App router in the live playground. app/dashboard/page.tsx → /dashboard",
+      "xp": 14,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 25,
+      "title": "Server components in the real world",
+      "type": "real world",
+      "topic": "Server components",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Server components within Next.js.",
+      "explanation": "Connect Server components to how real engineering teams use it in production. Content sites and SaaS apps use Next.js for fast first paint and SEO.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the Server components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Server components?",
+        "options": [
+          "Ignore Server components and guess the output",
+          "Use Server components correctly and verify the result",
+          "Memorize syntax without testing Server components",
+          "Apply Server components only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Server components correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Server components; look at the key idea example and the simulation.",
+      "solution": "Connect Server components to how real engineering teams use it in production. Content sites and SaaS apps use Next.js for fast first paint and SEO. app/dashboard/page.tsx → /dashboard",
+      "xp": 16,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 26,
+      "title": "Spot the SSR vs SSG mistake",
+      "type": "bug hunt",
+      "topic": "SSR vs SSG",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply SSR vs SSG within Next.js.",
+      "explanation": "Find and fix a classic mistake developers make with SSR vs SSG. Classic pitfall: Assuming desktop width and skipping responsive checks.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the SSR vs SSG example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles SSR vs SSG?",
+        "options": [
+          "Ignore SSR vs SSG and guess the output",
+          "Memorize syntax without testing SSR vs SSG",
+          "Apply SSR vs SSG only on desktop devices",
+          "Use SSR vs SSG correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use SSR vs SSG correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SSR vs SSG; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with SSR vs SSG. Classic pitfall: Assuming desktop width and skipping responsive checks. app/dashboard/page.tsx → /dashboard",
+      "xp": 18,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Deployment",
+      "type": "practice",
+      "topic": "Deployment",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Deployment within Next.js.",
+      "explanation": "Solve a hands-on task using Deployment and check your understanding. Apply Deployment to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the Deployment example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Deployment task?",
+        "options": [
+          "Ignore Deployment and guess the output",
+          "Use Deployment correctly and verify the result",
+          "Memorize syntax without testing Deployment",
+          "Apply Deployment only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Deployment correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Deployment; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Deployment and check your understanding. Apply Deployment to a small, concrete problem and verify the result. app/dashboard/page.tsx → /dashboard",
+      "xp": 20,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 28,
+      "title": "Routing checkpoint",
+      "type": "quiz",
+      "topic": "Routing",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Routing within Next.js.",
+      "explanation": "Confirm you understand Routing before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Routing?",
+        "options": [
+          "Ignore Routing and guess the output",
+          "Memorize syntax without testing Routing",
+          "Apply Routing only on desktop devices",
+          "Routing: React framework with file routing, SSR/SSG, and API routes"
+        ],
+        "answer": 3,
+        "why": "Routing: React framework with file routing, SSR/SSG, and API routes"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Routing before moving on. app/dashboard/page.tsx → /dashboard",
+      "xp": 22,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 29,
+      "title": "Meet SSR/SSG",
+      "type": "video",
+      "topic": "SSR/SSG",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply SSR/SSG within Next.js.",
+      "explanation": "Watch the focused concept lesson to build the mental model of SSR/SSG. React framework with file routing, SSR/SSG, and API routes.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the SSR/SSG example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use SSR/SSG?",
+        "options": [
+          "Ignore SSR/SSG and guess the output",
+          "Memorize syntax without testing SSR/SSG",
+          "SSR/SSG: React framework with file routing, SSR/SSG, and API routes",
+          "Apply SSR/SSG only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "SSR/SSG: React framework with file routing, SSR/SSG, and API routes"
+      },
+      "hint": "Re-read the lesson on SSR/SSG; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of SSR/SSG. React framework with file routing, SSR/SSG, and API routes. app/dashboard/page.tsx → /dashboard",
+      "xp": 10,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 30,
+      "title": "See data fetching work",
+      "type": "simulation",
+      "topic": "data fetching",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply data fetching within Next.js.",
+      "explanation": "Interact with the visual simulation to observe data fetching step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "app/dashboard/page.tsx → /dashboard"
+      },
+      "task": "Try the data fetching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the data fetching simulation demonstrate?",
+        "options": [
+          "Use data fetching correctly and verify the result",
+          "Ignore data fetching and guess the output",
+          "Memorize syntax without testing data fetching",
+          "Apply data fetching only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use data fetching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on data fetching; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe data fetching step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. app/dashboard/page.tsx → /dashboard",
+      "xp": 12,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Server components?",
+      "options": [
+        "Ignore Server components and guess the output",
+        "Memorize syntax without testing Server components",
+        "Server components: React framework with file routing, SSR/SSG, and API routes",
+        "Apply Server components only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Server components: React framework with file routing, SSR/SSG, and API routes"
+    },
+    {
+      "question": "Which best describes deployment concepts?",
+      "options": [
+        "Ignore deployment concepts and guess the output",
+        "deployment concepts: React framework with file routing, SSR/SSG, and API routes",
+        "Memorize syntax without testing deployment concepts",
+        "Apply deployment concepts only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "deployment concepts: React framework with file routing, SSR/SSG, and API routes"
+    },
+    {
+      "question": "Which statement about data fetching is true?",
+      "options": [
+        "data fetching: React framework with file routing, SSR/SSG, and API routes",
+        "Ignore data fetching and guess the output",
+        "Memorize syntax without testing data fetching",
+        "Apply data fetching only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "data fetching: React framework with file routing, SSR/SSG, and API routes"
+    },
+    {
+      "question": "What is a key property of Routing?",
+      "options": [
+        "Ignore Routing and guess the output",
+        "Memorize syntax without testing Routing",
+        "Apply Routing only on desktop devices",
+        "Routing: React framework with file routing, SSR/SSG, and API routes"
+      ],
+      "answer": 3,
+      "why": "Routing: React framework with file routing, SSR/SSG, and API routes"
+    }
+  ]
+}

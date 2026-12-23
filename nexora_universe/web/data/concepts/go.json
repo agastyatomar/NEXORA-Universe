@@ -1,0 +1,1236 @@
+{
+  "id": "go",
+  "seq": 61,
+  "phase": 4,
+  "name": "Go (Golang)",
+  "category": "Backend",
+  "priority": "P2",
+  "plannedLevels": 35,
+  "nextId": "rust",
+  "nextName": "Rust",
+  "summary": "Simple, fast, statically typed language built for concurrency and services.",
+  "whyItMatters": "Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go.",
+  "tagline": "Simple, fast, statically typed language built for concurrency and services.",
+  "topics": [
+    "Syntax",
+    "goroutines",
+    "channels",
+    "HTTP",
+    "tooling",
+    "Packages",
+    "Interfaces",
+    "Error handling"
+  ],
+  "objectives": [
+    "Understand Syntax",
+    "Understand goroutines",
+    "Understand channels",
+    "Understand HTTP",
+    "Understand tooling",
+    "Understand Packages"
+  ],
+  "prerequisites": [
+    "Build Real Projects"
+  ],
+  "codeExample": "go func() { ch <- result }(); v := <-ch",
+  "simulation": {
+    "type": "memory",
+    "title": "Stack, heap & pointer visualizer"
+  },
+  "video": {
+    "file": "./media/videos/go.mp4",
+    "poster": "./media/posters/go.png",
+    "captions": "./media/captions/go.vtt",
+    "scriptFile": "./media/scripts/go.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #61  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Go (Golang)",
+        "body": "Simple, fast, statically typed language built for concurrency and services.",
+        "foot": "35 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Go (Golang)",
+        "body": "Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Syntax",
+          "goroutines",
+          "channels",
+          "HTTP",
+          "tooling",
+          "Packages",
+          "Interfaces"
+        ],
+        "foot": "Study one concept at a time · 35 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Go (Golang) in action",
+        "body": "go func() { ch <- result }(); v := <-ch",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Stack, heap & pointer visualizer",
+        "body": "After you complete Go (Golang), install the next concept:",
+        "foot": "nexora install rust"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 61, Go (Golang). Simple, fast, statically typed language built for concurrency and services."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Syntax, goroutines, channels, HTTP, tooling, Packages, Interfaces."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Go (Golang) in action. go func() { ch <- result }(); v := <-ch"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Stack, heap & pointer visualizer. After you complete Go (Golang), install the next concept: nexora install rust"
+      }
+    ],
+    "script": "Concept 61, Go (Golang). Simple, fast, statically typed language built for concurrency and services.\nWhy it matters: Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go.\nYou'll learn: Syntax, goroutines, channels, HTTP, tooling, Packages, Interfaces.\nHere is Go (Golang) in action. go func() { ch <- result }(); v := <-ch\nStack, heap & pointer visualizer. After you complete Go (Golang), install the next concept: nexora install rust"
+  },
+  "research": [
+    {
+      "title": "A Tour of Go",
+      "url": "https://go.dev/tour/",
+      "note": "Canonical reference for Go (Golang)"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Go (Golang).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Simple, fast, statically typed language built for concurrency and services.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Syntax: Simple, fast, statically typed language built for concurrency and services",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Syntax: Simple, fast, statically typed language built for concurrency and services"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Simple, fast, statically typed language built for concurrency and services. go func() { ch <- result }(); v := <-ch",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See goroutines work",
+      "type": "simulation",
+      "topic": "goroutines",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply goroutines within Go (Golang).",
+      "explanation": "Interact with the visual simulation to observe goroutines step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the goroutines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust goroutines?",
+        "options": [
+          "Use goroutines correctly and verify the result",
+          "Ignore goroutines and guess the output",
+          "Memorize syntax without testing goroutines",
+          "Apply goroutines only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use goroutines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on goroutines; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe goroutines step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. go func() { ch <- result }(); v := <-ch",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first channels example",
+      "type": "live example",
+      "topic": "channels",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply channels within Go (Golang).",
+      "explanation": "Run and edit a real example of channels in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the channels example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the channels example produce?",
+        "options": [
+          "Ignore channels and guess the output",
+          "Memorize syntax without testing channels",
+          "Use channels correctly and verify the result",
+          "Apply channels only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use channels correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on channels; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of channels in the live playground. go func() { ch <- result }(); v := <-ch",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "HTTP in the real world",
+      "type": "real world",
+      "topic": "HTTP",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply HTTP within Go (Golang).",
+      "explanation": "Connect HTTP to how real engineering teams use it in production. Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the HTTP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on HTTP?",
+        "options": [
+          "Use HTTP correctly and verify the result",
+          "Ignore HTTP and guess the output",
+          "Memorize syntax without testing HTTP",
+          "Apply HTTP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use HTTP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on HTTP; look at the key idea example and the simulation.",
+      "solution": "Connect HTTP to how real engineering teams use it in production. Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go. go func() { ch <- result }(); v := <-ch",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the tooling mistake",
+      "type": "bug hunt",
+      "topic": "tooling",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply tooling within Go (Golang).",
+      "explanation": "Find and fix a classic mistake developers make with tooling. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the tooling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles tooling?",
+        "options": [
+          "Ignore tooling and guess the output",
+          "Memorize syntax without testing tooling",
+          "Use tooling correctly and verify the result",
+          "Apply tooling only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use tooling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tooling; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with tooling. Classic pitfall: Forgetting to handle errors and timeouts. go func() { ch <- result }(); v := <-ch",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Packages",
+      "type": "practice",
+      "topic": "Packages",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Packages within Go (Golang).",
+      "explanation": "Solve a hands-on task using Packages and check your understanding. Apply Packages to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Packages example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Packages task?",
+        "options": [
+          "Use Packages correctly and verify the result",
+          "Ignore Packages and guess the output",
+          "Memorize syntax without testing Packages",
+          "Apply Packages only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Packages correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Packages; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Packages and check your understanding. Apply Packages to a small, concrete problem and verify the result. go func() { ch <- result }(); v := <-ch",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Interfaces checkpoint",
+      "type": "quiz",
+      "topic": "Interfaces",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Interfaces within Go (Golang).",
+      "explanation": "Confirm you understand Interfaces before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Interfaces?",
+        "options": [
+          "Ignore Interfaces and guess the output",
+          "Memorize syntax without testing Interfaces",
+          "Interfaces: Simple, fast, statically typed language built for concurrency and services",
+          "Apply Interfaces only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Interfaces: Simple, fast, statically typed language built for concurrency and services"
+      },
+      "hint": "Re-read the lesson on Interfaces; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Interfaces before moving on. go func() { ch <- result }(); v := <-ch",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Error handling",
+      "type": "video",
+      "topic": "Error handling",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Error handling within Go (Golang).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Error handling. Simple, fast, statically typed language built for concurrency and services.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Error handling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Error handling?",
+        "options": [
+          "Ignore Error handling and guess the output",
+          "Error handling: Simple, fast, statically typed language built for concurrency and services",
+          "Memorize syntax without testing Error handling",
+          "Apply Error handling only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Error handling: Simple, fast, statically typed language built for concurrency and services"
+      },
+      "hint": "Re-read the lesson on Error handling; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Error handling. Simple, fast, statically typed language built for concurrency and services. go func() { ch <- result }(); v := <-ch",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Syntax work",
+      "type": "simulation",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax within Go (Golang).",
+      "explanation": "Interact with the visual simulation to observe Syntax step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Syntax simulation demonstrate?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Use Syntax correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Syntax step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. go func() { ch <- result }(); v := <-ch",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first goroutines example",
+      "type": "live example",
+      "topic": "goroutines",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply goroutines within Go (Golang).",
+      "explanation": "Run and edit a real example of goroutines in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the goroutines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements goroutines?",
+        "options": [
+          "Ignore goroutines and guess the output",
+          "Use goroutines correctly and verify the result",
+          "Memorize syntax without testing goroutines",
+          "Apply goroutines only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use goroutines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on goroutines; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of goroutines in the live playground. go func() { ch <- result }(); v := <-ch",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "channels in the real world",
+      "type": "real world",
+      "topic": "channels",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply channels within Go (Golang).",
+      "explanation": "Connect channels to how real engineering teams use it in production. Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the channels example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does channels solve in production?",
+        "options": [
+          "Ignore channels and guess the output",
+          "Memorize syntax without testing channels",
+          "Apply channels only on desktop devices",
+          "Use channels correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use channels correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on channels; look at the key idea example and the simulation.",
+      "solution": "Connect channels to how real engineering teams use it in production. Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go. go func() { ch <- result }(); v := <-ch",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the HTTP mistake",
+      "type": "bug hunt",
+      "topic": "HTTP",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply HTTP within Go (Golang).",
+      "explanation": "Find and fix a classic mistake developers make with HTTP. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the HTTP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the HTTP example?",
+        "options": [
+          "Ignore HTTP and guess the output",
+          "Use HTTP correctly and verify the result",
+          "Memorize syntax without testing HTTP",
+          "Apply HTTP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use HTTP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on HTTP; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with HTTP. Classic pitfall: Trusting client input without validation. go func() { ch <- result }(); v := <-ch",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: tooling",
+      "type": "practice",
+      "topic": "tooling",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply tooling within Go (Golang).",
+      "explanation": "Solve a hands-on task using tooling and check your understanding. Apply tooling to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the tooling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for tooling?",
+        "options": [
+          "Ignore tooling and guess the output",
+          "Memorize syntax without testing tooling",
+          "Apply tooling only on desktop devices",
+          "Use tooling correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use tooling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tooling; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using tooling and check your understanding. Apply tooling to a small, concrete problem and verify the result. go func() { ch <- result }(); v := <-ch",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Packages checkpoint",
+      "type": "quiz",
+      "topic": "Packages",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Packages within Go (Golang).",
+      "explanation": "Confirm you understand Packages before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Packages example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Packages?",
+        "options": [
+          "Ignore Packages and guess the output",
+          "Packages: Simple, fast, statically typed language built for concurrency and services",
+          "Memorize syntax without testing Packages",
+          "Apply Packages only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Packages: Simple, fast, statically typed language built for concurrency and services"
+      },
+      "hint": "Re-read the lesson on Packages; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Packages before moving on. go func() { ch <- result }(); v := <-ch",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Interfaces",
+      "type": "video",
+      "topic": "Interfaces",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Interfaces within Go (Golang).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Interfaces. Simple, fast, statically typed language built for concurrency and services.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Interfaces?",
+        "options": [
+          "Interfaces: Simple, fast, statically typed language built for concurrency and services",
+          "Ignore Interfaces and guess the output",
+          "Memorize syntax without testing Interfaces",
+          "Apply Interfaces only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Interfaces: Simple, fast, statically typed language built for concurrency and services"
+      },
+      "hint": "Re-read the lesson on Interfaces; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Interfaces. Simple, fast, statically typed language built for concurrency and services. go func() { ch <- result }(); v := <-ch",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See Error handling work",
+      "type": "simulation",
+      "topic": "Error handling",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Error handling within Go (Golang).",
+      "explanation": "Interact with the visual simulation to observe Error handling step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Error handling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Error handling?",
+        "options": [
+          "Ignore Error handling and guess the output",
+          "Memorize syntax without testing Error handling",
+          "Use Error handling correctly and verify the result",
+          "Apply Error handling only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Error handling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Error handling; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Error handling step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. go func() { ch <- result }(); v := <-ch",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first Syntax example",
+      "type": "live example",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax within Go (Golang).",
+      "explanation": "Run and edit a real example of Syntax in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Syntax result?",
+        "options": [
+          "Use Syntax correctly and verify the result",
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Syntax in the live playground. go func() { ch <- result }(); v := <-ch",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "goroutines in the real world",
+      "type": "real world",
+      "topic": "goroutines",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply goroutines within Go (Golang).",
+      "explanation": "Connect goroutines to how real engineering teams use it in production. Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the goroutines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is goroutines commonly used?",
+        "options": [
+          "Ignore goroutines and guess the output",
+          "Memorize syntax without testing goroutines",
+          "Use goroutines correctly and verify the result",
+          "Apply goroutines only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use goroutines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on goroutines; look at the key idea example and the simulation.",
+      "solution": "Connect goroutines to how real engineering teams use it in production. Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go. go func() { ch <- result }(); v := <-ch",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the channels mistake",
+      "type": "bug hunt",
+      "topic": "channels",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply channels within Go (Golang).",
+      "explanation": "Find and fix a classic mistake developers make with channels. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the channels example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this channels mistake?",
+        "options": [
+          "Use channels correctly and verify the result",
+          "Ignore channels and guess the output",
+          "Memorize syntax without testing channels",
+          "Apply channels only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use channels correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on channels; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with channels. Classic pitfall: Blocking the event loop with heavy synchronous work. go func() { ch <- result }(); v := <-ch",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: HTTP",
+      "type": "practice",
+      "topic": "HTTP",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply HTTP within Go (Golang).",
+      "explanation": "Solve a hands-on task using HTTP and check your understanding. Apply HTTP to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the HTTP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your HTTP solution?",
+        "options": [
+          "Ignore HTTP and guess the output",
+          "Memorize syntax without testing HTTP",
+          "Use HTTP correctly and verify the result",
+          "Apply HTTP only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use HTTP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on HTTP; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using HTTP and check your understanding. Apply HTTP to a small, concrete problem and verify the result. go func() { ch <- result }(); v := <-ch",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 21,
+      "title": "tooling checkpoint",
+      "type": "quiz",
+      "topic": "tooling",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply tooling within Go (Golang).",
+      "explanation": "Confirm you understand tooling before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the tooling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about tooling is true?",
+        "options": [
+          "tooling: Simple, fast, statically typed language built for concurrency and services",
+          "Ignore tooling and guess the output",
+          "Memorize syntax without testing tooling",
+          "Apply tooling only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "tooling: Simple, fast, statically typed language built for concurrency and services"
+      },
+      "hint": "Re-read the lesson on tooling; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand tooling before moving on. go func() { ch <- result }(); v := <-ch",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 22,
+      "title": "Meet Packages",
+      "type": "video",
+      "topic": "Packages",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Packages within Go (Golang).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Packages. Simple, fast, statically typed language built for concurrency and services.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Packages example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Packages?",
+        "options": [
+          "Ignore Packages and guess the output",
+          "Memorize syntax without testing Packages",
+          "Apply Packages only on desktop devices",
+          "Packages: Simple, fast, statically typed language built for concurrency and services"
+        ],
+        "answer": 3,
+        "why": "Packages: Simple, fast, statically typed language built for concurrency and services"
+      },
+      "hint": "Re-read the lesson on Packages; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Packages. Simple, fast, statically typed language built for concurrency and services. go func() { ch <- result }(); v := <-ch",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 23,
+      "title": "See Interfaces work",
+      "type": "simulation",
+      "topic": "Interfaces",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Interfaces within Go (Golang).",
+      "explanation": "Interact with the visual simulation to observe Interfaces step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Interfaces?",
+        "options": [
+          "Ignore Interfaces and guess the output",
+          "Use Interfaces correctly and verify the result",
+          "Memorize syntax without testing Interfaces",
+          "Apply Interfaces only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Interfaces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Interfaces; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Interfaces step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. go func() { ch <- result }(); v := <-ch",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 24,
+      "title": "Your first Error handling example",
+      "type": "live example",
+      "topic": "Error handling",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Error handling within Go (Golang).",
+      "explanation": "Run and edit a real example of Error handling in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Error handling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Error handling example produce?",
+        "options": [
+          "Ignore Error handling and guess the output",
+          "Memorize syntax without testing Error handling",
+          "Apply Error handling only on desktop devices",
+          "Use Error handling correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Error handling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Error handling; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Error handling in the live playground. go func() { ch <- result }(); v := <-ch",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 25,
+      "title": "Syntax in the real world",
+      "type": "real world",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Go (Golang).",
+      "explanation": "Connect Syntax to how real engineering teams use it in production. Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Use Syntax correctly and verify the result",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Connect Syntax to how real engineering teams use it in production. Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go. go func() { ch <- result }(); v := <-ch",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 26,
+      "title": "Spot the goroutines mistake",
+      "type": "bug hunt",
+      "topic": "goroutines",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply goroutines within Go (Golang).",
+      "explanation": "Find and fix a classic mistake developers make with goroutines. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the goroutines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles goroutines?",
+        "options": [
+          "Ignore goroutines and guess the output",
+          "Memorize syntax without testing goroutines",
+          "Apply goroutines only on desktop devices",
+          "Use goroutines correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use goroutines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on goroutines; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with goroutines. Classic pitfall: Forgetting to handle errors and timeouts. go func() { ch <- result }(); v := <-ch",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 27,
+      "title": "Practice: channels",
+      "type": "practice",
+      "topic": "channels",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply channels within Go (Golang).",
+      "explanation": "Solve a hands-on task using channels and check your understanding. Apply channels to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the channels example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the channels task?",
+        "options": [
+          "Ignore channels and guess the output",
+          "Use channels correctly and verify the result",
+          "Memorize syntax without testing channels",
+          "Apply channels only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use channels correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on channels; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using channels and check your understanding. Apply channels to a small, concrete problem and verify the result. go func() { ch <- result }(); v := <-ch",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 28,
+      "title": "HTTP checkpoint",
+      "type": "quiz",
+      "topic": "HTTP",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply HTTP within Go (Golang).",
+      "explanation": "Confirm you understand HTTP before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the HTTP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of HTTP?",
+        "options": [
+          "Ignore HTTP and guess the output",
+          "Memorize syntax without testing HTTP",
+          "Apply HTTP only on desktop devices",
+          "HTTP: Simple, fast, statically typed language built for concurrency and services"
+        ],
+        "answer": 3,
+        "why": "HTTP: Simple, fast, statically typed language built for concurrency and services"
+      },
+      "hint": "Re-read the lesson on HTTP; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand HTTP before moving on. go func() { ch <- result }(); v := <-ch",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 29,
+      "title": "Meet tooling",
+      "type": "video",
+      "topic": "tooling",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply tooling within Go (Golang).",
+      "explanation": "Watch the focused concept lesson to build the mental model of tooling. Simple, fast, statically typed language built for concurrency and services.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the tooling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use tooling?",
+        "options": [
+          "Ignore tooling and guess the output",
+          "Memorize syntax without testing tooling",
+          "tooling: Simple, fast, statically typed language built for concurrency and services",
+          "Apply tooling only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "tooling: Simple, fast, statically typed language built for concurrency and services"
+      },
+      "hint": "Re-read the lesson on tooling; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of tooling. Simple, fast, statically typed language built for concurrency and services. go func() { ch <- result }(); v := <-ch",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 30,
+      "title": "See Packages work",
+      "type": "simulation",
+      "topic": "Packages",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Packages within Go (Golang).",
+      "explanation": "Interact with the visual simulation to observe Packages step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Packages example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Packages simulation demonstrate?",
+        "options": [
+          "Use Packages correctly and verify the result",
+          "Ignore Packages and guess the output",
+          "Memorize syntax without testing Packages",
+          "Apply Packages only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Packages correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Packages; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Packages step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. go func() { ch <- result }(); v := <-ch",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 31,
+      "title": "Your first Interfaces example",
+      "type": "live example",
+      "topic": "Interfaces",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Interfaces within Go (Golang).",
+      "explanation": "Run and edit a real example of Interfaces in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Interfaces?",
+        "options": [
+          "Ignore Interfaces and guess the output",
+          "Memorize syntax without testing Interfaces",
+          "Use Interfaces correctly and verify the result",
+          "Apply Interfaces only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Interfaces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Interfaces; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Interfaces in the live playground. go func() { ch <- result }(); v := <-ch",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 32,
+      "title": "Error handling in the real world",
+      "type": "real world",
+      "topic": "Error handling",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Error handling within Go (Golang).",
+      "explanation": "Connect Error handling to how real engineering teams use it in production. Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Error handling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Error handling solve in production?",
+        "options": [
+          "Use Error handling correctly and verify the result",
+          "Ignore Error handling and guess the output",
+          "Memorize syntax without testing Error handling",
+          "Apply Error handling only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Error handling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Error handling; look at the key idea example and the simulation.",
+      "solution": "Connect Error handling to how real engineering teams use it in production. Cloud infrastructure and CLI tools like Docker and Kubernetes are written in Go. go func() { ch <- result }(); v := <-ch",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 33,
+      "title": "Spot the Syntax mistake",
+      "type": "bug hunt",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax within Go (Golang).",
+      "explanation": "Find and fix a classic mistake developers make with Syntax. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Syntax example?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Use Syntax correctly and verify the result",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Syntax. Classic pitfall: Trusting client input without validation. go func() { ch <- result }(); v := <-ch",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 34,
+      "title": "Practice: goroutines",
+      "type": "practice",
+      "topic": "goroutines",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply goroutines within Go (Golang).",
+      "explanation": "Solve a hands-on task using goroutines and check your understanding. Apply goroutines to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the goroutines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for goroutines?",
+        "options": [
+          "Use goroutines correctly and verify the result",
+          "Ignore goroutines and guess the output",
+          "Memorize syntax without testing goroutines",
+          "Apply goroutines only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use goroutines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on goroutines; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using goroutines and check your understanding. Apply goroutines to a small, concrete problem and verify the result. go func() { ch <- result }(); v := <-ch",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 35,
+      "title": "channels checkpoint",
+      "type": "quiz",
+      "topic": "channels",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply channels within Go (Golang).",
+      "explanation": "Confirm you understand channels before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "go func() { ch <- result }(); v := <-ch"
+      },
+      "task": "Try the channels example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes channels?",
+        "options": [
+          "Ignore channels and guess the output",
+          "Memorize syntax without testing channels",
+          "channels: Simple, fast, statically typed language built for concurrency and services",
+          "Apply channels only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "channels: Simple, fast, statically typed language built for concurrency and services"
+      },
+      "hint": "Re-read the lesson on channels; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand channels before moving on. go func() { ch <- result }(); v := <-ch",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Interfaces?",
+      "options": [
+        "Ignore Interfaces and guess the output",
+        "Memorize syntax without testing Interfaces",
+        "Interfaces: Simple, fast, statically typed language built for concurrency and services",
+        "Apply Interfaces only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Interfaces: Simple, fast, statically typed language built for concurrency and services"
+    },
+    {
+      "question": "Which best describes Packages?",
+      "options": [
+        "Ignore Packages and guess the output",
+        "Packages: Simple, fast, statically typed language built for concurrency and services",
+        "Memorize syntax without testing Packages",
+        "Apply Packages only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Packages: Simple, fast, statically typed language built for concurrency and services"
+    },
+    {
+      "question": "Which statement about tooling is true?",
+      "options": [
+        "tooling: Simple, fast, statically typed language built for concurrency and services",
+        "Ignore tooling and guess the output",
+        "Memorize syntax without testing tooling",
+        "Apply tooling only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "tooling: Simple, fast, statically typed language built for concurrency and services"
+    },
+    {
+      "question": "What is a key property of HTTP?",
+      "options": [
+        "Ignore HTTP and guess the output",
+        "Memorize syntax without testing HTTP",
+        "Apply HTTP only on desktop devices",
+        "HTTP: Simple, fast, statically typed language built for concurrency and services"
+      ],
+      "answer": 3,
+      "why": "HTTP: Simple, fast, statically typed language built for concurrency and services"
+    },
+    {
+      "question": "Which best describes channels?",
+      "options": [
+        "Ignore channels and guess the output",
+        "Memorize syntax without testing channels",
+        "channels: Simple, fast, statically typed language built for concurrency and services",
+        "Apply channels only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "channels: Simple, fast, statically typed language built for concurrency and services"
+    }
+  ]
+}

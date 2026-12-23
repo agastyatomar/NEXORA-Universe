@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 30, Package Managers (npm/pip). Tools that install, version, and share libraries reproducibly.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: npm and pip resolve dependencies and lock exact versions for builds.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Install, versions, scripts, lockfiles, Dependencies, Versions and semver, Registries.
+
+00:00:15.000 --> 00:00:20.000
+Here is Package Managers (npm/pip) in action. npm install react, pip install requests
+
+00:00:20.000 --> 00:00:25.000
+Interactive command walkthrough. After you complete Package Managers (npm/pip), install the next concept: nexora install c

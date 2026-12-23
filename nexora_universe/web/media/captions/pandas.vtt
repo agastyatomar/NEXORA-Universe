@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 96, Pandas. DataFrame tools for tabular data cleaning and analysis.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Spreadsheet-like transformations on millions of rows run in Pandas.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: DataFrames, filtering, grouping, cleaning, Series and DataFrame, GroupBy, Joins.
+
+00:00:15.000 --> 00:00:20.000
+Here is Pandas in action. df[df.xp > 100].groupby('track').size()
+
+00:00:20.000 --> 00:00:25.000
+Complexity / metrics chart. After you complete Pandas, install the next concept: nexora install llm-basics

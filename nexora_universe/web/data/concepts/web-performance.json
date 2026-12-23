@@ -1,0 +1,759 @@
+{
+  "id": "web-performance",
+  "seq": 52,
+  "phase": 3,
+  "name": "SEO & Web Performance",
+  "category": "Web Foundations",
+  "priority": "P2",
+  "plannedLevels": 20,
+  "nextId": "nextjs",
+  "nextName": "Next.js",
+  "summary": "Make pages load fast and feel instant on real devices.",
+  "whyItMatters": "Core Web Vitals measure loading, responsiveness, and visual stability.",
+  "tagline": "Make pages load fast and feel instant on real devices.",
+  "topics": [
+    "Meta",
+    "Core Web Vitals",
+    "lazy load",
+    "caching",
+    "lighthouse mindset",
+    "Lazy loading",
+    "Bundling",
+    "Images",
+    "Profiling"
+  ],
+  "objectives": [
+    "Understand Meta",
+    "Understand Core Web Vitals",
+    "Understand lazy load",
+    "Understand caching",
+    "Understand lighthouse mindset",
+    "Understand Lazy loading"
+  ],
+  "prerequisites": [
+    "Web Accessibility (A11y)"
+  ],
+  "codeExample": "lazy load + compress + cache → faster LCP",
+  "simulation": {
+    "type": "chart",
+    "title": "Complexity / metrics chart"
+  },
+  "video": {
+    "file": "./media/videos/web-performance.mp4",
+    "poster": "./media/posters/web-performance.png",
+    "captions": "./media/captions/web-performance.vtt",
+    "scriptFile": "./media/scripts/web-performance.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #52  ·  PHASE 3 · ADVANCED",
+        "title": "SEO & Web Performance",
+        "body": "Make pages load fast and feel instant on real devices.",
+        "foot": "20 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use SEO & Web Performance",
+        "body": "Core Web Vitals measure loading, responsiveness, and visual stability.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Meta",
+          "Core Web Vitals",
+          "lazy load",
+          "caching",
+          "lighthouse mindset",
+          "Lazy loading",
+          "Bundling"
+        ],
+        "foot": "Study one concept at a time · 20 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "SEO & Web Performance in action",
+        "body": "lazy load + compress + cache → faster LCP",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Complexity / metrics chart",
+        "body": "After you complete SEO & Web Performance, install the next concept:",
+        "foot": "nexora install nextjs"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 52, SEO & Web Performance. Make pages load fast and feel instant on real devices."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Core Web Vitals measure loading, responsiveness, and visual stability."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Meta, Core Web Vitals, lazy load, caching, lighthouse mindset, Lazy loading, Bundling."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is SEO & Web Performance in action. lazy load + compress + cache → faster LCP"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Complexity / metrics chart. After you complete SEO & Web Performance, install the next concept: nexora install nextjs"
+      }
+    ],
+    "script": "Concept 52, SEO & Web Performance. Make pages load fast and feel instant on real devices.\nWhy it matters: Core Web Vitals measure loading, responsiveness, and visual stability.\nYou'll learn: Meta, Core Web Vitals, lazy load, caching, lighthouse mindset, Lazy loading, Bundling.\nHere is SEO & Web Performance in action. lazy load + compress + cache → faster LCP\nComplexity / metrics chart. After you complete SEO & Web Performance, install the next concept: nexora install nextjs"
+  },
+  "research": [
+    {
+      "title": "MDN Web Docs — Learn Web Development",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+      "note": "Canonical reference for SEO & Web Performance"
+    },
+    {
+      "title": "web.dev — Modern Web Guides",
+      "url": "https://web.dev/",
+      "note": "Canonical reference for SEO & Web Performance"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Meta",
+      "type": "video",
+      "topic": "Meta",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Meta within SEO & Web Performance.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Meta. Make pages load fast and feel instant on real devices.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Meta example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Meta?",
+        "options": [
+          "Ignore Meta and guess the output",
+          "Meta: Make pages load fast and feel instant on real devices",
+          "Memorize syntax without testing Meta",
+          "Apply Meta only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Meta: Make pages load fast and feel instant on real devices"
+      },
+      "hint": "Re-read the lesson on Meta; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Meta. Make pages load fast and feel instant on real devices. lazy load + compress + cache → faster LCP",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 2,
+      "title": "See Core Web Vitals work",
+      "type": "simulation",
+      "topic": "Core Web Vitals",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Core Web Vitals within SEO & Web Performance.",
+      "explanation": "Interact with the visual simulation to observe Core Web Vitals step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Core Web Vitals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Core Web Vitals?",
+        "options": [
+          "Ignore Core Web Vitals and guess the output",
+          "Memorize syntax without testing Core Web Vitals",
+          "Apply Core Web Vitals only on desktop devices",
+          "Use Core Web Vitals correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Core Web Vitals correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Core Web Vitals; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Core Web Vitals step by step. Open the Complexity / metrics chart below and observe the behavior. lazy load + compress + cache → faster LCP",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 3,
+      "title": "Your first lazy load example",
+      "type": "live example",
+      "topic": "lazy load",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply lazy load within SEO & Web Performance.",
+      "explanation": "Run and edit a real example of lazy load in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the lazy load example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the lazy load example produce?",
+        "options": [
+          "Ignore lazy load and guess the output",
+          "Use lazy load correctly and verify the result",
+          "Memorize syntax without testing lazy load",
+          "Apply lazy load only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use lazy load correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on lazy load; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of lazy load in the live playground. lazy load + compress + cache → faster LCP",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 4,
+      "title": "caching in the real world",
+      "type": "real world",
+      "topic": "caching",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply caching within SEO & Web Performance.",
+      "explanation": "Connect caching to how real engineering teams use it in production. Core Web Vitals measure loading, responsiveness, and visual stability.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the caching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on caching?",
+        "options": [
+          "Ignore caching and guess the output",
+          "Memorize syntax without testing caching",
+          "Apply caching only on desktop devices",
+          "Use caching correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use caching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on caching; look at the key idea example and the simulation.",
+      "solution": "Connect caching to how real engineering teams use it in production. Core Web Vitals measure loading, responsiveness, and visual stability. lazy load + compress + cache → faster LCP",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 5,
+      "title": "Spot the lighthouse mindset mistake",
+      "type": "bug hunt",
+      "topic": "lighthouse mindset",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply lighthouse mindset within SEO & Web Performance.",
+      "explanation": "Find and fix a classic mistake developers make with lighthouse mindset. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the lighthouse mindset example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles lighthouse mindset?",
+        "options": [
+          "Ignore lighthouse mindset and guess the output",
+          "Use lighthouse mindset correctly and verify the result",
+          "Memorize syntax without testing lighthouse mindset",
+          "Apply lighthouse mindset only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use lighthouse mindset correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on lighthouse mindset; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with lighthouse mindset. Classic pitfall: Ignoring mobile viewport and relative units. lazy load + compress + cache → faster LCP",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Lazy loading",
+      "type": "practice",
+      "topic": "Lazy loading",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Lazy loading within SEO & Web Performance.",
+      "explanation": "Solve a hands-on task using Lazy loading and check your understanding. Apply Lazy loading to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Lazy loading example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Lazy loading task?",
+        "options": [
+          "Ignore Lazy loading and guess the output",
+          "Memorize syntax without testing Lazy loading",
+          "Apply Lazy loading only on desktop devices",
+          "Use Lazy loading correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Lazy loading correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Lazy loading; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Lazy loading and check your understanding. Apply Lazy loading to a small, concrete problem and verify the result. lazy load + compress + cache → faster LCP",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 7,
+      "title": "Bundling checkpoint",
+      "type": "quiz",
+      "topic": "Bundling",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Bundling within SEO & Web Performance.",
+      "explanation": "Confirm you understand Bundling before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Bundling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Bundling?",
+        "options": [
+          "Ignore Bundling and guess the output",
+          "Bundling: Make pages load fast and feel instant on real devices",
+          "Memorize syntax without testing Bundling",
+          "Apply Bundling only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Bundling: Make pages load fast and feel instant on real devices"
+      },
+      "hint": "Re-read the lesson on Bundling; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Bundling before moving on. lazy load + compress + cache → faster LCP",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 8,
+      "title": "Meet Images",
+      "type": "video",
+      "topic": "Images",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Images within SEO & Web Performance.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Images. Make pages load fast and feel instant on real devices.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Images example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Images?",
+        "options": [
+          "Images: Make pages load fast and feel instant on real devices",
+          "Ignore Images and guess the output",
+          "Memorize syntax without testing Images",
+          "Apply Images only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Images: Make pages load fast and feel instant on real devices"
+      },
+      "hint": "Re-read the lesson on Images; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Images. Make pages load fast and feel instant on real devices. lazy load + compress + cache → faster LCP",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 9,
+      "title": "See Profiling work",
+      "type": "simulation",
+      "topic": "Profiling",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Profiling within SEO & Web Performance.",
+      "explanation": "Interact with the visual simulation to observe Profiling step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Profiling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Profiling simulation demonstrate?",
+        "options": [
+          "Ignore Profiling and guess the output",
+          "Memorize syntax without testing Profiling",
+          "Use Profiling correctly and verify the result",
+          "Apply Profiling only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Profiling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Profiling; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Profiling step by step. Open the Complexity / metrics chart below and observe the behavior. lazy load + compress + cache → faster LCP",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 10,
+      "title": "Your first Meta example",
+      "type": "live example",
+      "topic": "Meta",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Meta within SEO & Web Performance.",
+      "explanation": "Run and edit a real example of Meta in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Meta example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Meta?",
+        "options": [
+          "Use Meta correctly and verify the result",
+          "Ignore Meta and guess the output",
+          "Memorize syntax without testing Meta",
+          "Apply Meta only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Meta correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Meta; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Meta in the live playground. lazy load + compress + cache → faster LCP",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 11,
+      "title": "Core Web Vitals in the real world",
+      "type": "real world",
+      "topic": "Core Web Vitals",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Core Web Vitals within SEO & Web Performance.",
+      "explanation": "Connect Core Web Vitals to how real engineering teams use it in production. Core Web Vitals measure loading, responsiveness, and visual stability.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Core Web Vitals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Core Web Vitals solve in production?",
+        "options": [
+          "Ignore Core Web Vitals and guess the output",
+          "Memorize syntax without testing Core Web Vitals",
+          "Use Core Web Vitals correctly and verify the result",
+          "Apply Core Web Vitals only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Core Web Vitals correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Core Web Vitals; look at the key idea example and the simulation.",
+      "solution": "Connect Core Web Vitals to how real engineering teams use it in production. Core Web Vitals measure loading, responsiveness, and visual stability. lazy load + compress + cache → faster LCP",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 12,
+      "title": "Spot the lazy load mistake",
+      "type": "bug hunt",
+      "topic": "lazy load",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply lazy load within SEO & Web Performance.",
+      "explanation": "Find and fix a classic mistake developers make with lazy load. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the lazy load example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the lazy load example?",
+        "options": [
+          "Use lazy load correctly and verify the result",
+          "Ignore lazy load and guess the output",
+          "Memorize syntax without testing lazy load",
+          "Apply lazy load only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use lazy load correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on lazy load; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with lazy load. Classic pitfall: Forgetting to close or nest tags correctly. lazy load + compress + cache → faster LCP",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 13,
+      "title": "Practice: caching",
+      "type": "practice",
+      "topic": "caching",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply caching within SEO & Web Performance.",
+      "explanation": "Solve a hands-on task using caching and check your understanding. Apply caching to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the caching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for caching?",
+        "options": [
+          "Ignore caching and guess the output",
+          "Memorize syntax without testing caching",
+          "Use caching correctly and verify the result",
+          "Apply caching only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use caching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on caching; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using caching and check your understanding. Apply caching to a small, concrete problem and verify the result. lazy load + compress + cache → faster LCP",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 14,
+      "title": "lighthouse mindset checkpoint",
+      "type": "quiz",
+      "topic": "lighthouse mindset",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply lighthouse mindset within SEO & Web Performance.",
+      "explanation": "Confirm you understand lighthouse mindset before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the lighthouse mindset example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes lighthouse mindset?",
+        "options": [
+          "lighthouse mindset: Make pages load fast and feel instant on real devices",
+          "Ignore lighthouse mindset and guess the output",
+          "Memorize syntax without testing lighthouse mindset",
+          "Apply lighthouse mindset only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "lighthouse mindset: Make pages load fast and feel instant on real devices"
+      },
+      "hint": "Re-read the lesson on lighthouse mindset; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand lighthouse mindset before moving on. lazy load + compress + cache → faster LCP",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 15,
+      "title": "Meet Lazy loading",
+      "type": "video",
+      "topic": "Lazy loading",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Lazy loading within SEO & Web Performance.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Lazy loading. Make pages load fast and feel instant on real devices.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Lazy loading example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Lazy loading?",
+        "options": [
+          "Ignore Lazy loading and guess the output",
+          "Memorize syntax without testing Lazy loading",
+          "Apply Lazy loading only on desktop devices",
+          "Lazy loading: Make pages load fast and feel instant on real devices"
+        ],
+        "answer": 3,
+        "why": "Lazy loading: Make pages load fast and feel instant on real devices"
+      },
+      "hint": "Re-read the lesson on Lazy loading; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Lazy loading. Make pages load fast and feel instant on real devices. lazy load + compress + cache → faster LCP",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 16,
+      "title": "See Bundling work",
+      "type": "simulation",
+      "topic": "Bundling",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Bundling within SEO & Web Performance.",
+      "explanation": "Interact with the visual simulation to observe Bundling step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Bundling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Bundling?",
+        "options": [
+          "Ignore Bundling and guess the output",
+          "Use Bundling correctly and verify the result",
+          "Memorize syntax without testing Bundling",
+          "Apply Bundling only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Bundling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Bundling; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Bundling step by step. Open the Complexity / metrics chart below and observe the behavior. lazy load + compress + cache → faster LCP",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 17,
+      "title": "Your first Images example",
+      "type": "live example",
+      "topic": "Images",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Images within SEO & Web Performance.",
+      "explanation": "Run and edit a real example of Images in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Images example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Images result?",
+        "options": [
+          "Ignore Images and guess the output",
+          "Memorize syntax without testing Images",
+          "Apply Images only on desktop devices",
+          "Use Images correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Images correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Images; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Images in the live playground. lazy load + compress + cache → faster LCP",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 18,
+      "title": "Profiling in the real world",
+      "type": "real world",
+      "topic": "Profiling",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Profiling within SEO & Web Performance.",
+      "explanation": "Connect Profiling to how real engineering teams use it in production. Core Web Vitals measure loading, responsiveness, and visual stability.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Profiling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Profiling commonly used?",
+        "options": [
+          "Ignore Profiling and guess the output",
+          "Use Profiling correctly and verify the result",
+          "Memorize syntax without testing Profiling",
+          "Apply Profiling only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Profiling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Profiling; look at the key idea example and the simulation.",
+      "solution": "Connect Profiling to how real engineering teams use it in production. Core Web Vitals measure loading, responsiveness, and visual stability. lazy load + compress + cache → faster LCP",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Meta mistake",
+      "type": "bug hunt",
+      "topic": "Meta",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Meta within SEO & Web Performance.",
+      "explanation": "Find and fix a classic mistake developers make with Meta. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Meta example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Meta mistake?",
+        "options": [
+          "Ignore Meta and guess the output",
+          "Memorize syntax without testing Meta",
+          "Apply Meta only on desktop devices",
+          "Use Meta correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Meta correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Meta; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Meta. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. lazy load + compress + cache → faster LCP",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Core Web Vitals",
+      "type": "practice",
+      "topic": "Core Web Vitals",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Core Web Vitals within SEO & Web Performance.",
+      "explanation": "Solve a hands-on task using Core Web Vitals and check your understanding. Apply Core Web Vitals to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "lazy load + compress + cache → faster LCP"
+      },
+      "task": "Try the Core Web Vitals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Core Web Vitals solution?",
+        "options": [
+          "Ignore Core Web Vitals and guess the output",
+          "Use Core Web Vitals correctly and verify the result",
+          "Memorize syntax without testing Core Web Vitals",
+          "Apply Core Web Vitals only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Core Web Vitals correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Core Web Vitals; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Core Web Vitals and check your understanding. Apply Core Web Vitals to a small, concrete problem and verify the result. lazy load + compress + cache → faster LCP",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Bundling?",
+      "options": [
+        "Ignore Bundling and guess the output",
+        "Bundling: Make pages load fast and feel instant on real devices",
+        "Memorize syntax without testing Bundling",
+        "Apply Bundling only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Bundling: Make pages load fast and feel instant on real devices"
+    },
+    {
+      "question": "Which best describes lighthouse mindset?",
+      "options": [
+        "lighthouse mindset: Make pages load fast and feel instant on real devices",
+        "Ignore lighthouse mindset and guess the output",
+        "Memorize syntax without testing lighthouse mindset",
+        "Apply lighthouse mindset only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "lighthouse mindset: Make pages load fast and feel instant on real devices"
+    }
+  ]
+}

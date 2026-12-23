@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 41, Docker. Package an app with its environment into portable containers.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: 'Works on my machine' becomes 'works in this image' everywhere.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Images, containers, Dockerfile, compose, Images and layers, Volumes, Networks.
+
+00:00:15.000 --> 00:00:20.000
+Here is Docker in action. FROM python:3.12, COPY . /app, CMD ["python", "app.py"]
+
+00:00:20.000 --> 00:00:25.000
+Container & image layer flow. After you complete Docker, install the next concept: nexora install cicd

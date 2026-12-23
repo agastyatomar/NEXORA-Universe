@@ -1,0 +1,5 @@
+Concept 63, C#. Microsoft's modern object-oriented language for .NET apps and games.
+Why it matters: Enterprise services, desktop apps, and Unity games run on C#/.NET.
+You'll learn: Syntax, OOP, LINQ, async, .NET basics, Types, Async/await.
+Here is C# in action. var scores = new List<int>{1,2,3}.Where(x => x > 1);
+Stack, heap & pointer visualizer. After you complete C#, install the next concept: nexora install php

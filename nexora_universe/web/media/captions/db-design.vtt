@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 17, Database Design. Structuring tables, keys, and relationships so data stays consistent.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: A well-designed schema prevents duplicate customers and broken orders.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: ERD, normalization, keys, relationships, Entities, Primary keys, Foreign keys.
+
+00:00:15.000 --> 00:00:20.000
+Here is Database Design in action. users(id PK) ──< orders(id PK, user_id FK)
+
+00:00:20.000 --> 00:00:25.000
+Live SQL query runner (toy database). After you complete Database Design, install the next concept: nexora install mysql

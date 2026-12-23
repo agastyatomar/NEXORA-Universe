@@ -1,0 +1,608 @@
+{
+  "id": "llm-basics",
+  "seq": 97,
+  "phase": 4,
+  "name": "Prompt Engineering / LLM Basics",
+  "category": "AI / Data",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "design-patterns",
+  "nextName": "Software Design Patterns",
+  "summary": "How large language models use tokens, prompts, and retrieval safely.",
+  "whyItMatters": "Assistants, code completion, and search summarization use LLMs + evals.",
+  "tagline": "How large language models use tokens, prompts, and retrieval safely.",
+  "topics": [
+    "Prompts",
+    "tokens",
+    "evals",
+    "safety",
+    "RAG concepts",
+    "Prompt design",
+    "Context windows",
+    "RAG"
+  ],
+  "objectives": [
+    "Understand Prompts",
+    "Understand tokens",
+    "Understand evals",
+    "Understand safety",
+    "Understand RAG concepts",
+    "Understand Prompt design"
+  ],
+  "prerequisites": [
+    "Pandas"
+  ],
+  "codeExample": "prompt + context (RAG) → model → verify output",
+  "simulation": {
+    "type": "data",
+    "title": "Structured data inspector"
+  },
+  "video": {
+    "file": "./media/videos/llm-basics.mp4",
+    "poster": "./media/posters/llm-basics.png",
+    "captions": "./media/captions/llm-basics.vtt",
+    "scriptFile": "./media/scripts/llm-basics.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #97  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Prompt Engineering / LLM Basics",
+        "body": "How large language models use tokens, prompts, and retrieval safely.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Prompt Engineering / LLM Basics",
+        "body": "Assistants, code completion, and search summarization use LLMs + evals.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Prompts",
+          "tokens",
+          "evals",
+          "safety",
+          "RAG concepts",
+          "Prompt design",
+          "Context windows"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Prompt Engineering / LLM Basics in action",
+        "body": "prompt + context (RAG) → model → verify output",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Structured data inspector",
+        "body": "After you complete Prompt Engineering / LLM Basics, install the next concept:",
+        "foot": "nexora install design-patterns"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 97, Prompt Engineering / LLM Basics. How large language models use tokens, prompts, and retrieval safely."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Assistants, code completion, and search summarization use LLMs + evals."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Prompts, tokens, evals, safety, RAG concepts, Prompt design, Context windows."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Prompt Engineering / LLM Basics in action. prompt + context (RAG) → model → verify output"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Structured data inspector. After you complete Prompt Engineering / LLM Basics, install the next concept: nexora install design-patterns"
+      }
+    ],
+    "script": "Concept 97, Prompt Engineering / LLM Basics. How large language models use tokens, prompts, and retrieval safely.\nWhy it matters: Assistants, code completion, and search summarization use LLMs + evals.\nYou'll learn: Prompts, tokens, evals, safety, RAG concepts, Prompt design, Context windows.\nHere is Prompt Engineering / LLM Basics in action. prompt + context (RAG) → model → verify output\nStructured data inspector. After you complete Prompt Engineering / LLM Basics, install the next concept: nexora install design-patterns"
+  },
+  "research": [
+    {
+      "title": "Anthropic Prompt Engineering Guide",
+      "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "note": "Canonical reference for Prompt Engineering / LLM Basics"
+    },
+    {
+      "title": "OpenAI Docs",
+      "url": "https://platform.openai.com/docs",
+      "note": "Canonical reference for Prompt Engineering / LLM Basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Prompts",
+      "type": "video",
+      "topic": "Prompts",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Prompts within Prompt Engineering / LLM Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Prompts. How large language models use tokens, prompts, and retrieval safely.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the Prompts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Prompts?",
+        "options": [
+          "Ignore Prompts and guess the output",
+          "Memorize syntax without testing Prompts",
+          "Prompts: How large language models use tokens, prompts, and retrieval safely",
+          "Apply Prompts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Prompts: How large language models use tokens, prompts, and retrieval safely"
+      },
+      "hint": "Re-read the lesson on Prompts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Prompts. How large language models use tokens, prompts, and retrieval safely. prompt + context (RAG) → model → verify output",
+      "xp": 10,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 2,
+      "title": "See tokens work",
+      "type": "simulation",
+      "topic": "tokens",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply tokens within Prompt Engineering / LLM Basics.",
+      "explanation": "Interact with the visual simulation to observe tokens step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the tokens example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust tokens?",
+        "options": [
+          "Use tokens correctly and verify the result",
+          "Ignore tokens and guess the output",
+          "Memorize syntax without testing tokens",
+          "Apply tokens only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use tokens correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tokens; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe tokens step by step. Open the Structured data inspector below and observe the behavior. prompt + context (RAG) → model → verify output",
+      "xp": 12,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 3,
+      "title": "Your first evals example",
+      "type": "live example",
+      "topic": "evals",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply evals within Prompt Engineering / LLM Basics.",
+      "explanation": "Run and edit a real example of evals in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the evals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the evals example produce?",
+        "options": [
+          "Ignore evals and guess the output",
+          "Memorize syntax without testing evals",
+          "Use evals correctly and verify the result",
+          "Apply evals only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use evals correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on evals; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of evals in the live playground. prompt + context (RAG) → model → verify output",
+      "xp": 14,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 4,
+      "title": "safety in the real world",
+      "type": "real world",
+      "topic": "safety",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply safety within Prompt Engineering / LLM Basics.",
+      "explanation": "Connect safety to how real engineering teams use it in production. Assistants, code completion, and search summarization use LLMs + evals.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on safety?",
+        "options": [
+          "Use safety correctly and verify the result",
+          "Ignore safety and guess the output",
+          "Memorize syntax without testing safety",
+          "Apply safety only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on safety; look at the key idea example and the simulation.",
+      "solution": "Connect safety to how real engineering teams use it in production. Assistants, code completion, and search summarization use LLMs + evals. prompt + context (RAG) → model → verify output",
+      "xp": 16,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 5,
+      "title": "Spot the RAG concepts mistake",
+      "type": "bug hunt",
+      "topic": "RAG concepts",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply RAG concepts within Prompt Engineering / LLM Basics.",
+      "explanation": "Find and fix a classic mistake developers make with RAG concepts. Classic pitfall: Skipping data cleaning before modeling.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the RAG concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles RAG concepts?",
+        "options": [
+          "Ignore RAG concepts and guess the output",
+          "Memorize syntax without testing RAG concepts",
+          "Use RAG concepts correctly and verify the result",
+          "Apply RAG concepts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use RAG concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on RAG concepts; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with RAG concepts. Classic pitfall: Skipping data cleaning before modeling. prompt + context (RAG) → model → verify output",
+      "xp": 18,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Prompt design",
+      "type": "practice",
+      "topic": "Prompt design",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Prompt design within Prompt Engineering / LLM Basics.",
+      "explanation": "Solve a hands-on task using Prompt design and check your understanding. Apply Prompt design to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the Prompt design example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Prompt design task?",
+        "options": [
+          "Use Prompt design correctly and verify the result",
+          "Ignore Prompt design and guess the output",
+          "Memorize syntax without testing Prompt design",
+          "Apply Prompt design only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Prompt design correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Prompt design; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Prompt design and check your understanding. Apply Prompt design to a small, concrete problem and verify the result. prompt + context (RAG) → model → verify output",
+      "xp": 20,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 7,
+      "title": "Context windows checkpoint",
+      "type": "quiz",
+      "topic": "Context windows",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Context windows within Prompt Engineering / LLM Basics.",
+      "explanation": "Confirm you understand Context windows before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the Context windows example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Context windows?",
+        "options": [
+          "Ignore Context windows and guess the output",
+          "Memorize syntax without testing Context windows",
+          "Context windows: How large language models use tokens, prompts, and retrieval safely",
+          "Apply Context windows only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Context windows: How large language models use tokens, prompts, and retrieval safely"
+      },
+      "hint": "Re-read the lesson on Context windows; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Context windows before moving on. prompt + context (RAG) → model → verify output",
+      "xp": 22,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 8,
+      "title": "Meet RAG",
+      "type": "video",
+      "topic": "RAG",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply RAG within Prompt Engineering / LLM Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of RAG. How large language models use tokens, prompts, and retrieval safely.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the RAG example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use RAG?",
+        "options": [
+          "Ignore RAG and guess the output",
+          "RAG: How large language models use tokens, prompts, and retrieval safely",
+          "Memorize syntax without testing RAG",
+          "Apply RAG only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "RAG: How large language models use tokens, prompts, and retrieval safely"
+      },
+      "hint": "Re-read the lesson on RAG; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of RAG. How large language models use tokens, prompts, and retrieval safely. prompt + context (RAG) → model → verify output",
+      "xp": 10,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 9,
+      "title": "See Prompts work",
+      "type": "simulation",
+      "topic": "Prompts",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Prompts within Prompt Engineering / LLM Basics.",
+      "explanation": "Interact with the visual simulation to observe Prompts step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the Prompts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Prompts simulation demonstrate?",
+        "options": [
+          "Ignore Prompts and guess the output",
+          "Memorize syntax without testing Prompts",
+          "Apply Prompts only on desktop devices",
+          "Use Prompts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Prompts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Prompts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Prompts step by step. Open the Structured data inspector below and observe the behavior. prompt + context (RAG) → model → verify output",
+      "xp": 12,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 10,
+      "title": "Your first tokens example",
+      "type": "live example",
+      "topic": "tokens",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply tokens within Prompt Engineering / LLM Basics.",
+      "explanation": "Run and edit a real example of tokens in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the tokens example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements tokens?",
+        "options": [
+          "Ignore tokens and guess the output",
+          "Use tokens correctly and verify the result",
+          "Memorize syntax without testing tokens",
+          "Apply tokens only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use tokens correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tokens; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of tokens in the live playground. prompt + context (RAG) → model → verify output",
+      "xp": 14,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 11,
+      "title": "evals in the real world",
+      "type": "real world",
+      "topic": "evals",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply evals within Prompt Engineering / LLM Basics.",
+      "explanation": "Connect evals to how real engineering teams use it in production. Assistants, code completion, and search summarization use LLMs + evals.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the evals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does evals solve in production?",
+        "options": [
+          "Ignore evals and guess the output",
+          "Memorize syntax without testing evals",
+          "Apply evals only on desktop devices",
+          "Use evals correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use evals correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on evals; look at the key idea example and the simulation.",
+      "solution": "Connect evals to how real engineering teams use it in production. Assistants, code completion, and search summarization use LLMs + evals. prompt + context (RAG) → model → verify output",
+      "xp": 16,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 12,
+      "title": "Spot the safety mistake",
+      "type": "bug hunt",
+      "topic": "safety",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply safety within Prompt Engineering / LLM Basics.",
+      "explanation": "Find and fix a classic mistake developers make with safety. Classic pitfall: Training and testing on the same data.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the safety example?",
+        "options": [
+          "Ignore safety and guess the output",
+          "Use safety correctly and verify the result",
+          "Memorize syntax without testing safety",
+          "Apply safety only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on safety; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with safety. Classic pitfall: Training and testing on the same data. prompt + context (RAG) → model → verify output",
+      "xp": 18,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 13,
+      "title": "Practice: RAG concepts",
+      "type": "practice",
+      "topic": "RAG concepts",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply RAG concepts within Prompt Engineering / LLM Basics.",
+      "explanation": "Solve a hands-on task using RAG concepts and check your understanding. Apply RAG concepts to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the RAG concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for RAG concepts?",
+        "options": [
+          "Ignore RAG concepts and guess the output",
+          "Memorize syntax without testing RAG concepts",
+          "Apply RAG concepts only on desktop devices",
+          "Use RAG concepts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use RAG concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on RAG concepts; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using RAG concepts and check your understanding. Apply RAG concepts to a small, concrete problem and verify the result. prompt + context (RAG) → model → verify output",
+      "xp": 20,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 14,
+      "title": "Prompt design checkpoint",
+      "type": "quiz",
+      "topic": "Prompt design",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Prompt design within Prompt Engineering / LLM Basics.",
+      "explanation": "Confirm you understand Prompt design before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the Prompt design example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Prompt design?",
+        "options": [
+          "Ignore Prompt design and guess the output",
+          "Prompt design: How large language models use tokens, prompts, and retrieval safely",
+          "Memorize syntax without testing Prompt design",
+          "Apply Prompt design only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Prompt design: How large language models use tokens, prompts, and retrieval safely"
+      },
+      "hint": "Re-read the lesson on Prompt design; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Prompt design before moving on. prompt + context (RAG) → model → verify output",
+      "xp": 22,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 15,
+      "title": "Meet Context windows",
+      "type": "video",
+      "topic": "Context windows",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Context windows within Prompt Engineering / LLM Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Context windows. How large language models use tokens, prompts, and retrieval safely.",
+      "example": {
+        "lang": "text",
+        "code": "prompt + context (RAG) → model → verify output"
+      },
+      "task": "Try the Context windows example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Context windows?",
+        "options": [
+          "Context windows: How large language models use tokens, prompts, and retrieval safely",
+          "Ignore Context windows and guess the output",
+          "Memorize syntax without testing Context windows",
+          "Apply Context windows only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Context windows: How large language models use tokens, prompts, and retrieval safely"
+      },
+      "hint": "Re-read the lesson on Context windows; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Context windows. How large language models use tokens, prompts, and retrieval safely. prompt + context (RAG) → model → verify output",
+      "xp": 10,
+      "commonMistake": "Training and testing on the same data"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Context windows?",
+      "options": [
+        "Ignore Context windows and guess the output",
+        "Memorize syntax without testing Context windows",
+        "Context windows: How large language models use tokens, prompts, and retrieval safely",
+        "Apply Context windows only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Context windows: How large language models use tokens, prompts, and retrieval safely"
+    },
+    {
+      "question": "Which best describes Prompt design?",
+      "options": [
+        "Ignore Prompt design and guess the output",
+        "Prompt design: How large language models use tokens, prompts, and retrieval safely",
+        "Memorize syntax without testing Prompt design",
+        "Apply Prompt design only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Prompt design: How large language models use tokens, prompts, and retrieval safely"
+    }
+  ]
+}

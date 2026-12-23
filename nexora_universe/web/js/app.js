@@ -35,13 +35,18 @@
     return buildProgress(installed, completed, true);
   }
 
-  function buildProgress(installed, completed, isLocal){
+  function buildProgress(installed, completed, isLocal, serverState){
+    const j = {
+      levelsDone: () => (serverState && serverState.levelsDone) || {},
+      xp: (serverState && serverState.xp) || 0,
+    };
     const tracks = state.catalog.tracks.slice().sort((a,b)=>a.seq-b.seq);
     const ids = tracks.map(t=>t.id);
     const inst = installed.filter(i=>ids.includes(i));
     const comp = completed.filter(i=>ids.includes(i));
     const currentId = inst.find(i=>!comp.includes(i)) || null;
     const next = tracks.find(t=>!comp.includes(t.id)) || null;
+    const ld = (j.levelsDone && j.levelsDone()) || {};
     return {
       total: tracks.length,
       installed: inst,
@@ -53,6 +58,8 @@
       nextId: next ? next.id : null,
       next,
       installCommand: next ? `nexora install ${next.id}` : 'nexora status  # all 120 concepts complete 🎉',
+      levelsDone: ld,
+      xp: j.xp || 0,
       local: !!isLocal,
     };
   }
@@ -62,43 +69,51 @@
       const r = await fetch('./data/state.json', {cache:'no-store'});
       if(!r.ok) throw new Error('no server state');
       const j = await r.json();
-      state.progress = buildProgress(j.installed || [], j.completed || [], false);
+      state.progress = buildProgress(j.installed || [], j.completed || [], false, j);
     } catch(e){
       state.progress = localProgress();
     }
   }
 
-  async function progressAction(kind, id){
+  async function progressAction(kind, payload){
+    const id = typeof payload === 'string' ? payload : (payload && payload.id);
     if(state.progress && !state.progress.local){
       try {
         const r = await fetch('/api/'+kind, {
           method:'POST',
           headers:{'Content-Type':'application/json'},
-          body: JSON.stringify(id ? {id} : {})
+          body: JSON.stringify(payload && typeof payload==='object' ? payload : (id ? {id} : {}))
         });
         const j = await r.json();
         if(!j.ok) throw new Error(j.error || 'request failed');
-        state.progress = buildProgress(j.state.installed, j.state.completed, false);
-        return;
+        state.progress = buildProgress(j.state.installed, j.state.completed, false, j.state);
+        return true;
       } catch(e){
         alert('Local server action failed: '+e.message+'\nUse the CLI command shown instead.');
-        return;
+        return false;
       }
     }
     // static/PWA fallback
     const lp = state.progress;
     let inst = lp.installed.slice(), comp = lp.completed.slice();
-    const cur = lp.currentId || (lp.next && lp.next.id);
-    if(kind==='complete' && cur){
-      if(!inst.includes(cur)) inst.push(cur);
-      comp.push(cur);
+    const ld = Object.assign({}, lp.levelsDone || {}), cur = lp.currentId || (lp.next && lp.next.id);
+    let xp = lp.xp || 0;
+    if(kind==='complete' && (id || cur)){
+      const cid = id || cur;
+      if(!inst.includes(cid)) inst.push(cid);
+      if(!comp.includes(cid)) comp.push(cid);
     } else if(kind==='install-next' && lp.next){
       if(!inst.includes(lp.next.id)) inst.push(lp.next.id);
     } else if(kind==='install' && id){
       if(!inst.includes(id)) inst.push(id);
+    } else if(kind==='level-done' && payload && payload.num){
+      const arr = ld[payload.id] || [];
+      if(!arr.includes(payload.num)){ arr.push(payload.num); arr.sort((a,b)=>a-b); ld[payload.id]=arr; xp += (payload.xp || 10); }
     }
-    localStorage.setItem('nexora-local-state', JSON.stringify({installed:inst, completed:comp}));
-    state.progress = buildProgress(inst, comp, true);
+    localStorage.setItem('nexora-local-state', JSON.stringify({installed:inst, completed:comp, levelsDone:ld, xp}));
+    const localStub = {levelsDone:()=>ld, xp};
+    state.progress = Object.assign(buildProgress(inst, comp, true, localStub), {levelsDone:ld, xp});
+    return true;
   }
 
   function navActive() {
@@ -111,6 +126,7 @@
     $('#mobileNav').classList.add('hidden');
     const r = state.route.replace(/^#/, '');
     if (r === '/' || r === '') return renderHome();
+    if (r.startsWith('/learn/')) { window.NexoraLearn.render(decodeURIComponent(r.split('/')[2] || ''), app); return; }
     if (r.startsWith('/ladder')) return renderLadder();
     if (r.startsWith('/catalog')) return renderCatalog();
     if (r.startsWith('/track/')) return renderTrack(decodeURIComponent(r.split('/')[2] || ''));
@@ -190,8 +206,8 @@
               <div class="active-formats">${cur.formats.map(f=>`<span class="tag">${esc(f)}</span>`).join('')}</div>
             </div>
             <div class="active-actions">
-              <button class="btn btn-primary btn-small" id="completeCurBtn">Mark concept complete ✓</button>
-              <a class="btn btn-outline btn-small" href="#/track/${encodeURIComponent(cur.id)}">Open concept</a>
+              <a class="btn btn-primary btn-small" href="#/learn/${encodeURIComponent(cur.id)}">▶ Open lesson (video + ${cur.plannedLevels} levels)</a>
+              <button class="btn btn-outline btn-small" id="completeCurBtn">Mark concept complete ✓</button>
             </div>
           </div>` : `<div class="active-concept"><h3>🎉 Every concept completed!</h3></div>`}
           <div class="next-cmd-box">
@@ -377,7 +393,7 @@ python -m nexora_universe</code></pre></div>
     const p = state.progress || {installed:[],completed:[],nextId:null};
     const st = p.completed.includes(t.id) ? 'done' : (p.installed.includes(t.id) ? 'inst' : (p.nextId===t.id ? 'next' : 'lock'));
     const stText = {done:'✔ completed',inst:'◉ installed',next:'→ next',lock:'locked'}[st];
-    return `<a class="track-card" href="#/track/${encodeURIComponent(t.id)}">
+    return `<a class="track-card" href="#/learn/${encodeURIComponent(t.id)}">
       <div class="track-top">
         <span class="track-cat" style="--c:${esc(t.color)}">#${t.seq} · ${esc(t.category)}</span>
         <span class="track-prio phase-pill p${esc(String(t.phase||1))}">Phase ${esc(String(t.phase||1))} · ${esc(phaseLabel)}</span>
@@ -430,7 +446,7 @@ python -m nexora_universe</code></pre></div>
               const badge = isComp ? '<span class="l-badge done">✔ completed</span>' : (isInst ? '<span class="l-badge inst">◉ installed</span>' : (isNext ? '<span class="l-badge next">→ next</span>' : '<span class="l-badge lock">locked</span>'));
               return `<div class="ladder-row ${isInst?'is-inst':''}">
                 <span class="ladder-seq">#${t.seq}</span>
-                <a class="ladder-name" href="#/track/${encodeURIComponent(t.id)}">${esc(t.name)}</a>
+                <a class="ladder-name" href="#/learn/${encodeURIComponent(t.id)}">${esc(t.name)}</a>
                 <span class="ladder-cat muted">${esc(t.category)}</span>
                 ${badge}
                 <code class="ladder-cmd">nexora install ${t.id}</code>
@@ -907,6 +923,12 @@ python -m nexora_universe serve</code></pre></div>
       try { await navigator.serviceWorker.register('./sw.js'); } catch(e) { /* local/file context ok */ }
     }
   }
+
+  window.NexoraApp = {
+    getState: () => state,
+    progressAction,
+    toast,
+  };
 
   async function init(){
     bindUI();

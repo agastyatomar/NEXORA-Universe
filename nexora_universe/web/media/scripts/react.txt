@@ -1,0 +1,5 @@
+Concept 23, React. Component-based UI library that renders state into the DOM.
+Why it matters: Dashboards, editors, and web apps are built from reusable React components.
+You'll learn: Components, JSX, props/state, hooks, context, routing, patterns.
+Here is React in action. function Badge({text}) { return <span>{text}</span>; }
+Live HTML/DOM preview. After you complete React, install the next concept: nexora install tailwind

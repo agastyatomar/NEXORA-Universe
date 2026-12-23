@@ -1,0 +1,5 @@
+Concept 115, Monitoring & Logging. Observe systems with logs, metrics, and alerts before users notice.
+Why it matters: Dashboards and alerts catch rising error rates and latency early.
+You'll learn: Logs, metrics, alerts basics, Traces, Dashboards, Alerts, SLOs.
+Here is Monitoring & Logging in action. log → metric → dashboard → alert → on-call
+Complexity / metrics chart. After you complete Monitoring & Logging, install the next concept: nexora install secure-coding

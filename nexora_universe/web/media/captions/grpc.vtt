@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 85, gRPC / Protobuf basics. High-performance RPC using HTTP/2 and Protocol Buffers contracts.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Internal microservices communicate with typed, streaming gRPC calls.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Contracts, streaming concepts, Protobuf, Service contracts, HTTP/2, Streaming, Code generation.
+
+00:00:15.000 --> 00:00:20.000
+Here is gRPC / Protobuf basics in action. rpc GetUser(UserReq) returns (User) {}
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete gRPC / Protobuf basics, install the next concept: nexora install kubernetes

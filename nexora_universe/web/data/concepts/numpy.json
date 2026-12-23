@@ -1,0 +1,602 @@
+{
+  "id": "numpy",
+  "seq": 95,
+  "phase": 4,
+  "name": "NumPy",
+  "category": "AI / Data",
+  "priority": "P3",
+  "plannedLevels": 15,
+  "nextId": "pandas",
+  "nextName": "Pandas",
+  "summary": "Fast numeric arrays and vectorized math for Python.",
+  "whyItMatters": "All scientific Python libraries build on NumPy's ndarray.",
+  "tagline": "Fast numeric arrays and vectorized math for Python.",
+  "topics": [
+    "Arrays",
+    "operations",
+    "broadcasting",
+    "ndarray",
+    "Vectorization",
+    "Indexing",
+    "Linear algebra"
+  ],
+  "objectives": [
+    "Understand Arrays",
+    "Understand operations",
+    "Understand broadcasting",
+    "Understand ndarray",
+    "Understand Vectorization",
+    "Understand Indexing"
+  ],
+  "prerequisites": [
+    "Data Science"
+  ],
+  "codeExample": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+  "simulation": {
+    "type": "chart",
+    "title": "Complexity / metrics chart"
+  },
+  "video": {
+    "file": "./media/videos/numpy.mp4",
+    "poster": "./media/posters/numpy.png",
+    "captions": "./media/captions/numpy.vtt",
+    "scriptFile": "./media/scripts/numpy.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #95  ·  PHASE 4 · PROFESSIONAL",
+        "title": "NumPy",
+        "body": "Fast numeric arrays and vectorized math for Python.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use NumPy",
+        "body": "All scientific Python libraries build on NumPy's ndarray.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Arrays",
+          "operations",
+          "broadcasting",
+          "ndarray",
+          "Vectorization",
+          "Indexing",
+          "Linear algebra"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "NumPy in action",
+        "body": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Complexity / metrics chart",
+        "body": "After you complete NumPy, install the next concept:",
+        "foot": "nexora install pandas"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 95, NumPy. Fast numeric arrays and vectorized math for Python."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: All scientific Python libraries build on NumPy's ndarray."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Arrays, operations, broadcasting, ndarray, Vectorization, Indexing, Linear algebra."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is NumPy in action. import numpy as np, a = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Complexity / metrics chart. After you complete NumPy, install the next concept: nexora install pandas"
+      }
+    ],
+    "script": "Concept 95, NumPy. Fast numeric arrays and vectorized math for Python.\nWhy it matters: All scientific Python libraries build on NumPy's ndarray.\nYou'll learn: Arrays, operations, broadcasting, ndarray, Vectorization, Indexing, Linear algebra.\nHere is NumPy in action. import numpy as np, a = np.array([1,2,3]) * 2  # [2,4,6]\nComplexity / metrics chart. After you complete NumPy, install the next concept: nexora install pandas"
+  },
+  "research": [
+    {
+      "title": "NumPy Docs",
+      "url": "https://numpy.org/doc/stable/",
+      "note": "Canonical reference for NumPy"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Arrays",
+      "type": "video",
+      "topic": "Arrays",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays within NumPy.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Arrays. Fast numeric arrays and vectorized math for Python.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Arrays?",
+        "options": [
+          "Arrays: Fast numeric arrays and vectorized math for Python",
+          "Ignore Arrays and guess the output",
+          "Memorize syntax without testing Arrays",
+          "Apply Arrays only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Arrays: Fast numeric arrays and vectorized math for Python"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Arrays. Fast numeric arrays and vectorized math for Python. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 10,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 2,
+      "title": "See operations work",
+      "type": "simulation",
+      "topic": "operations",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply operations within NumPy.",
+      "explanation": "Interact with the visual simulation to observe operations step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the operations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust operations?",
+        "options": [
+          "Ignore operations and guess the output",
+          "Memorize syntax without testing operations",
+          "Use operations correctly and verify the result",
+          "Apply operations only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use operations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on operations; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe operations step by step. Open the Complexity / metrics chart below and observe the behavior. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 12,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 3,
+      "title": "Your first broadcasting example",
+      "type": "live example",
+      "topic": "broadcasting",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply broadcasting within NumPy.",
+      "explanation": "Run and edit a real example of broadcasting in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the broadcasting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the broadcasting example produce?",
+        "options": [
+          "Use broadcasting correctly and verify the result",
+          "Ignore broadcasting and guess the output",
+          "Memorize syntax without testing broadcasting",
+          "Apply broadcasting only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use broadcasting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on broadcasting; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of broadcasting in the live playground. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 14,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 4,
+      "title": "ndarray in the real world",
+      "type": "real world",
+      "topic": "ndarray",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply ndarray within NumPy.",
+      "explanation": "Connect ndarray to how real engineering teams use it in production. All scientific Python libraries build on NumPy's ndarray.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the ndarray example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on ndarray?",
+        "options": [
+          "Ignore ndarray and guess the output",
+          "Memorize syntax without testing ndarray",
+          "Use ndarray correctly and verify the result",
+          "Apply ndarray only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use ndarray correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ndarray; look at the key idea example and the simulation.",
+      "solution": "Connect ndarray to how real engineering teams use it in production. All scientific Python libraries build on NumPy's ndarray. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 16,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Vectorization mistake",
+      "type": "bug hunt",
+      "topic": "Vectorization",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Vectorization within NumPy.",
+      "explanation": "Find and fix a classic mistake developers make with Vectorization. Classic pitfall: Skipping data cleaning before modeling.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the Vectorization example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Vectorization?",
+        "options": [
+          "Use Vectorization correctly and verify the result",
+          "Ignore Vectorization and guess the output",
+          "Memorize syntax without testing Vectorization",
+          "Apply Vectorization only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Vectorization correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Vectorization; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Vectorization. Classic pitfall: Skipping data cleaning before modeling. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 18,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Indexing",
+      "type": "practice",
+      "topic": "Indexing",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Indexing within NumPy.",
+      "explanation": "Solve a hands-on task using Indexing and check your understanding. Apply Indexing to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the Indexing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Indexing task?",
+        "options": [
+          "Ignore Indexing and guess the output",
+          "Memorize syntax without testing Indexing",
+          "Use Indexing correctly and verify the result",
+          "Apply Indexing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Indexing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Indexing; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Indexing and check your understanding. Apply Indexing to a small, concrete problem and verify the result. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 20,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 7,
+      "title": "Linear algebra checkpoint",
+      "type": "quiz",
+      "topic": "Linear algebra",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Linear algebra within NumPy.",
+      "explanation": "Confirm you understand Linear algebra before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the Linear algebra example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Linear algebra?",
+        "options": [
+          "Linear algebra: Fast numeric arrays and vectorized math for Python",
+          "Ignore Linear algebra and guess the output",
+          "Memorize syntax without testing Linear algebra",
+          "Apply Linear algebra only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Linear algebra: Fast numeric arrays and vectorized math for Python"
+      },
+      "hint": "Re-read the lesson on Linear algebra; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Linear algebra before moving on. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 22,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 8,
+      "title": "Meet Arrays",
+      "type": "video",
+      "topic": "Arrays",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays within NumPy.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Arrays. Fast numeric arrays and vectorized math for Python.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Arrays?",
+        "options": [
+          "Ignore Arrays and guess the output",
+          "Memorize syntax without testing Arrays",
+          "Apply Arrays only on desktop devices",
+          "Arrays: Fast numeric arrays and vectorized math for Python"
+        ],
+        "answer": 3,
+        "why": "Arrays: Fast numeric arrays and vectorized math for Python"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Arrays. Fast numeric arrays and vectorized math for Python. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 10,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 9,
+      "title": "See operations work",
+      "type": "simulation",
+      "topic": "operations",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply operations within NumPy.",
+      "explanation": "Interact with the visual simulation to observe operations step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the operations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the operations simulation demonstrate?",
+        "options": [
+          "Ignore operations and guess the output",
+          "Use operations correctly and verify the result",
+          "Memorize syntax without testing operations",
+          "Apply operations only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use operations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on operations; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe operations step by step. Open the Complexity / metrics chart below and observe the behavior. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 12,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 10,
+      "title": "Your first broadcasting example",
+      "type": "live example",
+      "topic": "broadcasting",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply broadcasting within NumPy.",
+      "explanation": "Run and edit a real example of broadcasting in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the broadcasting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements broadcasting?",
+        "options": [
+          "Ignore broadcasting and guess the output",
+          "Memorize syntax without testing broadcasting",
+          "Apply broadcasting only on desktop devices",
+          "Use broadcasting correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use broadcasting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on broadcasting; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of broadcasting in the live playground. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 14,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 11,
+      "title": "ndarray in the real world",
+      "type": "real world",
+      "topic": "ndarray",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply ndarray within NumPy.",
+      "explanation": "Connect ndarray to how real engineering teams use it in production. All scientific Python libraries build on NumPy's ndarray.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the ndarray example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does ndarray solve in production?",
+        "options": [
+          "Ignore ndarray and guess the output",
+          "Use ndarray correctly and verify the result",
+          "Memorize syntax without testing ndarray",
+          "Apply ndarray only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use ndarray correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ndarray; look at the key idea example and the simulation.",
+      "solution": "Connect ndarray to how real engineering teams use it in production. All scientific Python libraries build on NumPy's ndarray. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 16,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Vectorization mistake",
+      "type": "bug hunt",
+      "topic": "Vectorization",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Vectorization within NumPy.",
+      "explanation": "Find and fix a classic mistake developers make with Vectorization. Classic pitfall: Training and testing on the same data.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the Vectorization example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Vectorization example?",
+        "options": [
+          "Ignore Vectorization and guess the output",
+          "Memorize syntax without testing Vectorization",
+          "Apply Vectorization only on desktop devices",
+          "Use Vectorization correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Vectorization correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Vectorization; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Vectorization. Classic pitfall: Training and testing on the same data. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 18,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Indexing",
+      "type": "practice",
+      "topic": "Indexing",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Indexing within NumPy.",
+      "explanation": "Solve a hands-on task using Indexing and check your understanding. Apply Indexing to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the Indexing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Indexing?",
+        "options": [
+          "Ignore Indexing and guess the output",
+          "Use Indexing correctly and verify the result",
+          "Memorize syntax without testing Indexing",
+          "Apply Indexing only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Indexing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Indexing; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Indexing and check your understanding. Apply Indexing to a small, concrete problem and verify the result. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 20,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 14,
+      "title": "Linear algebra checkpoint",
+      "type": "quiz",
+      "topic": "Linear algebra",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Linear algebra within NumPy.",
+      "explanation": "Confirm you understand Linear algebra before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the Linear algebra example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Linear algebra?",
+        "options": [
+          "Ignore Linear algebra and guess the output",
+          "Memorize syntax without testing Linear algebra",
+          "Apply Linear algebra only on desktop devices",
+          "Linear algebra: Fast numeric arrays and vectorized math for Python"
+        ],
+        "answer": 3,
+        "why": "Linear algebra: Fast numeric arrays and vectorized math for Python"
+      },
+      "hint": "Re-read the lesson on Linear algebra; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Linear algebra before moving on. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 22,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 15,
+      "title": "Meet Arrays",
+      "type": "video",
+      "topic": "Arrays",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays within NumPy.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Arrays. Fast numeric arrays and vectorized math for Python.",
+      "example": {
+        "lang": "code",
+        "code": "import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Arrays?",
+        "options": [
+          "Ignore Arrays and guess the output",
+          "Memorize syntax without testing Arrays",
+          "Arrays: Fast numeric arrays and vectorized math for Python",
+          "Apply Arrays only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Arrays: Fast numeric arrays and vectorized math for Python"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Arrays. Fast numeric arrays and vectorized math for Python. import numpy as np\na = np.array([1,2,3]) * 2  # [2,4,6]",
+      "xp": 10,
+      "commonMistake": "Training and testing on the same data"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Linear algebra?",
+      "options": [
+        "Linear algebra: Fast numeric arrays and vectorized math for Python",
+        "Ignore Linear algebra and guess the output",
+        "Memorize syntax without testing Linear algebra",
+        "Apply Linear algebra only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Linear algebra: Fast numeric arrays and vectorized math for Python"
+    },
+    {
+      "question": "Which best describes Linear algebra?",
+      "options": [
+        "Ignore Linear algebra and guess the output",
+        "Memorize syntax without testing Linear algebra",
+        "Apply Linear algebra only on desktop devices",
+        "Linear algebra: Fast numeric arrays and vectorized math for Python"
+      ],
+      "answer": 3,
+      "why": "Linear algebra: Fast numeric arrays and vectorized math for Python"
+    }
+  ]
+}

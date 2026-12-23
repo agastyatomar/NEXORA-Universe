@@ -1,0 +1,5 @@
+Concept 62, Rust. Memory-safe systems language with ownership instead of a garbage collector.
+Why it matters: Browsers, game engines, and system tools use Rust for speed without leaks.
+You'll learn: Ownership, borrowing, lifetimes, safety, cargo, Enums, Pattern matching.
+Here is Rust in action. let s = String::from('hi'); let r = &s; // borrow
+Stack, heap & pointer visualizer. After you complete Rust, install the next concept: nexora install csharp

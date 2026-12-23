@@ -1,0 +1,5 @@
+Concept 105, Assembly Basics. Human-readable instructions closest to machine code.
+Why it matters: Bootloaders, exploits, and compiler output are inspected in assembly.
+You'll learn: Registers, instructions, stack (conceptual), Stack, Calling convention, Flags.
+Here is Assembly Basics in action. MOV R0, #5, ADD R0, R0, #3
+Stack, heap & pointer visualizer. After you complete Assembly Basics, install the next concept: nexora install lua

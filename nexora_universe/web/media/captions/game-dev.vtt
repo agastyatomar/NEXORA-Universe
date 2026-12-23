@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 102, Game Dev Basics. Core loop, sprites, collision, and state for interactive games.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Every game runs an update + render loop reacting to player input.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Loops, sprites, collision, state, Game loop, Coordinates, State machines.
+
+00:00:15.000 --> 00:00:20.000
+Here is Game Dev Basics in action. while (running) { update(dt); render(); }
+
+00:00:20.000 --> 00:00:25.000
+Algorithm & sorting bar visualizer. After you complete Game Dev Basics, install the next concept: nexora install webgl

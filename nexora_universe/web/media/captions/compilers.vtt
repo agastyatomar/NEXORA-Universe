@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 83, Compilers & Interpreters. Translate source code into executable instructions through parsing and codegen.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Every language toolchain lexes, parses, optimizes, and emits code.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Parsing, AST, compile vs interpret basics, Lexing, Semantic analysis, Optimization, Code generation.
+
+00:00:15.000 --> 00:00:20.000
+Here is Compilers & Interpreters in action. source → tokens → AST → IR → machine code
+
+00:00:20.000 --> 00:00:25.000
+Build / CI pipeline flow. After you complete Compilers & Interpreters, install the next concept: nexora install programming-paradigms

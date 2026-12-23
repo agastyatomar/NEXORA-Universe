@@ -1,0 +1,5 @@
+Concept 77, Bootstrap. Classic component kit for responsive grids and UI widgets.
+Why it matters: Admin panels and prototypes use Bootstrap's grid and utility classes.
+You'll learn: Grid, components, utilities, responsive UI, Responsive breakpoints, Theming.
+Here is Bootstrap in action. <div class="row"><div class="col-md-6">Half</div></div>
+Live layout & style sandbox. After you complete Bootstrap, install the next concept: nexora install jquery

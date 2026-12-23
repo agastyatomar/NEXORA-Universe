@@ -1,0 +1,5 @@
+Concept 108, Elixir Basics. Functional, fault-tolerant language on the Erlang BEAM VM.
+Why it matters: Realtime messaging systems handle millions of connections with Elixir.
+You'll learn: Functional, concurrency concepts, Pattern matching, Processes, OTP, Supervisors, Phoenix.
+Here is Elixir Basics in action. Enum.map(1..5, &(&1 * 2))
+Container & image layer flow. After you complete Elixir Basics, install the next concept: nexora install perl

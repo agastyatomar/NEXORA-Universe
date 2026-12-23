@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 49, MongoDB. Document-oriented NoSQL storage for flexible schemas.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Catalogs and content platforms store nested documents as BSON.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Documents, CRUD, aggregation, schema design, Collections, Indexing.
+
+00:00:15.000 --> 00:00:20.000
+Here is MongoDB in action. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })
+
+00:00:20.000 --> 00:00:25.000
+Structured data inspector. After you complete MongoDB, install the next concept: nexora install redis

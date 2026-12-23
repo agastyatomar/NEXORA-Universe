@@ -1,0 +1,5 @@
+Concept 33, Java. A statically typed, JVM-based language used across enterprise and Android.
+Why it matters: Banking backends, Android apps, and large services run on the JVM.
+You'll learn: Core Java, OOP, collections, JVM basics, concurrency intro, Classes and objects, Interfaces.
+Here is Java in action. public class App { public static void main(String[] a) { System.out.println("Hi"); } }
+Stack, heap & pointer visualizer. After you complete Java, install the next concept: nexora install computer-architecture

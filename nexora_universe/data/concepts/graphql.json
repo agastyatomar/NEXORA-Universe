@@ -1,0 +1,605 @@
+{
+  "id": "graphql",
+  "seq": 114,
+  "phase": 4,
+  "name": "GraphQL",
+  "category": "Web",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "monitoring",
+  "nextName": "Monitoring & Logging",
+  "summary": "Query language where clients request exactly the fields they need.",
+  "whyItMatters": "Apps with many entities use GraphQL to avoid over-fetching REST data.",
+  "tagline": "Query language where clients request exactly the fields they need.",
+  "topics": [
+    "Queries",
+    "mutations",
+    "schema",
+    "vs REST",
+    "Resolvers",
+    "Subscriptions"
+  ],
+  "objectives": [
+    "Understand Queries",
+    "Understand mutations",
+    "Understand schema",
+    "Understand vs REST",
+    "Understand Resolvers",
+    "Understand Subscriptions"
+  ],
+  "prerequisites": [
+    "XML"
+  ],
+  "codeExample": "query { user(id: 1) { name levels } }",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/graphql.mp4",
+    "poster": "./media/posters/graphql.png",
+    "captions": "./media/captions/graphql.vtt",
+    "scriptFile": "./media/scripts/graphql.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #114  ·  PHASE 4 · PROFESSIONAL",
+        "title": "GraphQL",
+        "body": "Query language where clients request exactly the fields they need.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use GraphQL",
+        "body": "Apps with many entities use GraphQL to avoid over-fetching REST data.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Queries",
+          "mutations",
+          "schema",
+          "vs REST",
+          "Resolvers",
+          "Subscriptions"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "GraphQL in action",
+        "body": "query { user(id: 1) { name levels } }",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete GraphQL, install the next concept:",
+        "foot": "nexora install monitoring"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 114, GraphQL. Query language where clients request exactly the fields they need."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Apps with many entities use GraphQL to avoid over-fetching REST data."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Queries, mutations, schema, vs REST, Resolvers, Subscriptions."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is GraphQL in action. query { user(id: 1) { name levels } }"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete GraphQL, install the next concept: nexora install monitoring"
+      }
+    ],
+    "script": "Concept 114, GraphQL. Query language where clients request exactly the fields they need.\nWhy it matters: Apps with many entities use GraphQL to avoid over-fetching REST data.\nYou'll learn: Queries, mutations, schema, vs REST, Resolvers, Subscriptions.\nHere is GraphQL in action. query { user(id: 1) { name levels } }\nLive web request: Browser → DNS → Server. After you complete GraphQL, install the next concept: nexora install monitoring"
+  },
+  "research": [
+    {
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web",
+      "note": "Canonical reference for GraphQL"
+    },
+    {
+      "title": "web.dev",
+      "url": "https://web.dev/",
+      "note": "Canonical reference for GraphQL"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Queries",
+      "type": "video",
+      "topic": "Queries",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Queries within GraphQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Queries. Query language where clients request exactly the fields they need.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the Queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Queries?",
+        "options": [
+          "Ignore Queries and guess the output",
+          "Memorize syntax without testing Queries",
+          "Apply Queries only on desktop devices",
+          "Queries: Query language where clients request exactly the fields they need"
+        ],
+        "answer": 3,
+        "why": "Queries: Query language where clients request exactly the fields they need"
+      },
+      "hint": "Re-read the lesson on Queries; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Queries. Query language where clients request exactly the fields they need. query { user(id: 1) { name levels } }",
+      "xp": 10,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 2,
+      "title": "See mutations work",
+      "type": "simulation",
+      "topic": "mutations",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply mutations within GraphQL.",
+      "explanation": "Interact with the visual simulation to observe mutations step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the mutations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust mutations?",
+        "options": [
+          "Ignore mutations and guess the output",
+          "Use mutations correctly and verify the result",
+          "Memorize syntax without testing mutations",
+          "Apply mutations only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use mutations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on mutations; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe mutations step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. query { user(id: 1) { name levels } }",
+      "xp": 12,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 3,
+      "title": "Your first schema example",
+      "type": "live example",
+      "topic": "schema",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply schema within GraphQL.",
+      "explanation": "Run and edit a real example of schema in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the schema example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the schema example produce?",
+        "options": [
+          "Ignore schema and guess the output",
+          "Memorize syntax without testing schema",
+          "Apply schema only on desktop devices",
+          "Use schema correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use schema correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on schema; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of schema in the live playground. query { user(id: 1) { name levels } }",
+      "xp": 14,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 4,
+      "title": "vs REST in the real world",
+      "type": "real world",
+      "topic": "vs REST",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply vs REST within GraphQL.",
+      "explanation": "Connect vs REST to how real engineering teams use it in production. Apps with many entities use GraphQL to avoid over-fetching REST data.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the vs REST example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on vs REST?",
+        "options": [
+          "Ignore vs REST and guess the output",
+          "Use vs REST correctly and verify the result",
+          "Memorize syntax without testing vs REST",
+          "Apply vs REST only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use vs REST correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on vs REST; look at the key idea example and the simulation.",
+      "solution": "Connect vs REST to how real engineering teams use it in production. Apps with many entities use GraphQL to avoid over-fetching REST data. query { user(id: 1) { name levels } }",
+      "xp": 16,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Resolvers mistake",
+      "type": "bug hunt",
+      "topic": "Resolvers",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Resolvers within GraphQL.",
+      "explanation": "Find and fix a classic mistake developers make with Resolvers. Classic pitfall: Trusting client-side checks alone.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the Resolvers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Resolvers?",
+        "options": [
+          "Ignore Resolvers and guess the output",
+          "Memorize syntax without testing Resolvers",
+          "Apply Resolvers only on desktop devices",
+          "Use Resolvers correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Resolvers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Resolvers; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Resolvers. Classic pitfall: Trusting client-side checks alone. query { user(id: 1) { name levels } }",
+      "xp": 18,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Subscriptions",
+      "type": "practice",
+      "topic": "Subscriptions",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Subscriptions within GraphQL.",
+      "explanation": "Solve a hands-on task using Subscriptions and check your understanding. Apply Subscriptions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the Subscriptions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Subscriptions task?",
+        "options": [
+          "Ignore Subscriptions and guess the output",
+          "Use Subscriptions correctly and verify the result",
+          "Memorize syntax without testing Subscriptions",
+          "Apply Subscriptions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Subscriptions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Subscriptions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Subscriptions and check your understanding. Apply Subscriptions to a small, concrete problem and verify the result. query { user(id: 1) { name levels } }",
+      "xp": 20,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 7,
+      "title": "Queries checkpoint",
+      "type": "quiz",
+      "topic": "Queries",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Queries within GraphQL.",
+      "explanation": "Confirm you understand Queries before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the Queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Queries?",
+        "options": [
+          "Ignore Queries and guess the output",
+          "Memorize syntax without testing Queries",
+          "Apply Queries only on desktop devices",
+          "Queries: Query language where clients request exactly the fields they need"
+        ],
+        "answer": 3,
+        "why": "Queries: Query language where clients request exactly the fields they need"
+      },
+      "hint": "Re-read the lesson on Queries; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Queries before moving on. query { user(id: 1) { name levels } }",
+      "xp": 22,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 8,
+      "title": "Meet mutations",
+      "type": "video",
+      "topic": "mutations",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply mutations within GraphQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of mutations. Query language where clients request exactly the fields they need.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the mutations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use mutations?",
+        "options": [
+          "Ignore mutations and guess the output",
+          "Memorize syntax without testing mutations",
+          "mutations: Query language where clients request exactly the fields they need",
+          "Apply mutations only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "mutations: Query language where clients request exactly the fields they need"
+      },
+      "hint": "Re-read the lesson on mutations; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of mutations. Query language where clients request exactly the fields they need. query { user(id: 1) { name levels } }",
+      "xp": 10,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 9,
+      "title": "See schema work",
+      "type": "simulation",
+      "topic": "schema",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply schema within GraphQL.",
+      "explanation": "Interact with the visual simulation to observe schema step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the schema example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the schema simulation demonstrate?",
+        "options": [
+          "Use schema correctly and verify the result",
+          "Ignore schema and guess the output",
+          "Memorize syntax without testing schema",
+          "Apply schema only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use schema correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on schema; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe schema step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. query { user(id: 1) { name levels } }",
+      "xp": 12,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 10,
+      "title": "Your first vs REST example",
+      "type": "live example",
+      "topic": "vs REST",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply vs REST within GraphQL.",
+      "explanation": "Run and edit a real example of vs REST in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the vs REST example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements vs REST?",
+        "options": [
+          "Ignore vs REST and guess the output",
+          "Memorize syntax without testing vs REST",
+          "Use vs REST correctly and verify the result",
+          "Apply vs REST only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use vs REST correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on vs REST; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of vs REST in the live playground. query { user(id: 1) { name levels } }",
+      "xp": 14,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 11,
+      "title": "Resolvers in the real world",
+      "type": "real world",
+      "topic": "Resolvers",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Resolvers within GraphQL.",
+      "explanation": "Connect Resolvers to how real engineering teams use it in production. Apps with many entities use GraphQL to avoid over-fetching REST data.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the Resolvers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Resolvers solve in production?",
+        "options": [
+          "Use Resolvers correctly and verify the result",
+          "Ignore Resolvers and guess the output",
+          "Memorize syntax without testing Resolvers",
+          "Apply Resolvers only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Resolvers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Resolvers; look at the key idea example and the simulation.",
+      "solution": "Connect Resolvers to how real engineering teams use it in production. Apps with many entities use GraphQL to avoid over-fetching REST data. query { user(id: 1) { name levels } }",
+      "xp": 16,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Subscriptions mistake",
+      "type": "bug hunt",
+      "topic": "Subscriptions",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Subscriptions within GraphQL.",
+      "explanation": "Find and fix a classic mistake developers make with Subscriptions. Classic pitfall: Ignoring browser compatibility and accessibility.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the Subscriptions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Subscriptions example?",
+        "options": [
+          "Ignore Subscriptions and guess the output",
+          "Memorize syntax without testing Subscriptions",
+          "Use Subscriptions correctly and verify the result",
+          "Apply Subscriptions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Subscriptions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Subscriptions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Subscriptions. Classic pitfall: Ignoring browser compatibility and accessibility. query { user(id: 1) { name levels } }",
+      "xp": 18,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Queries",
+      "type": "practice",
+      "topic": "Queries",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Queries within GraphQL.",
+      "explanation": "Solve a hands-on task using Queries and check your understanding. Apply Queries to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the Queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Queries?",
+        "options": [
+          "Use Queries correctly and verify the result",
+          "Ignore Queries and guess the output",
+          "Memorize syntax without testing Queries",
+          "Apply Queries only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Queries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Queries; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Queries and check your understanding. Apply Queries to a small, concrete problem and verify the result. query { user(id: 1) { name levels } }",
+      "xp": 20,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 14,
+      "title": "mutations checkpoint",
+      "type": "quiz",
+      "topic": "mutations",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply mutations within GraphQL.",
+      "explanation": "Confirm you understand mutations before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the mutations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes mutations?",
+        "options": [
+          "Ignore mutations and guess the output",
+          "Memorize syntax without testing mutations",
+          "mutations: Query language where clients request exactly the fields they need",
+          "Apply mutations only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "mutations: Query language where clients request exactly the fields they need"
+      },
+      "hint": "Re-read the lesson on mutations; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand mutations before moving on. query { user(id: 1) { name levels } }",
+      "xp": 22,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 15,
+      "title": "Meet schema",
+      "type": "video",
+      "topic": "schema",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply schema within GraphQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of schema. Query language where clients request exactly the fields they need.",
+      "example": {
+        "lang": "text",
+        "code": "query { user(id: 1) { name levels } }"
+      },
+      "task": "Try the schema example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe schema?",
+        "options": [
+          "Ignore schema and guess the output",
+          "schema: Query language where clients request exactly the fields they need",
+          "Memorize syntax without testing schema",
+          "Apply schema only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "schema: Query language where clients request exactly the fields they need"
+      },
+      "hint": "Re-read the lesson on schema; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of schema. Query language where clients request exactly the fields they need. query { user(id: 1) { name levels } }",
+      "xp": 10,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Queries?",
+      "options": [
+        "Ignore Queries and guess the output",
+        "Memorize syntax without testing Queries",
+        "Apply Queries only on desktop devices",
+        "Queries: Query language where clients request exactly the fields they need"
+      ],
+      "answer": 3,
+      "why": "Queries: Query language where clients request exactly the fields they need"
+    },
+    {
+      "question": "Which best describes mutations?",
+      "options": [
+        "Ignore mutations and guess the output",
+        "Memorize syntax without testing mutations",
+        "mutations: Query language where clients request exactly the fields they need",
+        "Apply mutations only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "mutations: Query language where clients request exactly the fields they need"
+    }
+  ]
+}

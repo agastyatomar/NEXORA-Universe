@@ -1,0 +1,5 @@
+Concept 35, Operating Systems. How the OS manages processes, threads, memory, and files.
+Why it matters: Every app shares one CPU and memory through OS scheduling and isolation.
+You'll learn: Processes, threads, memory, scheduling, file systems, Virtual memory, System calls.
+Here is Operating Systems in action. Process = running program · Thread = unit of execution
+Stack, heap & pointer visualizer. After you complete Operating Systems, install the next concept: nexora install concurrency

@@ -1,0 +1,1077 @@
+{
+  "id": "angular",
+  "seq": 75,
+  "phase": 4,
+  "name": "Angular",
+  "category": "Frontend",
+  "priority": "P2",
+  "plannedLevels": 30,
+  "nextId": "svelte",
+  "nextName": "Svelte",
+  "summary": "Full-featured TypeScript framework with DI and RxJS.",
+  "whyItMatters": "Large enterprise dashboards use Angular's structured modules.",
+  "tagline": "Full-featured TypeScript framework with DI and RxJS.",
+  "topics": [
+    "Components",
+    "modules",
+    "services",
+    "DI",
+    "Rx basics",
+    "templates",
+    "Services and DI",
+    "RxJS",
+    "Routing",
+    "Forms"
+  ],
+  "objectives": [
+    "Understand Components",
+    "Understand modules",
+    "Understand services",
+    "Understand DI",
+    "Understand Rx basics",
+    "Understand templates"
+  ],
+  "prerequisites": [
+    "Flask"
+  ],
+  "codeExample": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+  "simulation": {
+    "type": "dom",
+    "title": "Live HTML/DOM preview"
+  },
+  "video": {
+    "file": "./media/videos/angular.mp4",
+    "poster": "./media/posters/angular.png",
+    "captions": "./media/captions/angular.vtt",
+    "scriptFile": "./media/scripts/angular.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #75  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Angular",
+        "body": "Full-featured TypeScript framework with DI and RxJS.",
+        "foot": "30 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Angular",
+        "body": "Large enterprise dashboards use Angular's structured modules.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Components",
+          "modules",
+          "services",
+          "DI",
+          "Rx basics",
+          "templates",
+          "Services and DI"
+        ],
+        "foot": "Study one concept at a time · 30 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Angular in action",
+        "body": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live HTML/DOM preview",
+        "body": "After you complete Angular, install the next concept:",
+        "foot": "nexora install svelte"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 75, Angular. Full-featured TypeScript framework with DI and RxJS."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Large enterprise dashboards use Angular's structured modules."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Components, modules, services, DI, Rx basics, templates, Services and DI."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Angular in action. @Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live HTML/DOM preview. After you complete Angular, install the next concept: nexora install svelte"
+      }
+    ],
+    "script": "Concept 75, Angular. Full-featured TypeScript framework with DI and RxJS.\nWhy it matters: Large enterprise dashboards use Angular's structured modules.\nYou'll learn: Components, modules, services, DI, Rx basics, templates, Services and DI.\nHere is Angular in action. @Component({selector:'app-root', template:'<h1>Hi</h1>'})\nLive HTML/DOM preview. After you complete Angular, install the next concept: nexora install svelte"
+  },
+  "research": [
+    {
+      "title": "Angular Docs",
+      "url": "https://angular.dev/overview",
+      "note": "Canonical reference for Angular"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Components",
+      "type": "video",
+      "topic": "Components",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Components within Angular.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Components. Full-featured TypeScript framework with DI and RxJS.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Components?",
+        "options": [
+          "Components: Full-featured TypeScript framework with DI and RxJS",
+          "Ignore Components and guess the output",
+          "Memorize syntax without testing Components",
+          "Apply Components only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Components: Full-featured TypeScript framework with DI and RxJS"
+      },
+      "hint": "Re-read the lesson on Components; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Components. Full-featured TypeScript framework with DI and RxJS. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 10,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 2,
+      "title": "See modules work",
+      "type": "simulation",
+      "topic": "modules",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply modules within Angular.",
+      "explanation": "Interact with the visual simulation to observe modules step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust modules?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Memorize syntax without testing modules",
+          "Use modules correctly and verify the result",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe modules step by step. Open the Live HTML/DOM preview below and observe the behavior. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 12,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 3,
+      "title": "Your first services example",
+      "type": "live example",
+      "topic": "services",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply services within Angular.",
+      "explanation": "Run and edit a real example of services in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the services example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the services example produce?",
+        "options": [
+          "Use services correctly and verify the result",
+          "Ignore services and guess the output",
+          "Memorize syntax without testing services",
+          "Apply services only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use services correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on services; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of services in the live playground. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 14,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 4,
+      "title": "DI in the real world",
+      "type": "real world",
+      "topic": "DI",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply DI within Angular.",
+      "explanation": "Connect DI to how real engineering teams use it in production. Large enterprise dashboards use Angular's structured modules.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the DI example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on DI?",
+        "options": [
+          "Ignore DI and guess the output",
+          "Memorize syntax without testing DI",
+          "Use DI correctly and verify the result",
+          "Apply DI only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use DI correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DI; look at the key idea example and the simulation.",
+      "solution": "Connect DI to how real engineering teams use it in production. Large enterprise dashboards use Angular's structured modules. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 16,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Rx basics mistake",
+      "type": "bug hunt",
+      "topic": "Rx basics",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Rx basics within Angular.",
+      "explanation": "Find and fix a classic mistake developers make with Rx basics. Classic pitfall: Assuming desktop width and skipping responsive checks.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Rx basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Rx basics?",
+        "options": [
+          "Use Rx basics correctly and verify the result",
+          "Ignore Rx basics and guess the output",
+          "Memorize syntax without testing Rx basics",
+          "Apply Rx basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Rx basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Rx basics; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Rx basics. Classic pitfall: Assuming desktop width and skipping responsive checks. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 18,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 6,
+      "title": "Practice: templates",
+      "type": "practice",
+      "topic": "templates",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply templates within Angular.",
+      "explanation": "Solve a hands-on task using templates and check your understanding. Apply templates to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the templates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the templates task?",
+        "options": [
+          "Ignore templates and guess the output",
+          "Memorize syntax without testing templates",
+          "Use templates correctly and verify the result",
+          "Apply templates only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use templates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on templates; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using templates and check your understanding. Apply templates to a small, concrete problem and verify the result. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 20,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 7,
+      "title": "Services and DI checkpoint",
+      "type": "quiz",
+      "topic": "Services and DI",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Services and DI within Angular.",
+      "explanation": "Confirm you understand Services and DI before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Services and DI example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Services and DI?",
+        "options": [
+          "Services and DI: Full-featured TypeScript framework with DI and RxJS",
+          "Ignore Services and DI and guess the output",
+          "Memorize syntax without testing Services and DI",
+          "Apply Services and DI only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Services and DI: Full-featured TypeScript framework with DI and RxJS"
+      },
+      "hint": "Re-read the lesson on Services and DI; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Services and DI before moving on. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 22,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 8,
+      "title": "Meet RxJS",
+      "type": "video",
+      "topic": "RxJS",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply RxJS within Angular.",
+      "explanation": "Watch the focused concept lesson to build the mental model of RxJS. Full-featured TypeScript framework with DI and RxJS.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the RxJS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use RxJS?",
+        "options": [
+          "Ignore RxJS and guess the output",
+          "Memorize syntax without testing RxJS",
+          "Apply RxJS only on desktop devices",
+          "RxJS: Full-featured TypeScript framework with DI and RxJS"
+        ],
+        "answer": 3,
+        "why": "RxJS: Full-featured TypeScript framework with DI and RxJS"
+      },
+      "hint": "Re-read the lesson on RxJS; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of RxJS. Full-featured TypeScript framework with DI and RxJS. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 10,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 9,
+      "title": "See Routing work",
+      "type": "simulation",
+      "topic": "Routing",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Routing within Angular.",
+      "explanation": "Interact with the visual simulation to observe Routing step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Routing simulation demonstrate?",
+        "options": [
+          "Ignore Routing and guess the output",
+          "Use Routing correctly and verify the result",
+          "Memorize syntax without testing Routing",
+          "Apply Routing only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Routing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Routing step by step. Open the Live HTML/DOM preview below and observe the behavior. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 12,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 10,
+      "title": "Your first Forms example",
+      "type": "live example",
+      "topic": "Forms",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Forms within Angular.",
+      "explanation": "Run and edit a real example of Forms in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Forms?",
+        "options": [
+          "Ignore Forms and guess the output",
+          "Memorize syntax without testing Forms",
+          "Apply Forms only on desktop devices",
+          "Use Forms correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Forms; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Forms in the live playground. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 14,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 11,
+      "title": "Components in the real world",
+      "type": "real world",
+      "topic": "Components",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Components within Angular.",
+      "explanation": "Connect Components to how real engineering teams use it in production. Large enterprise dashboards use Angular's structured modules.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Components solve in production?",
+        "options": [
+          "Ignore Components and guess the output",
+          "Use Components correctly and verify the result",
+          "Memorize syntax without testing Components",
+          "Apply Components only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Components correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Components; look at the key idea example and the simulation.",
+      "solution": "Connect Components to how real engineering teams use it in production. Large enterprise dashboards use Angular's structured modules. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 16,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 12,
+      "title": "Spot the modules mistake",
+      "type": "bug hunt",
+      "topic": "modules",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply modules within Angular.",
+      "explanation": "Find and fix a classic mistake developers make with modules. Classic pitfall: Mutating state directly instead of updating it immutably.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the modules example?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices",
+          "Use modules correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with modules. Classic pitfall: Mutating state directly instead of updating it immutably. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 18,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 13,
+      "title": "Practice: services",
+      "type": "practice",
+      "topic": "services",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply services within Angular.",
+      "explanation": "Solve a hands-on task using services and check your understanding. Apply services to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the services example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for services?",
+        "options": [
+          "Ignore services and guess the output",
+          "Use services correctly and verify the result",
+          "Memorize syntax without testing services",
+          "Apply services only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use services correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on services; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using services and check your understanding. Apply services to a small, concrete problem and verify the result. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 20,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 14,
+      "title": "DI checkpoint",
+      "type": "quiz",
+      "topic": "DI",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply DI within Angular.",
+      "explanation": "Confirm you understand DI before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the DI example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes DI?",
+        "options": [
+          "Ignore DI and guess the output",
+          "Memorize syntax without testing DI",
+          "Apply DI only on desktop devices",
+          "DI: Full-featured TypeScript framework with DI and RxJS"
+        ],
+        "answer": 3,
+        "why": "DI: Full-featured TypeScript framework with DI and RxJS"
+      },
+      "hint": "Re-read the lesson on DI; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand DI before moving on. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 22,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 15,
+      "title": "Meet Rx basics",
+      "type": "video",
+      "topic": "Rx basics",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Rx basics within Angular.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Rx basics. Full-featured TypeScript framework with DI and RxJS.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Rx basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Rx basics?",
+        "options": [
+          "Ignore Rx basics and guess the output",
+          "Memorize syntax without testing Rx basics",
+          "Rx basics: Full-featured TypeScript framework with DI and RxJS",
+          "Apply Rx basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Rx basics: Full-featured TypeScript framework with DI and RxJS"
+      },
+      "hint": "Re-read the lesson on Rx basics; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Rx basics. Full-featured TypeScript framework with DI and RxJS. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 10,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 16,
+      "title": "See templates work",
+      "type": "simulation",
+      "topic": "templates",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply templates within Angular.",
+      "explanation": "Interact with the visual simulation to observe templates step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the templates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using templates?",
+        "options": [
+          "Use templates correctly and verify the result",
+          "Ignore templates and guess the output",
+          "Memorize syntax without testing templates",
+          "Apply templates only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use templates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on templates; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe templates step by step. Open the Live HTML/DOM preview below and observe the behavior. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 12,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 17,
+      "title": "Your first Services and DI example",
+      "type": "live example",
+      "topic": "Services and DI",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Services and DI within Angular.",
+      "explanation": "Run and edit a real example of Services and DI in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Services and DI example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Services and DI result?",
+        "options": [
+          "Ignore Services and DI and guess the output",
+          "Memorize syntax without testing Services and DI",
+          "Use Services and DI correctly and verify the result",
+          "Apply Services and DI only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Services and DI correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Services and DI; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Services and DI in the live playground. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 14,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 18,
+      "title": "RxJS in the real world",
+      "type": "real world",
+      "topic": "RxJS",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply RxJS within Angular.",
+      "explanation": "Connect RxJS to how real engineering teams use it in production. Large enterprise dashboards use Angular's structured modules.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the RxJS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is RxJS commonly used?",
+        "options": [
+          "Use RxJS correctly and verify the result",
+          "Ignore RxJS and guess the output",
+          "Memorize syntax without testing RxJS",
+          "Apply RxJS only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use RxJS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on RxJS; look at the key idea example and the simulation.",
+      "solution": "Connect RxJS to how real engineering teams use it in production. Large enterprise dashboards use Angular's structured modules. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 16,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Routing mistake",
+      "type": "bug hunt",
+      "topic": "Routing",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Routing within Angular.",
+      "explanation": "Find and fix a classic mistake developers make with Routing. Classic pitfall: Forgetting keys in lists or cleanup in effects.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Routing mistake?",
+        "options": [
+          "Ignore Routing and guess the output",
+          "Memorize syntax without testing Routing",
+          "Use Routing correctly and verify the result",
+          "Apply Routing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Routing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Routing. Classic pitfall: Forgetting keys in lists or cleanup in effects. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 18,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Forms",
+      "type": "practice",
+      "topic": "Forms",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Forms within Angular.",
+      "explanation": "Solve a hands-on task using Forms and check your understanding. Apply Forms to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Forms solution?",
+        "options": [
+          "Use Forms correctly and verify the result",
+          "Ignore Forms and guess the output",
+          "Memorize syntax without testing Forms",
+          "Apply Forms only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Forms; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Forms and check your understanding. Apply Forms to a small, concrete problem and verify the result. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 20,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 21,
+      "title": "Components checkpoint",
+      "type": "quiz",
+      "topic": "Components",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Components within Angular.",
+      "explanation": "Confirm you understand Components before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Components example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Components is true?",
+        "options": [
+          "Ignore Components and guess the output",
+          "Memorize syntax without testing Components",
+          "Components: Full-featured TypeScript framework with DI and RxJS",
+          "Apply Components only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Components: Full-featured TypeScript framework with DI and RxJS"
+      },
+      "hint": "Re-read the lesson on Components; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Components before moving on. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 22,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 22,
+      "title": "Meet modules",
+      "type": "video",
+      "topic": "modules",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply modules within Angular.",
+      "explanation": "Watch the focused concept lesson to build the mental model of modules. Full-featured TypeScript framework with DI and RxJS.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of modules?",
+        "options": [
+          "Ignore modules and guess the output",
+          "modules: Full-featured TypeScript framework with DI and RxJS",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "modules: Full-featured TypeScript framework with DI and RxJS"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of modules. Full-featured TypeScript framework with DI and RxJS. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 10,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 23,
+      "title": "See services work",
+      "type": "simulation",
+      "topic": "services",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply services within Angular.",
+      "explanation": "Interact with the visual simulation to observe services step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the services example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust services?",
+        "options": [
+          "Ignore services and guess the output",
+          "Memorize syntax without testing services",
+          "Apply services only on desktop devices",
+          "Use services correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use services correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on services; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe services step by step. Open the Live HTML/DOM preview below and observe the behavior. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 12,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 24,
+      "title": "Your first DI example",
+      "type": "live example",
+      "topic": "DI",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply DI within Angular.",
+      "explanation": "Run and edit a real example of DI in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the DI example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the DI example produce?",
+        "options": [
+          "Ignore DI and guess the output",
+          "Use DI correctly and verify the result",
+          "Memorize syntax without testing DI",
+          "Apply DI only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use DI correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DI; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of DI in the live playground. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 14,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 25,
+      "title": "Rx basics in the real world",
+      "type": "real world",
+      "topic": "Rx basics",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Rx basics within Angular.",
+      "explanation": "Connect Rx basics to how real engineering teams use it in production. Large enterprise dashboards use Angular's structured modules.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Rx basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Rx basics?",
+        "options": [
+          "Ignore Rx basics and guess the output",
+          "Memorize syntax without testing Rx basics",
+          "Apply Rx basics only on desktop devices",
+          "Use Rx basics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Rx basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Rx basics; look at the key idea example and the simulation.",
+      "solution": "Connect Rx basics to how real engineering teams use it in production. Large enterprise dashboards use Angular's structured modules. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 16,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 26,
+      "title": "Spot the templates mistake",
+      "type": "bug hunt",
+      "topic": "templates",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply templates within Angular.",
+      "explanation": "Find and fix a classic mistake developers make with templates. Classic pitfall: Assuming desktop width and skipping responsive checks.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the templates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles templates?",
+        "options": [
+          "Ignore templates and guess the output",
+          "Use templates correctly and verify the result",
+          "Memorize syntax without testing templates",
+          "Apply templates only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use templates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on templates; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with templates. Classic pitfall: Assuming desktop width and skipping responsive checks. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 18,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Services and DI",
+      "type": "practice",
+      "topic": "Services and DI",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Services and DI within Angular.",
+      "explanation": "Solve a hands-on task using Services and DI and check your understanding. Apply Services and DI to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Services and DI example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Services and DI task?",
+        "options": [
+          "Ignore Services and DI and guess the output",
+          "Memorize syntax without testing Services and DI",
+          "Apply Services and DI only on desktop devices",
+          "Use Services and DI correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Services and DI correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Services and DI; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Services and DI and check your understanding. Apply Services and DI to a small, concrete problem and verify the result. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 20,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    },
+    {
+      "num": 28,
+      "title": "RxJS checkpoint",
+      "type": "quiz",
+      "topic": "RxJS",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply RxJS within Angular.",
+      "explanation": "Confirm you understand RxJS before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the RxJS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of RxJS?",
+        "options": [
+          "Ignore RxJS and guess the output",
+          "RxJS: Full-featured TypeScript framework with DI and RxJS",
+          "Memorize syntax without testing RxJS",
+          "Apply RxJS only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "RxJS: Full-featured TypeScript framework with DI and RxJS"
+      },
+      "hint": "Re-read the lesson on RxJS; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand RxJS before moving on. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 22,
+      "commonMistake": "Forgetting keys in lists or cleanup in effects"
+    },
+    {
+      "num": 29,
+      "title": "Meet Routing",
+      "type": "video",
+      "topic": "Routing",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Routing within Angular.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Routing. Full-featured TypeScript framework with DI and RxJS.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Routing?",
+        "options": [
+          "Routing: Full-featured TypeScript framework with DI and RxJS",
+          "Ignore Routing and guess the output",
+          "Memorize syntax without testing Routing",
+          "Apply Routing only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Routing: Full-featured TypeScript framework with DI and RxJS"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Routing. Full-featured TypeScript framework with DI and RxJS. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 10,
+      "commonMistake": "Assuming desktop width and skipping responsive checks"
+    },
+    {
+      "num": 30,
+      "title": "See Forms work",
+      "type": "simulation",
+      "topic": "Forms",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Forms within Angular.",
+      "explanation": "Interact with the visual simulation to observe Forms step by step. Open the Live HTML/DOM preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "@Component({selector:'app-root', template:'<h1>Hi</h1>'})"
+      },
+      "task": "Try the Forms example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Forms simulation demonstrate?",
+        "options": [
+          "Ignore Forms and guess the output",
+          "Memorize syntax without testing Forms",
+          "Use Forms correctly and verify the result",
+          "Apply Forms only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Forms correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Forms; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Forms step by step. Open the Live HTML/DOM preview below and observe the behavior. @Component({selector:'app-root', template:'<h1>Hi</h1>'})",
+      "xp": 12,
+      "commonMistake": "Mutating state directly instead of updating it immutably"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Services and DI?",
+      "options": [
+        "Services and DI: Full-featured TypeScript framework with DI and RxJS",
+        "Ignore Services and DI and guess the output",
+        "Memorize syntax without testing Services and DI",
+        "Apply Services and DI only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Services and DI: Full-featured TypeScript framework with DI and RxJS"
+    },
+    {
+      "question": "Which best describes DI?",
+      "options": [
+        "Ignore DI and guess the output",
+        "Memorize syntax without testing DI",
+        "Apply DI only on desktop devices",
+        "DI: Full-featured TypeScript framework with DI and RxJS"
+      ],
+      "answer": 3,
+      "why": "DI: Full-featured TypeScript framework with DI and RxJS"
+    },
+    {
+      "question": "Which statement about Components is true?",
+      "options": [
+        "Ignore Components and guess the output",
+        "Memorize syntax without testing Components",
+        "Components: Full-featured TypeScript framework with DI and RxJS",
+        "Apply Components only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Components: Full-featured TypeScript framework with DI and RxJS"
+    },
+    {
+      "question": "What is a key property of RxJS?",
+      "options": [
+        "Ignore RxJS and guess the output",
+        "RxJS: Full-featured TypeScript framework with DI and RxJS",
+        "Memorize syntax without testing RxJS",
+        "Apply RxJS only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "RxJS: Full-featured TypeScript framework with DI and RxJS"
+    }
+  ]
+}

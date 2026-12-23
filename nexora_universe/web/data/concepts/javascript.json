@@ -1,0 +1,2931 @@
+{
+  "id": "javascript",
+  "seq": 5,
+  "phase": 1,
+  "name": "JavaScript",
+  "category": "Web Foundations",
+  "priority": "P1",
+  "plannedLevels": 90,
+  "nextId": "devtools",
+  "nextName": "VS Code / Dev Tools",
+  "summary": "The language that makes web pages interactive and runs on servers too.",
+  "whyItMatters": "Button clicks, live search, animations, and API calls are all JavaScript.",
+  "tagline": "The language that makes web pages interactive and runs on servers too.",
+  "topics": [
+    "Basics to advanced",
+    "DOM",
+    "events",
+    "async",
+    "ES6+",
+    "modules",
+    "APIs",
+    "storage",
+    "Variables and types",
+    "Functions",
+    "Arrays and objects",
+    "Conditions",
+    "Loops",
+    "DOM events",
+    "Async and await"
+  ],
+  "objectives": [
+    "Understand Basics to advanced",
+    "Understand DOM",
+    "Understand events",
+    "Understand async",
+    "Understand ES6+",
+    "Understand modules"
+  ],
+  "prerequisites": [
+    "CSS"
+  ],
+  "codeExample": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+  "simulation": {
+    "type": "js",
+    "title": "Live JavaScript runner"
+  },
+  "video": {
+    "file": "./media/videos/javascript.mp4",
+    "poster": "./media/posters/javascript.png",
+    "captions": "./media/captions/javascript.vtt",
+    "scriptFile": "./media/scripts/javascript.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #5  ·  PHASE 1 · BASIC",
+        "title": "JavaScript",
+        "body": "The language that makes web pages interactive and runs on servers too.",
+        "foot": "90 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use JavaScript",
+        "body": "Button clicks, live search, animations, and API calls are all JavaScript.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Basics to advanced",
+          "DOM",
+          "events",
+          "async",
+          "ES6+",
+          "modules",
+          "APIs"
+        ],
+        "foot": "Study one concept at a time · 90 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "JavaScript in action",
+        "body": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live JavaScript runner",
+        "body": "After you complete JavaScript, install the next concept:",
+        "foot": "nexora install devtools"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 5, JavaScript. The language that makes web pages interactive and runs on servers too."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Button clicks, live search, animations, and API calls are all JavaScript."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Basics to advanced, DOM, events, async, ES6+, modules, APIs."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is JavaScript in action. const name = 'NEXORA';, console.log(`Hello, ${name}!`);"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live JavaScript runner. After you complete JavaScript, install the next concept: nexora install devtools"
+      }
+    ],
+    "script": "Concept 5, JavaScript. The language that makes web pages interactive and runs on servers too.\nWhy it matters: Button clicks, live search, animations, and API calls are all JavaScript.\nYou'll learn: Basics to advanced, DOM, events, async, ES6+, modules, APIs.\nHere is JavaScript in action. const name = 'NEXORA';, console.log(`Hello, ${name}!`);\nLive JavaScript runner. After you complete JavaScript, install the next concept: nexora install devtools"
+  },
+  "research": [
+    {
+      "title": "MDN — JavaScript",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "note": "Canonical reference for JavaScript"
+    },
+    {
+      "title": "JavaScript.info — Modern Tutorial",
+      "url": "https://javascript.info/",
+      "note": "Canonical reference for JavaScript"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Basics to advanced",
+      "type": "video",
+      "topic": "Basics to advanced",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Basics to advanced within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Basics to advanced. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Basics to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Basics to advanced?",
+        "options": [
+          "Ignore Basics to advanced and guess the output",
+          "Memorize syntax without testing Basics to advanced",
+          "Basics to advanced: The language that makes web pages interactive and runs on servers too",
+          "Apply Basics to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Basics to advanced: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Basics to advanced; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Basics to advanced. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 2,
+      "title": "See DOM work",
+      "type": "simulation",
+      "topic": "DOM",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply DOM within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe DOM step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust DOM?",
+        "options": [
+          "Use DOM correctly and verify the result",
+          "Ignore DOM and guess the output",
+          "Memorize syntax without testing DOM",
+          "Apply DOM only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use DOM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DOM; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe DOM step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 3,
+      "title": "Your first events example",
+      "type": "live example",
+      "topic": "events",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply events within JavaScript.",
+      "explanation": "Run and edit a real example of events in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the events example produce?",
+        "options": [
+          "Ignore events and guess the output",
+          "Memorize syntax without testing events",
+          "Use events correctly and verify the result",
+          "Apply events only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use events correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on events; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of events in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 4,
+      "title": "async in the real world",
+      "type": "real world",
+      "topic": "async",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply async within JavaScript.",
+      "explanation": "Connect async to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the async example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on async?",
+        "options": [
+          "Use async correctly and verify the result",
+          "Ignore async and guess the output",
+          "Memorize syntax without testing async",
+          "Apply async only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use async correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on async; look at the key idea example and the simulation.",
+      "solution": "Connect async to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 5,
+      "title": "Spot the ES6+ mistake",
+      "type": "bug hunt",
+      "topic": "ES6+",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply ES6+ within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with ES6+. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the ES6+ example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles ES6+?",
+        "options": [
+          "Ignore ES6+ and guess the output",
+          "Memorize syntax without testing ES6+",
+          "Use ES6+ correctly and verify the result",
+          "Apply ES6+ only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use ES6+ correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ES6+; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with ES6+. Classic pitfall: Ignoring mobile viewport and relative units. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 6,
+      "title": "Practice: modules",
+      "type": "practice",
+      "topic": "modules",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply modules within JavaScript.",
+      "explanation": "Solve a hands-on task using modules and check your understanding. Apply modules to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the modules task?",
+        "options": [
+          "Use modules correctly and verify the result",
+          "Ignore modules and guess the output",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using modules and check your understanding. Apply modules to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 7,
+      "title": "APIs checkpoint",
+      "type": "quiz",
+      "topic": "APIs",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply APIs within JavaScript.",
+      "explanation": "Confirm you understand APIs before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of APIs?",
+        "options": [
+          "Ignore APIs and guess the output",
+          "Memorize syntax without testing APIs",
+          "APIs: The language that makes web pages interactive and runs on servers too",
+          "Apply APIs only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "APIs: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on APIs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand APIs before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 8,
+      "title": "Meet storage",
+      "type": "video",
+      "topic": "storage",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply storage within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of storage. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use storage?",
+        "options": [
+          "Ignore storage and guess the output",
+          "storage: The language that makes web pages interactive and runs on servers too",
+          "Memorize syntax without testing storage",
+          "Apply storage only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "storage: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of storage. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 9,
+      "title": "See Variables and types work",
+      "type": "simulation",
+      "topic": "Variables and types",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Variables and types within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe Variables and types step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Variables and types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Variables and types simulation demonstrate?",
+        "options": [
+          "Ignore Variables and types and guess the output",
+          "Memorize syntax without testing Variables and types",
+          "Apply Variables and types only on desktop devices",
+          "Use Variables and types correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Variables and types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Variables and types; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Variables and types step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 10,
+      "title": "Your first Functions example",
+      "type": "live example",
+      "topic": "Functions",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Functions within JavaScript.",
+      "explanation": "Run and edit a real example of Functions in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Functions?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Use Functions correctly and verify the result",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Functions in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 11,
+      "title": "Arrays and objects in the real world",
+      "type": "real world",
+      "topic": "Arrays and objects",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays and objects within JavaScript.",
+      "explanation": "Connect Arrays and objects to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Arrays and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Arrays and objects solve in production?",
+        "options": [
+          "Ignore Arrays and objects and guess the output",
+          "Memorize syntax without testing Arrays and objects",
+          "Apply Arrays and objects only on desktop devices",
+          "Use Arrays and objects correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Arrays and objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays and objects; look at the key idea example and the simulation.",
+      "solution": "Connect Arrays and objects to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Conditions mistake",
+      "type": "bug hunt",
+      "topic": "Conditions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Conditions within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with Conditions. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Conditions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Conditions example?",
+        "options": [
+          "Ignore Conditions and guess the output",
+          "Use Conditions correctly and verify the result",
+          "Memorize syntax without testing Conditions",
+          "Apply Conditions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Conditions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Conditions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Conditions. Classic pitfall: Forgetting to close or nest tags correctly. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Loops",
+      "type": "practice",
+      "topic": "Loops",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Loops within JavaScript.",
+      "explanation": "Solve a hands-on task using Loops and check your understanding. Apply Loops to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Loops example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Loops?",
+        "options": [
+          "Ignore Loops and guess the output",
+          "Memorize syntax without testing Loops",
+          "Apply Loops only on desktop devices",
+          "Use Loops correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Loops correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Loops; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Loops and check your understanding. Apply Loops to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 14,
+      "title": "DOM events checkpoint",
+      "type": "quiz",
+      "topic": "DOM events",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply DOM events within JavaScript.",
+      "explanation": "Confirm you understand DOM events before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes DOM events?",
+        "options": [
+          "Ignore DOM events and guess the output",
+          "DOM events: The language that makes web pages interactive and runs on servers too",
+          "Memorize syntax without testing DOM events",
+          "Apply DOM events only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "DOM events: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on DOM events; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand DOM events before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 15,
+      "title": "Meet Async and await",
+      "type": "video",
+      "topic": "Async and await",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Async and await within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Async and await. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Async and await example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Async and await?",
+        "options": [
+          "Async and await: The language that makes web pages interactive and runs on servers too",
+          "Ignore Async and await and guess the output",
+          "Memorize syntax without testing Async and await",
+          "Apply Async and await only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Async and await: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Async and await; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Async and await. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 16,
+      "title": "See Basics to advanced work",
+      "type": "simulation",
+      "topic": "Basics to advanced",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Basics to advanced within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe Basics to advanced step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Basics to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Basics to advanced?",
+        "options": [
+          "Ignore Basics to advanced and guess the output",
+          "Memorize syntax without testing Basics to advanced",
+          "Use Basics to advanced correctly and verify the result",
+          "Apply Basics to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Basics to advanced correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Basics to advanced; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Basics to advanced step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 17,
+      "title": "Your first DOM example",
+      "type": "live example",
+      "topic": "DOM",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply DOM within JavaScript.",
+      "explanation": "Run and edit a real example of DOM in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the DOM result?",
+        "options": [
+          "Use DOM correctly and verify the result",
+          "Ignore DOM and guess the output",
+          "Memorize syntax without testing DOM",
+          "Apply DOM only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use DOM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DOM; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of DOM in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 18,
+      "title": "events in the real world",
+      "type": "real world",
+      "topic": "events",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply events within JavaScript.",
+      "explanation": "Connect events to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is events commonly used?",
+        "options": [
+          "Ignore events and guess the output",
+          "Memorize syntax without testing events",
+          "Use events correctly and verify the result",
+          "Apply events only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use events correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on events; look at the key idea example and the simulation.",
+      "solution": "Connect events to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 19,
+      "title": "Spot the async mistake",
+      "type": "bug hunt",
+      "topic": "async",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply async within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with async. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the async example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this async mistake?",
+        "options": [
+          "Use async correctly and verify the result",
+          "Ignore async and guess the output",
+          "Memorize syntax without testing async",
+          "Apply async only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use async correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on async; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with async. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 20,
+      "title": "Practice: ES6+",
+      "type": "practice",
+      "topic": "ES6+",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply ES6+ within JavaScript.",
+      "explanation": "Solve a hands-on task using ES6+ and check your understanding. Apply ES6+ to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the ES6+ example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your ES6+ solution?",
+        "options": [
+          "Ignore ES6+ and guess the output",
+          "Memorize syntax without testing ES6+",
+          "Use ES6+ correctly and verify the result",
+          "Apply ES6+ only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use ES6+ correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ES6+; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using ES6+ and check your understanding. Apply ES6+ to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 21,
+      "title": "modules checkpoint",
+      "type": "quiz",
+      "topic": "modules",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply modules within JavaScript.",
+      "explanation": "Confirm you understand modules before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about modules is true?",
+        "options": [
+          "modules: The language that makes web pages interactive and runs on servers too",
+          "Ignore modules and guess the output",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "modules: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand modules before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 22,
+      "title": "Meet APIs",
+      "type": "video",
+      "topic": "APIs",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply APIs within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of APIs. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of APIs?",
+        "options": [
+          "Ignore APIs and guess the output",
+          "Memorize syntax without testing APIs",
+          "Apply APIs only on desktop devices",
+          "APIs: The language that makes web pages interactive and runs on servers too"
+        ],
+        "answer": 3,
+        "why": "APIs: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on APIs; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of APIs. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 23,
+      "title": "See storage work",
+      "type": "simulation",
+      "topic": "storage",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply storage within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe storage step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust storage?",
+        "options": [
+          "Ignore storage and guess the output",
+          "Use storage correctly and verify the result",
+          "Memorize syntax without testing storage",
+          "Apply storage only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use storage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe storage step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 24,
+      "title": "Your first Variables and types example",
+      "type": "live example",
+      "topic": "Variables and types",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Variables and types within JavaScript.",
+      "explanation": "Run and edit a real example of Variables and types in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Variables and types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Variables and types example produce?",
+        "options": [
+          "Ignore Variables and types and guess the output",
+          "Memorize syntax without testing Variables and types",
+          "Apply Variables and types only on desktop devices",
+          "Use Variables and types correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Variables and types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Variables and types; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Variables and types in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 25,
+      "title": "Functions in the real world",
+      "type": "real world",
+      "topic": "Functions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Functions within JavaScript.",
+      "explanation": "Connect Functions to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Functions?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Use Functions correctly and verify the result",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Connect Functions to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 26,
+      "title": "Spot the Arrays and objects mistake",
+      "type": "bug hunt",
+      "topic": "Arrays and objects",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Arrays and objects within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with Arrays and objects. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Arrays and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Arrays and objects?",
+        "options": [
+          "Ignore Arrays and objects and guess the output",
+          "Memorize syntax without testing Arrays and objects",
+          "Apply Arrays and objects only on desktop devices",
+          "Use Arrays and objects correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Arrays and objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays and objects; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Arrays and objects. Classic pitfall: Ignoring mobile viewport and relative units. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Conditions",
+      "type": "practice",
+      "topic": "Conditions",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Conditions within JavaScript.",
+      "explanation": "Solve a hands-on task using Conditions and check your understanding. Apply Conditions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Conditions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Conditions task?",
+        "options": [
+          "Ignore Conditions and guess the output",
+          "Use Conditions correctly and verify the result",
+          "Memorize syntax without testing Conditions",
+          "Apply Conditions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Conditions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Conditions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Conditions and check your understanding. Apply Conditions to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 28,
+      "title": "Loops checkpoint",
+      "type": "quiz",
+      "topic": "Loops",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Loops within JavaScript.",
+      "explanation": "Confirm you understand Loops before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Loops example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Loops?",
+        "options": [
+          "Ignore Loops and guess the output",
+          "Memorize syntax without testing Loops",
+          "Apply Loops only on desktop devices",
+          "Loops: The language that makes web pages interactive and runs on servers too"
+        ],
+        "answer": 3,
+        "why": "Loops: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Loops; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Loops before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 29,
+      "title": "Meet DOM events",
+      "type": "video",
+      "topic": "DOM events",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply DOM events within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of DOM events. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use DOM events?",
+        "options": [
+          "Ignore DOM events and guess the output",
+          "Memorize syntax without testing DOM events",
+          "DOM events: The language that makes web pages interactive and runs on servers too",
+          "Apply DOM events only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "DOM events: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on DOM events; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of DOM events. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 30,
+      "title": "See Async and await work",
+      "type": "simulation",
+      "topic": "Async and await",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Async and await within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe Async and await step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Async and await example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Async and await simulation demonstrate?",
+        "options": [
+          "Use Async and await correctly and verify the result",
+          "Ignore Async and await and guess the output",
+          "Memorize syntax without testing Async and await",
+          "Apply Async and await only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Async and await correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Async and await; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Async and await step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 31,
+      "title": "Your first Basics to advanced example",
+      "type": "live example",
+      "topic": "Basics to advanced",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Basics to advanced within JavaScript.",
+      "explanation": "Run and edit a real example of Basics to advanced in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Basics to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Basics to advanced?",
+        "options": [
+          "Ignore Basics to advanced and guess the output",
+          "Memorize syntax without testing Basics to advanced",
+          "Use Basics to advanced correctly and verify the result",
+          "Apply Basics to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Basics to advanced correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Basics to advanced; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Basics to advanced in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 32,
+      "title": "DOM in the real world",
+      "type": "real world",
+      "topic": "DOM",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply DOM within JavaScript.",
+      "explanation": "Connect DOM to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does DOM solve in production?",
+        "options": [
+          "Use DOM correctly and verify the result",
+          "Ignore DOM and guess the output",
+          "Memorize syntax without testing DOM",
+          "Apply DOM only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use DOM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DOM; look at the key idea example and the simulation.",
+      "solution": "Connect DOM to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 33,
+      "title": "Spot the events mistake",
+      "type": "bug hunt",
+      "topic": "events",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply events within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with events. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the events example?",
+        "options": [
+          "Ignore events and guess the output",
+          "Memorize syntax without testing events",
+          "Use events correctly and verify the result",
+          "Apply events only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use events correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on events; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with events. Classic pitfall: Forgetting to close or nest tags correctly. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 34,
+      "title": "Practice: async",
+      "type": "practice",
+      "topic": "async",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply async within JavaScript.",
+      "explanation": "Solve a hands-on task using async and check your understanding. Apply async to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the async example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for async?",
+        "options": [
+          "Use async correctly and verify the result",
+          "Ignore async and guess the output",
+          "Memorize syntax without testing async",
+          "Apply async only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use async correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on async; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using async and check your understanding. Apply async to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 35,
+      "title": "ES6+ checkpoint",
+      "type": "quiz",
+      "topic": "ES6+",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply ES6+ within JavaScript.",
+      "explanation": "Confirm you understand ES6+ before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the ES6+ example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes ES6+?",
+        "options": [
+          "Ignore ES6+ and guess the output",
+          "Memorize syntax without testing ES6+",
+          "ES6+: The language that makes web pages interactive and runs on servers too",
+          "Apply ES6+ only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "ES6+: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on ES6+; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand ES6+ before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 36,
+      "title": "Meet modules",
+      "type": "video",
+      "topic": "modules",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply modules within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of modules. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe modules?",
+        "options": [
+          "Ignore modules and guess the output",
+          "modules: The language that makes web pages interactive and runs on servers too",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "modules: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of modules. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 37,
+      "title": "See APIs work",
+      "type": "simulation",
+      "topic": "APIs",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply APIs within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe APIs step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using APIs?",
+        "options": [
+          "Ignore APIs and guess the output",
+          "Memorize syntax without testing APIs",
+          "Apply APIs only on desktop devices",
+          "Use APIs correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use APIs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on APIs; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe APIs step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 38,
+      "title": "Your first storage example",
+      "type": "live example",
+      "topic": "storage",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply storage within JavaScript.",
+      "explanation": "Run and edit a real example of storage in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the storage result?",
+        "options": [
+          "Ignore storage and guess the output",
+          "Use storage correctly and verify the result",
+          "Memorize syntax without testing storage",
+          "Apply storage only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use storage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of storage in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 39,
+      "title": "Variables and types in the real world",
+      "type": "real world",
+      "topic": "Variables and types",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Variables and types within JavaScript.",
+      "explanation": "Connect Variables and types to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Variables and types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Variables and types commonly used?",
+        "options": [
+          "Ignore Variables and types and guess the output",
+          "Memorize syntax without testing Variables and types",
+          "Apply Variables and types only on desktop devices",
+          "Use Variables and types correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Variables and types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Variables and types; look at the key idea example and the simulation.",
+      "solution": "Connect Variables and types to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 40,
+      "title": "Spot the Functions mistake",
+      "type": "bug hunt",
+      "topic": "Functions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Functions within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with Functions. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Functions mistake?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Use Functions correctly and verify the result",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Functions. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 41,
+      "title": "Practice: Arrays and objects",
+      "type": "practice",
+      "topic": "Arrays and objects",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Arrays and objects within JavaScript.",
+      "explanation": "Solve a hands-on task using Arrays and objects and check your understanding. Apply Arrays and objects to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Arrays and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Arrays and objects solution?",
+        "options": [
+          "Ignore Arrays and objects and guess the output",
+          "Memorize syntax without testing Arrays and objects",
+          "Apply Arrays and objects only on desktop devices",
+          "Use Arrays and objects correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Arrays and objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays and objects; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Arrays and objects and check your understanding. Apply Arrays and objects to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 42,
+      "title": "Conditions checkpoint",
+      "type": "quiz",
+      "topic": "Conditions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Conditions within JavaScript.",
+      "explanation": "Confirm you understand Conditions before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Conditions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Conditions is true?",
+        "options": [
+          "Ignore Conditions and guess the output",
+          "Conditions: The language that makes web pages interactive and runs on servers too",
+          "Memorize syntax without testing Conditions",
+          "Apply Conditions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Conditions: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Conditions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Conditions before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 43,
+      "title": "Meet Loops",
+      "type": "video",
+      "topic": "Loops",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Loops within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Loops. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Loops example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Loops?",
+        "options": [
+          "Loops: The language that makes web pages interactive and runs on servers too",
+          "Ignore Loops and guess the output",
+          "Memorize syntax without testing Loops",
+          "Apply Loops only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Loops: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Loops; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Loops. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 44,
+      "title": "See DOM events work",
+      "type": "simulation",
+      "topic": "DOM events",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply DOM events within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe DOM events step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust DOM events?",
+        "options": [
+          "Ignore DOM events and guess the output",
+          "Memorize syntax without testing DOM events",
+          "Use DOM events correctly and verify the result",
+          "Apply DOM events only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use DOM events correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DOM events; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe DOM events step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 45,
+      "title": "Your first Async and await example",
+      "type": "live example",
+      "topic": "Async and await",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Async and await within JavaScript.",
+      "explanation": "Run and edit a real example of Async and await in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Async and await example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Async and await example produce?",
+        "options": [
+          "Use Async and await correctly and verify the result",
+          "Ignore Async and await and guess the output",
+          "Memorize syntax without testing Async and await",
+          "Apply Async and await only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Async and await correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Async and await; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Async and await in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 46,
+      "title": "Basics to advanced in the real world",
+      "type": "real world",
+      "topic": "Basics to advanced",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Basics to advanced within JavaScript.",
+      "explanation": "Connect Basics to advanced to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Basics to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Basics to advanced?",
+        "options": [
+          "Ignore Basics to advanced and guess the output",
+          "Memorize syntax without testing Basics to advanced",
+          "Use Basics to advanced correctly and verify the result",
+          "Apply Basics to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Basics to advanced correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Basics to advanced; look at the key idea example and the simulation.",
+      "solution": "Connect Basics to advanced to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 47,
+      "title": "Spot the DOM mistake",
+      "type": "bug hunt",
+      "topic": "DOM",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply DOM within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with DOM. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles DOM?",
+        "options": [
+          "Use DOM correctly and verify the result",
+          "Ignore DOM and guess the output",
+          "Memorize syntax without testing DOM",
+          "Apply DOM only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use DOM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DOM; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with DOM. Classic pitfall: Ignoring mobile viewport and relative units. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 48,
+      "title": "Practice: events",
+      "type": "practice",
+      "topic": "events",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply events within JavaScript.",
+      "explanation": "Solve a hands-on task using events and check your understanding. Apply events to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the events task?",
+        "options": [
+          "Ignore events and guess the output",
+          "Memorize syntax without testing events",
+          "Use events correctly and verify the result",
+          "Apply events only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use events correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on events; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using events and check your understanding. Apply events to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 49,
+      "title": "async checkpoint",
+      "type": "quiz",
+      "topic": "async",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply async within JavaScript.",
+      "explanation": "Confirm you understand async before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the async example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of async?",
+        "options": [
+          "async: The language that makes web pages interactive and runs on servers too",
+          "Ignore async and guess the output",
+          "Memorize syntax without testing async",
+          "Apply async only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "async: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on async; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand async before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 50,
+      "title": "Meet ES6+",
+      "type": "video",
+      "topic": "ES6+",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply ES6+ within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of ES6+. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the ES6+ example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use ES6+?",
+        "options": [
+          "Ignore ES6+ and guess the output",
+          "Memorize syntax without testing ES6+",
+          "Apply ES6+ only on desktop devices",
+          "ES6+: The language that makes web pages interactive and runs on servers too"
+        ],
+        "answer": 3,
+        "why": "ES6+: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on ES6+; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of ES6+. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 51,
+      "title": "See modules work",
+      "type": "simulation",
+      "topic": "modules",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply modules within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe modules step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the modules simulation demonstrate?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Use modules correctly and verify the result",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe modules step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 52,
+      "title": "Your first APIs example",
+      "type": "live example",
+      "topic": "APIs",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply APIs within JavaScript.",
+      "explanation": "Run and edit a real example of APIs in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements APIs?",
+        "options": [
+          "Ignore APIs and guess the output",
+          "Memorize syntax without testing APIs",
+          "Apply APIs only on desktop devices",
+          "Use APIs correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use APIs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on APIs; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of APIs in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 53,
+      "title": "storage in the real world",
+      "type": "real world",
+      "topic": "storage",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply storage within JavaScript.",
+      "explanation": "Connect storage to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does storage solve in production?",
+        "options": [
+          "Ignore storage and guess the output",
+          "Use storage correctly and verify the result",
+          "Memorize syntax without testing storage",
+          "Apply storage only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use storage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Connect storage to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 54,
+      "title": "Spot the Variables and types mistake",
+      "type": "bug hunt",
+      "topic": "Variables and types",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Variables and types within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with Variables and types. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Variables and types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Variables and types example?",
+        "options": [
+          "Ignore Variables and types and guess the output",
+          "Memorize syntax without testing Variables and types",
+          "Apply Variables and types only on desktop devices",
+          "Use Variables and types correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Variables and types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Variables and types; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Variables and types. Classic pitfall: Forgetting to close or nest tags correctly. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 55,
+      "title": "Practice: Functions",
+      "type": "practice",
+      "topic": "Functions",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Functions within JavaScript.",
+      "explanation": "Solve a hands-on task using Functions and check your understanding. Apply Functions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Functions?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Use Functions correctly and verify the result",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Functions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Functions and check your understanding. Apply Functions to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 56,
+      "title": "Arrays and objects checkpoint",
+      "type": "quiz",
+      "topic": "Arrays and objects",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays and objects within JavaScript.",
+      "explanation": "Confirm you understand Arrays and objects before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Arrays and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Arrays and objects?",
+        "options": [
+          "Ignore Arrays and objects and guess the output",
+          "Memorize syntax without testing Arrays and objects",
+          "Apply Arrays and objects only on desktop devices",
+          "Arrays and objects: The language that makes web pages interactive and runs on servers too"
+        ],
+        "answer": 3,
+        "why": "Arrays and objects: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Arrays and objects; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Arrays and objects before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 57,
+      "title": "Meet Conditions",
+      "type": "video",
+      "topic": "Conditions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Conditions within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Conditions. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Conditions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Conditions?",
+        "options": [
+          "Ignore Conditions and guess the output",
+          "Memorize syntax without testing Conditions",
+          "Conditions: The language that makes web pages interactive and runs on servers too",
+          "Apply Conditions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Conditions: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Conditions; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Conditions. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 58,
+      "title": "See Loops work",
+      "type": "simulation",
+      "topic": "Loops",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Loops within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe Loops step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Loops example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Loops?",
+        "options": [
+          "Use Loops correctly and verify the result",
+          "Ignore Loops and guess the output",
+          "Memorize syntax without testing Loops",
+          "Apply Loops only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Loops correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Loops; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Loops step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 59,
+      "title": "Your first DOM events example",
+      "type": "live example",
+      "topic": "DOM events",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply DOM events within JavaScript.",
+      "explanation": "Run and edit a real example of DOM events in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the DOM events result?",
+        "options": [
+          "Ignore DOM events and guess the output",
+          "Memorize syntax without testing DOM events",
+          "Use DOM events correctly and verify the result",
+          "Apply DOM events only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use DOM events correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DOM events; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of DOM events in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 60,
+      "title": "Async and await in the real world",
+      "type": "real world",
+      "topic": "Async and await",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Async and await within JavaScript.",
+      "explanation": "Connect Async and await to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Async and await example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Async and await commonly used?",
+        "options": [
+          "Use Async and await correctly and verify the result",
+          "Ignore Async and await and guess the output",
+          "Memorize syntax without testing Async and await",
+          "Apply Async and await only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Async and await correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Async and await; look at the key idea example and the simulation.",
+      "solution": "Connect Async and await to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 61,
+      "title": "Spot the Basics to advanced mistake",
+      "type": "bug hunt",
+      "topic": "Basics to advanced",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Basics to advanced within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with Basics to advanced. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Basics to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Basics to advanced mistake?",
+        "options": [
+          "Ignore Basics to advanced and guess the output",
+          "Memorize syntax without testing Basics to advanced",
+          "Use Basics to advanced correctly and verify the result",
+          "Apply Basics to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Basics to advanced correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Basics to advanced; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Basics to advanced. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 62,
+      "title": "Practice: DOM",
+      "type": "practice",
+      "topic": "DOM",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply DOM within JavaScript.",
+      "explanation": "Solve a hands-on task using DOM and check your understanding. Apply DOM to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your DOM solution?",
+        "options": [
+          "Use DOM correctly and verify the result",
+          "Ignore DOM and guess the output",
+          "Memorize syntax without testing DOM",
+          "Apply DOM only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use DOM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DOM; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using DOM and check your understanding. Apply DOM to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 63,
+      "title": "events checkpoint",
+      "type": "quiz",
+      "topic": "events",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply events within JavaScript.",
+      "explanation": "Confirm you understand events before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about events is true?",
+        "options": [
+          "Ignore events and guess the output",
+          "Memorize syntax without testing events",
+          "events: The language that makes web pages interactive and runs on servers too",
+          "Apply events only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "events: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on events; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand events before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 64,
+      "title": "Meet async",
+      "type": "video",
+      "topic": "async",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply async within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of async. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the async example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of async?",
+        "options": [
+          "Ignore async and guess the output",
+          "async: The language that makes web pages interactive and runs on servers too",
+          "Memorize syntax without testing async",
+          "Apply async only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "async: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on async; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of async. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 65,
+      "title": "See ES6+ work",
+      "type": "simulation",
+      "topic": "ES6+",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply ES6+ within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe ES6+ step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the ES6+ example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust ES6+?",
+        "options": [
+          "Ignore ES6+ and guess the output",
+          "Memorize syntax without testing ES6+",
+          "Apply ES6+ only on desktop devices",
+          "Use ES6+ correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use ES6+ correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ES6+; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe ES6+ step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 66,
+      "title": "Your first modules example",
+      "type": "live example",
+      "topic": "modules",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply modules within JavaScript.",
+      "explanation": "Run and edit a real example of modules in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the modules example produce?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Use modules correctly and verify the result",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of modules in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 67,
+      "title": "APIs in the real world",
+      "type": "real world",
+      "topic": "APIs",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply APIs within JavaScript.",
+      "explanation": "Connect APIs to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on APIs?",
+        "options": [
+          "Ignore APIs and guess the output",
+          "Memorize syntax without testing APIs",
+          "Apply APIs only on desktop devices",
+          "Use APIs correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use APIs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on APIs; look at the key idea example and the simulation.",
+      "solution": "Connect APIs to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 68,
+      "title": "Spot the storage mistake",
+      "type": "bug hunt",
+      "topic": "storage",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply storage within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with storage. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles storage?",
+        "options": [
+          "Ignore storage and guess the output",
+          "Use storage correctly and verify the result",
+          "Memorize syntax without testing storage",
+          "Apply storage only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use storage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with storage. Classic pitfall: Ignoring mobile viewport and relative units. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 69,
+      "title": "Practice: Variables and types",
+      "type": "practice",
+      "topic": "Variables and types",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Variables and types within JavaScript.",
+      "explanation": "Solve a hands-on task using Variables and types and check your understanding. Apply Variables and types to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Variables and types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Variables and types task?",
+        "options": [
+          "Ignore Variables and types and guess the output",
+          "Memorize syntax without testing Variables and types",
+          "Apply Variables and types only on desktop devices",
+          "Use Variables and types correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Variables and types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Variables and types; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Variables and types and check your understanding. Apply Variables and types to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 70,
+      "title": "Functions checkpoint",
+      "type": "quiz",
+      "topic": "Functions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Functions within JavaScript.",
+      "explanation": "Confirm you understand Functions before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Functions?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Functions: The language that makes web pages interactive and runs on servers too",
+          "Memorize syntax without testing Functions",
+          "Apply Functions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Functions: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Functions before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 71,
+      "title": "Meet Arrays and objects",
+      "type": "video",
+      "topic": "Arrays and objects",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays and objects within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Arrays and objects. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Arrays and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Arrays and objects?",
+        "options": [
+          "Arrays and objects: The language that makes web pages interactive and runs on servers too",
+          "Ignore Arrays and objects and guess the output",
+          "Memorize syntax without testing Arrays and objects",
+          "Apply Arrays and objects only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Arrays and objects: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Arrays and objects; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Arrays and objects. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 72,
+      "title": "See Conditions work",
+      "type": "simulation",
+      "topic": "Conditions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Conditions within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe Conditions step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Conditions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Conditions simulation demonstrate?",
+        "options": [
+          "Ignore Conditions and guess the output",
+          "Memorize syntax without testing Conditions",
+          "Use Conditions correctly and verify the result",
+          "Apply Conditions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Conditions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Conditions; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Conditions step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 73,
+      "title": "Your first Loops example",
+      "type": "live example",
+      "topic": "Loops",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Loops within JavaScript.",
+      "explanation": "Run and edit a real example of Loops in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Loops example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Loops?",
+        "options": [
+          "Use Loops correctly and verify the result",
+          "Ignore Loops and guess the output",
+          "Memorize syntax without testing Loops",
+          "Apply Loops only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Loops correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Loops; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Loops in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 74,
+      "title": "DOM events in the real world",
+      "type": "real world",
+      "topic": "DOM events",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply DOM events within JavaScript.",
+      "explanation": "Connect DOM events to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does DOM events solve in production?",
+        "options": [
+          "Ignore DOM events and guess the output",
+          "Memorize syntax without testing DOM events",
+          "Use DOM events correctly and verify the result",
+          "Apply DOM events only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use DOM events correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DOM events; look at the key idea example and the simulation.",
+      "solution": "Connect DOM events to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 75,
+      "title": "Spot the Async and await mistake",
+      "type": "bug hunt",
+      "topic": "Async and await",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Async and await within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with Async and await. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Async and await example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Async and await example?",
+        "options": [
+          "Use Async and await correctly and verify the result",
+          "Ignore Async and await and guess the output",
+          "Memorize syntax without testing Async and await",
+          "Apply Async and await only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Async and await correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Async and await; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Async and await. Classic pitfall: Forgetting to close or nest tags correctly. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 76,
+      "title": "Practice: Basics to advanced",
+      "type": "practice",
+      "topic": "Basics to advanced",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Basics to advanced within JavaScript.",
+      "explanation": "Solve a hands-on task using Basics to advanced and check your understanding. Apply Basics to advanced to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Basics to advanced example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Basics to advanced?",
+        "options": [
+          "Ignore Basics to advanced and guess the output",
+          "Memorize syntax without testing Basics to advanced",
+          "Use Basics to advanced correctly and verify the result",
+          "Apply Basics to advanced only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Basics to advanced correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Basics to advanced; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Basics to advanced and check your understanding. Apply Basics to advanced to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 77,
+      "title": "DOM checkpoint",
+      "type": "quiz",
+      "topic": "DOM",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply DOM within JavaScript.",
+      "explanation": "Confirm you understand DOM before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes DOM?",
+        "options": [
+          "DOM: The language that makes web pages interactive and runs on servers too",
+          "Ignore DOM and guess the output",
+          "Memorize syntax without testing DOM",
+          "Apply DOM only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "DOM: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on DOM; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand DOM before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 78,
+      "title": "Meet events",
+      "type": "video",
+      "topic": "events",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply events within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of events. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe events?",
+        "options": [
+          "Ignore events and guess the output",
+          "Memorize syntax without testing events",
+          "Apply events only on desktop devices",
+          "events: The language that makes web pages interactive and runs on servers too"
+        ],
+        "answer": 3,
+        "why": "events: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on events; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of events. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 79,
+      "title": "See async work",
+      "type": "simulation",
+      "topic": "async",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply async within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe async step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the async example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using async?",
+        "options": [
+          "Ignore async and guess the output",
+          "Use async correctly and verify the result",
+          "Memorize syntax without testing async",
+          "Apply async only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use async correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on async; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe async step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 80,
+      "title": "Your first ES6+ example",
+      "type": "live example",
+      "topic": "ES6+",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply ES6+ within JavaScript.",
+      "explanation": "Run and edit a real example of ES6+ in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the ES6+ example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the ES6+ result?",
+        "options": [
+          "Ignore ES6+ and guess the output",
+          "Memorize syntax without testing ES6+",
+          "Apply ES6+ only on desktop devices",
+          "Use ES6+ correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use ES6+ correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ES6+; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of ES6+ in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 81,
+      "title": "modules in the real world",
+      "type": "real world",
+      "topic": "modules",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply modules within JavaScript.",
+      "explanation": "Connect modules to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the modules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is modules commonly used?",
+        "options": [
+          "Ignore modules and guess the output",
+          "Use modules correctly and verify the result",
+          "Memorize syntax without testing modules",
+          "Apply modules only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use modules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modules; look at the key idea example and the simulation.",
+      "solution": "Connect modules to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 82,
+      "title": "Spot the APIs mistake",
+      "type": "bug hunt",
+      "topic": "APIs",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply APIs within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with APIs. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this APIs mistake?",
+        "options": [
+          "Ignore APIs and guess the output",
+          "Memorize syntax without testing APIs",
+          "Apply APIs only on desktop devices",
+          "Use APIs correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use APIs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on APIs; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with APIs. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 83,
+      "title": "Practice: storage",
+      "type": "practice",
+      "topic": "storage",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply storage within JavaScript.",
+      "explanation": "Solve a hands-on task using storage and check your understanding. Apply storage to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your storage solution?",
+        "options": [
+          "Ignore storage and guess the output",
+          "Use storage correctly and verify the result",
+          "Memorize syntax without testing storage",
+          "Apply storage only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use storage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using storage and check your understanding. Apply storage to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 84,
+      "title": "Variables and types checkpoint",
+      "type": "quiz",
+      "topic": "Variables and types",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Variables and types within JavaScript.",
+      "explanation": "Confirm you understand Variables and types before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Variables and types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Variables and types is true?",
+        "options": [
+          "Ignore Variables and types and guess the output",
+          "Memorize syntax without testing Variables and types",
+          "Apply Variables and types only on desktop devices",
+          "Variables and types: The language that makes web pages interactive and runs on servers too"
+        ],
+        "answer": 3,
+        "why": "Variables and types: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Variables and types; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Variables and types before moving on. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 22,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 85,
+      "title": "Meet Functions",
+      "type": "video",
+      "topic": "Functions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Functions within JavaScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Functions. The language that makes web pages interactive and runs on servers too.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Functions?",
+        "options": [
+          "Ignore Functions and guess the output",
+          "Memorize syntax without testing Functions",
+          "Functions: The language that makes web pages interactive and runs on servers too",
+          "Apply Functions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Functions: The language that makes web pages interactive and runs on servers too"
+      },
+      "hint": "Re-read the lesson on Functions; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Functions. The language that makes web pages interactive and runs on servers too. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 86,
+      "title": "See Arrays and objects work",
+      "type": "simulation",
+      "topic": "Arrays and objects",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Arrays and objects within JavaScript.",
+      "explanation": "Interact with the visual simulation to observe Arrays and objects step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Arrays and objects example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Arrays and objects?",
+        "options": [
+          "Use Arrays and objects correctly and verify the result",
+          "Ignore Arrays and objects and guess the output",
+          "Memorize syntax without testing Arrays and objects",
+          "Apply Arrays and objects only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Arrays and objects correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays and objects; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Arrays and objects step by step. Open the Live JavaScript runner below and observe the behavior. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 87,
+      "title": "Your first Conditions example",
+      "type": "live example",
+      "topic": "Conditions",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Conditions within JavaScript.",
+      "explanation": "Run and edit a real example of Conditions in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Conditions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Conditions example produce?",
+        "options": [
+          "Ignore Conditions and guess the output",
+          "Memorize syntax without testing Conditions",
+          "Use Conditions correctly and verify the result",
+          "Apply Conditions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Conditions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Conditions; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Conditions in the live playground. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 88,
+      "title": "Loops in the real world",
+      "type": "real world",
+      "topic": "Loops",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Loops within JavaScript.",
+      "explanation": "Connect Loops to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Loops example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Loops?",
+        "options": [
+          "Use Loops correctly and verify the result",
+          "Ignore Loops and guess the output",
+          "Memorize syntax without testing Loops",
+          "Apply Loops only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Loops correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Loops; look at the key idea example and the simulation.",
+      "solution": "Connect Loops to how real engineering teams use it in production. Button clicks, live search, animations, and API calls are all JavaScript. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 89,
+      "title": "Spot the DOM events mistake",
+      "type": "bug hunt",
+      "topic": "DOM events",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply DOM events within JavaScript.",
+      "explanation": "Find and fix a classic mistake developers make with DOM events. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the DOM events example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles DOM events?",
+        "options": [
+          "Ignore DOM events and guess the output",
+          "Memorize syntax without testing DOM events",
+          "Use DOM events correctly and verify the result",
+          "Apply DOM events only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use DOM events correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DOM events; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with DOM events. Classic pitfall: Ignoring mobile viewport and relative units. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 90,
+      "title": "Practice: Async and await",
+      "type": "practice",
+      "topic": "Async and await",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Async and await within JavaScript.",
+      "explanation": "Solve a hands-on task using Async and await and check your understanding. Apply Async and await to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);"
+      },
+      "task": "Try the Async and await example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Async and await task?",
+        "options": [
+          "Use Async and await correctly and verify the result",
+          "Ignore Async and await and guess the output",
+          "Memorize syntax without testing Async and await",
+          "Apply Async and await only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Async and await correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Async and await; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Async and await and check your understanding. Apply Async and await to a small, concrete problem and verify the result. const name = 'NEXORA';\nconsole.log(`Hello, ${name}!`);",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of APIs?",
+      "options": [
+        "Ignore APIs and guess the output",
+        "Memorize syntax without testing APIs",
+        "APIs: The language that makes web pages interactive and runs on servers too",
+        "Apply APIs only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "APIs: The language that makes web pages interactive and runs on servers too"
+    },
+    {
+      "question": "Which best describes DOM events?",
+      "options": [
+        "Ignore DOM events and guess the output",
+        "DOM events: The language that makes web pages interactive and runs on servers too",
+        "Memorize syntax without testing DOM events",
+        "Apply DOM events only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "DOM events: The language that makes web pages interactive and runs on servers too"
+    },
+    {
+      "question": "Which statement about modules is true?",
+      "options": [
+        "modules: The language that makes web pages interactive and runs on servers too",
+        "Ignore modules and guess the output",
+        "Memorize syntax without testing modules",
+        "Apply modules only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "modules: The language that makes web pages interactive and runs on servers too"
+    },
+    {
+      "question": "What is a key property of Loops?",
+      "options": [
+        "Ignore Loops and guess the output",
+        "Memorize syntax without testing Loops",
+        "Apply Loops only on desktop devices",
+        "Loops: The language that makes web pages interactive and runs on servers too"
+      ],
+      "answer": 3,
+      "why": "Loops: The language that makes web pages interactive and runs on servers too"
+    },
+    {
+      "question": "Which best describes ES6+?",
+      "options": [
+        "Ignore ES6+ and guess the output",
+        "Memorize syntax without testing ES6+",
+        "ES6+: The language that makes web pages interactive and runs on servers too",
+        "Apply ES6+ only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "ES6+: The language that makes web pages interactive and runs on servers too"
+    },
+    {
+      "question": "Which statement about Conditions is true?",
+      "options": [
+        "Ignore Conditions and guess the output",
+        "Conditions: The language that makes web pages interactive and runs on servers too",
+        "Memorize syntax without testing Conditions",
+        "Apply Conditions only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Conditions: The language that makes web pages interactive and runs on servers too"
+    },
+    {
+      "question": "What is a key property of async?",
+      "options": [
+        "async: The language that makes web pages interactive and runs on servers too",
+        "Ignore async and guess the output",
+        "Memorize syntax without testing async",
+        "Apply async only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "async: The language that makes web pages interactive and runs on servers too"
+    },
+    {
+      "question": "Which best describes Arrays and objects?",
+      "options": [
+        "Ignore Arrays and objects and guess the output",
+        "Memorize syntax without testing Arrays and objects",
+        "Apply Arrays and objects only on desktop devices",
+        "Arrays and objects: The language that makes web pages interactive and runs on servers too"
+      ],
+      "answer": 3,
+      "why": "Arrays and objects: The language that makes web pages interactive and runs on servers too"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 89, AWS Basics. Amazon's cloud platform: compute, storage, databases, and IAM.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: EC2, S3, and Lambda are the building blocks of countless production systems.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: EC2, S3, Lambda, IAM concepts, IAM, VPC, RDS.
+
+00:00:15.000 --> 00:00:20.000
+Here is AWS Basics in action. aws s3 cp ./dist/ s3://my-bucket/ --recursive
+
+00:00:20.000 --> 00:00:25.000
+Container & image layer flow. After you complete AWS Basics, install the next concept: nexora install firebase

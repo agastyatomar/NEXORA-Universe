@@ -1,0 +1,5 @@
+Concept 50, Redis. In-memory key-value store for caching, queues, and rate limits.
+Why it matters: High-traffic apps cache hot queries in Redis to keep databases fast.
+You'll learn: Keys, caching, TTL, pub/sub basics, Key-value, Caching patterns, Pub/Sub.
+Here is Redis in action. SET session:42 'data' EX 3600
+Stack, heap & pointer visualizer. After you complete Redis, install the next concept: nexora install accessibility

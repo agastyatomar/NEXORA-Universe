@@ -1,0 +1,5 @@
+Concept 103, WebGL/Three.js Basics. GPU-accelerated 3D rendering in the browser via WebGL/Three.js.
+Why it matters: 3D configurators, maps, and games render meshes with shaders.
+You'll learn: 3D concepts, scenes, meshes, 3D coordinates, Cameras, Materials, Lights.
+Here is WebGL/Three.js Basics in action. scene + camera + mesh + renderer.render()
+Complexity / metrics chart. After you complete WebGL/Three.js Basics, install the next concept: nexora install shaders

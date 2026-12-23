@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 104, Shaders Basics. Small GPU programs that decide pixel color and effects.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Post-processing, water, and lighting effects run in fragment shaders.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: GPU pipeline intuition, GPU pipeline, Vertex shader, Fragment shader, Uniforms, Math for shaders.
+
+00:00:15.000 --> 00:00:20.000
+Here is Shaders Basics in action. gl_FragColor = vec4(color, 1.0);
+
+00:00:20.000 --> 00:00:25.000
+Complexity / metrics chart. After you complete Shaders Basics, install the next concept: nexora install assembly

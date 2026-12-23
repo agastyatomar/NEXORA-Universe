@@ -1,0 +1,446 @@
+{
+  "id": "api-design",
+  "seq": 100,
+  "phase": 4,
+  "name": "API Design",
+  "category": "Software Engineering",
+  "priority": "P2",
+  "plannedLevels": 10,
+  "nextId": "discrete-math",
+  "nextName": "Discrete Math Basics",
+  "summary": "Design clear, stable, well-documented interfaces for other developers.",
+  "whyItMatters": "Good APIs use predictable resources, versioning, and helpful error shapes.",
+  "tagline": "Design clear, stable, well-documented interfaces for other developers.",
+  "topics": [
+    "REST principles",
+    "versioning",
+    "errors",
+    "docs",
+    "Resources",
+    "Pagination",
+    "Idempotency"
+  ],
+  "objectives": [
+    "Understand REST principles",
+    "Understand versioning",
+    "Understand errors",
+    "Understand docs",
+    "Understand Resources",
+    "Understand Pagination"
+  ],
+  "prerequisites": [
+    "System Design Basics"
+  ],
+  "codeExample": "GET /v1/users/42 → { id, name } · 404 { error }",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/api-design.mp4",
+    "poster": "./media/posters/api-design.png",
+    "captions": "./media/captions/api-design.vtt",
+    "scriptFile": "./media/scripts/api-design.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #100  ·  PHASE 4 · PROFESSIONAL",
+        "title": "API Design",
+        "body": "Design clear, stable, well-documented interfaces for other developers.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use API Design",
+        "body": "Good APIs use predictable resources, versioning, and helpful error shapes.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "REST principles",
+          "versioning",
+          "errors",
+          "docs",
+          "Resources",
+          "Pagination",
+          "Idempotency"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "API Design in action",
+        "body": "GET /v1/users/42 → { id, name } · 404 { error }",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete API Design, install the next concept:",
+        "foot": "nexora install discrete-math"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 100, API Design. Design clear, stable, well-documented interfaces for other developers."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Good APIs use predictable resources, versioning, and helpful error shapes."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: REST principles, versioning, errors, docs, Resources, Pagination, Idempotency."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is API Design in action. GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete API Design, install the next concept: nexora install discrete-math"
+      }
+    ],
+    "script": "Concept 100, API Design. Design clear, stable, well-documented interfaces for other developers.\nWhy it matters: Good APIs use predictable resources, versioning, and helpful error shapes.\nYou'll learn: REST principles, versioning, errors, docs, Resources, Pagination, Idempotency.\nHere is API Design in action. GET /v1/users/42 → { id, name } · 404 { error }\nLive web request: Browser → DNS → Server. After you complete API Design, install the next concept: nexora install discrete-math"
+  },
+  "research": [
+    {
+      "title": "Martin Fowler — Refactoring",
+      "url": "https://refactoring.com/",
+      "note": "Canonical reference for API Design"
+    },
+    {
+      "title": "Google Engineering Practices",
+      "url": "https://google.github.io/eng-practices/",
+      "note": "Canonical reference for API Design"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet REST principles",
+      "type": "video",
+      "topic": "REST principles",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply REST principles within API Design.",
+      "explanation": "Watch the focused concept lesson to build the mental model of REST principles. Design clear, stable, well-documented interfaces for other developers.",
+      "example": {
+        "lang": "text",
+        "code": "GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      "task": "Try the REST principles example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of REST principles?",
+        "options": [
+          "Ignore REST principles and guess the output",
+          "REST principles: Design clear, stable, well-documented interfaces for other developers",
+          "Memorize syntax without testing REST principles",
+          "Apply REST principles only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "REST principles: Design clear, stable, well-documented interfaces for other developers"
+      },
+      "hint": "Re-read the lesson on REST principles; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of REST principles. Design clear, stable, well-documented interfaces for other developers. GET /v1/users/42 → { id, name } · 404 { error }",
+      "xp": 10,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 2,
+      "title": "See versioning work",
+      "type": "simulation",
+      "topic": "versioning",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply versioning within API Design.",
+      "explanation": "Interact with the visual simulation to observe versioning step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      "task": "Try the versioning example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust versioning?",
+        "options": [
+          "Ignore versioning and guess the output",
+          "Memorize syntax without testing versioning",
+          "Apply versioning only on desktop devices",
+          "Use versioning correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use versioning correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on versioning; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe versioning step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. GET /v1/users/42 → { id, name } · 404 { error }",
+      "xp": 12,
+      "commonMistake": "Coupling modules tightly"
+    },
+    {
+      "num": 3,
+      "title": "Your first errors example",
+      "type": "live example",
+      "topic": "errors",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply errors within API Design.",
+      "explanation": "Run and edit a real example of errors in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      "task": "Try the errors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the errors example produce?",
+        "options": [
+          "Ignore errors and guess the output",
+          "Use errors correctly and verify the result",
+          "Memorize syntax without testing errors",
+          "Apply errors only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use errors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on errors; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of errors in the live playground. GET /v1/users/42 → { id, name } · 404 { error }",
+      "xp": 14,
+      "commonMistake": "Writing clever code instead of readable code"
+    },
+    {
+      "num": 4,
+      "title": "docs in the real world",
+      "type": "real world",
+      "topic": "docs",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply docs within API Design.",
+      "explanation": "Connect docs to how real engineering teams use it in production. Good APIs use predictable resources, versioning, and helpful error shapes.",
+      "example": {
+        "lang": "text",
+        "code": "GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      "task": "Try the docs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on docs?",
+        "options": [
+          "Ignore docs and guess the output",
+          "Memorize syntax without testing docs",
+          "Apply docs only on desktop devices",
+          "Use docs correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use docs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on docs; look at the key idea example and the simulation.",
+      "solution": "Connect docs to how real engineering teams use it in production. Good APIs use predictable resources, versioning, and helpful error shapes. GET /v1/users/42 → { id, name } · 404 { error }",
+      "xp": 16,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Resources mistake",
+      "type": "bug hunt",
+      "topic": "Resources",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Resources within API Design.",
+      "explanation": "Find and fix a classic mistake developers make with Resources. Classic pitfall: Coupling modules tightly.",
+      "example": {
+        "lang": "text",
+        "code": "GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      "task": "Try the Resources example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Resources?",
+        "options": [
+          "Ignore Resources and guess the output",
+          "Use Resources correctly and verify the result",
+          "Memorize syntax without testing Resources",
+          "Apply Resources only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Resources correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Resources; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Resources. Classic pitfall: Coupling modules tightly. GET /v1/users/42 → { id, name } · 404 { error }",
+      "xp": 18,
+      "commonMistake": "Coupling modules tightly"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Pagination",
+      "type": "practice",
+      "topic": "Pagination",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Pagination within API Design.",
+      "explanation": "Solve a hands-on task using Pagination and check your understanding. Apply Pagination to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      "task": "Try the Pagination example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Pagination task?",
+        "options": [
+          "Ignore Pagination and guess the output",
+          "Memorize syntax without testing Pagination",
+          "Apply Pagination only on desktop devices",
+          "Use Pagination correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Pagination correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pagination; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Pagination and check your understanding. Apply Pagination to a small, concrete problem and verify the result. GET /v1/users/42 → { id, name } · 404 { error }",
+      "xp": 20,
+      "commonMistake": "Writing clever code instead of readable code"
+    },
+    {
+      "num": 7,
+      "title": "Idempotency checkpoint",
+      "type": "quiz",
+      "topic": "Idempotency",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Idempotency within API Design.",
+      "explanation": "Confirm you understand Idempotency before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      "task": "Try the Idempotency example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Idempotency?",
+        "options": [
+          "Ignore Idempotency and guess the output",
+          "Idempotency: Design clear, stable, well-documented interfaces for other developers",
+          "Memorize syntax without testing Idempotency",
+          "Apply Idempotency only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Idempotency: Design clear, stable, well-documented interfaces for other developers"
+      },
+      "hint": "Re-read the lesson on Idempotency; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Idempotency before moving on. GET /v1/users/42 → { id, name } · 404 { error }",
+      "xp": 22,
+      "commonMistake": "Skipping tests for edge cases"
+    },
+    {
+      "num": 8,
+      "title": "Meet REST principles",
+      "type": "video",
+      "topic": "REST principles",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply REST principles within API Design.",
+      "explanation": "Watch the focused concept lesson to build the mental model of REST principles. Design clear, stable, well-documented interfaces for other developers.",
+      "example": {
+        "lang": "text",
+        "code": "GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      "task": "Try the REST principles example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use REST principles?",
+        "options": [
+          "REST principles: Design clear, stable, well-documented interfaces for other developers",
+          "Ignore REST principles and guess the output",
+          "Memorize syntax without testing REST principles",
+          "Apply REST principles only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "REST principles: Design clear, stable, well-documented interfaces for other developers"
+      },
+      "hint": "Re-read the lesson on REST principles; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of REST principles. Design clear, stable, well-documented interfaces for other developers. GET /v1/users/42 → { id, name } · 404 { error }",
+      "xp": 10,
+      "commonMistake": "Coupling modules tightly"
+    },
+    {
+      "num": 9,
+      "title": "See versioning work",
+      "type": "simulation",
+      "topic": "versioning",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply versioning within API Design.",
+      "explanation": "Interact with the visual simulation to observe versioning step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      "task": "Try the versioning example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the versioning simulation demonstrate?",
+        "options": [
+          "Ignore versioning and guess the output",
+          "Memorize syntax without testing versioning",
+          "Use versioning correctly and verify the result",
+          "Apply versioning only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use versioning correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on versioning; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe versioning step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. GET /v1/users/42 → { id, name } · 404 { error }",
+      "xp": 12,
+      "commonMistake": "Writing clever code instead of readable code"
+    },
+    {
+      "num": 10,
+      "title": "Your first errors example",
+      "type": "live example",
+      "topic": "errors",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply errors within API Design.",
+      "explanation": "Run and edit a real example of errors in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "GET /v1/users/42 → { id, name } · 404 { error }"
+      },
+      "task": "Try the errors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements errors?",
+        "options": [
+          "Use errors correctly and verify the result",
+          "Ignore errors and guess the output",
+          "Memorize syntax without testing errors",
+          "Apply errors only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use errors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on errors; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of errors in the live playground. GET /v1/users/42 → { id, name } · 404 { error }",
+      "xp": 14,
+      "commonMistake": "Skipping tests for edge cases"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Idempotency?",
+      "options": [
+        "Ignore Idempotency and guess the output",
+        "Idempotency: Design clear, stable, well-documented interfaces for other developers",
+        "Memorize syntax without testing Idempotency",
+        "Apply Idempotency only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Idempotency: Design clear, stable, well-documented interfaces for other developers"
+    }
+  ]
+}

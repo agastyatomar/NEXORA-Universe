@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 75, Angular. Full-featured TypeScript framework with DI and RxJS.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Large enterprise dashboards use Angular's structured modules.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Components, modules, services, DI, Rx basics, templates, Services and DI.
+
+00:00:15.000 --> 00:00:20.000
+Here is Angular in action. @Component({selector:'app-root', template:'<h1>Hi</h1>'})
+
+00:00:20.000 --> 00:00:25.000
+Live HTML/DOM preview. After you complete Angular, install the next concept: nexora install svelte

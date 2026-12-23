@@ -1,0 +1,914 @@
+{
+  "id": "docker",
+  "seq": 41,
+  "phase": 3,
+  "name": "Docker",
+  "category": "DevOps",
+  "priority": "P1",
+  "plannedLevels": 25,
+  "nextId": "cicd",
+  "nextName": "CI/CD",
+  "summary": "Package an app with its environment into portable containers.",
+  "whyItMatters": "'Works on my machine' becomes 'works in this image' everywhere.",
+  "tagline": "Package an app with its environment into portable containers.",
+  "topics": [
+    "Images",
+    "containers",
+    "Dockerfile",
+    "compose",
+    "Images and layers",
+    "Volumes",
+    "Networks",
+    "Docker Compose"
+  ],
+  "objectives": [
+    "Understand Images",
+    "Understand containers",
+    "Understand Dockerfile",
+    "Understand compose",
+    "Understand Images and layers",
+    "Understand Volumes"
+  ],
+  "prerequisites": [
+    "Bash Scripting"
+  ],
+  "codeExample": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+  "simulation": {
+    "type": "containers",
+    "title": "Container & image layer flow"
+  },
+  "video": {
+    "file": "./media/videos/docker.mp4",
+    "poster": "./media/posters/docker.png",
+    "captions": "./media/captions/docker.vtt",
+    "scriptFile": "./media/scripts/docker.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #41  ·  PHASE 3 · ADVANCED",
+        "title": "Docker",
+        "body": "Package an app with its environment into portable containers.",
+        "foot": "25 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Docker",
+        "body": "'Works on my machine' becomes 'works in this image' everywhere.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Images",
+          "containers",
+          "Dockerfile",
+          "compose",
+          "Images and layers",
+          "Volumes",
+          "Networks"
+        ],
+        "foot": "Study one concept at a time · 25 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Docker in action",
+        "body": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Container & image layer flow",
+        "body": "After you complete Docker, install the next concept:",
+        "foot": "nexora install cicd"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 41, Docker. Package an app with its environment into portable containers."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: 'Works on my machine' becomes 'works in this image' everywhere."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Images, containers, Dockerfile, compose, Images and layers, Volumes, Networks."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Docker in action. FROM python:3.12, COPY . /app, CMD [\"python\", \"app.py\"]"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Container & image layer flow. After you complete Docker, install the next concept: nexora install cicd"
+      }
+    ],
+    "script": "Concept 41, Docker. Package an app with its environment into portable containers.\nWhy it matters: 'Works on my machine' becomes 'works in this image' everywhere.\nYou'll learn: Images, containers, Dockerfile, compose, Images and layers, Volumes, Networks.\nHere is Docker in action. FROM python:3.12, COPY . /app, CMD [\"python\", \"app.py\"]\nContainer & image layer flow. After you complete Docker, install the next concept: nexora install cicd"
+  },
+  "research": [
+    {
+      "title": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/",
+      "note": "Canonical reference for Docker"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Images",
+      "type": "video",
+      "topic": "Images",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Images within Docker.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Images. Package an app with its environment into portable containers.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Images example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Images?",
+        "options": [
+          "Ignore Images and guess the output",
+          "Memorize syntax without testing Images",
+          "Images: Package an app with its environment into portable containers",
+          "Apply Images only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Images: Package an app with its environment into portable containers"
+      },
+      "hint": "Re-read the lesson on Images; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Images. Package an app with its environment into portable containers. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 2,
+      "title": "See containers work",
+      "type": "simulation",
+      "topic": "containers",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply containers within Docker.",
+      "explanation": "Interact with the visual simulation to observe containers step by step. Open the Container & image layer flow below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the containers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust containers?",
+        "options": [
+          "Use containers correctly and verify the result",
+          "Ignore containers and guess the output",
+          "Memorize syntax without testing containers",
+          "Apply containers only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use containers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on containers; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe containers step by step. Open the Container & image layer flow below and observe the behavior. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 3,
+      "title": "Your first Dockerfile example",
+      "type": "live example",
+      "topic": "Dockerfile",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Dockerfile within Docker.",
+      "explanation": "Run and edit a real example of Dockerfile in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Dockerfile example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Dockerfile example produce?",
+        "options": [
+          "Ignore Dockerfile and guess the output",
+          "Memorize syntax without testing Dockerfile",
+          "Use Dockerfile correctly and verify the result",
+          "Apply Dockerfile only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Dockerfile correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Dockerfile; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Dockerfile in the live playground. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 4,
+      "title": "compose in the real world",
+      "type": "real world",
+      "topic": "compose",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply compose within Docker.",
+      "explanation": "Connect compose to how real engineering teams use it in production. 'Works on my machine' becomes 'works in this image' everywhere.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the compose example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on compose?",
+        "options": [
+          "Use compose correctly and verify the result",
+          "Ignore compose and guess the output",
+          "Memorize syntax without testing compose",
+          "Apply compose only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use compose correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on compose; look at the key idea example and the simulation.",
+      "solution": "Connect compose to how real engineering teams use it in production. 'Works on my machine' becomes 'works in this image' everywhere. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Images and layers mistake",
+      "type": "bug hunt",
+      "topic": "Images and layers",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Images and layers within Docker.",
+      "explanation": "Find and fix a classic mistake developers make with Images and layers. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Images and layers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Images and layers?",
+        "options": [
+          "Ignore Images and layers and guess the output",
+          "Memorize syntax without testing Images and layers",
+          "Use Images and layers correctly and verify the result",
+          "Apply Images and layers only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Images and layers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Images and layers; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Images and layers. Classic pitfall: Not pinning dependency versions. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Volumes",
+      "type": "practice",
+      "topic": "Volumes",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Volumes within Docker.",
+      "explanation": "Solve a hands-on task using Volumes and check your understanding. Apply Volumes to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Volumes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Volumes task?",
+        "options": [
+          "Use Volumes correctly and verify the result",
+          "Ignore Volumes and guess the output",
+          "Memorize syntax without testing Volumes",
+          "Apply Volumes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Volumes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Volumes; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Volumes and check your understanding. Apply Volumes to a small, concrete problem and verify the result. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 7,
+      "title": "Networks checkpoint",
+      "type": "quiz",
+      "topic": "Networks",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Networks within Docker.",
+      "explanation": "Confirm you understand Networks before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Networks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Networks?",
+        "options": [
+          "Ignore Networks and guess the output",
+          "Memorize syntax without testing Networks",
+          "Networks: Package an app with its environment into portable containers",
+          "Apply Networks only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Networks: Package an app with its environment into portable containers"
+      },
+      "hint": "Re-read the lesson on Networks; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Networks before moving on. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 8,
+      "title": "Meet Docker Compose",
+      "type": "video",
+      "topic": "Docker Compose",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Docker Compose within Docker.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Docker Compose. Package an app with its environment into portable containers.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Docker Compose example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Docker Compose?",
+        "options": [
+          "Ignore Docker Compose and guess the output",
+          "Docker Compose: Package an app with its environment into portable containers",
+          "Memorize syntax without testing Docker Compose",
+          "Apply Docker Compose only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Docker Compose: Package an app with its environment into portable containers"
+      },
+      "hint": "Re-read the lesson on Docker Compose; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Docker Compose. Package an app with its environment into portable containers. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 9,
+      "title": "See Images work",
+      "type": "simulation",
+      "topic": "Images",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Images within Docker.",
+      "explanation": "Interact with the visual simulation to observe Images step by step. Open the Container & image layer flow below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Images example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Images simulation demonstrate?",
+        "options": [
+          "Ignore Images and guess the output",
+          "Memorize syntax without testing Images",
+          "Apply Images only on desktop devices",
+          "Use Images correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Images correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Images; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Images step by step. Open the Container & image layer flow below and observe the behavior. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 12,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 10,
+      "title": "Your first containers example",
+      "type": "live example",
+      "topic": "containers",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply containers within Docker.",
+      "explanation": "Run and edit a real example of containers in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the containers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements containers?",
+        "options": [
+          "Ignore containers and guess the output",
+          "Use containers correctly and verify the result",
+          "Memorize syntax without testing containers",
+          "Apply containers only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use containers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on containers; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of containers in the live playground. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 14,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 11,
+      "title": "Dockerfile in the real world",
+      "type": "real world",
+      "topic": "Dockerfile",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Dockerfile within Docker.",
+      "explanation": "Connect Dockerfile to how real engineering teams use it in production. 'Works on my machine' becomes 'works in this image' everywhere.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Dockerfile example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Dockerfile solve in production?",
+        "options": [
+          "Ignore Dockerfile and guess the output",
+          "Memorize syntax without testing Dockerfile",
+          "Apply Dockerfile only on desktop devices",
+          "Use Dockerfile correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Dockerfile correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Dockerfile; look at the key idea example and the simulation.",
+      "solution": "Connect Dockerfile to how real engineering teams use it in production. 'Works on my machine' becomes 'works in this image' everywhere. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 16,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 12,
+      "title": "Spot the compose mistake",
+      "type": "bug hunt",
+      "topic": "compose",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply compose within Docker.",
+      "explanation": "Find and fix a classic mistake developers make with compose. Classic pitfall: Committing secrets to the repository.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the compose example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the compose example?",
+        "options": [
+          "Ignore compose and guess the output",
+          "Use compose correctly and verify the result",
+          "Memorize syntax without testing compose",
+          "Apply compose only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use compose correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on compose; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with compose. Classic pitfall: Committing secrets to the repository. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 18,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Images and layers",
+      "type": "practice",
+      "topic": "Images and layers",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Images and layers within Docker.",
+      "explanation": "Solve a hands-on task using Images and layers and check your understanding. Apply Images and layers to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Images and layers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Images and layers?",
+        "options": [
+          "Ignore Images and layers and guess the output",
+          "Memorize syntax without testing Images and layers",
+          "Apply Images and layers only on desktop devices",
+          "Use Images and layers correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Images and layers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Images and layers; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Images and layers and check your understanding. Apply Images and layers to a small, concrete problem and verify the result. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 20,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 14,
+      "title": "Volumes checkpoint",
+      "type": "quiz",
+      "topic": "Volumes",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Volumes within Docker.",
+      "explanation": "Confirm you understand Volumes before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Volumes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Volumes?",
+        "options": [
+          "Ignore Volumes and guess the output",
+          "Volumes: Package an app with its environment into portable containers",
+          "Memorize syntax without testing Volumes",
+          "Apply Volumes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Volumes: Package an app with its environment into portable containers"
+      },
+      "hint": "Re-read the lesson on Volumes; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Volumes before moving on. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 22,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 15,
+      "title": "Meet Networks",
+      "type": "video",
+      "topic": "Networks",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Networks within Docker.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Networks. Package an app with its environment into portable containers.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Networks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Networks?",
+        "options": [
+          "Networks: Package an app with its environment into portable containers",
+          "Ignore Networks and guess the output",
+          "Memorize syntax without testing Networks",
+          "Apply Networks only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Networks: Package an app with its environment into portable containers"
+      },
+      "hint": "Re-read the lesson on Networks; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Networks. Package an app with its environment into portable containers. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 10,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 16,
+      "title": "See Docker Compose work",
+      "type": "simulation",
+      "topic": "Docker Compose",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Docker Compose within Docker.",
+      "explanation": "Interact with the visual simulation to observe Docker Compose step by step. Open the Container & image layer flow below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Docker Compose example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Docker Compose?",
+        "options": [
+          "Ignore Docker Compose and guess the output",
+          "Memorize syntax without testing Docker Compose",
+          "Use Docker Compose correctly and verify the result",
+          "Apply Docker Compose only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Docker Compose correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Docker Compose; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Docker Compose step by step. Open the Container & image layer flow below and observe the behavior. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 12,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 17,
+      "title": "Your first Images example",
+      "type": "live example",
+      "topic": "Images",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Images within Docker.",
+      "explanation": "Run and edit a real example of Images in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Images example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Images result?",
+        "options": [
+          "Use Images correctly and verify the result",
+          "Ignore Images and guess the output",
+          "Memorize syntax without testing Images",
+          "Apply Images only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Images correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Images; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Images in the live playground. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 14,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 18,
+      "title": "containers in the real world",
+      "type": "real world",
+      "topic": "containers",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply containers within Docker.",
+      "explanation": "Connect containers to how real engineering teams use it in production. 'Works on my machine' becomes 'works in this image' everywhere.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the containers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is containers commonly used?",
+        "options": [
+          "Ignore containers and guess the output",
+          "Memorize syntax without testing containers",
+          "Use containers correctly and verify the result",
+          "Apply containers only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use containers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on containers; look at the key idea example and the simulation.",
+      "solution": "Connect containers to how real engineering teams use it in production. 'Works on my machine' becomes 'works in this image' everywhere. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 16,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Dockerfile mistake",
+      "type": "bug hunt",
+      "topic": "Dockerfile",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Dockerfile within Docker.",
+      "explanation": "Find and fix a classic mistake developers make with Dockerfile. Classic pitfall: Building different images for dev and prod.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Dockerfile example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Dockerfile mistake?",
+        "options": [
+          "Use Dockerfile correctly and verify the result",
+          "Ignore Dockerfile and guess the output",
+          "Memorize syntax without testing Dockerfile",
+          "Apply Dockerfile only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Dockerfile correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Dockerfile; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Dockerfile. Classic pitfall: Building different images for dev and prod. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 18,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 20,
+      "title": "Practice: compose",
+      "type": "practice",
+      "topic": "compose",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply compose within Docker.",
+      "explanation": "Solve a hands-on task using compose and check your understanding. Apply compose to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the compose example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your compose solution?",
+        "options": [
+          "Ignore compose and guess the output",
+          "Memorize syntax without testing compose",
+          "Use compose correctly and verify the result",
+          "Apply compose only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use compose correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on compose; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using compose and check your understanding. Apply compose to a small, concrete problem and verify the result. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 20,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 21,
+      "title": "Images and layers checkpoint",
+      "type": "quiz",
+      "topic": "Images and layers",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Images and layers within Docker.",
+      "explanation": "Confirm you understand Images and layers before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Images and layers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Images and layers is true?",
+        "options": [
+          "Images and layers: Package an app with its environment into portable containers",
+          "Ignore Images and layers and guess the output",
+          "Memorize syntax without testing Images and layers",
+          "Apply Images and layers only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Images and layers: Package an app with its environment into portable containers"
+      },
+      "hint": "Re-read the lesson on Images and layers; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Images and layers before moving on. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 22,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 22,
+      "title": "Meet Volumes",
+      "type": "video",
+      "topic": "Volumes",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Volumes within Docker.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Volumes. Package an app with its environment into portable containers.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Volumes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Volumes?",
+        "options": [
+          "Ignore Volumes and guess the output",
+          "Memorize syntax without testing Volumes",
+          "Apply Volumes only on desktop devices",
+          "Volumes: Package an app with its environment into portable containers"
+        ],
+        "answer": 3,
+        "why": "Volumes: Package an app with its environment into portable containers"
+      },
+      "hint": "Re-read the lesson on Volumes; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Volumes. Package an app with its environment into portable containers. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 23,
+      "title": "See Networks work",
+      "type": "simulation",
+      "topic": "Networks",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Networks within Docker.",
+      "explanation": "Interact with the visual simulation to observe Networks step by step. Open the Container & image layer flow below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Networks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Networks?",
+        "options": [
+          "Ignore Networks and guess the output",
+          "Use Networks correctly and verify the result",
+          "Memorize syntax without testing Networks",
+          "Apply Networks only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Networks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Networks; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Networks step by step. Open the Container & image layer flow below and observe the behavior. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 24,
+      "title": "Your first Docker Compose example",
+      "type": "live example",
+      "topic": "Docker Compose",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Docker Compose within Docker.",
+      "explanation": "Run and edit a real example of Docker Compose in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Docker Compose example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Docker Compose example produce?",
+        "options": [
+          "Ignore Docker Compose and guess the output",
+          "Memorize syntax without testing Docker Compose",
+          "Apply Docker Compose only on desktop devices",
+          "Use Docker Compose correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Docker Compose correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Docker Compose; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Docker Compose in the live playground. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 25,
+      "title": "Images in the real world",
+      "type": "real world",
+      "topic": "Images",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Images within Docker.",
+      "explanation": "Connect Images to how real engineering teams use it in production. 'Works on my machine' becomes 'works in this image' everywhere.",
+      "example": {
+        "lang": "code",
+        "code": "FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]"
+      },
+      "task": "Try the Images example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Images?",
+        "options": [
+          "Ignore Images and guess the output",
+          "Use Images correctly and verify the result",
+          "Memorize syntax without testing Images",
+          "Apply Images only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Images correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Images; look at the key idea example and the simulation.",
+      "solution": "Connect Images to how real engineering teams use it in production. 'Works on my machine' becomes 'works in this image' everywhere. FROM python:3.12\nCOPY . /app\nCMD [\"python\", \"app.py\"]",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Networks?",
+      "options": [
+        "Ignore Networks and guess the output",
+        "Memorize syntax without testing Networks",
+        "Networks: Package an app with its environment into portable containers",
+        "Apply Networks only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Networks: Package an app with its environment into portable containers"
+    },
+    {
+      "question": "Which best describes Volumes?",
+      "options": [
+        "Ignore Volumes and guess the output",
+        "Volumes: Package an app with its environment into portable containers",
+        "Memorize syntax without testing Volumes",
+        "Apply Volumes only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Volumes: Package an app with its environment into portable containers"
+    },
+    {
+      "question": "Which statement about Images and layers is true?",
+      "options": [
+        "Images and layers: Package an app with its environment into portable containers",
+        "Ignore Images and layers and guess the output",
+        "Memorize syntax without testing Images and layers",
+        "Apply Images and layers only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Images and layers: Package an app with its environment into portable containers"
+    }
+  ]
+}

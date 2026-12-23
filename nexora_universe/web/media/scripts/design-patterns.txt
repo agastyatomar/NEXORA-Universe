@@ -1,0 +1,5 @@
+Concept 98, Software Design Patterns. Reusable solutions to recurring software design problems.
+Why it matters: Singletons, factories, and observers appear in nearly every large codebase.
+You'll learn: Singleton, factory, observer, strategy, etc., Adapter, Repository.
+Here is Software Design Patterns in action. observer.subscribe(listener); observer.notify(event);
+Structured data inspector. After you complete Software Design Patterns, install the next concept: nexora install system-design

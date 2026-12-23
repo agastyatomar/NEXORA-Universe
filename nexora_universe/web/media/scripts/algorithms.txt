@@ -1,0 +1,5 @@
+Concept 26, Algorithms. Step-by-step procedures to solve problems efficiently.
+Why it matters: Search, sorting, routing, compression, and recommendations are algorithms.
+You'll learn: Sorting, searching, recursion, greedy, DP, graph algos, complexity.
+Here is Algorithms in action. [38,12,45,7].sort((a,b)=>a-b) // [7,12,38,45]
+Algorithm & sorting bar visualizer. After you complete Algorithms, install the next concept: nexora install big-o

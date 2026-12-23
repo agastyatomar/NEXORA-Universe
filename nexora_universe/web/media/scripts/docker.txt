@@ -1,0 +1,5 @@
+Concept 41, Docker. Package an app with its environment into portable containers.
+Why it matters: 'Works on my machine' becomes 'works in this image' everywhere.
+You'll learn: Images, containers, Dockerfile, compose, Images and layers, Volumes, Networks.
+Here is Docker in action. FROM python:3.12, COPY . /app, CMD ["python", "app.py"]
+Container & image layer flow. After you complete Docker, install the next concept: nexora install cicd

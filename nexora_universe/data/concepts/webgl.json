@@ -1,0 +1,608 @@
+{
+  "id": "webgl",
+  "seq": 103,
+  "phase": 4,
+  "name": "WebGL/Three.js Basics",
+  "category": "Game/Graphics",
+  "priority": "P3",
+  "plannedLevels": 15,
+  "nextId": "shaders",
+  "nextName": "Shaders Basics",
+  "summary": "GPU-accelerated 3D rendering in the browser via WebGL/Three.js.",
+  "whyItMatters": "3D configurators, maps, and games render meshes with shaders.",
+  "tagline": "GPU-accelerated 3D rendering in the browser via WebGL/Three.js.",
+  "topics": [
+    "3D concepts",
+    "scenes",
+    "meshes",
+    "3D coordinates",
+    "Cameras",
+    "Materials",
+    "Lights",
+    "Render loop"
+  ],
+  "objectives": [
+    "Understand 3D concepts",
+    "Understand scenes",
+    "Understand meshes",
+    "Understand 3D coordinates",
+    "Understand Cameras",
+    "Understand Materials"
+  ],
+  "prerequisites": [
+    "Game Dev Basics"
+  ],
+  "codeExample": "scene + camera + mesh + renderer.render()",
+  "simulation": {
+    "type": "chart",
+    "title": "Complexity / metrics chart"
+  },
+  "video": {
+    "file": "./media/videos/webgl.mp4",
+    "poster": "./media/posters/webgl.png",
+    "captions": "./media/captions/webgl.vtt",
+    "scriptFile": "./media/scripts/webgl.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #103  ·  PHASE 4 · PROFESSIONAL",
+        "title": "WebGL/Three.js Basics",
+        "body": "GPU-accelerated 3D rendering in the browser via WebGL/Three.js.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use WebGL/Three.js Basics",
+        "body": "3D configurators, maps, and games render meshes with shaders.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "3D concepts",
+          "scenes",
+          "meshes",
+          "3D coordinates",
+          "Cameras",
+          "Materials",
+          "Lights"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "WebGL/Three.js Basics in action",
+        "body": "scene + camera + mesh + renderer.render()",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Complexity / metrics chart",
+        "body": "After you complete WebGL/Three.js Basics, install the next concept:",
+        "foot": "nexora install shaders"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 103, WebGL/Three.js Basics. GPU-accelerated 3D rendering in the browser via WebGL/Three.js."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: 3D configurators, maps, and games render meshes with shaders."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: 3D concepts, scenes, meshes, 3D coordinates, Cameras, Materials, Lights."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is WebGL/Three.js Basics in action. scene + camera + mesh + renderer.render()"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Complexity / metrics chart. After you complete WebGL/Three.js Basics, install the next concept: nexora install shaders"
+      }
+    ],
+    "script": "Concept 103, WebGL/Three.js Basics. GPU-accelerated 3D rendering in the browser via WebGL/Three.js.\nWhy it matters: 3D configurators, maps, and games render meshes with shaders.\nYou'll learn: 3D concepts, scenes, meshes, 3D coordinates, Cameras, Materials, Lights.\nHere is WebGL/Three.js Basics in action. scene + camera + mesh + renderer.render()\nComplexity / metrics chart. After you complete WebGL/Three.js Basics, install the next concept: nexora install shaders"
+  },
+  "research": [
+    {
+      "title": "MDN Canvas API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Canonical reference for WebGL/Three.js Basics"
+    },
+    {
+      "title": "Three.js Documentation",
+      "url": "https://threejs.org/docs/",
+      "note": "Canonical reference for WebGL/Three.js Basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet 3D concepts",
+      "type": "video",
+      "topic": "3D concepts",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply 3D concepts within WebGL/Three.js Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of 3D concepts. GPU-accelerated 3D rendering in the browser via WebGL/Three.js.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the 3D concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of 3D concepts?",
+        "options": [
+          "3D concepts: GPU-accelerated 3D rendering in the browser via WebGL/Three",
+          "Ignore 3D concepts and guess the output",
+          "Memorize syntax without testing 3D concepts",
+          "Apply 3D concepts only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "3D concepts: GPU-accelerated 3D rendering in the browser via WebGL/Three"
+      },
+      "hint": "Re-read the lesson on 3D concepts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of 3D concepts. GPU-accelerated 3D rendering in the browser via WebGL/Three.js. scene + camera + mesh + renderer.render()",
+      "xp": 10,
+      "commonMistake": "Leaving animation loops running after leaving the screen"
+    },
+    {
+      "num": 2,
+      "title": "See scenes work",
+      "type": "simulation",
+      "topic": "scenes",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply scenes within WebGL/Three.js Basics.",
+      "explanation": "Interact with the visual simulation to observe scenes step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the scenes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust scenes?",
+        "options": [
+          "Ignore scenes and guess the output",
+          "Memorize syntax without testing scenes",
+          "Use scenes correctly and verify the result",
+          "Apply scenes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use scenes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scenes; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe scenes step by step. Open the Complexity / metrics chart below and observe the behavior. scene + camera + mesh + renderer.render()",
+      "xp": 12,
+      "commonMistake": "Ignoring collision edge cases"
+    },
+    {
+      "num": 3,
+      "title": "Your first meshes example",
+      "type": "live example",
+      "topic": "meshes",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply meshes within WebGL/Three.js Basics.",
+      "explanation": "Run and edit a real example of meshes in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the meshes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the meshes example produce?",
+        "options": [
+          "Use meshes correctly and verify the result",
+          "Ignore meshes and guess the output",
+          "Memorize syntax without testing meshes",
+          "Apply meshes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use meshes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on meshes; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of meshes in the live playground. scene + camera + mesh + renderer.render()",
+      "xp": 14,
+      "commonMistake": "Tying movement to frame rate instead of delta time"
+    },
+    {
+      "num": 4,
+      "title": "3D coordinates in the real world",
+      "type": "real world",
+      "topic": "3D coordinates",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply 3D coordinates within WebGL/Three.js Basics.",
+      "explanation": "Connect 3D coordinates to how real engineering teams use it in production. 3D configurators, maps, and games render meshes with shaders.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the 3D coordinates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on 3D coordinates?",
+        "options": [
+          "Ignore 3D coordinates and guess the output",
+          "Memorize syntax without testing 3D coordinates",
+          "Use 3D coordinates correctly and verify the result",
+          "Apply 3D coordinates only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use 3D coordinates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on 3D coordinates; look at the key idea example and the simulation.",
+      "solution": "Connect 3D coordinates to how real engineering teams use it in production. 3D configurators, maps, and games render meshes with shaders. scene + camera + mesh + renderer.render()",
+      "xp": 16,
+      "commonMistake": "Leaving animation loops running after leaving the screen"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Cameras mistake",
+      "type": "bug hunt",
+      "topic": "Cameras",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Cameras within WebGL/Three.js Basics.",
+      "explanation": "Find and fix a classic mistake developers make with Cameras. Classic pitfall: Ignoring collision edge cases.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the Cameras example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Cameras?",
+        "options": [
+          "Use Cameras correctly and verify the result",
+          "Ignore Cameras and guess the output",
+          "Memorize syntax without testing Cameras",
+          "Apply Cameras only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Cameras correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Cameras; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Cameras. Classic pitfall: Ignoring collision edge cases. scene + camera + mesh + renderer.render()",
+      "xp": 18,
+      "commonMistake": "Ignoring collision edge cases"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Materials",
+      "type": "practice",
+      "topic": "Materials",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Materials within WebGL/Three.js Basics.",
+      "explanation": "Solve a hands-on task using Materials and check your understanding. Apply Materials to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the Materials example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Materials task?",
+        "options": [
+          "Ignore Materials and guess the output",
+          "Memorize syntax without testing Materials",
+          "Use Materials correctly and verify the result",
+          "Apply Materials only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Materials correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Materials; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Materials and check your understanding. Apply Materials to a small, concrete problem and verify the result. scene + camera + mesh + renderer.render()",
+      "xp": 20,
+      "commonMistake": "Tying movement to frame rate instead of delta time"
+    },
+    {
+      "num": 7,
+      "title": "Lights checkpoint",
+      "type": "quiz",
+      "topic": "Lights",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Lights within WebGL/Three.js Basics.",
+      "explanation": "Confirm you understand Lights before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the Lights example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Lights?",
+        "options": [
+          "Lights: GPU-accelerated 3D rendering in the browser via WebGL/Three",
+          "Ignore Lights and guess the output",
+          "Memorize syntax without testing Lights",
+          "Apply Lights only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Lights: GPU-accelerated 3D rendering in the browser via WebGL/Three"
+      },
+      "hint": "Re-read the lesson on Lights; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Lights before moving on. scene + camera + mesh + renderer.render()",
+      "xp": 22,
+      "commonMistake": "Leaving animation loops running after leaving the screen"
+    },
+    {
+      "num": 8,
+      "title": "Meet Render loop",
+      "type": "video",
+      "topic": "Render loop",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Render loop within WebGL/Three.js Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Render loop. GPU-accelerated 3D rendering in the browser via WebGL/Three.js.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the Render loop example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Render loop?",
+        "options": [
+          "Ignore Render loop and guess the output",
+          "Memorize syntax without testing Render loop",
+          "Apply Render loop only on desktop devices",
+          "Render loop: GPU-accelerated 3D rendering in the browser via WebGL/Three"
+        ],
+        "answer": 3,
+        "why": "Render loop: GPU-accelerated 3D rendering in the browser via WebGL/Three"
+      },
+      "hint": "Re-read the lesson on Render loop; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Render loop. GPU-accelerated 3D rendering in the browser via WebGL/Three.js. scene + camera + mesh + renderer.render()",
+      "xp": 10,
+      "commonMistake": "Ignoring collision edge cases"
+    },
+    {
+      "num": 9,
+      "title": "See 3D concepts work",
+      "type": "simulation",
+      "topic": "3D concepts",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply 3D concepts within WebGL/Three.js Basics.",
+      "explanation": "Interact with the visual simulation to observe 3D concepts step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the 3D concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the 3D concepts simulation demonstrate?",
+        "options": [
+          "Ignore 3D concepts and guess the output",
+          "Use 3D concepts correctly and verify the result",
+          "Memorize syntax without testing 3D concepts",
+          "Apply 3D concepts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use 3D concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on 3D concepts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe 3D concepts step by step. Open the Complexity / metrics chart below and observe the behavior. scene + camera + mesh + renderer.render()",
+      "xp": 12,
+      "commonMistake": "Tying movement to frame rate instead of delta time"
+    },
+    {
+      "num": 10,
+      "title": "Your first scenes example",
+      "type": "live example",
+      "topic": "scenes",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply scenes within WebGL/Three.js Basics.",
+      "explanation": "Run and edit a real example of scenes in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the scenes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements scenes?",
+        "options": [
+          "Ignore scenes and guess the output",
+          "Memorize syntax without testing scenes",
+          "Apply scenes only on desktop devices",
+          "Use scenes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use scenes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scenes; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of scenes in the live playground. scene + camera + mesh + renderer.render()",
+      "xp": 14,
+      "commonMistake": "Leaving animation loops running after leaving the screen"
+    },
+    {
+      "num": 11,
+      "title": "meshes in the real world",
+      "type": "real world",
+      "topic": "meshes",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply meshes within WebGL/Three.js Basics.",
+      "explanation": "Connect meshes to how real engineering teams use it in production. 3D configurators, maps, and games render meshes with shaders.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the meshes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does meshes solve in production?",
+        "options": [
+          "Ignore meshes and guess the output",
+          "Use meshes correctly and verify the result",
+          "Memorize syntax without testing meshes",
+          "Apply meshes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use meshes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on meshes; look at the key idea example and the simulation.",
+      "solution": "Connect meshes to how real engineering teams use it in production. 3D configurators, maps, and games render meshes with shaders. scene + camera + mesh + renderer.render()",
+      "xp": 16,
+      "commonMistake": "Ignoring collision edge cases"
+    },
+    {
+      "num": 12,
+      "title": "Spot the 3D coordinates mistake",
+      "type": "bug hunt",
+      "topic": "3D coordinates",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply 3D coordinates within WebGL/Three.js Basics.",
+      "explanation": "Find and fix a classic mistake developers make with 3D coordinates. Classic pitfall: Tying movement to frame rate instead of delta time.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the 3D coordinates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the 3D coordinates example?",
+        "options": [
+          "Ignore 3D coordinates and guess the output",
+          "Memorize syntax without testing 3D coordinates",
+          "Apply 3D coordinates only on desktop devices",
+          "Use 3D coordinates correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use 3D coordinates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on 3D coordinates; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with 3D coordinates. Classic pitfall: Tying movement to frame rate instead of delta time. scene + camera + mesh + renderer.render()",
+      "xp": 18,
+      "commonMistake": "Tying movement to frame rate instead of delta time"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Cameras",
+      "type": "practice",
+      "topic": "Cameras",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Cameras within WebGL/Three.js Basics.",
+      "explanation": "Solve a hands-on task using Cameras and check your understanding. Apply Cameras to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the Cameras example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Cameras?",
+        "options": [
+          "Ignore Cameras and guess the output",
+          "Use Cameras correctly and verify the result",
+          "Memorize syntax without testing Cameras",
+          "Apply Cameras only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Cameras correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Cameras; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Cameras and check your understanding. Apply Cameras to a small, concrete problem and verify the result. scene + camera + mesh + renderer.render()",
+      "xp": 20,
+      "commonMistake": "Leaving animation loops running after leaving the screen"
+    },
+    {
+      "num": 14,
+      "title": "Materials checkpoint",
+      "type": "quiz",
+      "topic": "Materials",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Materials within WebGL/Three.js Basics.",
+      "explanation": "Confirm you understand Materials before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the Materials example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Materials?",
+        "options": [
+          "Ignore Materials and guess the output",
+          "Memorize syntax without testing Materials",
+          "Apply Materials only on desktop devices",
+          "Materials: GPU-accelerated 3D rendering in the browser via WebGL/Three"
+        ],
+        "answer": 3,
+        "why": "Materials: GPU-accelerated 3D rendering in the browser via WebGL/Three"
+      },
+      "hint": "Re-read the lesson on Materials; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Materials before moving on. scene + camera + mesh + renderer.render()",
+      "xp": 22,
+      "commonMistake": "Ignoring collision edge cases"
+    },
+    {
+      "num": 15,
+      "title": "Meet Lights",
+      "type": "video",
+      "topic": "Lights",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Lights within WebGL/Three.js Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Lights. GPU-accelerated 3D rendering in the browser via WebGL/Three.js.",
+      "example": {
+        "lang": "text",
+        "code": "scene + camera + mesh + renderer.render()"
+      },
+      "task": "Try the Lights example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Lights?",
+        "options": [
+          "Ignore Lights and guess the output",
+          "Memorize syntax without testing Lights",
+          "Lights: GPU-accelerated 3D rendering in the browser via WebGL/Three",
+          "Apply Lights only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Lights: GPU-accelerated 3D rendering in the browser via WebGL/Three"
+      },
+      "hint": "Re-read the lesson on Lights; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Lights. GPU-accelerated 3D rendering in the browser via WebGL/Three.js. scene + camera + mesh + renderer.render()",
+      "xp": 10,
+      "commonMistake": "Tying movement to frame rate instead of delta time"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Lights?",
+      "options": [
+        "Lights: GPU-accelerated 3D rendering in the browser via WebGL/Three",
+        "Ignore Lights and guess the output",
+        "Memorize syntax without testing Lights",
+        "Apply Lights only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Lights: GPU-accelerated 3D rendering in the browser via WebGL/Three"
+    },
+    {
+      "question": "Which best describes Materials?",
+      "options": [
+        "Ignore Materials and guess the output",
+        "Memorize syntax without testing Materials",
+        "Apply Materials only on desktop devices",
+        "Materials: GPU-accelerated 3D rendering in the browser via WebGL/Three"
+      ],
+      "answer": 3,
+      "why": "Materials: GPU-accelerated 3D rendering in the browser via WebGL/Three"
+    }
+  ]
+}

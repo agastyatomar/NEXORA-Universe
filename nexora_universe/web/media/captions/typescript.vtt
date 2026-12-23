@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 15, TypeScript. JavaScript with static types to catch bugs before code runs.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Large apps and teams use TS to document shapes and prevent undefined errors.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Types, interfaces, generics, unions, narrowing, TS with JS/React/Node, Basic types.
+
+00:00:15.000 --> 00:00:20.000
+Here is TypeScript in action. interface User { id: number; name: string }, const u: User = { id: 1, name: 'Aadi' };
+
+00:00:20.000 --> 00:00:25.000
+Live JavaScript runner. After you complete TypeScript, install the next concept: nexora install sql

@@ -1,0 +1,507 @@
+{
+  "id": "sockets",
+  "seq": 119,
+  "phase": 4,
+  "name": "Networking in Code",
+  "category": "CS Fundamentals",
+  "priority": "P2",
+  "plannedLevels": 12,
+  "nextId": "uml-diagrams",
+  "nextName": "UML & Diagrams",
+  "summary": "Write real client/server network programs using TCP and UDP sockets.",
+  "whyItMatters": "Chat servers, game backends, and proxies are built on raw sockets.",
+  "tagline": "Write real client/server network programs using TCP and UDP sockets.",
+  "topics": [
+    "Sockets",
+    "clients/servers",
+    "protocols in practice",
+    "TCP server",
+    "TCP client",
+    "UDP datagrams",
+    "Framing",
+    "Concurrency"
+  ],
+  "objectives": [
+    "Understand Sockets",
+    "Understand clients/servers",
+    "Understand protocols in practice",
+    "Understand TCP server",
+    "Understand TCP client",
+    "Understand UDP datagrams"
+  ],
+  "prerequisites": [
+    "Mobile UI/UX Basics"
+  ],
+  "codeExample": "const server = net.createServer(sock => sock.write('Hi'));",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/sockets.mp4",
+    "poster": "./media/posters/sockets.png",
+    "captions": "./media/captions/sockets.vtt",
+    "scriptFile": "./media/scripts/sockets.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #119  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Networking in Code",
+        "body": "Write real client/server network programs using TCP and UDP sockets.",
+        "foot": "12 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Networking in Code",
+        "body": "Chat servers, game backends, and proxies are built on raw sockets.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Sockets",
+          "clients/servers",
+          "protocols in practice",
+          "TCP server",
+          "TCP client",
+          "UDP datagrams",
+          "Framing"
+        ],
+        "foot": "Study one concept at a time · 12 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Networking in Code in action",
+        "body": "const server = net.createServer(sock => sock.write('Hi'));",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete Networking in Code, install the next concept:",
+        "foot": "nexora install uml-diagrams"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 119, Networking in Code. Write real client/server network programs using TCP and UDP sockets."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Chat servers, game backends, and proxies are built on raw sockets."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Sockets, clients/servers, protocols in practice, TCP server, TCP client, UDP datagrams, Framing."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Networking in Code in action. const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete Networking in Code, install the next concept: nexora install uml-diagrams"
+      }
+    ],
+    "script": "Concept 119, Networking in Code. Write real client/server network programs using TCP and UDP sockets.\nWhy it matters: Chat servers, game backends, and proxies are built on raw sockets.\nYou'll learn: Sockets, clients/servers, protocols in practice, TCP server, TCP client, UDP datagrams, Framing.\nHere is Networking in Code in action. const server = net.createServer(sock => sock.write('Hi'));\nLive web request: Browser → DNS → Server. After you complete Networking in Code, install the next concept: nexora install uml-diagrams"
+  },
+  "research": [
+    {
+      "title": "MIT OCW — Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "note": "Canonical reference for Networking in Code"
+    },
+    {
+      "title": "VisuAlgo — Visualize Data Structures",
+      "url": "https://visualgo.net/",
+      "note": "Canonical reference for Networking in Code"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Sockets",
+      "type": "video",
+      "topic": "Sockets",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Sockets within Networking in Code.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Sockets. Write real client/server network programs using TCP and UDP sockets.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the Sockets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Sockets?",
+        "options": [
+          "Sockets: Write real client/server network programs using TCP and UDP sockets",
+          "Ignore Sockets and guess the output",
+          "Memorize syntax without testing Sockets",
+          "Apply Sockets only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Sockets: Write real client/server network programs using TCP and UDP sockets"
+      },
+      "hint": "Re-read the lesson on Sockets; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Sockets. Write real client/server network programs using TCP and UDP sockets. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 2,
+      "title": "See clients/servers work",
+      "type": "simulation",
+      "topic": "clients/servers",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply clients/servers within Networking in Code.",
+      "explanation": "Interact with the visual simulation to observe clients/servers step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the clients/servers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust clients/servers?",
+        "options": [
+          "Ignore clients/servers and guess the output",
+          "Memorize syntax without testing clients/servers",
+          "Use clients/servers correctly and verify the result",
+          "Apply clients/servers only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use clients/servers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on clients/servers; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe clients/servers step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 3,
+      "title": "Your first protocols in practice example",
+      "type": "live example",
+      "topic": "protocols in practice",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply protocols in practice within Networking in Code.",
+      "explanation": "Run and edit a real example of protocols in practice in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the protocols in practice example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the protocols in practice example produce?",
+        "options": [
+          "Use protocols in practice correctly and verify the result",
+          "Ignore protocols in practice and guess the output",
+          "Memorize syntax without testing protocols in practice",
+          "Apply protocols in practice only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use protocols in practice correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on protocols in practice; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of protocols in practice in the live playground. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 4,
+      "title": "TCP server in the real world",
+      "type": "real world",
+      "topic": "TCP server",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply TCP server within Networking in Code.",
+      "explanation": "Connect TCP server to how real engineering teams use it in production. Chat servers, game backends, and proxies are built on raw sockets.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the TCP server example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on TCP server?",
+        "options": [
+          "Ignore TCP server and guess the output",
+          "Memorize syntax without testing TCP server",
+          "Use TCP server correctly and verify the result",
+          "Apply TCP server only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use TCP server correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TCP server; look at the key idea example and the simulation.",
+      "solution": "Connect TCP server to how real engineering teams use it in production. Chat servers, game backends, and proxies are built on raw sockets. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 5,
+      "title": "Spot the TCP client mistake",
+      "type": "bug hunt",
+      "topic": "TCP client",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply TCP client within Networking in Code.",
+      "explanation": "Find and fix a classic mistake developers make with TCP client. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the TCP client example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles TCP client?",
+        "options": [
+          "Use TCP client correctly and verify the result",
+          "Ignore TCP client and guess the output",
+          "Memorize syntax without testing TCP client",
+          "Apply TCP client only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use TCP client correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TCP client; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with TCP client. Classic pitfall: Ignoring worst-case complexity. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 6,
+      "title": "Practice: UDP datagrams",
+      "type": "practice",
+      "topic": "UDP datagrams",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply UDP datagrams within Networking in Code.",
+      "explanation": "Solve a hands-on task using UDP datagrams and check your understanding. Apply UDP datagrams to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the UDP datagrams example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the UDP datagrams task?",
+        "options": [
+          "Ignore UDP datagrams and guess the output",
+          "Memorize syntax without testing UDP datagrams",
+          "Use UDP datagrams correctly and verify the result",
+          "Apply UDP datagrams only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use UDP datagrams correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on UDP datagrams; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using UDP datagrams and check your understanding. Apply UDP datagrams to a small, concrete problem and verify the result. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 7,
+      "title": "Framing checkpoint",
+      "type": "quiz",
+      "topic": "Framing",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Framing within Networking in Code.",
+      "explanation": "Confirm you understand Framing before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the Framing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Framing?",
+        "options": [
+          "Framing: Write real client/server network programs using TCP and UDP sockets",
+          "Ignore Framing and guess the output",
+          "Memorize syntax without testing Framing",
+          "Apply Framing only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Framing: Write real client/server network programs using TCP and UDP sockets"
+      },
+      "hint": "Re-read the lesson on Framing; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Framing before moving on. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 8,
+      "title": "Meet Concurrency",
+      "type": "video",
+      "topic": "Concurrency",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Concurrency within Networking in Code.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Concurrency. Write real client/server network programs using TCP and UDP sockets.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the Concurrency example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Concurrency?",
+        "options": [
+          "Ignore Concurrency and guess the output",
+          "Memorize syntax without testing Concurrency",
+          "Apply Concurrency only on desktop devices",
+          "Concurrency: Write real client/server network programs using TCP and UDP sockets"
+        ],
+        "answer": 3,
+        "why": "Concurrency: Write real client/server network programs using TCP and UDP sockets"
+      },
+      "hint": "Re-read the lesson on Concurrency; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Concurrency. Write real client/server network programs using TCP and UDP sockets. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 9,
+      "title": "See Sockets work",
+      "type": "simulation",
+      "topic": "Sockets",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Sockets within Networking in Code.",
+      "explanation": "Interact with the visual simulation to observe Sockets step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the Sockets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Sockets simulation demonstrate?",
+        "options": [
+          "Ignore Sockets and guess the output",
+          "Use Sockets correctly and verify the result",
+          "Memorize syntax without testing Sockets",
+          "Apply Sockets only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Sockets correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Sockets; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Sockets step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 10,
+      "title": "Your first clients/servers example",
+      "type": "live example",
+      "topic": "clients/servers",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply clients/servers within Networking in Code.",
+      "explanation": "Run and edit a real example of clients/servers in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the clients/servers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements clients/servers?",
+        "options": [
+          "Ignore clients/servers and guess the output",
+          "Memorize syntax without testing clients/servers",
+          "Apply clients/servers only on desktop devices",
+          "Use clients/servers correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use clients/servers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on clients/servers; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of clients/servers in the live playground. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 11,
+      "title": "protocols in practice in the real world",
+      "type": "real world",
+      "topic": "protocols in practice",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply protocols in practice within Networking in Code.",
+      "explanation": "Connect protocols in practice to how real engineering teams use it in production. Chat servers, game backends, and proxies are built on raw sockets.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the protocols in practice example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does protocols in practice solve in production?",
+        "options": [
+          "Ignore protocols in practice and guess the output",
+          "Use protocols in practice correctly and verify the result",
+          "Memorize syntax without testing protocols in practice",
+          "Apply protocols in practice only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use protocols in practice correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on protocols in practice; look at the key idea example and the simulation.",
+      "solution": "Connect protocols in practice to how real engineering teams use it in production. Chat servers, game backends, and proxies are built on raw sockets. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 12,
+      "title": "Spot the TCP server mistake",
+      "type": "bug hunt",
+      "topic": "TCP server",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply TCP server within Networking in Code.",
+      "explanation": "Find and fix a classic mistake developers make with TCP server. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "const server = net.createServer(sock => sock.write('Hi'));"
+      },
+      "task": "Try the TCP server example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the TCP server example?",
+        "options": [
+          "Ignore TCP server and guess the output",
+          "Memorize syntax without testing TCP server",
+          "Apply TCP server only on desktop devices",
+          "Use TCP server correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use TCP server correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TCP server; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with TCP server. Classic pitfall: Off-by-one errors in loops and indices. const server = net.createServer(sock => sock.write('Hi'));",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Framing?",
+      "options": [
+        "Framing: Write real client/server network programs using TCP and UDP sockets",
+        "Ignore Framing and guess the output",
+        "Memorize syntax without testing Framing",
+        "Apply Framing only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Framing: Write real client/server network programs using TCP and UDP sockets"
+    }
+  ]
+}

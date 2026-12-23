@@ -1,0 +1,5 @@
+Concept 87, Nginx / Web Servers. Fast web server and reverse proxy handling traffic and TLS.
+Why it matters: Nginx sits in front of apps to serve static files and balance load.
+You'll learn: Reverse proxy, static serving, config basics, Load balancing, TLS, Caching, Config.
+Here is Nginx / Web Servers in action. location / { proxy_pass http://app:3000; }
+Live web request: Browser → DNS → Server. After you complete Nginx / Web Servers, install the next concept: nexora install cloud

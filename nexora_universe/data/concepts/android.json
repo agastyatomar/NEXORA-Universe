@@ -1,0 +1,1240 @@
+{
+  "id": "android",
+  "seq": 79,
+  "phase": 4,
+  "name": "Android (Java/Kotlin)",
+  "category": "Mobile",
+  "priority": "P2",
+  "plannedLevels": 35,
+  "nextId": "ios",
+  "nextName": "iOS (Swift)",
+  "summary": "Build native apps for Android using Kotlin/Java and Jetpack.",
+  "whyItMatters": "Most phones run Android apps with activities, layouts, and local storage.",
+  "tagline": "Build native apps for Android using Kotlin/Java and Jetpack.",
+  "topics": [
+    "Activities",
+    "layouts",
+    "intents",
+    "storage",
+    "networking",
+    "Compose layouts",
+    "Lifecycle"
+  ],
+  "objectives": [
+    "Understand Activities",
+    "Understand layouts",
+    "Understand intents",
+    "Understand storage",
+    "Understand networking",
+    "Understand Compose layouts"
+  ],
+  "prerequisites": [
+    "jQuery"
+  ],
+  "codeExample": "Button(onClick = { count++ }) { Text('Tap $count') }",
+  "simulation": {
+    "type": "mobile",
+    "title": "Responsive device & touch preview"
+  },
+  "video": {
+    "file": "./media/videos/android.mp4",
+    "poster": "./media/posters/android.png",
+    "captions": "./media/captions/android.vtt",
+    "scriptFile": "./media/scripts/android.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #79  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Android (Java/Kotlin)",
+        "body": "Build native apps for Android using Kotlin/Java and Jetpack.",
+        "foot": "35 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Android (Java/Kotlin)",
+        "body": "Most phones run Android apps with activities, layouts, and local storage.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Activities",
+          "layouts",
+          "intents",
+          "storage",
+          "networking",
+          "Compose layouts",
+          "Lifecycle"
+        ],
+        "foot": "Study one concept at a time · 35 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Android (Java/Kotlin) in action",
+        "body": "Button(onClick = { count++ }) { Text('Tap $count') }",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Responsive device & touch preview",
+        "body": "After you complete Android (Java/Kotlin), install the next concept:",
+        "foot": "nexora install ios"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 79, Android (Java/Kotlin). Build native apps for Android using Kotlin/Java and Jetpack."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Most phones run Android apps with activities, layouts, and local storage."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Activities, layouts, intents, storage, networking, Compose layouts, Lifecycle."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Android (Java/Kotlin) in action. Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Responsive device & touch preview. After you complete Android (Java/Kotlin), install the next concept: nexora install ios"
+      }
+    ],
+    "script": "Concept 79, Android (Java/Kotlin). Build native apps for Android using Kotlin/Java and Jetpack.\nWhy it matters: Most phones run Android apps with activities, layouts, and local storage.\nYou'll learn: Activities, layouts, intents, storage, networking, Compose layouts, Lifecycle.\nHere is Android (Java/Kotlin) in action. Button(onClick = { count++ }) { Text('Tap $count') }\nResponsive device & touch preview. After you complete Android (Java/Kotlin), install the next concept: nexora install ios"
+  },
+  "research": [
+    {
+      "title": "Android Developers",
+      "url": "https://developer.android.com/docs",
+      "note": "Canonical reference for Android (Java/Kotlin)"
+    },
+    {
+      "title": "Apple Developer Documentation",
+      "url": "https://developer.apple.com/documentation",
+      "note": "Canonical reference for Android (Java/Kotlin)"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Activities",
+      "type": "video",
+      "topic": "Activities",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Activities within Android (Java/Kotlin).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Activities. Build native apps for Android using Kotlin/Java and Jetpack.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Activities example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Activities?",
+        "options": [
+          "Activities: Build native apps for Android using Kotlin/Java and Jetpack",
+          "Ignore Activities and guess the output",
+          "Memorize syntax without testing Activities",
+          "Apply Activities only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Activities: Build native apps for Android using Kotlin/Java and Jetpack"
+      },
+      "hint": "Re-read the lesson on Activities; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Activities. Build native apps for Android using Kotlin/Java and Jetpack. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 10,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 2,
+      "title": "See layouts work",
+      "type": "simulation",
+      "topic": "layouts",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply layouts within Android (Java/Kotlin).",
+      "explanation": "Interact with the visual simulation to observe layouts step by step. Open the Responsive device & touch preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust layouts?",
+        "options": [
+          "Ignore layouts and guess the output",
+          "Memorize syntax without testing layouts",
+          "Use layouts correctly and verify the result",
+          "Apply layouts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use layouts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on layouts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe layouts step by step. Open the Responsive device & touch preview below and observe the behavior. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 12,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 3,
+      "title": "Your first intents example",
+      "type": "live example",
+      "topic": "intents",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply intents within Android (Java/Kotlin).",
+      "explanation": "Run and edit a real example of intents in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the intents example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the intents example produce?",
+        "options": [
+          "Use intents correctly and verify the result",
+          "Ignore intents and guess the output",
+          "Memorize syntax without testing intents",
+          "Apply intents only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use intents correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on intents; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of intents in the live playground. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 14,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 4,
+      "title": "storage in the real world",
+      "type": "real world",
+      "topic": "storage",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply storage within Android (Java/Kotlin).",
+      "explanation": "Connect storage to how real engineering teams use it in production. Most phones run Android apps with activities, layouts, and local storage.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on storage?",
+        "options": [
+          "Ignore storage and guess the output",
+          "Memorize syntax without testing storage",
+          "Use storage correctly and verify the result",
+          "Apply storage only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use storage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Connect storage to how real engineering teams use it in production. Most phones run Android apps with activities, layouts, and local storage. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 16,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 5,
+      "title": "Spot the networking mistake",
+      "type": "bug hunt",
+      "topic": "networking",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply networking within Android (Java/Kotlin).",
+      "explanation": "Find and fix a classic mistake developers make with networking. Classic pitfall: Using fixed sizes that break on different screens.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the networking example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles networking?",
+        "options": [
+          "Use networking correctly and verify the result",
+          "Ignore networking and guess the output",
+          "Memorize syntax without testing networking",
+          "Apply networking only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use networking correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on networking; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with networking. Classic pitfall: Using fixed sizes that break on different screens. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 18,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Compose layouts",
+      "type": "practice",
+      "topic": "Compose layouts",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Compose layouts within Android (Java/Kotlin).",
+      "explanation": "Solve a hands-on task using Compose layouts and check your understanding. Apply Compose layouts to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Compose layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Compose layouts task?",
+        "options": [
+          "Ignore Compose layouts and guess the output",
+          "Memorize syntax without testing Compose layouts",
+          "Use Compose layouts correctly and verify the result",
+          "Apply Compose layouts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Compose layouts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Compose layouts; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Compose layouts and check your understanding. Apply Compose layouts to a small, concrete problem and verify the result. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 20,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 7,
+      "title": "Lifecycle checkpoint",
+      "type": "quiz",
+      "topic": "Lifecycle",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Lifecycle within Android (Java/Kotlin).",
+      "explanation": "Confirm you understand Lifecycle before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Lifecycle example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Lifecycle?",
+        "options": [
+          "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack",
+          "Ignore Lifecycle and guess the output",
+          "Memorize syntax without testing Lifecycle",
+          "Apply Lifecycle only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+      },
+      "hint": "Re-read the lesson on Lifecycle; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Lifecycle before moving on. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 22,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 8,
+      "title": "Meet Activities",
+      "type": "video",
+      "topic": "Activities",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Activities within Android (Java/Kotlin).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Activities. Build native apps for Android using Kotlin/Java and Jetpack.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Activities example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Activities?",
+        "options": [
+          "Ignore Activities and guess the output",
+          "Memorize syntax without testing Activities",
+          "Apply Activities only on desktop devices",
+          "Activities: Build native apps for Android using Kotlin/Java and Jetpack"
+        ],
+        "answer": 3,
+        "why": "Activities: Build native apps for Android using Kotlin/Java and Jetpack"
+      },
+      "hint": "Re-read the lesson on Activities; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Activities. Build native apps for Android using Kotlin/Java and Jetpack. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 10,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 9,
+      "title": "See layouts work",
+      "type": "simulation",
+      "topic": "layouts",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply layouts within Android (Java/Kotlin).",
+      "explanation": "Interact with the visual simulation to observe layouts step by step. Open the Responsive device & touch preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the layouts simulation demonstrate?",
+        "options": [
+          "Ignore layouts and guess the output",
+          "Use layouts correctly and verify the result",
+          "Memorize syntax without testing layouts",
+          "Apply layouts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use layouts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on layouts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe layouts step by step. Open the Responsive device & touch preview below and observe the behavior. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 12,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 10,
+      "title": "Your first intents example",
+      "type": "live example",
+      "topic": "intents",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply intents within Android (Java/Kotlin).",
+      "explanation": "Run and edit a real example of intents in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the intents example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements intents?",
+        "options": [
+          "Ignore intents and guess the output",
+          "Memorize syntax without testing intents",
+          "Apply intents only on desktop devices",
+          "Use intents correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use intents correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on intents; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of intents in the live playground. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 14,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 11,
+      "title": "storage in the real world",
+      "type": "real world",
+      "topic": "storage",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply storage within Android (Java/Kotlin).",
+      "explanation": "Connect storage to how real engineering teams use it in production. Most phones run Android apps with activities, layouts, and local storage.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does storage solve in production?",
+        "options": [
+          "Ignore storage and guess the output",
+          "Use storage correctly and verify the result",
+          "Memorize syntax without testing storage",
+          "Apply storage only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use storage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Connect storage to how real engineering teams use it in production. Most phones run Android apps with activities, layouts, and local storage. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 16,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 12,
+      "title": "Spot the networking mistake",
+      "type": "bug hunt",
+      "topic": "networking",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply networking within Android (Java/Kotlin).",
+      "explanation": "Find and fix a classic mistake developers make with networking. Classic pitfall: Ignoring lifecycle and state restoration.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the networking example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the networking example?",
+        "options": [
+          "Ignore networking and guess the output",
+          "Memorize syntax without testing networking",
+          "Apply networking only on desktop devices",
+          "Use networking correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use networking correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on networking; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with networking. Classic pitfall: Ignoring lifecycle and state restoration. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 18,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Compose layouts",
+      "type": "practice",
+      "topic": "Compose layouts",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Compose layouts within Android (Java/Kotlin).",
+      "explanation": "Solve a hands-on task using Compose layouts and check your understanding. Apply Compose layouts to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Compose layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Compose layouts?",
+        "options": [
+          "Ignore Compose layouts and guess the output",
+          "Use Compose layouts correctly and verify the result",
+          "Memorize syntax without testing Compose layouts",
+          "Apply Compose layouts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Compose layouts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Compose layouts; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Compose layouts and check your understanding. Apply Compose layouts to a small, concrete problem and verify the result. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 20,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 14,
+      "title": "Lifecycle checkpoint",
+      "type": "quiz",
+      "topic": "Lifecycle",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Lifecycle within Android (Java/Kotlin).",
+      "explanation": "Confirm you understand Lifecycle before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Lifecycle example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Lifecycle?",
+        "options": [
+          "Ignore Lifecycle and guess the output",
+          "Memorize syntax without testing Lifecycle",
+          "Apply Lifecycle only on desktop devices",
+          "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+        ],
+        "answer": 3,
+        "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+      },
+      "hint": "Re-read the lesson on Lifecycle; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Lifecycle before moving on. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 22,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 15,
+      "title": "Meet Activities",
+      "type": "video",
+      "topic": "Activities",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Activities within Android (Java/Kotlin).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Activities. Build native apps for Android using Kotlin/Java and Jetpack.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Activities example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Activities?",
+        "options": [
+          "Ignore Activities and guess the output",
+          "Memorize syntax without testing Activities",
+          "Activities: Build native apps for Android using Kotlin/Java and Jetpack",
+          "Apply Activities only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Activities: Build native apps for Android using Kotlin/Java and Jetpack"
+      },
+      "hint": "Re-read the lesson on Activities; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Activities. Build native apps for Android using Kotlin/Java and Jetpack. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 10,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 16,
+      "title": "See layouts work",
+      "type": "simulation",
+      "topic": "layouts",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply layouts within Android (Java/Kotlin).",
+      "explanation": "Interact with the visual simulation to observe layouts step by step. Open the Responsive device & touch preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using layouts?",
+        "options": [
+          "Use layouts correctly and verify the result",
+          "Ignore layouts and guess the output",
+          "Memorize syntax without testing layouts",
+          "Apply layouts only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use layouts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on layouts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe layouts step by step. Open the Responsive device & touch preview below and observe the behavior. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 12,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 17,
+      "title": "Your first intents example",
+      "type": "live example",
+      "topic": "intents",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply intents within Android (Java/Kotlin).",
+      "explanation": "Run and edit a real example of intents in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the intents example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the intents result?",
+        "options": [
+          "Ignore intents and guess the output",
+          "Memorize syntax without testing intents",
+          "Use intents correctly and verify the result",
+          "Apply intents only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use intents correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on intents; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of intents in the live playground. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 14,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 18,
+      "title": "storage in the real world",
+      "type": "real world",
+      "topic": "storage",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply storage within Android (Java/Kotlin).",
+      "explanation": "Connect storage to how real engineering teams use it in production. Most phones run Android apps with activities, layouts, and local storage.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is storage commonly used?",
+        "options": [
+          "Use storage correctly and verify the result",
+          "Ignore storage and guess the output",
+          "Memorize syntax without testing storage",
+          "Apply storage only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use storage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Connect storage to how real engineering teams use it in production. Most phones run Android apps with activities, layouts, and local storage. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 16,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 19,
+      "title": "Spot the networking mistake",
+      "type": "bug hunt",
+      "topic": "networking",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply networking within Android (Java/Kotlin).",
+      "explanation": "Find and fix a classic mistake developers make with networking. Classic pitfall: Blocking the UI thread.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the networking example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this networking mistake?",
+        "options": [
+          "Ignore networking and guess the output",
+          "Memorize syntax without testing networking",
+          "Use networking correctly and verify the result",
+          "Apply networking only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use networking correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on networking; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with networking. Classic pitfall: Blocking the UI thread. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 18,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Compose layouts",
+      "type": "practice",
+      "topic": "Compose layouts",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Compose layouts within Android (Java/Kotlin).",
+      "explanation": "Solve a hands-on task using Compose layouts and check your understanding. Apply Compose layouts to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Compose layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Compose layouts solution?",
+        "options": [
+          "Use Compose layouts correctly and verify the result",
+          "Ignore Compose layouts and guess the output",
+          "Memorize syntax without testing Compose layouts",
+          "Apply Compose layouts only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Compose layouts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Compose layouts; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Compose layouts and check your understanding. Apply Compose layouts to a small, concrete problem and verify the result. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 20,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 21,
+      "title": "Lifecycle checkpoint",
+      "type": "quiz",
+      "topic": "Lifecycle",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Lifecycle within Android (Java/Kotlin).",
+      "explanation": "Confirm you understand Lifecycle before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Lifecycle example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Lifecycle is true?",
+        "options": [
+          "Ignore Lifecycle and guess the output",
+          "Memorize syntax without testing Lifecycle",
+          "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack",
+          "Apply Lifecycle only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+      },
+      "hint": "Re-read the lesson on Lifecycle; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Lifecycle before moving on. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 22,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 22,
+      "title": "Meet Activities",
+      "type": "video",
+      "topic": "Activities",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Activities within Android (Java/Kotlin).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Activities. Build native apps for Android using Kotlin/Java and Jetpack.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Activities example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Activities?",
+        "options": [
+          "Ignore Activities and guess the output",
+          "Activities: Build native apps for Android using Kotlin/Java and Jetpack",
+          "Memorize syntax without testing Activities",
+          "Apply Activities only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Activities: Build native apps for Android using Kotlin/Java and Jetpack"
+      },
+      "hint": "Re-read the lesson on Activities; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Activities. Build native apps for Android using Kotlin/Java and Jetpack. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 10,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 23,
+      "title": "See layouts work",
+      "type": "simulation",
+      "topic": "layouts",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply layouts within Android (Java/Kotlin).",
+      "explanation": "Interact with the visual simulation to observe layouts step by step. Open the Responsive device & touch preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust layouts?",
+        "options": [
+          "Ignore layouts and guess the output",
+          "Memorize syntax without testing layouts",
+          "Apply layouts only on desktop devices",
+          "Use layouts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use layouts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on layouts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe layouts step by step. Open the Responsive device & touch preview below and observe the behavior. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 12,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 24,
+      "title": "Your first intents example",
+      "type": "live example",
+      "topic": "intents",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply intents within Android (Java/Kotlin).",
+      "explanation": "Run and edit a real example of intents in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the intents example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the intents example produce?",
+        "options": [
+          "Ignore intents and guess the output",
+          "Use intents correctly and verify the result",
+          "Memorize syntax without testing intents",
+          "Apply intents only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use intents correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on intents; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of intents in the live playground. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 14,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 25,
+      "title": "storage in the real world",
+      "type": "real world",
+      "topic": "storage",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply storage within Android (Java/Kotlin).",
+      "explanation": "Connect storage to how real engineering teams use it in production. Most phones run Android apps with activities, layouts, and local storage.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on storage?",
+        "options": [
+          "Ignore storage and guess the output",
+          "Memorize syntax without testing storage",
+          "Apply storage only on desktop devices",
+          "Use storage correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use storage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Connect storage to how real engineering teams use it in production. Most phones run Android apps with activities, layouts, and local storage. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 16,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 26,
+      "title": "Spot the networking mistake",
+      "type": "bug hunt",
+      "topic": "networking",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply networking within Android (Java/Kotlin).",
+      "explanation": "Find and fix a classic mistake developers make with networking. Classic pitfall: Using fixed sizes that break on different screens.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the networking example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles networking?",
+        "options": [
+          "Ignore networking and guess the output",
+          "Use networking correctly and verify the result",
+          "Memorize syntax without testing networking",
+          "Apply networking only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use networking correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on networking; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with networking. Classic pitfall: Using fixed sizes that break on different screens. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 18,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Compose layouts",
+      "type": "practice",
+      "topic": "Compose layouts",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Compose layouts within Android (Java/Kotlin).",
+      "explanation": "Solve a hands-on task using Compose layouts and check your understanding. Apply Compose layouts to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Compose layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Compose layouts task?",
+        "options": [
+          "Ignore Compose layouts and guess the output",
+          "Memorize syntax without testing Compose layouts",
+          "Apply Compose layouts only on desktop devices",
+          "Use Compose layouts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Compose layouts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Compose layouts; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Compose layouts and check your understanding. Apply Compose layouts to a small, concrete problem and verify the result. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 20,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 28,
+      "title": "Lifecycle checkpoint",
+      "type": "quiz",
+      "topic": "Lifecycle",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Lifecycle within Android (Java/Kotlin).",
+      "explanation": "Confirm you understand Lifecycle before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Lifecycle example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Lifecycle?",
+        "options": [
+          "Ignore Lifecycle and guess the output",
+          "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack",
+          "Memorize syntax without testing Lifecycle",
+          "Apply Lifecycle only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+      },
+      "hint": "Re-read the lesson on Lifecycle; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Lifecycle before moving on. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 22,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 29,
+      "title": "Meet Activities",
+      "type": "video",
+      "topic": "Activities",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Activities within Android (Java/Kotlin).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Activities. Build native apps for Android using Kotlin/Java and Jetpack.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Activities example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Activities?",
+        "options": [
+          "Activities: Build native apps for Android using Kotlin/Java and Jetpack",
+          "Ignore Activities and guess the output",
+          "Memorize syntax without testing Activities",
+          "Apply Activities only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Activities: Build native apps for Android using Kotlin/Java and Jetpack"
+      },
+      "hint": "Re-read the lesson on Activities; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Activities. Build native apps for Android using Kotlin/Java and Jetpack. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 10,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 30,
+      "title": "See layouts work",
+      "type": "simulation",
+      "topic": "layouts",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply layouts within Android (Java/Kotlin).",
+      "explanation": "Interact with the visual simulation to observe layouts step by step. Open the Responsive device & touch preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the layouts simulation demonstrate?",
+        "options": [
+          "Ignore layouts and guess the output",
+          "Memorize syntax without testing layouts",
+          "Use layouts correctly and verify the result",
+          "Apply layouts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use layouts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on layouts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe layouts step by step. Open the Responsive device & touch preview below and observe the behavior. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 12,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 31,
+      "title": "Your first intents example",
+      "type": "live example",
+      "topic": "intents",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply intents within Android (Java/Kotlin).",
+      "explanation": "Run and edit a real example of intents in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the intents example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements intents?",
+        "options": [
+          "Use intents correctly and verify the result",
+          "Ignore intents and guess the output",
+          "Memorize syntax without testing intents",
+          "Apply intents only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use intents correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on intents; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of intents in the live playground. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 14,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 32,
+      "title": "storage in the real world",
+      "type": "real world",
+      "topic": "storage",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply storage within Android (Java/Kotlin).",
+      "explanation": "Connect storage to how real engineering teams use it in production. Most phones run Android apps with activities, layouts, and local storage.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does storage solve in production?",
+        "options": [
+          "Ignore storage and guess the output",
+          "Memorize syntax without testing storage",
+          "Use storage correctly and verify the result",
+          "Apply storage only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use storage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on storage; look at the key idea example and the simulation.",
+      "solution": "Connect storage to how real engineering teams use it in production. Most phones run Android apps with activities, layouts, and local storage. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 16,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 33,
+      "title": "Spot the networking mistake",
+      "type": "bug hunt",
+      "topic": "networking",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply networking within Android (Java/Kotlin).",
+      "explanation": "Find and fix a classic mistake developers make with networking. Classic pitfall: Ignoring lifecycle and state restoration.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the networking example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the networking example?",
+        "options": [
+          "Use networking correctly and verify the result",
+          "Ignore networking and guess the output",
+          "Memorize syntax without testing networking",
+          "Apply networking only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use networking correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on networking; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with networking. Classic pitfall: Ignoring lifecycle and state restoration. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 18,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 34,
+      "title": "Practice: Compose layouts",
+      "type": "practice",
+      "topic": "Compose layouts",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Compose layouts within Android (Java/Kotlin).",
+      "explanation": "Solve a hands-on task using Compose layouts and check your understanding. Apply Compose layouts to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Compose layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Compose layouts?",
+        "options": [
+          "Ignore Compose layouts and guess the output",
+          "Memorize syntax without testing Compose layouts",
+          "Use Compose layouts correctly and verify the result",
+          "Apply Compose layouts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Compose layouts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Compose layouts; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Compose layouts and check your understanding. Apply Compose layouts to a small, concrete problem and verify the result. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 20,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 35,
+      "title": "Lifecycle checkpoint",
+      "type": "quiz",
+      "topic": "Lifecycle",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Lifecycle within Android (Java/Kotlin).",
+      "explanation": "Confirm you understand Lifecycle before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Button(onClick = { count++ }) { Text('Tap $count') }"
+      },
+      "task": "Try the Lifecycle example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Lifecycle?",
+        "options": [
+          "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack",
+          "Ignore Lifecycle and guess the output",
+          "Memorize syntax without testing Lifecycle",
+          "Apply Lifecycle only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+      },
+      "hint": "Re-read the lesson on Lifecycle; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Lifecycle before moving on. Button(onClick = { count++ }) { Text('Tap $count') }",
+      "xp": 22,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Lifecycle?",
+      "options": [
+        "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack",
+        "Ignore Lifecycle and guess the output",
+        "Memorize syntax without testing Lifecycle",
+        "Apply Lifecycle only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+    },
+    {
+      "question": "Which best describes Lifecycle?",
+      "options": [
+        "Ignore Lifecycle and guess the output",
+        "Memorize syntax without testing Lifecycle",
+        "Apply Lifecycle only on desktop devices",
+        "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+      ],
+      "answer": 3,
+      "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+    },
+    {
+      "question": "Which statement about Lifecycle is true?",
+      "options": [
+        "Ignore Lifecycle and guess the output",
+        "Memorize syntax without testing Lifecycle",
+        "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack",
+        "Apply Lifecycle only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+    },
+    {
+      "question": "What is a key property of Lifecycle?",
+      "options": [
+        "Ignore Lifecycle and guess the output",
+        "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack",
+        "Memorize syntax without testing Lifecycle",
+        "Apply Lifecycle only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+    },
+    {
+      "question": "Which best describes Lifecycle?",
+      "options": [
+        "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack",
+        "Ignore Lifecycle and guess the output",
+        "Memorize syntax without testing Lifecycle",
+        "Apply Lifecycle only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
+    }
+  ]
+}

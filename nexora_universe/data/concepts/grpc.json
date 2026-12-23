@@ -1,0 +1,446 @@
+{
+  "id": "grpc",
+  "seq": 85,
+  "phase": 4,
+  "name": "gRPC / Protobuf basics",
+  "category": "Networking",
+  "priority": "P3",
+  "plannedLevels": 10,
+  "nextId": "kubernetes",
+  "nextName": "Kubernetes basics",
+  "summary": "High-performance RPC using HTTP/2 and Protocol Buffers contracts.",
+  "whyItMatters": "Internal microservices communicate with typed, streaming gRPC calls.",
+  "tagline": "High-performance RPC using HTTP/2 and Protocol Buffers contracts.",
+  "topics": [
+    "Contracts",
+    "streaming concepts",
+    "Protobuf",
+    "Service contracts",
+    "HTTP/2",
+    "Streaming",
+    "Code generation"
+  ],
+  "objectives": [
+    "Understand Contracts",
+    "Understand streaming concepts",
+    "Understand Protobuf",
+    "Understand Service contracts",
+    "Understand HTTP/2",
+    "Understand Streaming"
+  ],
+  "prerequisites": [
+    "Programming Paradigms"
+  ],
+  "codeExample": "rpc GetUser(UserReq) returns (User) {}",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/grpc.mp4",
+    "poster": "./media/posters/grpc.png",
+    "captions": "./media/captions/grpc.vtt",
+    "scriptFile": "./media/scripts/grpc.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #85  ·  PHASE 4 · PROFESSIONAL",
+        "title": "gRPC / Protobuf basics",
+        "body": "High-performance RPC using HTTP/2 and Protocol Buffers contracts.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use gRPC / Protobuf basics",
+        "body": "Internal microservices communicate with typed, streaming gRPC calls.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Contracts",
+          "streaming concepts",
+          "Protobuf",
+          "Service contracts",
+          "HTTP/2",
+          "Streaming",
+          "Code generation"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "gRPC / Protobuf basics in action",
+        "body": "rpc GetUser(UserReq) returns (User) {}",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete gRPC / Protobuf basics, install the next concept:",
+        "foot": "nexora install kubernetes"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 85, gRPC / Protobuf basics. High-performance RPC using HTTP/2 and Protocol Buffers contracts."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Internal microservices communicate with typed, streaming gRPC calls."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Contracts, streaming concepts, Protobuf, Service contracts, HTTP/2, Streaming, Code generation."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is gRPC / Protobuf basics in action. rpc GetUser(UserReq) returns (User) {}"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete gRPC / Protobuf basics, install the next concept: nexora install kubernetes"
+      }
+    ],
+    "script": "Concept 85, gRPC / Protobuf basics. High-performance RPC using HTTP/2 and Protocol Buffers contracts.\nWhy it matters: Internal microservices communicate with typed, streaming gRPC calls.\nYou'll learn: Contracts, streaming concepts, Protobuf, Service contracts, HTTP/2, Streaming, Code generation.\nHere is gRPC / Protobuf basics in action. rpc GetUser(UserReq) returns (User) {}\nLive web request: Browser → DNS → Server. After you complete gRPC / Protobuf basics, install the next concept: nexora install kubernetes"
+  },
+  "research": [
+    {
+      "title": "MDN — HTTP overview",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "note": "Canonical reference for gRPC / Protobuf basics"
+    },
+    {
+      "title": "Cloudflare Learning Center",
+      "url": "https://www.cloudflare.com/learning/",
+      "note": "Canonical reference for gRPC / Protobuf basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Contracts",
+      "type": "video",
+      "topic": "Contracts",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Contracts within gRPC / Protobuf basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Contracts. High-performance RPC using HTTP/2 and Protocol Buffers contracts.",
+      "example": {
+        "lang": "text",
+        "code": "rpc GetUser(UserReq) returns (User) {}"
+      },
+      "task": "Try the Contracts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Contracts?",
+        "options": [
+          "Ignore Contracts and guess the output",
+          "Memorize syntax without testing Contracts",
+          "Contracts: High-performance RPC using HTTP/2 and Protocol Buffers contracts",
+          "Apply Contracts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Contracts: High-performance RPC using HTTP/2 and Protocol Buffers contracts"
+      },
+      "hint": "Re-read the lesson on Contracts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Contracts. High-performance RPC using HTTP/2 and Protocol Buffers contracts. rpc GetUser(UserReq) returns (User) {}",
+      "xp": 10,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 2,
+      "title": "See streaming concepts work",
+      "type": "simulation",
+      "topic": "streaming concepts",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply streaming concepts within gRPC / Protobuf basics.",
+      "explanation": "Interact with the visual simulation to observe streaming concepts step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "rpc GetUser(UserReq) returns (User) {}"
+      },
+      "task": "Try the streaming concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust streaming concepts?",
+        "options": [
+          "Use streaming concepts correctly and verify the result",
+          "Ignore streaming concepts and guess the output",
+          "Memorize syntax without testing streaming concepts",
+          "Apply streaming concepts only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use streaming concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on streaming concepts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe streaming concepts step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. rpc GetUser(UserReq) returns (User) {}",
+      "xp": 12,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 3,
+      "title": "Your first Protobuf example",
+      "type": "live example",
+      "topic": "Protobuf",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Protobuf within gRPC / Protobuf basics.",
+      "explanation": "Run and edit a real example of Protobuf in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "rpc GetUser(UserReq) returns (User) {}"
+      },
+      "task": "Try the Protobuf example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Protobuf example produce?",
+        "options": [
+          "Ignore Protobuf and guess the output",
+          "Memorize syntax without testing Protobuf",
+          "Use Protobuf correctly and verify the result",
+          "Apply Protobuf only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Protobuf correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Protobuf; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Protobuf in the live playground. rpc GetUser(UserReq) returns (User) {}",
+      "xp": 14,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 4,
+      "title": "Service contracts in the real world",
+      "type": "real world",
+      "topic": "Service contracts",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Service contracts within gRPC / Protobuf basics.",
+      "explanation": "Connect Service contracts to how real engineering teams use it in production. Internal microservices communicate with typed, streaming gRPC calls.",
+      "example": {
+        "lang": "text",
+        "code": "rpc GetUser(UserReq) returns (User) {}"
+      },
+      "task": "Try the Service contracts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Service contracts?",
+        "options": [
+          "Use Service contracts correctly and verify the result",
+          "Ignore Service contracts and guess the output",
+          "Memorize syntax without testing Service contracts",
+          "Apply Service contracts only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Service contracts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Service contracts; look at the key idea example and the simulation.",
+      "solution": "Connect Service contracts to how real engineering teams use it in production. Internal microservices communicate with typed, streaming gRPC calls. rpc GetUser(UserReq) returns (User) {}",
+      "xp": 16,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 5,
+      "title": "Spot the HTTP/2 mistake",
+      "type": "bug hunt",
+      "topic": "HTTP/2",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply HTTP/2 within gRPC / Protobuf basics.",
+      "explanation": "Find and fix a classic mistake developers make with HTTP/2. Classic pitfall: Forgetting timeouts and retries.",
+      "example": {
+        "lang": "text",
+        "code": "rpc GetUser(UserReq) returns (User) {}"
+      },
+      "task": "Try the HTTP/2 example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles HTTP/2?",
+        "options": [
+          "Ignore HTTP/2 and guess the output",
+          "Memorize syntax without testing HTTP/2",
+          "Use HTTP/2 correctly and verify the result",
+          "Apply HTTP/2 only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use HTTP/2 correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on HTTP/2; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with HTTP/2. Classic pitfall: Forgetting timeouts and retries. rpc GetUser(UserReq) returns (User) {}",
+      "xp": 18,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Streaming",
+      "type": "practice",
+      "topic": "Streaming",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Streaming within gRPC / Protobuf basics.",
+      "explanation": "Solve a hands-on task using Streaming and check your understanding. Apply Streaming to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "rpc GetUser(UserReq) returns (User) {}"
+      },
+      "task": "Try the Streaming example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Streaming task?",
+        "options": [
+          "Use Streaming correctly and verify the result",
+          "Ignore Streaming and guess the output",
+          "Memorize syntax without testing Streaming",
+          "Apply Streaming only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Streaming correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Streaming; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Streaming and check your understanding. Apply Streaming to a small, concrete problem and verify the result. rpc GetUser(UserReq) returns (User) {}",
+      "xp": 20,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 7,
+      "title": "Code generation checkpoint",
+      "type": "quiz",
+      "topic": "Code generation",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Code generation within gRPC / Protobuf basics.",
+      "explanation": "Confirm you understand Code generation before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "rpc GetUser(UserReq) returns (User) {}"
+      },
+      "task": "Try the Code generation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Code generation?",
+        "options": [
+          "Ignore Code generation and guess the output",
+          "Memorize syntax without testing Code generation",
+          "Code generation: High-performance RPC using HTTP/2 and Protocol Buffers contracts",
+          "Apply Code generation only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Code generation: High-performance RPC using HTTP/2 and Protocol Buffers contracts"
+      },
+      "hint": "Re-read the lesson on Code generation; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Code generation before moving on. rpc GetUser(UserReq) returns (User) {}",
+      "xp": 22,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 8,
+      "title": "Meet Contracts",
+      "type": "video",
+      "topic": "Contracts",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Contracts within gRPC / Protobuf basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Contracts. High-performance RPC using HTTP/2 and Protocol Buffers contracts.",
+      "example": {
+        "lang": "text",
+        "code": "rpc GetUser(UserReq) returns (User) {}"
+      },
+      "task": "Try the Contracts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Contracts?",
+        "options": [
+          "Ignore Contracts and guess the output",
+          "Contracts: High-performance RPC using HTTP/2 and Protocol Buffers contracts",
+          "Memorize syntax without testing Contracts",
+          "Apply Contracts only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Contracts: High-performance RPC using HTTP/2 and Protocol Buffers contracts"
+      },
+      "hint": "Re-read the lesson on Contracts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Contracts. High-performance RPC using HTTP/2 and Protocol Buffers contracts. rpc GetUser(UserReq) returns (User) {}",
+      "xp": 10,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 9,
+      "title": "See streaming concepts work",
+      "type": "simulation",
+      "topic": "streaming concepts",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply streaming concepts within gRPC / Protobuf basics.",
+      "explanation": "Interact with the visual simulation to observe streaming concepts step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "rpc GetUser(UserReq) returns (User) {}"
+      },
+      "task": "Try the streaming concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the streaming concepts simulation demonstrate?",
+        "options": [
+          "Ignore streaming concepts and guess the output",
+          "Memorize syntax without testing streaming concepts",
+          "Apply streaming concepts only on desktop devices",
+          "Use streaming concepts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use streaming concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on streaming concepts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe streaming concepts step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. rpc GetUser(UserReq) returns (User) {}",
+      "xp": 12,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 10,
+      "title": "Your first Protobuf example",
+      "type": "live example",
+      "topic": "Protobuf",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Protobuf within gRPC / Protobuf basics.",
+      "explanation": "Run and edit a real example of Protobuf in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "rpc GetUser(UserReq) returns (User) {}"
+      },
+      "task": "Try the Protobuf example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Protobuf?",
+        "options": [
+          "Ignore Protobuf and guess the output",
+          "Use Protobuf correctly and verify the result",
+          "Memorize syntax without testing Protobuf",
+          "Apply Protobuf only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Protobuf correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Protobuf; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Protobuf in the live playground. rpc GetUser(UserReq) returns (User) {}",
+      "xp": 14,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Code generation?",
+      "options": [
+        "Ignore Code generation and guess the output",
+        "Memorize syntax without testing Code generation",
+        "Code generation: High-performance RPC using HTTP/2 and Protocol Buffers contracts",
+        "Apply Code generation only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Code generation: High-performance RPC using HTTP/2 and Protocol Buffers contracts"
+    }
+  ]
+}

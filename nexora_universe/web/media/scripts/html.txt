@@ -1,0 +1,5 @@
+Concept 3, HTML. The structure of every web page: elements, attributes, and semantic meaning.
+Why it matters: Every news article, form, and dashboard starts as HTML landmarks, headings, links, and buttons.
+You'll learn: Tags, semantic HTML, forms, tables, media, accessibility, SEO basics.
+Here is HTML in action. <h1>Hello NEXORA</h1>, <p>Learn by building.</p>, <button>Try it</button>
+Live HTML/DOM preview. After you complete HTML, install the next concept: nexora install css

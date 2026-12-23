@@ -1,0 +1,5 @@
+Concept 110, MATLAB/Octave Basics. Matrix-focused environment for engineering and numerical computing.
+Why it matters: Signal processing, control systems, and simulations use MATLAB/Octave.
+You'll learn: Matrices, plots, computation, Plotting, Scripts, Toolboxes, Octave.
+Here is MATLAB/Octave Basics in action. A = [1 2; 3 4]; b = A * [5; 6];
+Complexity / metrics chart. After you complete MATLAB/Octave Basics, install the next concept: nexora install interview-prep

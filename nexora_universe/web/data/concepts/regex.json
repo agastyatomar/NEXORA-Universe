@@ -1,0 +1,608 @@
+{
+  "id": "regex",
+  "seq": 13,
+  "phase": 1,
+  "name": "Regex",
+  "category": "Data/Formats",
+  "priority": "P1",
+  "plannedLevels": 15,
+  "nextId": "python",
+  "nextName": "Python",
+  "summary": "Pattern matching for validating, searching, and transforming text.",
+  "whyItMatters": "Validating emails, extracting log dates, and sanitizing input use regular expressions.",
+  "tagline": "Pattern matching for validating, searching, and transforming text.",
+  "topics": [
+    "Patterns",
+    "groups",
+    "common use cases",
+    "Literals and anchors",
+    "Character classes",
+    "Quantifiers",
+    "Lookarounds",
+    "Common patterns"
+  ],
+  "objectives": [
+    "Understand Patterns",
+    "Understand groups",
+    "Understand common use cases",
+    "Understand Literals and anchors",
+    "Understand Character classes",
+    "Understand Quantifiers"
+  ],
+  "prerequisites": [
+    "JSON & YAML"
+  ],
+  "codeExample": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+  "simulation": {
+    "type": "regex",
+    "title": "Live regex pattern tester"
+  },
+  "video": {
+    "file": "./media/videos/regex.mp4",
+    "poster": "./media/posters/regex.png",
+    "captions": "./media/captions/regex.vtt",
+    "scriptFile": "./media/scripts/regex.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #13  ·  PHASE 1 · BASIC",
+        "title": "Regex",
+        "body": "Pattern matching for validating, searching, and transforming text.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Regex",
+        "body": "Validating emails, extracting log dates, and sanitizing input use regular expressions.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Patterns",
+          "groups",
+          "common use cases",
+          "Literals and anchors",
+          "Character classes",
+          "Quantifiers",
+          "Lookarounds"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Regex in action",
+        "body": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live regex pattern tester",
+        "body": "After you complete Regex, install the next concept:",
+        "foot": "nexora install python"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 13, Regex. Pattern matching for validating, searching, and transforming text."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Validating emails, extracting log dates, and sanitizing input use regular expressions."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Patterns, groups, common use cases, Literals and anchors, Character classes, Quantifiers, Lookarounds."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Regex in action. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live regex pattern tester. After you complete Regex, install the next concept: nexora install python"
+      }
+    ],
+    "script": "Concept 13, Regex. Pattern matching for validating, searching, and transforming text.\nWhy it matters: Validating emails, extracting log dates, and sanitizing input use regular expressions.\nYou'll learn: Patterns, groups, common use cases, Literals and anchors, Character classes, Quantifiers, Lookarounds.\nHere is Regex in action. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i\nLive regex pattern tester. After you complete Regex, install the next concept: nexora install python"
+  },
+  "research": [
+    {
+      "title": "MDN — JSON",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON",
+      "note": "Canonical reference for Regex"
+    },
+    {
+      "title": "regex101 — Regex Tester & Reference",
+      "url": "https://regex101.com/",
+      "note": "Canonical reference for Regex"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Patterns",
+      "type": "video",
+      "topic": "Patterns",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Patterns within Regex.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Patterns. Pattern matching for validating, searching, and transforming text.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Patterns example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Patterns?",
+        "options": [
+          "Ignore Patterns and guess the output",
+          "Memorize syntax without testing Patterns",
+          "Patterns: Pattern matching for validating, searching, and transforming text",
+          "Apply Patterns only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Patterns: Pattern matching for validating, searching, and transforming text"
+      },
+      "hint": "Re-read the lesson on Patterns; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Patterns. Pattern matching for validating, searching, and transforming text. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 10,
+      "commonMistake": "Depending on indentation in YAML"
+    },
+    {
+      "num": 2,
+      "title": "See groups work",
+      "type": "simulation",
+      "topic": "groups",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply groups within Regex.",
+      "explanation": "Interact with the visual simulation to observe groups step by step. Open the Live regex pattern tester below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the groups example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust groups?",
+        "options": [
+          "Use groups correctly and verify the result",
+          "Ignore groups and guess the output",
+          "Memorize syntax without testing groups",
+          "Apply groups only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use groups correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on groups; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe groups step by step. Open the Live regex pattern tester below and observe the behavior. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 12,
+      "commonMistake": "Unescaped characters breaking parsers"
+    },
+    {
+      "num": 3,
+      "title": "Your first common use cases example",
+      "type": "live example",
+      "topic": "common use cases",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply common use cases within Regex.",
+      "explanation": "Run and edit a real example of common use cases in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the common use cases example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the common use cases example produce?",
+        "options": [
+          "Ignore common use cases and guess the output",
+          "Memorize syntax without testing common use cases",
+          "Use common use cases correctly and verify the result",
+          "Apply common use cases only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use common use cases correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on common use cases; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of common use cases in the live playground. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 14,
+      "commonMistake": "Trailing commas in JSON"
+    },
+    {
+      "num": 4,
+      "title": "Literals and anchors in the real world",
+      "type": "real world",
+      "topic": "Literals and anchors",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Literals and anchors within Regex.",
+      "explanation": "Connect Literals and anchors to how real engineering teams use it in production. Validating emails, extracting log dates, and sanitizing input use regular expressions.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Literals and anchors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Literals and anchors?",
+        "options": [
+          "Use Literals and anchors correctly and verify the result",
+          "Ignore Literals and anchors and guess the output",
+          "Memorize syntax without testing Literals and anchors",
+          "Apply Literals and anchors only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Literals and anchors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Literals and anchors; look at the key idea example and the simulation.",
+      "solution": "Connect Literals and anchors to how real engineering teams use it in production. Validating emails, extracting log dates, and sanitizing input use regular expressions. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 16,
+      "commonMistake": "Depending on indentation in YAML"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Character classes mistake",
+      "type": "bug hunt",
+      "topic": "Character classes",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Character classes within Regex.",
+      "explanation": "Find and fix a classic mistake developers make with Character classes. Classic pitfall: Unescaped characters breaking parsers.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Character classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Character classes?",
+        "options": [
+          "Ignore Character classes and guess the output",
+          "Memorize syntax without testing Character classes",
+          "Use Character classes correctly and verify the result",
+          "Apply Character classes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Character classes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Character classes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Character classes. Classic pitfall: Unescaped characters breaking parsers. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 18,
+      "commonMistake": "Unescaped characters breaking parsers"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Quantifiers",
+      "type": "practice",
+      "topic": "Quantifiers",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Quantifiers within Regex.",
+      "explanation": "Solve a hands-on task using Quantifiers and check your understanding. Apply Quantifiers to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Quantifiers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Quantifiers task?",
+        "options": [
+          "Use Quantifiers correctly and verify the result",
+          "Ignore Quantifiers and guess the output",
+          "Memorize syntax without testing Quantifiers",
+          "Apply Quantifiers only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Quantifiers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Quantifiers; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Quantifiers and check your understanding. Apply Quantifiers to a small, concrete problem and verify the result. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 20,
+      "commonMistake": "Trailing commas in JSON"
+    },
+    {
+      "num": 7,
+      "title": "Lookarounds checkpoint",
+      "type": "quiz",
+      "topic": "Lookarounds",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Lookarounds within Regex.",
+      "explanation": "Confirm you understand Lookarounds before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Lookarounds example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Lookarounds?",
+        "options": [
+          "Ignore Lookarounds and guess the output",
+          "Memorize syntax without testing Lookarounds",
+          "Lookarounds: Pattern matching for validating, searching, and transforming text",
+          "Apply Lookarounds only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Lookarounds: Pattern matching for validating, searching, and transforming text"
+      },
+      "hint": "Re-read the lesson on Lookarounds; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Lookarounds before moving on. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 22,
+      "commonMistake": "Depending on indentation in YAML"
+    },
+    {
+      "num": 8,
+      "title": "Meet Common patterns",
+      "type": "video",
+      "topic": "Common patterns",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Common patterns within Regex.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Common patterns. Pattern matching for validating, searching, and transforming text.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Common patterns example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Common patterns?",
+        "options": [
+          "Ignore Common patterns and guess the output",
+          "Common patterns: Pattern matching for validating, searching, and transforming text",
+          "Memorize syntax without testing Common patterns",
+          "Apply Common patterns only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Common patterns: Pattern matching for validating, searching, and transforming text"
+      },
+      "hint": "Re-read the lesson on Common patterns; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Common patterns. Pattern matching for validating, searching, and transforming text. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 10,
+      "commonMistake": "Unescaped characters breaking parsers"
+    },
+    {
+      "num": 9,
+      "title": "See Patterns work",
+      "type": "simulation",
+      "topic": "Patterns",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Patterns within Regex.",
+      "explanation": "Interact with the visual simulation to observe Patterns step by step. Open the Live regex pattern tester below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Patterns example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Patterns simulation demonstrate?",
+        "options": [
+          "Ignore Patterns and guess the output",
+          "Memorize syntax without testing Patterns",
+          "Apply Patterns only on desktop devices",
+          "Use Patterns correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Patterns correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Patterns; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Patterns step by step. Open the Live regex pattern tester below and observe the behavior. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 12,
+      "commonMistake": "Trailing commas in JSON"
+    },
+    {
+      "num": 10,
+      "title": "Your first groups example",
+      "type": "live example",
+      "topic": "groups",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply groups within Regex.",
+      "explanation": "Run and edit a real example of groups in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the groups example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements groups?",
+        "options": [
+          "Ignore groups and guess the output",
+          "Use groups correctly and verify the result",
+          "Memorize syntax without testing groups",
+          "Apply groups only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use groups correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on groups; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of groups in the live playground. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 14,
+      "commonMistake": "Depending on indentation in YAML"
+    },
+    {
+      "num": 11,
+      "title": "common use cases in the real world",
+      "type": "real world",
+      "topic": "common use cases",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply common use cases within Regex.",
+      "explanation": "Connect common use cases to how real engineering teams use it in production. Validating emails, extracting log dates, and sanitizing input use regular expressions.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the common use cases example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does common use cases solve in production?",
+        "options": [
+          "Ignore common use cases and guess the output",
+          "Memorize syntax without testing common use cases",
+          "Apply common use cases only on desktop devices",
+          "Use common use cases correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use common use cases correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on common use cases; look at the key idea example and the simulation.",
+      "solution": "Connect common use cases to how real engineering teams use it in production. Validating emails, extracting log dates, and sanitizing input use regular expressions. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 16,
+      "commonMistake": "Unescaped characters breaking parsers"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Literals and anchors mistake",
+      "type": "bug hunt",
+      "topic": "Literals and anchors",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Literals and anchors within Regex.",
+      "explanation": "Find and fix a classic mistake developers make with Literals and anchors. Classic pitfall: Trailing commas in JSON.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Literals and anchors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Literals and anchors example?",
+        "options": [
+          "Ignore Literals and anchors and guess the output",
+          "Use Literals and anchors correctly and verify the result",
+          "Memorize syntax without testing Literals and anchors",
+          "Apply Literals and anchors only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Literals and anchors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Literals and anchors; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Literals and anchors. Classic pitfall: Trailing commas in JSON. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 18,
+      "commonMistake": "Trailing commas in JSON"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Character classes",
+      "type": "practice",
+      "topic": "Character classes",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Character classes within Regex.",
+      "explanation": "Solve a hands-on task using Character classes and check your understanding. Apply Character classes to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Character classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Character classes?",
+        "options": [
+          "Ignore Character classes and guess the output",
+          "Memorize syntax without testing Character classes",
+          "Apply Character classes only on desktop devices",
+          "Use Character classes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Character classes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Character classes; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Character classes and check your understanding. Apply Character classes to a small, concrete problem and verify the result. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 20,
+      "commonMistake": "Depending on indentation in YAML"
+    },
+    {
+      "num": 14,
+      "title": "Quantifiers checkpoint",
+      "type": "quiz",
+      "topic": "Quantifiers",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Quantifiers within Regex.",
+      "explanation": "Confirm you understand Quantifiers before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Quantifiers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Quantifiers?",
+        "options": [
+          "Ignore Quantifiers and guess the output",
+          "Quantifiers: Pattern matching for validating, searching, and transforming text",
+          "Memorize syntax without testing Quantifiers",
+          "Apply Quantifiers only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Quantifiers: Pattern matching for validating, searching, and transforming text"
+      },
+      "hint": "Re-read the lesson on Quantifiers; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Quantifiers before moving on. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 22,
+      "commonMistake": "Unescaped characters breaking parsers"
+    },
+    {
+      "num": 15,
+      "title": "Meet Lookarounds",
+      "type": "video",
+      "topic": "Lookarounds",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Lookarounds within Regex.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Lookarounds. Pattern matching for validating, searching, and transforming text.",
+      "example": {
+        "lang": "text",
+        "code": "/^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i"
+      },
+      "task": "Try the Lookarounds example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Lookarounds?",
+        "options": [
+          "Lookarounds: Pattern matching for validating, searching, and transforming text",
+          "Ignore Lookarounds and guess the output",
+          "Memorize syntax without testing Lookarounds",
+          "Apply Lookarounds only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Lookarounds: Pattern matching for validating, searching, and transforming text"
+      },
+      "hint": "Re-read the lesson on Lookarounds; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Lookarounds. Pattern matching for validating, searching, and transforming text. /^[a-z0-9_]+@[a-z0-9.]+\\.[a-z]{2,}$/i",
+      "xp": 10,
+      "commonMistake": "Trailing commas in JSON"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Lookarounds?",
+      "options": [
+        "Ignore Lookarounds and guess the output",
+        "Memorize syntax without testing Lookarounds",
+        "Lookarounds: Pattern matching for validating, searching, and transforming text",
+        "Apply Lookarounds only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Lookarounds: Pattern matching for validating, searching, and transforming text"
+    },
+    {
+      "question": "Which best describes Quantifiers?",
+      "options": [
+        "Ignore Quantifiers and guess the output",
+        "Quantifiers: Pattern matching for validating, searching, and transforming text",
+        "Memorize syntax without testing Quantifiers",
+        "Apply Quantifiers only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Quantifiers: Pattern matching for validating, searching, and transforming text"
+    }
+  ]
+}

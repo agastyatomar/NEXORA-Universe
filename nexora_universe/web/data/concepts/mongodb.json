@@ -1,0 +1,911 @@
+{
+  "id": "mongodb",
+  "seq": 49,
+  "phase": 3,
+  "name": "MongoDB",
+  "category": "Database",
+  "priority": "P2",
+  "plannedLevels": 25,
+  "nextId": "redis",
+  "nextName": "Redis",
+  "summary": "Document-oriented NoSQL storage for flexible schemas.",
+  "whyItMatters": "Catalogs and content platforms store nested documents as BSON.",
+  "tagline": "Document-oriented NoSQL storage for flexible schemas.",
+  "topics": [
+    "Documents",
+    "CRUD",
+    "aggregation",
+    "schema design",
+    "Collections",
+    "Indexing"
+  ],
+  "objectives": [
+    "Understand Documents",
+    "Understand CRUD",
+    "Understand aggregation",
+    "Understand schema design",
+    "Understand Collections",
+    "Understand Indexing"
+  ],
+  "prerequisites": [
+    "PostgreSQL"
+  ],
+  "codeExample": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+  "simulation": {
+    "type": "data",
+    "title": "Structured data inspector"
+  },
+  "video": {
+    "file": "./media/videos/mongodb.mp4",
+    "poster": "./media/posters/mongodb.png",
+    "captions": "./media/captions/mongodb.vtt",
+    "scriptFile": "./media/scripts/mongodb.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #49  ·  PHASE 3 · ADVANCED",
+        "title": "MongoDB",
+        "body": "Document-oriented NoSQL storage for flexible schemas.",
+        "foot": "25 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use MongoDB",
+        "body": "Catalogs and content platforms store nested documents as BSON.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Documents",
+          "CRUD",
+          "aggregation",
+          "schema design",
+          "Collections",
+          "Indexing"
+        ],
+        "foot": "Study one concept at a time · 25 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "MongoDB in action",
+        "body": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Structured data inspector",
+        "body": "After you complete MongoDB, install the next concept:",
+        "foot": "nexora install redis"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 49, MongoDB. Document-oriented NoSQL storage for flexible schemas."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Catalogs and content platforms store nested documents as BSON."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Documents, CRUD, aggregation, schema design, Collections, Indexing."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is MongoDB in action. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Structured data inspector. After you complete MongoDB, install the next concept: nexora install redis"
+      }
+    ],
+    "script": "Concept 49, MongoDB. Document-oriented NoSQL storage for flexible schemas.\nWhy it matters: Catalogs and content platforms store nested documents as BSON.\nYou'll learn: Documents, CRUD, aggregation, schema design, Collections, Indexing.\nHere is MongoDB in action. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })\nStructured data inspector. After you complete MongoDB, install the next concept: nexora install redis"
+  },
+  "research": [
+    {
+      "title": "MongoDB Manual",
+      "url": "https://www.mongodb.com/docs/manual/",
+      "note": "Canonical reference for MongoDB"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Documents",
+      "type": "video",
+      "topic": "Documents",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Documents within MongoDB.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Documents. Document-oriented NoSQL storage for flexible schemas.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Documents example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Documents?",
+        "options": [
+          "Ignore Documents and guess the output",
+          "Memorize syntax without testing Documents",
+          "Documents: Document-oriented NoSQL storage for flexible schemas",
+          "Apply Documents only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Documents: Document-oriented NoSQL storage for flexible schemas"
+      },
+      "hint": "Re-read the lesson on Documents; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Documents. Document-oriented NoSQL storage for flexible schemas. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 10,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 2,
+      "title": "See CRUD work",
+      "type": "simulation",
+      "topic": "CRUD",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply CRUD within MongoDB.",
+      "explanation": "Interact with the visual simulation to observe CRUD step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the CRUD example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust CRUD?",
+        "options": [
+          "Use CRUD correctly and verify the result",
+          "Ignore CRUD and guess the output",
+          "Memorize syntax without testing CRUD",
+          "Apply CRUD only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use CRUD correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on CRUD; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe CRUD step by step. Open the Structured data inspector below and observe the behavior. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 12,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 3,
+      "title": "Your first aggregation example",
+      "type": "live example",
+      "topic": "aggregation",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply aggregation within MongoDB.",
+      "explanation": "Run and edit a real example of aggregation in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the aggregation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the aggregation example produce?",
+        "options": [
+          "Ignore aggregation and guess the output",
+          "Memorize syntax without testing aggregation",
+          "Use aggregation correctly and verify the result",
+          "Apply aggregation only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use aggregation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on aggregation; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of aggregation in the live playground. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 14,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 4,
+      "title": "schema design in the real world",
+      "type": "real world",
+      "topic": "schema design",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply schema design within MongoDB.",
+      "explanation": "Connect schema design to how real engineering teams use it in production. Catalogs and content platforms store nested documents as BSON.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the schema design example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on schema design?",
+        "options": [
+          "Use schema design correctly and verify the result",
+          "Ignore schema design and guess the output",
+          "Memorize syntax without testing schema design",
+          "Apply schema design only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use schema design correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on schema design; look at the key idea example and the simulation.",
+      "solution": "Connect schema design to how real engineering teams use it in production. Catalogs and content platforms store nested documents as BSON. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 16,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Collections mistake",
+      "type": "bug hunt",
+      "topic": "Collections",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Collections within MongoDB.",
+      "explanation": "Find and fix a classic mistake developers make with Collections. Classic pitfall: Not using transactions for multi-step writes.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Collections?",
+        "options": [
+          "Ignore Collections and guess the output",
+          "Memorize syntax without testing Collections",
+          "Use Collections correctly and verify the result",
+          "Apply Collections only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Collections; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Collections. Classic pitfall: Not using transactions for multi-step writes. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 18,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Indexing",
+      "type": "practice",
+      "topic": "Indexing",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Indexing within MongoDB.",
+      "explanation": "Solve a hands-on task using Indexing and check your understanding. Apply Indexing to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Indexing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Indexing task?",
+        "options": [
+          "Use Indexing correctly and verify the result",
+          "Ignore Indexing and guess the output",
+          "Memorize syntax without testing Indexing",
+          "Apply Indexing only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Indexing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Indexing; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Indexing and check your understanding. Apply Indexing to a small, concrete problem and verify the result. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 20,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 7,
+      "title": "Documents checkpoint",
+      "type": "quiz",
+      "topic": "Documents",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Documents within MongoDB.",
+      "explanation": "Confirm you understand Documents before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Documents example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Documents?",
+        "options": [
+          "Ignore Documents and guess the output",
+          "Memorize syntax without testing Documents",
+          "Documents: Document-oriented NoSQL storage for flexible schemas",
+          "Apply Documents only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Documents: Document-oriented NoSQL storage for flexible schemas"
+      },
+      "hint": "Re-read the lesson on Documents; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Documents before moving on. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 22,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 8,
+      "title": "Meet CRUD",
+      "type": "video",
+      "topic": "CRUD",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply CRUD within MongoDB.",
+      "explanation": "Watch the focused concept lesson to build the mental model of CRUD. Document-oriented NoSQL storage for flexible schemas.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the CRUD example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use CRUD?",
+        "options": [
+          "Ignore CRUD and guess the output",
+          "CRUD: Document-oriented NoSQL storage for flexible schemas",
+          "Memorize syntax without testing CRUD",
+          "Apply CRUD only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "CRUD: Document-oriented NoSQL storage for flexible schemas"
+      },
+      "hint": "Re-read the lesson on CRUD; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of CRUD. Document-oriented NoSQL storage for flexible schemas. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 10,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 9,
+      "title": "See aggregation work",
+      "type": "simulation",
+      "topic": "aggregation",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply aggregation within MongoDB.",
+      "explanation": "Interact with the visual simulation to observe aggregation step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the aggregation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the aggregation simulation demonstrate?",
+        "options": [
+          "Ignore aggregation and guess the output",
+          "Memorize syntax without testing aggregation",
+          "Apply aggregation only on desktop devices",
+          "Use aggregation correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use aggregation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on aggregation; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe aggregation step by step. Open the Structured data inspector below and observe the behavior. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 12,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 10,
+      "title": "Your first schema design example",
+      "type": "live example",
+      "topic": "schema design",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply schema design within MongoDB.",
+      "explanation": "Run and edit a real example of schema design in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the schema design example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements schema design?",
+        "options": [
+          "Ignore schema design and guess the output",
+          "Use schema design correctly and verify the result",
+          "Memorize syntax without testing schema design",
+          "Apply schema design only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use schema design correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on schema design; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of schema design in the live playground. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 14,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 11,
+      "title": "Collections in the real world",
+      "type": "real world",
+      "topic": "Collections",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Collections within MongoDB.",
+      "explanation": "Connect Collections to how real engineering teams use it in production. Catalogs and content platforms store nested documents as BSON.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Collections solve in production?",
+        "options": [
+          "Ignore Collections and guess the output",
+          "Memorize syntax without testing Collections",
+          "Apply Collections only on desktop devices",
+          "Use Collections correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Collections; look at the key idea example and the simulation.",
+      "solution": "Connect Collections to how real engineering teams use it in production. Catalogs and content platforms store nested documents as BSON. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 16,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Indexing mistake",
+      "type": "bug hunt",
+      "topic": "Indexing",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Indexing within MongoDB.",
+      "explanation": "Find and fix a classic mistake developers make with Indexing. Classic pitfall: Forgetting an index on a frequently filtered column.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Indexing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Indexing example?",
+        "options": [
+          "Ignore Indexing and guess the output",
+          "Use Indexing correctly and verify the result",
+          "Memorize syntax without testing Indexing",
+          "Apply Indexing only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Indexing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Indexing; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Indexing. Classic pitfall: Forgetting an index on a frequently filtered column. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 18,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Documents",
+      "type": "practice",
+      "topic": "Documents",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Documents within MongoDB.",
+      "explanation": "Solve a hands-on task using Documents and check your understanding. Apply Documents to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Documents example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Documents?",
+        "options": [
+          "Ignore Documents and guess the output",
+          "Memorize syntax without testing Documents",
+          "Apply Documents only on desktop devices",
+          "Use Documents correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Documents correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Documents; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Documents and check your understanding. Apply Documents to a small, concrete problem and verify the result. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 20,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 14,
+      "title": "CRUD checkpoint",
+      "type": "quiz",
+      "topic": "CRUD",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply CRUD within MongoDB.",
+      "explanation": "Confirm you understand CRUD before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the CRUD example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes CRUD?",
+        "options": [
+          "Ignore CRUD and guess the output",
+          "CRUD: Document-oriented NoSQL storage for flexible schemas",
+          "Memorize syntax without testing CRUD",
+          "Apply CRUD only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "CRUD: Document-oriented NoSQL storage for flexible schemas"
+      },
+      "hint": "Re-read the lesson on CRUD; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand CRUD before moving on. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 22,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 15,
+      "title": "Meet aggregation",
+      "type": "video",
+      "topic": "aggregation",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply aggregation within MongoDB.",
+      "explanation": "Watch the focused concept lesson to build the mental model of aggregation. Document-oriented NoSQL storage for flexible schemas.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the aggregation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe aggregation?",
+        "options": [
+          "aggregation: Document-oriented NoSQL storage for flexible schemas",
+          "Ignore aggregation and guess the output",
+          "Memorize syntax without testing aggregation",
+          "Apply aggregation only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "aggregation: Document-oriented NoSQL storage for flexible schemas"
+      },
+      "hint": "Re-read the lesson on aggregation; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of aggregation. Document-oriented NoSQL storage for flexible schemas. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 10,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 16,
+      "title": "See schema design work",
+      "type": "simulation",
+      "topic": "schema design",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply schema design within MongoDB.",
+      "explanation": "Interact with the visual simulation to observe schema design step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the schema design example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using schema design?",
+        "options": [
+          "Ignore schema design and guess the output",
+          "Memorize syntax without testing schema design",
+          "Use schema design correctly and verify the result",
+          "Apply schema design only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use schema design correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on schema design; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe schema design step by step. Open the Structured data inspector below and observe the behavior. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 12,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 17,
+      "title": "Your first Collections example",
+      "type": "live example",
+      "topic": "Collections",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Collections within MongoDB.",
+      "explanation": "Run and edit a real example of Collections in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Collections result?",
+        "options": [
+          "Use Collections correctly and verify the result",
+          "Ignore Collections and guess the output",
+          "Memorize syntax without testing Collections",
+          "Apply Collections only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Collections; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Collections in the live playground. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 14,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 18,
+      "title": "Indexing in the real world",
+      "type": "real world",
+      "topic": "Indexing",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Indexing within MongoDB.",
+      "explanation": "Connect Indexing to how real engineering teams use it in production. Catalogs and content platforms store nested documents as BSON.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Indexing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Indexing commonly used?",
+        "options": [
+          "Ignore Indexing and guess the output",
+          "Memorize syntax without testing Indexing",
+          "Use Indexing correctly and verify the result",
+          "Apply Indexing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Indexing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Indexing; look at the key idea example and the simulation.",
+      "solution": "Connect Indexing to how real engineering teams use it in production. Catalogs and content platforms store nested documents as BSON. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 16,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Documents mistake",
+      "type": "bug hunt",
+      "topic": "Documents",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Documents within MongoDB.",
+      "explanation": "Find and fix a classic mistake developers make with Documents. Classic pitfall: String-concatenating SQL instead of using parameters.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Documents example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Documents mistake?",
+        "options": [
+          "Use Documents correctly and verify the result",
+          "Ignore Documents and guess the output",
+          "Memorize syntax without testing Documents",
+          "Apply Documents only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Documents correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Documents; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Documents. Classic pitfall: String-concatenating SQL instead of using parameters. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 18,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 20,
+      "title": "Practice: CRUD",
+      "type": "practice",
+      "topic": "CRUD",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply CRUD within MongoDB.",
+      "explanation": "Solve a hands-on task using CRUD and check your understanding. Apply CRUD to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the CRUD example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your CRUD solution?",
+        "options": [
+          "Ignore CRUD and guess the output",
+          "Memorize syntax without testing CRUD",
+          "Use CRUD correctly and verify the result",
+          "Apply CRUD only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use CRUD correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on CRUD; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using CRUD and check your understanding. Apply CRUD to a small, concrete problem and verify the result. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 20,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 21,
+      "title": "aggregation checkpoint",
+      "type": "quiz",
+      "topic": "aggregation",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply aggregation within MongoDB.",
+      "explanation": "Confirm you understand aggregation before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the aggregation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about aggregation is true?",
+        "options": [
+          "aggregation: Document-oriented NoSQL storage for flexible schemas",
+          "Ignore aggregation and guess the output",
+          "Memorize syntax without testing aggregation",
+          "Apply aggregation only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "aggregation: Document-oriented NoSQL storage for flexible schemas"
+      },
+      "hint": "Re-read the lesson on aggregation; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand aggregation before moving on. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 22,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 22,
+      "title": "Meet schema design",
+      "type": "video",
+      "topic": "schema design",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply schema design within MongoDB.",
+      "explanation": "Watch the focused concept lesson to build the mental model of schema design. Document-oriented NoSQL storage for flexible schemas.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the schema design example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of schema design?",
+        "options": [
+          "Ignore schema design and guess the output",
+          "Memorize syntax without testing schema design",
+          "Apply schema design only on desktop devices",
+          "schema design: Document-oriented NoSQL storage for flexible schemas"
+        ],
+        "answer": 3,
+        "why": "schema design: Document-oriented NoSQL storage for flexible schemas"
+      },
+      "hint": "Re-read the lesson on schema design; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of schema design. Document-oriented NoSQL storage for flexible schemas. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 10,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 23,
+      "title": "See Collections work",
+      "type": "simulation",
+      "topic": "Collections",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Collections within MongoDB.",
+      "explanation": "Interact with the visual simulation to observe Collections step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Collections example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Collections?",
+        "options": [
+          "Ignore Collections and guess the output",
+          "Use Collections correctly and verify the result",
+          "Memorize syntax without testing Collections",
+          "Apply Collections only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Collections correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Collections; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Collections step by step. Open the Structured data inspector below and observe the behavior. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 12,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 24,
+      "title": "Your first Indexing example",
+      "type": "live example",
+      "topic": "Indexing",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Indexing within MongoDB.",
+      "explanation": "Run and edit a real example of Indexing in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Indexing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Indexing example produce?",
+        "options": [
+          "Ignore Indexing and guess the output",
+          "Memorize syntax without testing Indexing",
+          "Apply Indexing only on desktop devices",
+          "Use Indexing correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Indexing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Indexing; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Indexing in the live playground. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 14,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 25,
+      "title": "Documents in the real world",
+      "type": "real world",
+      "topic": "Documents",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Documents within MongoDB.",
+      "explanation": "Connect Documents to how real engineering teams use it in production. Catalogs and content platforms store nested documents as BSON.",
+      "example": {
+        "lang": "text",
+        "code": "db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })"
+      },
+      "task": "Try the Documents example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Documents?",
+        "options": [
+          "Ignore Documents and guess the output",
+          "Use Documents correctly and verify the result",
+          "Memorize syntax without testing Documents",
+          "Apply Documents only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Documents correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Documents; look at the key idea example and the simulation.",
+      "solution": "Connect Documents to how real engineering teams use it in production. Catalogs and content platforms store nested documents as BSON. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })",
+      "xp": 16,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Documents?",
+      "options": [
+        "Ignore Documents and guess the output",
+        "Memorize syntax without testing Documents",
+        "Documents: Document-oriented NoSQL storage for flexible schemas",
+        "Apply Documents only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Documents: Document-oriented NoSQL storage for flexible schemas"
+    },
+    {
+      "question": "Which best describes CRUD?",
+      "options": [
+        "Ignore CRUD and guess the output",
+        "CRUD: Document-oriented NoSQL storage for flexible schemas",
+        "Memorize syntax without testing CRUD",
+        "Apply CRUD only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "CRUD: Document-oriented NoSQL storage for flexible schemas"
+    },
+    {
+      "question": "Which statement about aggregation is true?",
+      "options": [
+        "aggregation: Document-oriented NoSQL storage for flexible schemas",
+        "Ignore aggregation and guess the output",
+        "Memorize syntax without testing aggregation",
+        "Apply aggregation only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "aggregation: Document-oriented NoSQL storage for flexible schemas"
+    }
+  ]
+}

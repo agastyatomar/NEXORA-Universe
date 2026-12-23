@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 119, Networking in Code. Write real client/server network programs using TCP and UDP sockets.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Chat servers, game backends, and proxies are built on raw sockets.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Sockets, clients/servers, protocols in practice, TCP server, TCP client, UDP datagrams, Framing.
+
+00:00:15.000 --> 00:00:20.000
+Here is Networking in Code in action. const server = net.createServer(sock => sock.write('Hi'));
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete Networking in Code, install the next concept: nexora install uml-diagrams

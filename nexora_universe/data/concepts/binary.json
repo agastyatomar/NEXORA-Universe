@@ -1,0 +1,611 @@
+{
+  "id": "binary",
+  "seq": 10,
+  "phase": 1,
+  "name": "Binary & Number Systems",
+  "category": "Math for Coders",
+  "priority": "P1",
+  "plannedLevels": 15,
+  "nextId": "boolean-logic",
+  "nextName": "Boolean Logic",
+  "summary": "How numbers, text, colors, and everything else become bits and bytes.",
+  "whyItMatters": "IPv4 addresses, file permissions, and Unicode characters are all binary patterns.",
+  "tagline": "How numbers, text, colors, and everything else become bits and bytes.",
+  "topics": [
+    "Binary",
+    "hex",
+    "bits",
+    "bytes",
+    "conversions",
+    "Bits and bytes",
+    "Decimal to binary",
+    "Hexadecimal",
+    "Bitwise operations",
+    "Character encoding",
+    "Signed numbers"
+  ],
+  "objectives": [
+    "Understand Binary",
+    "Understand hex",
+    "Understand bits",
+    "Understand bytes",
+    "Understand conversions",
+    "Understand Bits and bytes"
+  ],
+  "prerequisites": [
+    "Linux / Shell"
+  ],
+  "codeExample": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+  "simulation": {
+    "type": "bits",
+    "title": "Binary & hex bit toggler"
+  },
+  "video": {
+    "file": "./media/videos/binary.mp4",
+    "poster": "./media/posters/binary.png",
+    "captions": "./media/captions/binary.vtt",
+    "scriptFile": "./media/scripts/binary.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #10  ·  PHASE 1 · BASIC",
+        "title": "Binary & Number Systems",
+        "body": "How numbers, text, colors, and everything else become bits and bytes.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Binary & Number Systems",
+        "body": "IPv4 addresses, file permissions, and Unicode characters are all binary patterns.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Binary",
+          "hex",
+          "bits",
+          "bytes",
+          "conversions",
+          "Bits and bytes",
+          "Decimal to binary"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Binary & Number Systems in action",
+        "body": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Binary & hex bit toggler",
+        "body": "After you complete Binary & Number Systems, install the next concept:",
+        "foot": "nexora install boolean-logic"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 10, Binary & Number Systems. How numbers, text, colors, and everything else become bits and bytes."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: IPv4 addresses, file permissions, and Unicode characters are all binary patterns."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Binary, hex, bits, bytes, conversions, Bits and bytes, Decimal to binary."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Binary & Number Systems in action. 0b1010 == 10, 0xFF == 255, 'A' -> 65 (0x41)"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Binary & hex bit toggler. After you complete Binary & Number Systems, install the next concept: nexora install boolean-logic"
+      }
+    ],
+    "script": "Concept 10, Binary & Number Systems. How numbers, text, colors, and everything else become bits and bytes.\nWhy it matters: IPv4 addresses, file permissions, and Unicode characters are all binary patterns.\nYou'll learn: Binary, hex, bits, bytes, conversions, Bits and bytes, Decimal to binary.\nHere is Binary & Number Systems in action. 0b1010 == 10, 0xFF == 255, 'A' -> 65 (0x41)\nBinary & hex bit toggler. After you complete Binary & Number Systems, install the next concept: nexora install boolean-logic"
+  },
+  "research": [
+    {
+      "title": "Khan Academy — Computing",
+      "url": "https://www.khanacademy.org/computing/computer-science",
+      "note": "Canonical reference for Binary & Number Systems"
+    },
+    {
+      "title": "MIT OCW — Mathematics for CS",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+      "note": "Canonical reference for Binary & Number Systems"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Binary",
+      "type": "video",
+      "topic": "Binary",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Binary within Binary & Number Systems.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Binary. How numbers, text, colors, and everything else become bits and bytes.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the Binary example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Binary?",
+        "options": [
+          "Ignore Binary and guess the output",
+          "Memorize syntax without testing Binary",
+          "Apply Binary only on desktop devices",
+          "Binary: How numbers, text, colors, and everything else become bits and bytes"
+        ],
+        "answer": 3,
+        "why": "Binary: How numbers, text, colors, and everything else become bits and bytes"
+      },
+      "hint": "Re-read the lesson on Binary; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Binary. How numbers, text, colors, and everything else become bits and bytes. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 10,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 2,
+      "title": "See hex work",
+      "type": "simulation",
+      "topic": "hex",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply hex within Binary & Number Systems.",
+      "explanation": "Interact with the visual simulation to observe hex step by step. Open the Binary & hex bit toggler below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the hex example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust hex?",
+        "options": [
+          "Ignore hex and guess the output",
+          "Use hex correctly and verify the result",
+          "Memorize syntax without testing hex",
+          "Apply hex only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use hex correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on hex; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe hex step by step. Open the Binary & hex bit toggler below and observe the behavior. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 12,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 3,
+      "title": "Your first bits example",
+      "type": "live example",
+      "topic": "bits",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply bits within Binary & Number Systems.",
+      "explanation": "Run and edit a real example of bits in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the bits example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the bits example produce?",
+        "options": [
+          "Ignore bits and guess the output",
+          "Memorize syntax without testing bits",
+          "Apply bits only on desktop devices",
+          "Use bits correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use bits correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on bits; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of bits in the live playground. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 14,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 4,
+      "title": "bytes in the real world",
+      "type": "real world",
+      "topic": "bytes",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply bytes within Binary & Number Systems.",
+      "explanation": "Connect bytes to how real engineering teams use it in production. IPv4 addresses, file permissions, and Unicode characters are all binary patterns.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the bytes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on bytes?",
+        "options": [
+          "Ignore bytes and guess the output",
+          "Use bytes correctly and verify the result",
+          "Memorize syntax without testing bytes",
+          "Apply bytes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use bytes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on bytes; look at the key idea example and the simulation.",
+      "solution": "Connect bytes to how real engineering teams use it in production. IPv4 addresses, file permissions, and Unicode characters are all binary patterns. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 16,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 5,
+      "title": "Spot the conversions mistake",
+      "type": "bug hunt",
+      "topic": "conversions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply conversions within Binary & Number Systems.",
+      "explanation": "Find and fix a classic mistake developers make with conversions. Classic pitfall: Forgetting integer overflow limits.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the conversions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles conversions?",
+        "options": [
+          "Ignore conversions and guess the output",
+          "Memorize syntax without testing conversions",
+          "Apply conversions only on desktop devices",
+          "Use conversions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use conversions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on conversions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with conversions. Classic pitfall: Forgetting integer overflow limits. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 18,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Bits and bytes",
+      "type": "practice",
+      "topic": "Bits and bytes",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Bits and bytes within Binary & Number Systems.",
+      "explanation": "Solve a hands-on task using Bits and bytes and check your understanding. Apply Bits and bytes to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the Bits and bytes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Bits and bytes task?",
+        "options": [
+          "Ignore Bits and bytes and guess the output",
+          "Use Bits and bytes correctly and verify the result",
+          "Memorize syntax without testing Bits and bytes",
+          "Apply Bits and bytes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Bits and bytes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Bits and bytes; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Bits and bytes and check your understanding. Apply Bits and bytes to a small, concrete problem and verify the result. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 20,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 7,
+      "title": "Decimal to binary checkpoint",
+      "type": "quiz",
+      "topic": "Decimal to binary",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Decimal to binary within Binary & Number Systems.",
+      "explanation": "Confirm you understand Decimal to binary before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the Decimal to binary example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Decimal to binary?",
+        "options": [
+          "Ignore Decimal to binary and guess the output",
+          "Memorize syntax without testing Decimal to binary",
+          "Apply Decimal to binary only on desktop devices",
+          "Decimal to binary: How numbers, text, colors, and everything else become bits and bytes"
+        ],
+        "answer": 3,
+        "why": "Decimal to binary: How numbers, text, colors, and everything else become bits and bytes"
+      },
+      "hint": "Re-read the lesson on Decimal to binary; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Decimal to binary before moving on. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 22,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 8,
+      "title": "Meet Hexadecimal",
+      "type": "video",
+      "topic": "Hexadecimal",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Hexadecimal within Binary & Number Systems.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Hexadecimal. How numbers, text, colors, and everything else become bits and bytes.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the Hexadecimal example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Hexadecimal?",
+        "options": [
+          "Ignore Hexadecimal and guess the output",
+          "Memorize syntax without testing Hexadecimal",
+          "Hexadecimal: How numbers, text, colors, and everything else become bits and bytes",
+          "Apply Hexadecimal only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Hexadecimal: How numbers, text, colors, and everything else become bits and bytes"
+      },
+      "hint": "Re-read the lesson on Hexadecimal; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Hexadecimal. How numbers, text, colors, and everything else become bits and bytes. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 10,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 9,
+      "title": "See Bitwise operations work",
+      "type": "simulation",
+      "topic": "Bitwise operations",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Bitwise operations within Binary & Number Systems.",
+      "explanation": "Interact with the visual simulation to observe Bitwise operations step by step. Open the Binary & hex bit toggler below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the Bitwise operations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Bitwise operations simulation demonstrate?",
+        "options": [
+          "Use Bitwise operations correctly and verify the result",
+          "Ignore Bitwise operations and guess the output",
+          "Memorize syntax without testing Bitwise operations",
+          "Apply Bitwise operations only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Bitwise operations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Bitwise operations; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Bitwise operations step by step. Open the Binary & hex bit toggler below and observe the behavior. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 12,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 10,
+      "title": "Your first Character encoding example",
+      "type": "live example",
+      "topic": "Character encoding",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Character encoding within Binary & Number Systems.",
+      "explanation": "Run and edit a real example of Character encoding in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the Character encoding example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Character encoding?",
+        "options": [
+          "Ignore Character encoding and guess the output",
+          "Memorize syntax without testing Character encoding",
+          "Use Character encoding correctly and verify the result",
+          "Apply Character encoding only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Character encoding correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Character encoding; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Character encoding in the live playground. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 14,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 11,
+      "title": "Signed numbers in the real world",
+      "type": "real world",
+      "topic": "Signed numbers",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Signed numbers within Binary & Number Systems.",
+      "explanation": "Connect Signed numbers to how real engineering teams use it in production. IPv4 addresses, file permissions, and Unicode characters are all binary patterns.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the Signed numbers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Signed numbers solve in production?",
+        "options": [
+          "Use Signed numbers correctly and verify the result",
+          "Ignore Signed numbers and guess the output",
+          "Memorize syntax without testing Signed numbers",
+          "Apply Signed numbers only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Signed numbers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Signed numbers; look at the key idea example and the simulation.",
+      "solution": "Connect Signed numbers to how real engineering teams use it in production. IPv4 addresses, file permissions, and Unicode characters are all binary patterns. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 16,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Binary mistake",
+      "type": "bug hunt",
+      "topic": "Binary",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Binary within Binary & Number Systems.",
+      "explanation": "Find and fix a classic mistake developers make with Binary. Classic pitfall: Confusing bits and bytes.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the Binary example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Binary example?",
+        "options": [
+          "Ignore Binary and guess the output",
+          "Memorize syntax without testing Binary",
+          "Use Binary correctly and verify the result",
+          "Apply Binary only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Binary correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Binary; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Binary. Classic pitfall: Confusing bits and bytes. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 18,
+      "commonMistake": "Confusing bits and bytes"
+    },
+    {
+      "num": 13,
+      "title": "Practice: hex",
+      "type": "practice",
+      "topic": "hex",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply hex within Binary & Number Systems.",
+      "explanation": "Solve a hands-on task using hex and check your understanding. Apply hex to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the hex example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for hex?",
+        "options": [
+          "Use hex correctly and verify the result",
+          "Ignore hex and guess the output",
+          "Memorize syntax without testing hex",
+          "Apply hex only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use hex correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on hex; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using hex and check your understanding. Apply hex to a small, concrete problem and verify the result. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 20,
+      "commonMistake": "Mixing up AND/OR precedence"
+    },
+    {
+      "num": 14,
+      "title": "bits checkpoint",
+      "type": "quiz",
+      "topic": "bits",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply bits within Binary & Number Systems.",
+      "explanation": "Confirm you understand bits before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the bits example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes bits?",
+        "options": [
+          "Ignore bits and guess the output",
+          "Memorize syntax without testing bits",
+          "bits: How numbers, text, colors, and everything else become bits and bytes",
+          "Apply bits only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "bits: How numbers, text, colors, and everything else become bits and bytes"
+      },
+      "hint": "Re-read the lesson on bits; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand bits before moving on. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 22,
+      "commonMistake": "Forgetting integer overflow limits"
+    },
+    {
+      "num": 15,
+      "title": "Meet bytes",
+      "type": "video",
+      "topic": "bytes",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply bytes within Binary & Number Systems.",
+      "explanation": "Watch the focused concept lesson to build the mental model of bytes. How numbers, text, colors, and everything else become bits and bytes.",
+      "example": {
+        "lang": "code",
+        "code": "0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)"
+      },
+      "task": "Try the bytes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe bytes?",
+        "options": [
+          "Ignore bytes and guess the output",
+          "bytes: How numbers, text, colors, and everything else become bits and bytes",
+          "Memorize syntax without testing bytes",
+          "Apply bytes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "bytes: How numbers, text, colors, and everything else become bits and bytes"
+      },
+      "hint": "Re-read the lesson on bytes; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of bytes. How numbers, text, colors, and everything else become bits and bytes. 0b1010 == 10\n0xFF == 255\n'A' -> 65 (0x41)",
+      "xp": 10,
+      "commonMistake": "Confusing bits and bytes"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Decimal to binary?",
+      "options": [
+        "Ignore Decimal to binary and guess the output",
+        "Memorize syntax without testing Decimal to binary",
+        "Apply Decimal to binary only on desktop devices",
+        "Decimal to binary: How numbers, text, colors, and everything else become bits and bytes"
+      ],
+      "answer": 3,
+      "why": "Decimal to binary: How numbers, text, colors, and everything else become bits and bytes"
+    },
+    {
+      "question": "Which best describes bits?",
+      "options": [
+        "Ignore bits and guess the output",
+        "Memorize syntax without testing bits",
+        "bits: How numbers, text, colors, and everything else become bits and bytes",
+        "Apply bits only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "bits: How numbers, text, colors, and everything else become bits and bytes"
+    }
+  ]
+}

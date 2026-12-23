@@ -1,0 +1,506 @@
+{
+  "id": "state-management",
+  "seq": 55,
+  "phase": 3,
+  "name": "State Management",
+  "category": "Web",
+  "priority": "P2",
+  "plannedLevels": 12,
+  "nextId": "pwa",
+  "nextName": "PWA / Offline Apps",
+  "summary": "Predictable shared state across components and pages.",
+  "whyItMatters": "Carts, auth, and filters need one source of truth across many views.",
+  "tagline": "Predictable shared state across components and pages.",
+  "topics": [
+    "Redux/Zustand/Pinia concepts",
+    "Local vs global state",
+    "Store pattern",
+    "Actions/mutations",
+    "Selectors",
+    "Persistence",
+    "Derived state"
+  ],
+  "objectives": [
+    "Understand Redux/Zustand/Pinia concepts",
+    "Understand Local vs global state",
+    "Understand Store pattern",
+    "Understand Actions/mutations",
+    "Understand Selectors",
+    "Understand Persistence"
+  ],
+  "prerequisites": [
+    "Vue.js"
+  ],
+  "codeExample": "dispatch('addToCart', item) → store updates → UI re-renders",
+  "simulation": {
+    "type": "data",
+    "title": "Structured data inspector"
+  },
+  "video": {
+    "file": "./media/videos/state-management.mp4",
+    "poster": "./media/posters/state-management.png",
+    "captions": "./media/captions/state-management.vtt",
+    "scriptFile": "./media/scripts/state-management.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #55  ·  PHASE 3 · ADVANCED",
+        "title": "State Management",
+        "body": "Predictable shared state across components and pages.",
+        "foot": "12 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use State Management",
+        "body": "Carts, auth, and filters need one source of truth across many views.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Redux/Zustand/Pinia concepts",
+          "Local vs global state",
+          "Store pattern",
+          "Actions/mutations",
+          "Selectors",
+          "Persistence",
+          "Derived state"
+        ],
+        "foot": "Study one concept at a time · 12 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "State Management in action",
+        "body": "dispatch('addToCart', item) → store updates → UI re-renders",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Structured data inspector",
+        "body": "After you complete State Management, install the next concept:",
+        "foot": "nexora install pwa"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 55, State Management. Predictable shared state across components and pages."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Carts, auth, and filters need one source of truth across many views."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Redux/Zustand/Pinia concepts, Local vs global state, Store pattern, Actions/mutations, Selectors, Persistence, Derived state."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is State Management in action. dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Structured data inspector. After you complete State Management, install the next concept: nexora install pwa"
+      }
+    ],
+    "script": "Concept 55, State Management. Predictable shared state across components and pages.\nWhy it matters: Carts, auth, and filters need one source of truth across many views.\nYou'll learn: Redux/Zustand/Pinia concepts, Local vs global state, Store pattern, Actions/mutations, Selectors, Persistence, Derived state.\nHere is State Management in action. dispatch('addToCart', item) → store updates → UI re-renders\nStructured data inspector. After you complete State Management, install the next concept: nexora install pwa"
+  },
+  "research": [
+    {
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web",
+      "note": "Canonical reference for State Management"
+    },
+    {
+      "title": "web.dev",
+      "url": "https://web.dev/",
+      "note": "Canonical reference for State Management"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Redux/Zustand/Pinia concepts",
+      "type": "video",
+      "topic": "Redux/Zustand/Pinia concepts",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Redux/Zustand/Pinia concepts within State Management.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Redux/Zustand/Pinia concepts. Predictable shared state across components and pages.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Redux/Zustand/Pinia concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Redux/Zustand/Pinia concepts?",
+        "options": [
+          "Redux/Zustand/Pinia concepts: Predictable shared state across components and pages",
+          "Ignore Redux/Zustand/Pinia concepts and guess the output",
+          "Memorize syntax without testing Redux/Zustand/Pinia concepts",
+          "Apply Redux/Zustand/Pinia concepts only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Redux/Zustand/Pinia concepts: Predictable shared state across components and pages"
+      },
+      "hint": "Re-read the lesson on Redux/Zustand/Pinia concepts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Redux/Zustand/Pinia concepts. Predictable shared state across components and pages. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 10,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 2,
+      "title": "See Local vs global state work",
+      "type": "simulation",
+      "topic": "Local vs global state",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Local vs global state within State Management.",
+      "explanation": "Interact with the visual simulation to observe Local vs global state step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Local vs global state example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Local vs global state?",
+        "options": [
+          "Ignore Local vs global state and guess the output",
+          "Memorize syntax without testing Local vs global state",
+          "Use Local vs global state correctly and verify the result",
+          "Apply Local vs global state only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Local vs global state correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Local vs global state; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Local vs global state step by step. Open the Structured data inspector below and observe the behavior. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 12,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 3,
+      "title": "Your first Store pattern example",
+      "type": "live example",
+      "topic": "Store pattern",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Store pattern within State Management.",
+      "explanation": "Run and edit a real example of Store pattern in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Store pattern example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Store pattern example produce?",
+        "options": [
+          "Use Store pattern correctly and verify the result",
+          "Ignore Store pattern and guess the output",
+          "Memorize syntax without testing Store pattern",
+          "Apply Store pattern only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Store pattern correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Store pattern; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Store pattern in the live playground. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 14,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 4,
+      "title": "Actions/mutations in the real world",
+      "type": "real world",
+      "topic": "Actions/mutations",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Actions/mutations within State Management.",
+      "explanation": "Connect Actions/mutations to how real engineering teams use it in production. Carts, auth, and filters need one source of truth across many views.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Actions/mutations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Actions/mutations?",
+        "options": [
+          "Ignore Actions/mutations and guess the output",
+          "Memorize syntax without testing Actions/mutations",
+          "Use Actions/mutations correctly and verify the result",
+          "Apply Actions/mutations only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Actions/mutations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Actions/mutations; look at the key idea example and the simulation.",
+      "solution": "Connect Actions/mutations to how real engineering teams use it in production. Carts, auth, and filters need one source of truth across many views. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 16,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Selectors mistake",
+      "type": "bug hunt",
+      "topic": "Selectors",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Selectors within State Management.",
+      "explanation": "Find and fix a classic mistake developers make with Selectors. Classic pitfall: Trusting client-side checks alone.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Selectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Selectors?",
+        "options": [
+          "Use Selectors correctly and verify the result",
+          "Ignore Selectors and guess the output",
+          "Memorize syntax without testing Selectors",
+          "Apply Selectors only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Selectors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Selectors; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Selectors. Classic pitfall: Trusting client-side checks alone. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 18,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Persistence",
+      "type": "practice",
+      "topic": "Persistence",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Persistence within State Management.",
+      "explanation": "Solve a hands-on task using Persistence and check your understanding. Apply Persistence to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Persistence example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Persistence task?",
+        "options": [
+          "Ignore Persistence and guess the output",
+          "Memorize syntax without testing Persistence",
+          "Use Persistence correctly and verify the result",
+          "Apply Persistence only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Persistence correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Persistence; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Persistence and check your understanding. Apply Persistence to a small, concrete problem and verify the result. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 20,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 7,
+      "title": "Derived state checkpoint",
+      "type": "quiz",
+      "topic": "Derived state",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Derived state within State Management.",
+      "explanation": "Confirm you understand Derived state before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Derived state example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Derived state?",
+        "options": [
+          "Derived state: Predictable shared state across components and pages",
+          "Ignore Derived state and guess the output",
+          "Memorize syntax without testing Derived state",
+          "Apply Derived state only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Derived state: Predictable shared state across components and pages"
+      },
+      "hint": "Re-read the lesson on Derived state; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Derived state before moving on. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 22,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 8,
+      "title": "Meet Redux/Zustand/Pinia concepts",
+      "type": "video",
+      "topic": "Redux/Zustand/Pinia concepts",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Redux/Zustand/Pinia concepts within State Management.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Redux/Zustand/Pinia concepts. Predictable shared state across components and pages.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Redux/Zustand/Pinia concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Redux/Zustand/Pinia concepts?",
+        "options": [
+          "Ignore Redux/Zustand/Pinia concepts and guess the output",
+          "Memorize syntax without testing Redux/Zustand/Pinia concepts",
+          "Apply Redux/Zustand/Pinia concepts only on desktop devices",
+          "Redux/Zustand/Pinia concepts: Predictable shared state across components and pages"
+        ],
+        "answer": 3,
+        "why": "Redux/Zustand/Pinia concepts: Predictable shared state across components and pages"
+      },
+      "hint": "Re-read the lesson on Redux/Zustand/Pinia concepts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Redux/Zustand/Pinia concepts. Predictable shared state across components and pages. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 10,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 9,
+      "title": "See Local vs global state work",
+      "type": "simulation",
+      "topic": "Local vs global state",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Local vs global state within State Management.",
+      "explanation": "Interact with the visual simulation to observe Local vs global state step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Local vs global state example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Local vs global state simulation demonstrate?",
+        "options": [
+          "Ignore Local vs global state and guess the output",
+          "Use Local vs global state correctly and verify the result",
+          "Memorize syntax without testing Local vs global state",
+          "Apply Local vs global state only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Local vs global state correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Local vs global state; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Local vs global state step by step. Open the Structured data inspector below and observe the behavior. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 12,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 10,
+      "title": "Your first Store pattern example",
+      "type": "live example",
+      "topic": "Store pattern",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Store pattern within State Management.",
+      "explanation": "Run and edit a real example of Store pattern in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Store pattern example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Store pattern?",
+        "options": [
+          "Ignore Store pattern and guess the output",
+          "Memorize syntax without testing Store pattern",
+          "Apply Store pattern only on desktop devices",
+          "Use Store pattern correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Store pattern correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Store pattern; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Store pattern in the live playground. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 14,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 11,
+      "title": "Actions/mutations in the real world",
+      "type": "real world",
+      "topic": "Actions/mutations",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Actions/mutations within State Management.",
+      "explanation": "Connect Actions/mutations to how real engineering teams use it in production. Carts, auth, and filters need one source of truth across many views.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Actions/mutations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Actions/mutations solve in production?",
+        "options": [
+          "Ignore Actions/mutations and guess the output",
+          "Use Actions/mutations correctly and verify the result",
+          "Memorize syntax without testing Actions/mutations",
+          "Apply Actions/mutations only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Actions/mutations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Actions/mutations; look at the key idea example and the simulation.",
+      "solution": "Connect Actions/mutations to how real engineering teams use it in production. Carts, auth, and filters need one source of truth across many views. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 16,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Selectors mistake",
+      "type": "bug hunt",
+      "topic": "Selectors",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Selectors within State Management.",
+      "explanation": "Find and fix a classic mistake developers make with Selectors. Classic pitfall: Ignoring browser compatibility and accessibility.",
+      "example": {
+        "lang": "text",
+        "code": "dispatch('addToCart', item) → store updates → UI re-renders"
+      },
+      "task": "Try the Selectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Selectors example?",
+        "options": [
+          "Ignore Selectors and guess the output",
+          "Memorize syntax without testing Selectors",
+          "Apply Selectors only on desktop devices",
+          "Use Selectors correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Selectors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Selectors; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Selectors. Classic pitfall: Ignoring browser compatibility and accessibility. dispatch('addToCart', item) → store updates → UI re-renders",
+      "xp": 18,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Derived state?",
+      "options": [
+        "Derived state: Predictable shared state across components and pages",
+        "Ignore Derived state and guess the output",
+        "Memorize syntax without testing Derived state",
+        "Apply Derived state only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Derived state: Predictable shared state across components and pages"
+    }
+  ]
+}

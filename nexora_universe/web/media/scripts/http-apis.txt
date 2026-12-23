@@ -1,0 +1,5 @@
+Concept 22, HTTP & APIs. How clients and servers exchange structured data over HTTP.
+Why it matters: Mobile apps talk to backends through JSON REST endpoints and status codes.
+You'll learn: Methods, status codes, headers, REST, JSON, auth, JSON payloads.
+Here is HTTP & APIs in action. GET /api/users/1 → 200 OK { "name": "Aadi" }
+Live web request: Browser → DNS → Server. After you complete HTTP & APIs, install the next concept: nexora install react

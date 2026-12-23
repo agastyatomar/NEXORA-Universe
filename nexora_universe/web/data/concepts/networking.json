@@ -1,0 +1,1243 @@
+{
+  "id": "networking",
+  "seq": 38,
+  "phase": 3,
+  "name": "Networking Fundamentals",
+  "category": "Networking",
+  "priority": "P1",
+  "plannedLevels": 35,
+  "nextId": "websockets",
+  "nextName": "WebSockets",
+  "summary": "Layers, IP, routing, TCP, UDP, DNS, and how packets move.",
+  "whyItMatters": "Video calls, games, and APIs all rely on TCP/UDP and IP routing.",
+  "tagline": "Layers, IP, routing, TCP, UDP, DNS, and how packets move.",
+  "topics": [
+    "OSI/TCP-IP",
+    "IP",
+    "DNS",
+    "HTTP/HTTPS",
+    "ports",
+    "packets",
+    "OSI and TCP/IP models",
+    "IP and subnets",
+    "TCP vs UDP",
+    "Routing and NAT"
+  ],
+  "objectives": [
+    "Understand OSI/TCP-IP",
+    "Understand IP",
+    "Understand DNS",
+    "Understand HTTP/HTTPS",
+    "Understand ports",
+    "Understand packets"
+  ],
+  "prerequisites": [
+    "Memory Management"
+  ],
+  "codeExample": "TCP: reliable ordered stream · UDP: fast datagrams",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/networking.mp4",
+    "poster": "./media/posters/networking.png",
+    "captions": "./media/captions/networking.vtt",
+    "scriptFile": "./media/scripts/networking.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #38  ·  PHASE 3 · ADVANCED",
+        "title": "Networking Fundamentals",
+        "body": "Layers, IP, routing, TCP, UDP, DNS, and how packets move.",
+        "foot": "35 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Networking Fundamentals",
+        "body": "Video calls, games, and APIs all rely on TCP/UDP and IP routing.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "OSI/TCP-IP",
+          "IP",
+          "DNS",
+          "HTTP/HTTPS",
+          "ports",
+          "packets",
+          "OSI and TCP/IP models"
+        ],
+        "foot": "Study one concept at a time · 35 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Networking Fundamentals in action",
+        "body": "TCP: reliable ordered stream · UDP: fast datagrams",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete Networking Fundamentals, install the next concept:",
+        "foot": "nexora install websockets"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 38, Networking Fundamentals. Layers, IP, routing, TCP, UDP, DNS, and how packets move."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Video calls, games, and APIs all rely on TCP/UDP and IP routing."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: OSI/TCP-IP, IP, DNS, HTTP/HTTPS, ports, packets, OSI and TCP/IP models."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Networking Fundamentals in action. TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete Networking Fundamentals, install the next concept: nexora install websockets"
+      }
+    ],
+    "script": "Concept 38, Networking Fundamentals. Layers, IP, routing, TCP, UDP, DNS, and how packets move.\nWhy it matters: Video calls, games, and APIs all rely on TCP/UDP and IP routing.\nYou'll learn: OSI/TCP-IP, IP, DNS, HTTP/HTTPS, ports, packets, OSI and TCP/IP models.\nHere is Networking Fundamentals in action. TCP: reliable ordered stream · UDP: fast datagrams\nLive web request: Browser → DNS → Server. After you complete Networking Fundamentals, install the next concept: nexora install websockets"
+  },
+  "research": [
+    {
+      "title": "RFC 9293 — TCP",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293",
+      "note": "Canonical reference for Networking Fundamentals"
+    },
+    {
+      "title": "RFC 1034 — DNS",
+      "url": "https://www.rfc-editor.org/rfc/rfc1034",
+      "note": "Canonical reference for Networking Fundamentals"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet OSI/TCP-IP",
+      "type": "video",
+      "topic": "OSI/TCP-IP",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply OSI/TCP-IP within Networking Fundamentals.",
+      "explanation": "Watch the focused concept lesson to build the mental model of OSI/TCP-IP. Layers, IP, routing, TCP, UDP, DNS, and how packets move.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the OSI/TCP-IP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of OSI/TCP-IP?",
+        "options": [
+          "Ignore OSI/TCP-IP and guess the output",
+          "Memorize syntax without testing OSI/TCP-IP",
+          "Apply OSI/TCP-IP only on desktop devices",
+          "OSI/TCP-IP: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+        ],
+        "answer": 3,
+        "why": "OSI/TCP-IP: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      },
+      "hint": "Re-read the lesson on OSI/TCP-IP; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of OSI/TCP-IP. Layers, IP, routing, TCP, UDP, DNS, and how packets move. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 10,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 2,
+      "title": "See IP work",
+      "type": "simulation",
+      "topic": "IP",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply IP within Networking Fundamentals.",
+      "explanation": "Interact with the visual simulation to observe IP step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the IP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust IP?",
+        "options": [
+          "Ignore IP and guess the output",
+          "Use IP correctly and verify the result",
+          "Memorize syntax without testing IP",
+          "Apply IP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use IP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on IP; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe IP step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 12,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 3,
+      "title": "Your first DNS example",
+      "type": "live example",
+      "topic": "DNS",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply DNS within Networking Fundamentals.",
+      "explanation": "Run and edit a real example of DNS in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the DNS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the DNS example produce?",
+        "options": [
+          "Ignore DNS and guess the output",
+          "Memorize syntax without testing DNS",
+          "Apply DNS only on desktop devices",
+          "Use DNS correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use DNS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DNS; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of DNS in the live playground. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 14,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 4,
+      "title": "HTTP/HTTPS in the real world",
+      "type": "real world",
+      "topic": "HTTP/HTTPS",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply HTTP/HTTPS within Networking Fundamentals.",
+      "explanation": "Connect HTTP/HTTPS to how real engineering teams use it in production. Video calls, games, and APIs all rely on TCP/UDP and IP routing.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the HTTP/HTTPS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on HTTP/HTTPS?",
+        "options": [
+          "Ignore HTTP/HTTPS and guess the output",
+          "Use HTTP/HTTPS correctly and verify the result",
+          "Memorize syntax without testing HTTP/HTTPS",
+          "Apply HTTP/HTTPS only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use HTTP/HTTPS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on HTTP/HTTPS; look at the key idea example and the simulation.",
+      "solution": "Connect HTTP/HTTPS to how real engineering teams use it in production. Video calls, games, and APIs all rely on TCP/UDP and IP routing. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 16,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 5,
+      "title": "Spot the ports mistake",
+      "type": "bug hunt",
+      "topic": "ports",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply ports within Networking Fundamentals.",
+      "explanation": "Find and fix a classic mistake developers make with ports. Classic pitfall: Forgetting timeouts and retries.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the ports example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles ports?",
+        "options": [
+          "Ignore ports and guess the output",
+          "Memorize syntax without testing ports",
+          "Apply ports only on desktop devices",
+          "Use ports correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use ports correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ports; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with ports. Classic pitfall: Forgetting timeouts and retries. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 18,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 6,
+      "title": "Practice: packets",
+      "type": "practice",
+      "topic": "packets",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply packets within Networking Fundamentals.",
+      "explanation": "Solve a hands-on task using packets and check your understanding. Apply packets to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the packets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the packets task?",
+        "options": [
+          "Ignore packets and guess the output",
+          "Use packets correctly and verify the result",
+          "Memorize syntax without testing packets",
+          "Apply packets only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use packets correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on packets; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using packets and check your understanding. Apply packets to a small, concrete problem and verify the result. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 20,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 7,
+      "title": "OSI and TCP/IP models checkpoint",
+      "type": "quiz",
+      "topic": "OSI and TCP/IP models",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply OSI and TCP/IP models within Networking Fundamentals.",
+      "explanation": "Confirm you understand OSI and TCP/IP models before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the OSI and TCP/IP models example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of OSI and TCP/IP models?",
+        "options": [
+          "Ignore OSI and TCP/IP models and guess the output",
+          "Memorize syntax without testing OSI and TCP/IP models",
+          "Apply OSI and TCP/IP models only on desktop devices",
+          "OSI and TCP/IP models: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+        ],
+        "answer": 3,
+        "why": "OSI and TCP/IP models: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      },
+      "hint": "Re-read the lesson on OSI and TCP/IP models; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand OSI and TCP/IP models before moving on. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 22,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 8,
+      "title": "Meet IP and subnets",
+      "type": "video",
+      "topic": "IP and subnets",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply IP and subnets within Networking Fundamentals.",
+      "explanation": "Watch the focused concept lesson to build the mental model of IP and subnets. Layers, IP, routing, TCP, UDP, DNS, and how packets move.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the IP and subnets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use IP and subnets?",
+        "options": [
+          "Ignore IP and subnets and guess the output",
+          "Memorize syntax without testing IP and subnets",
+          "IP and subnets: Layers, IP, routing, TCP, UDP, DNS, and how packets move",
+          "Apply IP and subnets only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "IP and subnets: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      },
+      "hint": "Re-read the lesson on IP and subnets; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of IP and subnets. Layers, IP, routing, TCP, UDP, DNS, and how packets move. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 10,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 9,
+      "title": "See TCP vs UDP work",
+      "type": "simulation",
+      "topic": "TCP vs UDP",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply TCP vs UDP within Networking Fundamentals.",
+      "explanation": "Interact with the visual simulation to observe TCP vs UDP step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the TCP vs UDP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the TCP vs UDP simulation demonstrate?",
+        "options": [
+          "Use TCP vs UDP correctly and verify the result",
+          "Ignore TCP vs UDP and guess the output",
+          "Memorize syntax without testing TCP vs UDP",
+          "Apply TCP vs UDP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use TCP vs UDP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TCP vs UDP; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe TCP vs UDP step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 12,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 10,
+      "title": "Your first Routing and NAT example",
+      "type": "live example",
+      "topic": "Routing and NAT",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Routing and NAT within Networking Fundamentals.",
+      "explanation": "Run and edit a real example of Routing and NAT in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the Routing and NAT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Routing and NAT?",
+        "options": [
+          "Ignore Routing and NAT and guess the output",
+          "Memorize syntax without testing Routing and NAT",
+          "Use Routing and NAT correctly and verify the result",
+          "Apply Routing and NAT only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Routing and NAT correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routing and NAT; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Routing and NAT in the live playground. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 14,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 11,
+      "title": "OSI/TCP-IP in the real world",
+      "type": "real world",
+      "topic": "OSI/TCP-IP",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply OSI/TCP-IP within Networking Fundamentals.",
+      "explanation": "Connect OSI/TCP-IP to how real engineering teams use it in production. Video calls, games, and APIs all rely on TCP/UDP and IP routing.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the OSI/TCP-IP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does OSI/TCP-IP solve in production?",
+        "options": [
+          "Use OSI/TCP-IP correctly and verify the result",
+          "Ignore OSI/TCP-IP and guess the output",
+          "Memorize syntax without testing OSI/TCP-IP",
+          "Apply OSI/TCP-IP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use OSI/TCP-IP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OSI/TCP-IP; look at the key idea example and the simulation.",
+      "solution": "Connect OSI/TCP-IP to how real engineering teams use it in production. Video calls, games, and APIs all rely on TCP/UDP and IP routing. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 16,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 12,
+      "title": "Spot the IP mistake",
+      "type": "bug hunt",
+      "topic": "IP",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply IP within Networking Fundamentals.",
+      "explanation": "Find and fix a classic mistake developers make with IP. Classic pitfall: Assuming the network is reliable or fast.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the IP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the IP example?",
+        "options": [
+          "Ignore IP and guess the output",
+          "Memorize syntax without testing IP",
+          "Use IP correctly and verify the result",
+          "Apply IP only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use IP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on IP; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with IP. Classic pitfall: Assuming the network is reliable or fast. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 18,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 13,
+      "title": "Practice: DNS",
+      "type": "practice",
+      "topic": "DNS",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply DNS within Networking Fundamentals.",
+      "explanation": "Solve a hands-on task using DNS and check your understanding. Apply DNS to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the DNS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for DNS?",
+        "options": [
+          "Use DNS correctly and verify the result",
+          "Ignore DNS and guess the output",
+          "Memorize syntax without testing DNS",
+          "Apply DNS only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use DNS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DNS; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using DNS and check your understanding. Apply DNS to a small, concrete problem and verify the result. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 20,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 14,
+      "title": "HTTP/HTTPS checkpoint",
+      "type": "quiz",
+      "topic": "HTTP/HTTPS",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply HTTP/HTTPS within Networking Fundamentals.",
+      "explanation": "Confirm you understand HTTP/HTTPS before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the HTTP/HTTPS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes HTTP/HTTPS?",
+        "options": [
+          "Ignore HTTP/HTTPS and guess the output",
+          "Memorize syntax without testing HTTP/HTTPS",
+          "HTTP/HTTPS: Layers, IP, routing, TCP, UDP, DNS, and how packets move",
+          "Apply HTTP/HTTPS only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "HTTP/HTTPS: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      },
+      "hint": "Re-read the lesson on HTTP/HTTPS; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand HTTP/HTTPS before moving on. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 22,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 15,
+      "title": "Meet ports",
+      "type": "video",
+      "topic": "ports",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply ports within Networking Fundamentals.",
+      "explanation": "Watch the focused concept lesson to build the mental model of ports. Layers, IP, routing, TCP, UDP, DNS, and how packets move.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the ports example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe ports?",
+        "options": [
+          "Ignore ports and guess the output",
+          "ports: Layers, IP, routing, TCP, UDP, DNS, and how packets move",
+          "Memorize syntax without testing ports",
+          "Apply ports only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "ports: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      },
+      "hint": "Re-read the lesson on ports; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of ports. Layers, IP, routing, TCP, UDP, DNS, and how packets move. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 10,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 16,
+      "title": "See packets work",
+      "type": "simulation",
+      "topic": "packets",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply packets within Networking Fundamentals.",
+      "explanation": "Interact with the visual simulation to observe packets step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the packets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using packets?",
+        "options": [
+          "Ignore packets and guess the output",
+          "Memorize syntax without testing packets",
+          "Apply packets only on desktop devices",
+          "Use packets correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use packets correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on packets; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe packets step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 12,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 17,
+      "title": "Your first OSI and TCP/IP models example",
+      "type": "live example",
+      "topic": "OSI and TCP/IP models",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply OSI and TCP/IP models within Networking Fundamentals.",
+      "explanation": "Run and edit a real example of OSI and TCP/IP models in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the OSI and TCP/IP models example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the OSI and TCP/IP models result?",
+        "options": [
+          "Ignore OSI and TCP/IP models and guess the output",
+          "Use OSI and TCP/IP models correctly and verify the result",
+          "Memorize syntax without testing OSI and TCP/IP models",
+          "Apply OSI and TCP/IP models only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use OSI and TCP/IP models correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OSI and TCP/IP models; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of OSI and TCP/IP models in the live playground. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 14,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 18,
+      "title": "IP and subnets in the real world",
+      "type": "real world",
+      "topic": "IP and subnets",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply IP and subnets within Networking Fundamentals.",
+      "explanation": "Connect IP and subnets to how real engineering teams use it in production. Video calls, games, and APIs all rely on TCP/UDP and IP routing.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the IP and subnets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is IP and subnets commonly used?",
+        "options": [
+          "Ignore IP and subnets and guess the output",
+          "Memorize syntax without testing IP and subnets",
+          "Apply IP and subnets only on desktop devices",
+          "Use IP and subnets correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use IP and subnets correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on IP and subnets; look at the key idea example and the simulation.",
+      "solution": "Connect IP and subnets to how real engineering teams use it in production. Video calls, games, and APIs all rely on TCP/UDP and IP routing. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 16,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 19,
+      "title": "Spot the TCP vs UDP mistake",
+      "type": "bug hunt",
+      "topic": "TCP vs UDP",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply TCP vs UDP within Networking Fundamentals.",
+      "explanation": "Find and fix a classic mistake developers make with TCP vs UDP. Classic pitfall: Confusing TCP and UDP guarantees.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the TCP vs UDP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this TCP vs UDP mistake?",
+        "options": [
+          "Ignore TCP vs UDP and guess the output",
+          "Use TCP vs UDP correctly and verify the result",
+          "Memorize syntax without testing TCP vs UDP",
+          "Apply TCP vs UDP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use TCP vs UDP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TCP vs UDP; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with TCP vs UDP. Classic pitfall: Confusing TCP and UDP guarantees. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 18,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Routing and NAT",
+      "type": "practice",
+      "topic": "Routing and NAT",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Routing and NAT within Networking Fundamentals.",
+      "explanation": "Solve a hands-on task using Routing and NAT and check your understanding. Apply Routing and NAT to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the Routing and NAT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Routing and NAT solution?",
+        "options": [
+          "Ignore Routing and NAT and guess the output",
+          "Memorize syntax without testing Routing and NAT",
+          "Apply Routing and NAT only on desktop devices",
+          "Use Routing and NAT correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Routing and NAT correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routing and NAT; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Routing and NAT and check your understanding. Apply Routing and NAT to a small, concrete problem and verify the result. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 20,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 21,
+      "title": "OSI/TCP-IP checkpoint",
+      "type": "quiz",
+      "topic": "OSI/TCP-IP",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply OSI/TCP-IP within Networking Fundamentals.",
+      "explanation": "Confirm you understand OSI/TCP-IP before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the OSI/TCP-IP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about OSI/TCP-IP is true?",
+        "options": [
+          "Ignore OSI/TCP-IP and guess the output",
+          "OSI/TCP-IP: Layers, IP, routing, TCP, UDP, DNS, and how packets move",
+          "Memorize syntax without testing OSI/TCP-IP",
+          "Apply OSI/TCP-IP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "OSI/TCP-IP: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      },
+      "hint": "Re-read the lesson on OSI/TCP-IP; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand OSI/TCP-IP before moving on. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 22,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 22,
+      "title": "Meet IP",
+      "type": "video",
+      "topic": "IP",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply IP within Networking Fundamentals.",
+      "explanation": "Watch the focused concept lesson to build the mental model of IP. Layers, IP, routing, TCP, UDP, DNS, and how packets move.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the IP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of IP?",
+        "options": [
+          "IP: Layers, IP, routing, TCP, UDP, DNS, and how packets move",
+          "Ignore IP and guess the output",
+          "Memorize syntax without testing IP",
+          "Apply IP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "IP: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      },
+      "hint": "Re-read the lesson on IP; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of IP. Layers, IP, routing, TCP, UDP, DNS, and how packets move. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 10,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 23,
+      "title": "See DNS work",
+      "type": "simulation",
+      "topic": "DNS",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply DNS within Networking Fundamentals.",
+      "explanation": "Interact with the visual simulation to observe DNS step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the DNS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust DNS?",
+        "options": [
+          "Ignore DNS and guess the output",
+          "Memorize syntax without testing DNS",
+          "Use DNS correctly and verify the result",
+          "Apply DNS only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use DNS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DNS; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe DNS step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 12,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 24,
+      "title": "Your first HTTP/HTTPS example",
+      "type": "live example",
+      "topic": "HTTP/HTTPS",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply HTTP/HTTPS within Networking Fundamentals.",
+      "explanation": "Run and edit a real example of HTTP/HTTPS in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the HTTP/HTTPS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the HTTP/HTTPS example produce?",
+        "options": [
+          "Use HTTP/HTTPS correctly and verify the result",
+          "Ignore HTTP/HTTPS and guess the output",
+          "Memorize syntax without testing HTTP/HTTPS",
+          "Apply HTTP/HTTPS only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use HTTP/HTTPS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on HTTP/HTTPS; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of HTTP/HTTPS in the live playground. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 14,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 25,
+      "title": "ports in the real world",
+      "type": "real world",
+      "topic": "ports",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply ports within Networking Fundamentals.",
+      "explanation": "Connect ports to how real engineering teams use it in production. Video calls, games, and APIs all rely on TCP/UDP and IP routing.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the ports example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on ports?",
+        "options": [
+          "Ignore ports and guess the output",
+          "Memorize syntax without testing ports",
+          "Use ports correctly and verify the result",
+          "Apply ports only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use ports correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ports; look at the key idea example and the simulation.",
+      "solution": "Connect ports to how real engineering teams use it in production. Video calls, games, and APIs all rely on TCP/UDP and IP routing. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 16,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 26,
+      "title": "Spot the packets mistake",
+      "type": "bug hunt",
+      "topic": "packets",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply packets within Networking Fundamentals.",
+      "explanation": "Find and fix a classic mistake developers make with packets. Classic pitfall: Forgetting timeouts and retries.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the packets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles packets?",
+        "options": [
+          "Use packets correctly and verify the result",
+          "Ignore packets and guess the output",
+          "Memorize syntax without testing packets",
+          "Apply packets only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use packets correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on packets; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with packets. Classic pitfall: Forgetting timeouts and retries. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 18,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 27,
+      "title": "Practice: OSI and TCP/IP models",
+      "type": "practice",
+      "topic": "OSI and TCP/IP models",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply OSI and TCP/IP models within Networking Fundamentals.",
+      "explanation": "Solve a hands-on task using OSI and TCP/IP models and check your understanding. Apply OSI and TCP/IP models to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the OSI and TCP/IP models example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the OSI and TCP/IP models task?",
+        "options": [
+          "Ignore OSI and TCP/IP models and guess the output",
+          "Memorize syntax without testing OSI and TCP/IP models",
+          "Use OSI and TCP/IP models correctly and verify the result",
+          "Apply OSI and TCP/IP models only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use OSI and TCP/IP models correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OSI and TCP/IP models; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using OSI and TCP/IP models and check your understanding. Apply OSI and TCP/IP models to a small, concrete problem and verify the result. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 20,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 28,
+      "title": "IP and subnets checkpoint",
+      "type": "quiz",
+      "topic": "IP and subnets",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply IP and subnets within Networking Fundamentals.",
+      "explanation": "Confirm you understand IP and subnets before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the IP and subnets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of IP and subnets?",
+        "options": [
+          "IP and subnets: Layers, IP, routing, TCP, UDP, DNS, and how packets move",
+          "Ignore IP and subnets and guess the output",
+          "Memorize syntax without testing IP and subnets",
+          "Apply IP and subnets only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "IP and subnets: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      },
+      "hint": "Re-read the lesson on IP and subnets; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand IP and subnets before moving on. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 22,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 29,
+      "title": "Meet TCP vs UDP",
+      "type": "video",
+      "topic": "TCP vs UDP",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply TCP vs UDP within Networking Fundamentals.",
+      "explanation": "Watch the focused concept lesson to build the mental model of TCP vs UDP. Layers, IP, routing, TCP, UDP, DNS, and how packets move.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the TCP vs UDP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use TCP vs UDP?",
+        "options": [
+          "Ignore TCP vs UDP and guess the output",
+          "Memorize syntax without testing TCP vs UDP",
+          "Apply TCP vs UDP only on desktop devices",
+          "TCP vs UDP: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+        ],
+        "answer": 3,
+        "why": "TCP vs UDP: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      },
+      "hint": "Re-read the lesson on TCP vs UDP; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of TCP vs UDP. Layers, IP, routing, TCP, UDP, DNS, and how packets move. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 10,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 30,
+      "title": "See Routing and NAT work",
+      "type": "simulation",
+      "topic": "Routing and NAT",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Routing and NAT within Networking Fundamentals.",
+      "explanation": "Interact with the visual simulation to observe Routing and NAT step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the Routing and NAT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Routing and NAT simulation demonstrate?",
+        "options": [
+          "Ignore Routing and NAT and guess the output",
+          "Use Routing and NAT correctly and verify the result",
+          "Memorize syntax without testing Routing and NAT",
+          "Apply Routing and NAT only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Routing and NAT correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routing and NAT; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Routing and NAT step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 12,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 31,
+      "title": "Your first OSI/TCP-IP example",
+      "type": "live example",
+      "topic": "OSI/TCP-IP",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply OSI/TCP-IP within Networking Fundamentals.",
+      "explanation": "Run and edit a real example of OSI/TCP-IP in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the OSI/TCP-IP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements OSI/TCP-IP?",
+        "options": [
+          "Ignore OSI/TCP-IP and guess the output",
+          "Memorize syntax without testing OSI/TCP-IP",
+          "Apply OSI/TCP-IP only on desktop devices",
+          "Use OSI/TCP-IP correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use OSI/TCP-IP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OSI/TCP-IP; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of OSI/TCP-IP in the live playground. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 14,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 32,
+      "title": "IP in the real world",
+      "type": "real world",
+      "topic": "IP",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply IP within Networking Fundamentals.",
+      "explanation": "Connect IP to how real engineering teams use it in production. Video calls, games, and APIs all rely on TCP/UDP and IP routing.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the IP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does IP solve in production?",
+        "options": [
+          "Ignore IP and guess the output",
+          "Use IP correctly and verify the result",
+          "Memorize syntax without testing IP",
+          "Apply IP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use IP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on IP; look at the key idea example and the simulation.",
+      "solution": "Connect IP to how real engineering teams use it in production. Video calls, games, and APIs all rely on TCP/UDP and IP routing. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 16,
+      "commonMistake": "Forgetting timeouts and retries"
+    },
+    {
+      "num": 33,
+      "title": "Spot the DNS mistake",
+      "type": "bug hunt",
+      "topic": "DNS",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply DNS within Networking Fundamentals.",
+      "explanation": "Find and fix a classic mistake developers make with DNS. Classic pitfall: Assuming the network is reliable or fast.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the DNS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the DNS example?",
+        "options": [
+          "Ignore DNS and guess the output",
+          "Memorize syntax without testing DNS",
+          "Apply DNS only on desktop devices",
+          "Use DNS correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use DNS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DNS; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with DNS. Classic pitfall: Assuming the network is reliable or fast. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 18,
+      "commonMistake": "Assuming the network is reliable or fast"
+    },
+    {
+      "num": 34,
+      "title": "Practice: HTTP/HTTPS",
+      "type": "practice",
+      "topic": "HTTP/HTTPS",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply HTTP/HTTPS within Networking Fundamentals.",
+      "explanation": "Solve a hands-on task using HTTP/HTTPS and check your understanding. Apply HTTP/HTTPS to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the HTTP/HTTPS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for HTTP/HTTPS?",
+        "options": [
+          "Ignore HTTP/HTTPS and guess the output",
+          "Use HTTP/HTTPS correctly and verify the result",
+          "Memorize syntax without testing HTTP/HTTPS",
+          "Apply HTTP/HTTPS only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use HTTP/HTTPS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on HTTP/HTTPS; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using HTTP/HTTPS and check your understanding. Apply HTTP/HTTPS to a small, concrete problem and verify the result. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 20,
+      "commonMistake": "Confusing TCP and UDP guarantees"
+    },
+    {
+      "num": 35,
+      "title": "ports checkpoint",
+      "type": "quiz",
+      "topic": "ports",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply ports within Networking Fundamentals.",
+      "explanation": "Confirm you understand ports before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "TCP: reliable ordered stream · UDP: fast datagrams"
+      },
+      "task": "Try the ports example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes ports?",
+        "options": [
+          "Ignore ports and guess the output",
+          "Memorize syntax without testing ports",
+          "Apply ports only on desktop devices",
+          "ports: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+        ],
+        "answer": 3,
+        "why": "ports: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      },
+      "hint": "Re-read the lesson on ports; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand ports before moving on. TCP: reliable ordered stream · UDP: fast datagrams",
+      "xp": 22,
+      "commonMistake": "Forgetting timeouts and retries"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of OSI and TCP/IP models?",
+      "options": [
+        "Ignore OSI and TCP/IP models and guess the output",
+        "Memorize syntax without testing OSI and TCP/IP models",
+        "Apply OSI and TCP/IP models only on desktop devices",
+        "OSI and TCP/IP models: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      ],
+      "answer": 3,
+      "why": "OSI and TCP/IP models: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+    },
+    {
+      "question": "Which best describes HTTP/HTTPS?",
+      "options": [
+        "Ignore HTTP/HTTPS and guess the output",
+        "Memorize syntax without testing HTTP/HTTPS",
+        "HTTP/HTTPS: Layers, IP, routing, TCP, UDP, DNS, and how packets move",
+        "Apply HTTP/HTTPS only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "HTTP/HTTPS: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+    },
+    {
+      "question": "Which statement about OSI/TCP-IP is true?",
+      "options": [
+        "Ignore OSI/TCP-IP and guess the output",
+        "OSI/TCP-IP: Layers, IP, routing, TCP, UDP, DNS, and how packets move",
+        "Memorize syntax without testing OSI/TCP-IP",
+        "Apply OSI/TCP-IP only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "OSI/TCP-IP: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+    },
+    {
+      "question": "What is a key property of IP and subnets?",
+      "options": [
+        "IP and subnets: Layers, IP, routing, TCP, UDP, DNS, and how packets move",
+        "Ignore IP and subnets and guess the output",
+        "Memorize syntax without testing IP and subnets",
+        "Apply IP and subnets only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "IP and subnets: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+    },
+    {
+      "question": "Which best describes ports?",
+      "options": [
+        "Ignore ports and guess the output",
+        "Memorize syntax without testing ports",
+        "Apply ports only on desktop devices",
+        "ports: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+      ],
+      "answer": 3,
+      "why": "ports: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
+    }
+  ]
+}

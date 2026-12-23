@@ -1,0 +1,5 @@
+Concept 54, Vue.js. Progressive framework with reactive components and composition API.
+Why it matters: Teams choose Vue for its gentle learning curve and clear templates.
+You'll learn: Reactivity, components, directives, composition API, Templates, State.
+Here is Vue.js in action. const count = ref(0); // template updates automatically
+Live HTML/DOM preview. After you complete Vue.js, install the next concept: nexora install state-management

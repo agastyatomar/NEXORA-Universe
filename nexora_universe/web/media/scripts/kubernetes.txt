@@ -1,0 +1,5 @@
+Concept 86, Kubernetes basics. Orchestrate containers: scheduling, scaling, self-healing, and rollouts.
+Why it matters: Production clusters run deployments behind services with health checks.
+You'll learn: Pods, services, deployments concepts, Deployments, Ingress, ConfigMaps, Scaling.
+Here is Kubernetes basics in action. kubectl get pods, git kubectl apply -f deploy.yaml
+Container & image layer flow. After you complete Kubernetes basics, install the next concept: nexora install nginx

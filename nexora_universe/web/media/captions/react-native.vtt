@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 82, React Native. Build native mobile apps using React and JavaScript.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Teams share React skills and components across web and mobile.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Components, navigation, native basics, Core components, Native modules, State, Performance.
+
+00:00:15.000 --> 00:00:20.000
+Here is React Native in action. <View><Text>Hello native</Text></View>
+
+00:00:20.000 --> 00:00:25.000
+Responsive device & touch preview. After you complete React Native, install the next concept: nexora install compilers

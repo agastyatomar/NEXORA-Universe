@@ -1,0 +1,5 @@
+Concept 75, Angular. Full-featured TypeScript framework with DI and RxJS.
+Why it matters: Large enterprise dashboards use Angular's structured modules.
+You'll learn: Components, modules, services, DI, Rx basics, templates, Services and DI.
+Here is Angular in action. @Component({selector:'app-root', template:'<h1>Hi</h1>'})
+Live HTML/DOM preview. After you complete Angular, install the next concept: nexora install svelte

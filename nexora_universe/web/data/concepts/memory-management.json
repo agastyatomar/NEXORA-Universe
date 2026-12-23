@@ -1,0 +1,508 @@
+{
+  "id": "memory-management",
+  "seq": 37,
+  "phase": 3,
+  "name": "Memory Management",
+  "category": "CS Fundamentals",
+  "priority": "P2",
+  "plannedLevels": 12,
+  "nextId": "networking",
+  "nextName": "Networking Fundamentals",
+  "summary": "Stack, heap, garbage collection, and avoiding leaks.",
+  "whyItMatters": "A forgotten reference in a long-running server slowly eats RAM until it crashes.",
+  "tagline": "Stack, heap, garbage collection, and avoiding leaks.",
+  "topics": [
+    "Stack/heap",
+    "GC",
+    "leaks",
+    "pointers concept",
+    "Stack vs heap",
+    "Pointers/references",
+    "Garbage collection",
+    "Fragmentation",
+    "RAII"
+  ],
+  "objectives": [
+    "Understand Stack/heap",
+    "Understand GC",
+    "Understand leaks",
+    "Understand pointers concept",
+    "Understand Stack vs heap",
+    "Understand Pointers/references"
+  ],
+  "prerequisites": [
+    "Concurrency & Parallelism"
+  ],
+  "codeExample": "stack: locals (fast) · heap: objects (dynamic) → GC",
+  "simulation": {
+    "type": "memory",
+    "title": "Stack, heap & pointer visualizer"
+  },
+  "video": {
+    "file": "./media/videos/memory-management.mp4",
+    "poster": "./media/posters/memory-management.png",
+    "captions": "./media/captions/memory-management.vtt",
+    "scriptFile": "./media/scripts/memory-management.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #37  ·  PHASE 3 · ADVANCED",
+        "title": "Memory Management",
+        "body": "Stack, heap, garbage collection, and avoiding leaks.",
+        "foot": "12 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Memory Management",
+        "body": "A forgotten reference in a long-running server slowly eats RAM until it crashes.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Stack/heap",
+          "GC",
+          "leaks",
+          "pointers concept",
+          "Stack vs heap",
+          "Pointers/references",
+          "Garbage collection"
+        ],
+        "foot": "Study one concept at a time · 12 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Memory Management in action",
+        "body": "stack: locals (fast) · heap: objects (dynamic) → GC",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Stack, heap & pointer visualizer",
+        "body": "After you complete Memory Management, install the next concept:",
+        "foot": "nexora install networking"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 37, Memory Management. Stack, heap, garbage collection, and avoiding leaks."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: A forgotten reference in a long-running server slowly eats RAM until it crashes."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Stack/heap, GC, leaks, pointers concept, Stack vs heap, Pointers/references, Garbage collection."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Memory Management in action. stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Stack, heap & pointer visualizer. After you complete Memory Management, install the next concept: nexora install networking"
+      }
+    ],
+    "script": "Concept 37, Memory Management. Stack, heap, garbage collection, and avoiding leaks.\nWhy it matters: A forgotten reference in a long-running server slowly eats RAM until it crashes.\nYou'll learn: Stack/heap, GC, leaks, pointers concept, Stack vs heap, Pointers/references, Garbage collection.\nHere is Memory Management in action. stack: locals (fast) · heap: objects (dynamic) → GC\nStack, heap & pointer visualizer. After you complete Memory Management, install the next concept: nexora install networking"
+  },
+  "research": [
+    {
+      "title": "MIT OCW — Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "note": "Canonical reference for Memory Management"
+    },
+    {
+      "title": "VisuAlgo — Visualize Data Structures",
+      "url": "https://visualgo.net/",
+      "note": "Canonical reference for Memory Management"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Stack/heap",
+      "type": "video",
+      "topic": "Stack/heap",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Stack/heap within Memory Management.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Stack/heap. Stack, heap, garbage collection, and avoiding leaks.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the Stack/heap example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Stack/heap?",
+        "options": [
+          "Ignore Stack/heap and guess the output",
+          "Memorize syntax without testing Stack/heap",
+          "Stack/heap: Stack, heap, garbage collection, and avoiding leaks",
+          "Apply Stack/heap only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Stack/heap: Stack, heap, garbage collection, and avoiding leaks"
+      },
+      "hint": "Re-read the lesson on Stack/heap; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Stack/heap. Stack, heap, garbage collection, and avoiding leaks. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 2,
+      "title": "See GC work",
+      "type": "simulation",
+      "topic": "GC",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply GC within Memory Management.",
+      "explanation": "Interact with the visual simulation to observe GC step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the GC example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust GC?",
+        "options": [
+          "Use GC correctly and verify the result",
+          "Ignore GC and guess the output",
+          "Memorize syntax without testing GC",
+          "Apply GC only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use GC correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on GC; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe GC step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 3,
+      "title": "Your first leaks example",
+      "type": "live example",
+      "topic": "leaks",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply leaks within Memory Management.",
+      "explanation": "Run and edit a real example of leaks in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the leaks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the leaks example produce?",
+        "options": [
+          "Ignore leaks and guess the output",
+          "Memorize syntax without testing leaks",
+          "Use leaks correctly and verify the result",
+          "Apply leaks only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use leaks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on leaks; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of leaks in the live playground. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 4,
+      "title": "pointers concept in the real world",
+      "type": "real world",
+      "topic": "pointers concept",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply pointers concept within Memory Management.",
+      "explanation": "Connect pointers concept to how real engineering teams use it in production. A forgotten reference in a long-running server slowly eats RAM until it crashes.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the pointers concept example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on pointers concept?",
+        "options": [
+          "Use pointers concept correctly and verify the result",
+          "Ignore pointers concept and guess the output",
+          "Memorize syntax without testing pointers concept",
+          "Apply pointers concept only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use pointers concept correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on pointers concept; look at the key idea example and the simulation.",
+      "solution": "Connect pointers concept to how real engineering teams use it in production. A forgotten reference in a long-running server slowly eats RAM until it crashes. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Stack vs heap mistake",
+      "type": "bug hunt",
+      "topic": "Stack vs heap",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Stack vs heap within Memory Management.",
+      "explanation": "Find and fix a classic mistake developers make with Stack vs heap. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the Stack vs heap example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Stack vs heap?",
+        "options": [
+          "Ignore Stack vs heap and guess the output",
+          "Memorize syntax without testing Stack vs heap",
+          "Use Stack vs heap correctly and verify the result",
+          "Apply Stack vs heap only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Stack vs heap correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Stack vs heap; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Stack vs heap. Classic pitfall: Ignoring worst-case complexity. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Pointers/references",
+      "type": "practice",
+      "topic": "Pointers/references",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Pointers/references within Memory Management.",
+      "explanation": "Solve a hands-on task using Pointers/references and check your understanding. Apply Pointers/references to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the Pointers/references example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Pointers/references task?",
+        "options": [
+          "Use Pointers/references correctly and verify the result",
+          "Ignore Pointers/references and guess the output",
+          "Memorize syntax without testing Pointers/references",
+          "Apply Pointers/references only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Pointers/references correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pointers/references; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Pointers/references and check your understanding. Apply Pointers/references to a small, concrete problem and verify the result. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 7,
+      "title": "Garbage collection checkpoint",
+      "type": "quiz",
+      "topic": "Garbage collection",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Garbage collection within Memory Management.",
+      "explanation": "Confirm you understand Garbage collection before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the Garbage collection example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Garbage collection?",
+        "options": [
+          "Ignore Garbage collection and guess the output",
+          "Memorize syntax without testing Garbage collection",
+          "Garbage collection: Stack, heap, garbage collection, and avoiding leaks",
+          "Apply Garbage collection only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Garbage collection: Stack, heap, garbage collection, and avoiding leaks"
+      },
+      "hint": "Re-read the lesson on Garbage collection; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Garbage collection before moving on. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 8,
+      "title": "Meet Fragmentation",
+      "type": "video",
+      "topic": "Fragmentation",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Fragmentation within Memory Management.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Fragmentation. Stack, heap, garbage collection, and avoiding leaks.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the Fragmentation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Fragmentation?",
+        "options": [
+          "Ignore Fragmentation and guess the output",
+          "Fragmentation: Stack, heap, garbage collection, and avoiding leaks",
+          "Memorize syntax without testing Fragmentation",
+          "Apply Fragmentation only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Fragmentation: Stack, heap, garbage collection, and avoiding leaks"
+      },
+      "hint": "Re-read the lesson on Fragmentation; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Fragmentation. Stack, heap, garbage collection, and avoiding leaks. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 9,
+      "title": "See RAII work",
+      "type": "simulation",
+      "topic": "RAII",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply RAII within Memory Management.",
+      "explanation": "Interact with the visual simulation to observe RAII step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the RAII example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the RAII simulation demonstrate?",
+        "options": [
+          "Ignore RAII and guess the output",
+          "Memorize syntax without testing RAII",
+          "Apply RAII only on desktop devices",
+          "Use RAII correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use RAII correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on RAII; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe RAII step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 10,
+      "title": "Your first Stack/heap example",
+      "type": "live example",
+      "topic": "Stack/heap",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Stack/heap within Memory Management.",
+      "explanation": "Run and edit a real example of Stack/heap in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the Stack/heap example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Stack/heap?",
+        "options": [
+          "Ignore Stack/heap and guess the output",
+          "Use Stack/heap correctly and verify the result",
+          "Memorize syntax without testing Stack/heap",
+          "Apply Stack/heap only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Stack/heap correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Stack/heap; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Stack/heap in the live playground. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 11,
+      "title": "GC in the real world",
+      "type": "real world",
+      "topic": "GC",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply GC within Memory Management.",
+      "explanation": "Connect GC to how real engineering teams use it in production. A forgotten reference in a long-running server slowly eats RAM until it crashes.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the GC example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does GC solve in production?",
+        "options": [
+          "Ignore GC and guess the output",
+          "Memorize syntax without testing GC",
+          "Apply GC only on desktop devices",
+          "Use GC correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use GC correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on GC; look at the key idea example and the simulation.",
+      "solution": "Connect GC to how real engineering teams use it in production. A forgotten reference in a long-running server slowly eats RAM until it crashes. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 12,
+      "title": "Spot the leaks mistake",
+      "type": "bug hunt",
+      "topic": "leaks",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply leaks within Memory Management.",
+      "explanation": "Find and fix a classic mistake developers make with leaks. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "stack: locals (fast) · heap: objects (dynamic) → GC"
+      },
+      "task": "Try the leaks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the leaks example?",
+        "options": [
+          "Ignore leaks and guess the output",
+          "Use leaks correctly and verify the result",
+          "Memorize syntax without testing leaks",
+          "Apply leaks only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use leaks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on leaks; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with leaks. Classic pitfall: Off-by-one errors in loops and indices. stack: locals (fast) · heap: objects (dynamic) → GC",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Garbage collection?",
+      "options": [
+        "Ignore Garbage collection and guess the output",
+        "Memorize syntax without testing Garbage collection",
+        "Garbage collection: Stack, heap, garbage collection, and avoiding leaks",
+        "Apply Garbage collection only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Garbage collection: Stack, heap, garbage collection, and avoiding leaks"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Concept 119, Networking in Code. Write real client/server network programs using TCP and UDP sockets.
+Why it matters: Chat servers, game backends, and proxies are built on raw sockets.
+You'll learn: Sockets, clients/servers, protocols in practice, TCP server, TCP client, UDP datagrams, Framing.
+Here is Networking in Code in action. const server = net.createServer(sock => sock.write('Hi'));
+Live web request: Browser → DNS → Server. After you complete Networking in Code, install the next concept: nexora install uml-diagrams

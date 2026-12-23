@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 57, Canvas 2D. Draw graphics, charts, and animations directly in the browser.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Games, visualizers, and image editors render onto a 2D canvas.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Drawing, animation, interaction, Coordinates, Shapes, Colors, Text.
+
+00:00:15.000 --> 00:00:20.000
+Here is Canvas 2D in action. ctx.fillStyle='#0f766e'; ctx.fillRect(10,10,80,40);
+
+00:00:20.000 --> 00:00:25.000
+Algorithm & sorting bar visualizer. After you complete Canvas 2D, install the next concept: nexora install web-animation

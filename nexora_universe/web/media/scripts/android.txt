@@ -1,0 +1,5 @@
+Concept 79, Android (Java/Kotlin). Build native apps for Android using Kotlin/Java and Jetpack.
+Why it matters: Most phones run Android apps with activities, layouts, and local storage.
+You'll learn: Activities, layouts, intents, storage, networking, Compose layouts, Lifecycle.
+Here is Android (Java/Kotlin) in action. Button(onClick = { count++ }) { Text('Tap $count') }
+Responsive device & touch preview. After you complete Android (Java/Kotlin), install the next concept: nexora install ios

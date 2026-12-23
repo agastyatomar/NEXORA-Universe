@@ -1,0 +1,5 @@
+Concept 78, jQuery. Legacy DOM library that standardized cross-browser selection and AJAX.
+Why it matters: Older sites still rely on jQuery plugins; modern code uses native DOM APIs.
+You'll learn: DOM, events, AJAX basics (legacy understanding), Selectors, AJAX, Effects, Migrating to vanilla JS.
+Here is jQuery in action. $('#btn').on('click', () => $('#msg').text('Hi'));
+Live HTML/DOM preview. After you complete jQuery, install the next concept: nexora install android

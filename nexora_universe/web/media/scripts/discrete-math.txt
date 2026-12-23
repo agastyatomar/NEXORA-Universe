@@ -1,0 +1,5 @@
+Concept 101, Discrete Math Basics. Math of discrete structures: logic, sets, graphs, and counting.
+Why it matters: Graph theory powers maps; combinatorics powers complexity analysis.
+You'll learn: Logic, sets, combinatorics basics, Relations, Graphs, Combinatorics, Proofs.
+Here is Discrete Math Basics in action. sets, relations, graphs, proofs, counting
+Boolean logic gate tester. After you complete Discrete Math Basics, install the next concept: nexora install game-dev

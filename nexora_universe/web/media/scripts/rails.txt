@@ -1,0 +1,5 @@
+Concept 66, Ruby on Rails. Full-stack Ruby framework following convention over configuration.
+Why it matters: Rails apps ship CRUD, auth, and background jobs quickly.
+You'll learn: MVC, ActiveRecord, routes, CRUD, Migrations, Views, Jobs.
+Here is Ruby on Rails in action. rails generate scaffold Post title:string body:text
+Build / CI pipeline flow. After you complete Ruby on Rails, install the next concept: nexora install kotlin

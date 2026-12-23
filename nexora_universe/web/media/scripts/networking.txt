@@ -1,0 +1,5 @@
+Concept 38, Networking Fundamentals. Layers, IP, routing, TCP, UDP, DNS, and how packets move.
+Why it matters: Video calls, games, and APIs all rely on TCP/UDP and IP routing.
+You'll learn: OSI/TCP-IP, IP, DNS, HTTP/HTTPS, ports, packets, OSI and TCP/IP models.
+Here is Networking Fundamentals in action. TCP: reliable ordered stream · UDP: fast datagrams
+Live web request: Browser → DNS → Server. After you complete Networking Fundamentals, install the next concept: nexora install websockets

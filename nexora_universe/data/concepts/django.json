@@ -1,0 +1,1079 @@
+{
+  "id": "django",
+  "seq": 73,
+  "phase": 4,
+  "name": "Django",
+  "category": "Backend",
+  "priority": "P2",
+  "plannedLevels": 30,
+  "nextId": "flask",
+  "nextName": "Flask",
+  "summary": "Batteries-included Python web framework with ORM and admin.",
+  "whyItMatters": "Content platforms and internal tools ship fast with Django's admin and ORM.",
+  "tagline": "Batteries-included Python web framework with ORM and admin.",
+  "topics": [
+    "Models",
+    "views",
+    "templates",
+    "ORM",
+    "auth",
+    "admin",
+    "Views and URLs"
+  ],
+  "objectives": [
+    "Understand Models",
+    "Understand views",
+    "Understand templates",
+    "Understand ORM",
+    "Understand auth",
+    "Understand admin"
+  ],
+  "prerequisites": [
+    "Spring Boot"
+  ],
+  "codeExample": "User.objects.filter(is_active=True).count()",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/django.mp4",
+    "poster": "./media/posters/django.png",
+    "captions": "./media/captions/django.vtt",
+    "scriptFile": "./media/scripts/django.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #73  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Django",
+        "body": "Batteries-included Python web framework with ORM and admin.",
+        "foot": "30 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Django",
+        "body": "Content platforms and internal tools ship fast with Django's admin and ORM.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Models",
+          "views",
+          "templates",
+          "ORM",
+          "auth",
+          "admin",
+          "Views and URLs"
+        ],
+        "foot": "Study one concept at a time · 30 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Django in action",
+        "body": "User.objects.filter(is_active=True).count()",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete Django, install the next concept:",
+        "foot": "nexora install flask"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 73, Django. Batteries-included Python web framework with ORM and admin."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Content platforms and internal tools ship fast with Django's admin and ORM."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Models, views, templates, ORM, auth, admin, Views and URLs."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Django in action. User.objects.filter(is_active=True).count()"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete Django, install the next concept: nexora install flask"
+      }
+    ],
+    "script": "Concept 73, Django. Batteries-included Python web framework with ORM and admin.\nWhy it matters: Content platforms and internal tools ship fast with Django's admin and ORM.\nYou'll learn: Models, views, templates, ORM, auth, admin, Views and URLs.\nHere is Django in action. User.objects.filter(is_active=True).count()\nLive web request: Browser → DNS → Server. After you complete Django, install the next concept: nexora install flask"
+  },
+  "research": [
+    {
+      "title": "MDN Server-side Programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_server-side",
+      "note": "Canonical reference for Django"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "note": "Canonical reference for Django"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Models",
+      "type": "video",
+      "topic": "Models",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Models within Django.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Models. Batteries-included Python web framework with ORM and admin.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the Models example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Models?",
+        "options": [
+          "Ignore Models and guess the output",
+          "Memorize syntax without testing Models",
+          "Models: Batteries-included Python web framework with ORM and admin",
+          "Apply Models only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Models: Batteries-included Python web framework with ORM and admin"
+      },
+      "hint": "Re-read the lesson on Models; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Models. Batteries-included Python web framework with ORM and admin. User.objects.filter(is_active=True).count()",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See views work",
+      "type": "simulation",
+      "topic": "views",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply views within Django.",
+      "explanation": "Interact with the visual simulation to observe views step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the views example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust views?",
+        "options": [
+          "Use views correctly and verify the result",
+          "Ignore views and guess the output",
+          "Memorize syntax without testing views",
+          "Apply views only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use views correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on views; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe views step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. User.objects.filter(is_active=True).count()",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first templates example",
+      "type": "live example",
+      "topic": "templates",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply templates within Django.",
+      "explanation": "Run and edit a real example of templates in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the templates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the templates example produce?",
+        "options": [
+          "Ignore templates and guess the output",
+          "Memorize syntax without testing templates",
+          "Use templates correctly and verify the result",
+          "Apply templates only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use templates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on templates; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of templates in the live playground. User.objects.filter(is_active=True).count()",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "ORM in the real world",
+      "type": "real world",
+      "topic": "ORM",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply ORM within Django.",
+      "explanation": "Connect ORM to how real engineering teams use it in production. Content platforms and internal tools ship fast with Django's admin and ORM.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the ORM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on ORM?",
+        "options": [
+          "Use ORM correctly and verify the result",
+          "Ignore ORM and guess the output",
+          "Memorize syntax without testing ORM",
+          "Apply ORM only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use ORM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ORM; look at the key idea example and the simulation.",
+      "solution": "Connect ORM to how real engineering teams use it in production. Content platforms and internal tools ship fast with Django's admin and ORM. User.objects.filter(is_active=True).count()",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the auth mistake",
+      "type": "bug hunt",
+      "topic": "auth",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply auth within Django.",
+      "explanation": "Find and fix a classic mistake developers make with auth. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the auth example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles auth?",
+        "options": [
+          "Ignore auth and guess the output",
+          "Memorize syntax without testing auth",
+          "Use auth correctly and verify the result",
+          "Apply auth only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use auth correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on auth; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with auth. Classic pitfall: Forgetting to handle errors and timeouts. User.objects.filter(is_active=True).count()",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: admin",
+      "type": "practice",
+      "topic": "admin",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply admin within Django.",
+      "explanation": "Solve a hands-on task using admin and check your understanding. Apply admin to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the admin example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the admin task?",
+        "options": [
+          "Use admin correctly and verify the result",
+          "Ignore admin and guess the output",
+          "Memorize syntax without testing admin",
+          "Apply admin only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use admin correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on admin; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using admin and check your understanding. Apply admin to a small, concrete problem and verify the result. User.objects.filter(is_active=True).count()",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Views and URLs checkpoint",
+      "type": "quiz",
+      "topic": "Views and URLs",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Views and URLs within Django.",
+      "explanation": "Confirm you understand Views and URLs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the Views and URLs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Views and URLs?",
+        "options": [
+          "Ignore Views and URLs and guess the output",
+          "Memorize syntax without testing Views and URLs",
+          "Views and URLs: Batteries-included Python web framework with ORM and admin",
+          "Apply Views and URLs only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Views and URLs: Batteries-included Python web framework with ORM and admin"
+      },
+      "hint": "Re-read the lesson on Views and URLs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Views and URLs before moving on. User.objects.filter(is_active=True).count()",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Models",
+      "type": "video",
+      "topic": "Models",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Models within Django.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Models. Batteries-included Python web framework with ORM and admin.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the Models example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Models?",
+        "options": [
+          "Ignore Models and guess the output",
+          "Models: Batteries-included Python web framework with ORM and admin",
+          "Memorize syntax without testing Models",
+          "Apply Models only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Models: Batteries-included Python web framework with ORM and admin"
+      },
+      "hint": "Re-read the lesson on Models; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Models. Batteries-included Python web framework with ORM and admin. User.objects.filter(is_active=True).count()",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See views work",
+      "type": "simulation",
+      "topic": "views",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply views within Django.",
+      "explanation": "Interact with the visual simulation to observe views step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the views example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the views simulation demonstrate?",
+        "options": [
+          "Ignore views and guess the output",
+          "Memorize syntax without testing views",
+          "Apply views only on desktop devices",
+          "Use views correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use views correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on views; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe views step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. User.objects.filter(is_active=True).count()",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first templates example",
+      "type": "live example",
+      "topic": "templates",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply templates within Django.",
+      "explanation": "Run and edit a real example of templates in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the templates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements templates?",
+        "options": [
+          "Ignore templates and guess the output",
+          "Use templates correctly and verify the result",
+          "Memorize syntax without testing templates",
+          "Apply templates only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use templates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on templates; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of templates in the live playground. User.objects.filter(is_active=True).count()",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "ORM in the real world",
+      "type": "real world",
+      "topic": "ORM",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply ORM within Django.",
+      "explanation": "Connect ORM to how real engineering teams use it in production. Content platforms and internal tools ship fast with Django's admin and ORM.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the ORM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does ORM solve in production?",
+        "options": [
+          "Ignore ORM and guess the output",
+          "Memorize syntax without testing ORM",
+          "Apply ORM only on desktop devices",
+          "Use ORM correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use ORM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ORM; look at the key idea example and the simulation.",
+      "solution": "Connect ORM to how real engineering teams use it in production. Content platforms and internal tools ship fast with Django's admin and ORM. User.objects.filter(is_active=True).count()",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the auth mistake",
+      "type": "bug hunt",
+      "topic": "auth",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply auth within Django.",
+      "explanation": "Find and fix a classic mistake developers make with auth. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the auth example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the auth example?",
+        "options": [
+          "Ignore auth and guess the output",
+          "Use auth correctly and verify the result",
+          "Memorize syntax without testing auth",
+          "Apply auth only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use auth correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on auth; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with auth. Classic pitfall: Trusting client input without validation. User.objects.filter(is_active=True).count()",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: admin",
+      "type": "practice",
+      "topic": "admin",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply admin within Django.",
+      "explanation": "Solve a hands-on task using admin and check your understanding. Apply admin to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the admin example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for admin?",
+        "options": [
+          "Ignore admin and guess the output",
+          "Memorize syntax without testing admin",
+          "Apply admin only on desktop devices",
+          "Use admin correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use admin correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on admin; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using admin and check your understanding. Apply admin to a small, concrete problem and verify the result. User.objects.filter(is_active=True).count()",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Views and URLs checkpoint",
+      "type": "quiz",
+      "topic": "Views and URLs",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Views and URLs within Django.",
+      "explanation": "Confirm you understand Views and URLs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the Views and URLs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Views and URLs?",
+        "options": [
+          "Ignore Views and URLs and guess the output",
+          "Views and URLs: Batteries-included Python web framework with ORM and admin",
+          "Memorize syntax without testing Views and URLs",
+          "Apply Views and URLs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Views and URLs: Batteries-included Python web framework with ORM and admin"
+      },
+      "hint": "Re-read the lesson on Views and URLs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Views and URLs before moving on. User.objects.filter(is_active=True).count()",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Models",
+      "type": "video",
+      "topic": "Models",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Models within Django.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Models. Batteries-included Python web framework with ORM and admin.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the Models example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Models?",
+        "options": [
+          "Models: Batteries-included Python web framework with ORM and admin",
+          "Ignore Models and guess the output",
+          "Memorize syntax without testing Models",
+          "Apply Models only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Models: Batteries-included Python web framework with ORM and admin"
+      },
+      "hint": "Re-read the lesson on Models; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Models. Batteries-included Python web framework with ORM and admin. User.objects.filter(is_active=True).count()",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See views work",
+      "type": "simulation",
+      "topic": "views",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply views within Django.",
+      "explanation": "Interact with the visual simulation to observe views step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the views example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using views?",
+        "options": [
+          "Ignore views and guess the output",
+          "Memorize syntax without testing views",
+          "Use views correctly and verify the result",
+          "Apply views only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use views correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on views; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe views step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. User.objects.filter(is_active=True).count()",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first templates example",
+      "type": "live example",
+      "topic": "templates",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply templates within Django.",
+      "explanation": "Run and edit a real example of templates in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the templates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the templates result?",
+        "options": [
+          "Use templates correctly and verify the result",
+          "Ignore templates and guess the output",
+          "Memorize syntax without testing templates",
+          "Apply templates only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use templates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on templates; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of templates in the live playground. User.objects.filter(is_active=True).count()",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "ORM in the real world",
+      "type": "real world",
+      "topic": "ORM",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply ORM within Django.",
+      "explanation": "Connect ORM to how real engineering teams use it in production. Content platforms and internal tools ship fast with Django's admin and ORM.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the ORM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is ORM commonly used?",
+        "options": [
+          "Ignore ORM and guess the output",
+          "Memorize syntax without testing ORM",
+          "Use ORM correctly and verify the result",
+          "Apply ORM only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use ORM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ORM; look at the key idea example and the simulation.",
+      "solution": "Connect ORM to how real engineering teams use it in production. Content platforms and internal tools ship fast with Django's admin and ORM. User.objects.filter(is_active=True).count()",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the auth mistake",
+      "type": "bug hunt",
+      "topic": "auth",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply auth within Django.",
+      "explanation": "Find and fix a classic mistake developers make with auth. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the auth example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this auth mistake?",
+        "options": [
+          "Use auth correctly and verify the result",
+          "Ignore auth and guess the output",
+          "Memorize syntax without testing auth",
+          "Apply auth only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use auth correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on auth; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with auth. Classic pitfall: Blocking the event loop with heavy synchronous work. User.objects.filter(is_active=True).count()",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: admin",
+      "type": "practice",
+      "topic": "admin",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply admin within Django.",
+      "explanation": "Solve a hands-on task using admin and check your understanding. Apply admin to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the admin example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your admin solution?",
+        "options": [
+          "Ignore admin and guess the output",
+          "Memorize syntax without testing admin",
+          "Use admin correctly and verify the result",
+          "Apply admin only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use admin correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on admin; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using admin and check your understanding. Apply admin to a small, concrete problem and verify the result. User.objects.filter(is_active=True).count()",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 21,
+      "title": "Views and URLs checkpoint",
+      "type": "quiz",
+      "topic": "Views and URLs",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Views and URLs within Django.",
+      "explanation": "Confirm you understand Views and URLs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the Views and URLs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Views and URLs is true?",
+        "options": [
+          "Views and URLs: Batteries-included Python web framework with ORM and admin",
+          "Ignore Views and URLs and guess the output",
+          "Memorize syntax without testing Views and URLs",
+          "Apply Views and URLs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Views and URLs: Batteries-included Python web framework with ORM and admin"
+      },
+      "hint": "Re-read the lesson on Views and URLs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Views and URLs before moving on. User.objects.filter(is_active=True).count()",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 22,
+      "title": "Meet Models",
+      "type": "video",
+      "topic": "Models",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Models within Django.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Models. Batteries-included Python web framework with ORM and admin.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the Models example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Models?",
+        "options": [
+          "Ignore Models and guess the output",
+          "Memorize syntax without testing Models",
+          "Apply Models only on desktop devices",
+          "Models: Batteries-included Python web framework with ORM and admin"
+        ],
+        "answer": 3,
+        "why": "Models: Batteries-included Python web framework with ORM and admin"
+      },
+      "hint": "Re-read the lesson on Models; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Models. Batteries-included Python web framework with ORM and admin. User.objects.filter(is_active=True).count()",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 23,
+      "title": "See views work",
+      "type": "simulation",
+      "topic": "views",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply views within Django.",
+      "explanation": "Interact with the visual simulation to observe views step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the views example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust views?",
+        "options": [
+          "Ignore views and guess the output",
+          "Use views correctly and verify the result",
+          "Memorize syntax without testing views",
+          "Apply views only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use views correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on views; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe views step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. User.objects.filter(is_active=True).count()",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 24,
+      "title": "Your first templates example",
+      "type": "live example",
+      "topic": "templates",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply templates within Django.",
+      "explanation": "Run and edit a real example of templates in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the templates example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the templates example produce?",
+        "options": [
+          "Ignore templates and guess the output",
+          "Memorize syntax without testing templates",
+          "Apply templates only on desktop devices",
+          "Use templates correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use templates correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on templates; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of templates in the live playground. User.objects.filter(is_active=True).count()",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 25,
+      "title": "ORM in the real world",
+      "type": "real world",
+      "topic": "ORM",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply ORM within Django.",
+      "explanation": "Connect ORM to how real engineering teams use it in production. Content platforms and internal tools ship fast with Django's admin and ORM.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the ORM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on ORM?",
+        "options": [
+          "Ignore ORM and guess the output",
+          "Use ORM correctly and verify the result",
+          "Memorize syntax without testing ORM",
+          "Apply ORM only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use ORM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ORM; look at the key idea example and the simulation.",
+      "solution": "Connect ORM to how real engineering teams use it in production. Content platforms and internal tools ship fast with Django's admin and ORM. User.objects.filter(is_active=True).count()",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 26,
+      "title": "Spot the auth mistake",
+      "type": "bug hunt",
+      "topic": "auth",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply auth within Django.",
+      "explanation": "Find and fix a classic mistake developers make with auth. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the auth example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles auth?",
+        "options": [
+          "Ignore auth and guess the output",
+          "Memorize syntax without testing auth",
+          "Apply auth only on desktop devices",
+          "Use auth correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use auth correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on auth; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with auth. Classic pitfall: Forgetting to handle errors and timeouts. User.objects.filter(is_active=True).count()",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 27,
+      "title": "Practice: admin",
+      "type": "practice",
+      "topic": "admin",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply admin within Django.",
+      "explanation": "Solve a hands-on task using admin and check your understanding. Apply admin to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the admin example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the admin task?",
+        "options": [
+          "Ignore admin and guess the output",
+          "Use admin correctly and verify the result",
+          "Memorize syntax without testing admin",
+          "Apply admin only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use admin correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on admin; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using admin and check your understanding. Apply admin to a small, concrete problem and verify the result. User.objects.filter(is_active=True).count()",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 28,
+      "title": "Views and URLs checkpoint",
+      "type": "quiz",
+      "topic": "Views and URLs",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Views and URLs within Django.",
+      "explanation": "Confirm you understand Views and URLs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the Views and URLs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Views and URLs?",
+        "options": [
+          "Ignore Views and URLs and guess the output",
+          "Memorize syntax without testing Views and URLs",
+          "Apply Views and URLs only on desktop devices",
+          "Views and URLs: Batteries-included Python web framework with ORM and admin"
+        ],
+        "answer": 3,
+        "why": "Views and URLs: Batteries-included Python web framework with ORM and admin"
+      },
+      "hint": "Re-read the lesson on Views and URLs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Views and URLs before moving on. User.objects.filter(is_active=True).count()",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 29,
+      "title": "Meet Models",
+      "type": "video",
+      "topic": "Models",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Models within Django.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Models. Batteries-included Python web framework with ORM and admin.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the Models example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Models?",
+        "options": [
+          "Ignore Models and guess the output",
+          "Memorize syntax without testing Models",
+          "Models: Batteries-included Python web framework with ORM and admin",
+          "Apply Models only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Models: Batteries-included Python web framework with ORM and admin"
+      },
+      "hint": "Re-read the lesson on Models; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Models. Batteries-included Python web framework with ORM and admin. User.objects.filter(is_active=True).count()",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 30,
+      "title": "See views work",
+      "type": "simulation",
+      "topic": "views",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply views within Django.",
+      "explanation": "Interact with the visual simulation to observe views step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "User.objects.filter(is_active=True).count()"
+      },
+      "task": "Try the views example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the views simulation demonstrate?",
+        "options": [
+          "Use views correctly and verify the result",
+          "Ignore views and guess the output",
+          "Memorize syntax without testing views",
+          "Apply views only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use views correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on views; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe views step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. User.objects.filter(is_active=True).count()",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Views and URLs?",
+      "options": [
+        "Ignore Views and URLs and guess the output",
+        "Memorize syntax without testing Views and URLs",
+        "Views and URLs: Batteries-included Python web framework with ORM and admin",
+        "Apply Views and URLs only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Views and URLs: Batteries-included Python web framework with ORM and admin"
+    },
+    {
+      "question": "Which best describes Views and URLs?",
+      "options": [
+        "Ignore Views and URLs and guess the output",
+        "Views and URLs: Batteries-included Python web framework with ORM and admin",
+        "Memorize syntax without testing Views and URLs",
+        "Apply Views and URLs only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Views and URLs: Batteries-included Python web framework with ORM and admin"
+    },
+    {
+      "question": "Which statement about Views and URLs is true?",
+      "options": [
+        "Views and URLs: Batteries-included Python web framework with ORM and admin",
+        "Ignore Views and URLs and guess the output",
+        "Memorize syntax without testing Views and URLs",
+        "Apply Views and URLs only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Views and URLs: Batteries-included Python web framework with ORM and admin"
+    },
+    {
+      "question": "What is a key property of Views and URLs?",
+      "options": [
+        "Ignore Views and URLs and guess the output",
+        "Memorize syntax without testing Views and URLs",
+        "Apply Views and URLs only on desktop devices",
+        "Views and URLs: Batteries-included Python web framework with ORM and admin"
+      ],
+      "answer": 3,
+      "why": "Views and URLs: Batteries-included Python web framework with ORM and admin"
+    }
+  ]
+}

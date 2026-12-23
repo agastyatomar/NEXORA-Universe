@@ -1,0 +1,5 @@
+Concept 43, Cybersecurity Basics. Protect systems and data using the CIA triad and safe practices.
+Why it matters: Patch management, least privilege, and backups stop most real incidents.
+You'll learn: Threats, CIA triad, safe practices, Threat models, Least privilege, Patch management, Backups.
+Here is Cybersecurity Basics in action. Confidentiality · Integrity · Availability
+Request threat & defense simulator. After you complete Cybersecurity Basics, install the next concept: nexora install web-security

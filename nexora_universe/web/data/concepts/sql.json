@@ -1,0 +1,1713 @@
+{
+  "id": "sql",
+  "seq": 16,
+  "phase": 2,
+  "name": "SQL",
+  "category": "Database",
+  "priority": "P1",
+  "plannedLevels": 50,
+  "nextId": "db-design",
+  "nextName": "Database Design",
+  "summary": "The language for asking questions of relational databases.",
+  "whyItMatters": "Every app with orders, users, or analytics queries its data with SQL.",
+  "tagline": "The language for asking questions of relational databases.",
+  "topics": [
+    "SELECT",
+    "WHERE",
+    "JOIN",
+    "GROUP BY",
+    "indexes",
+    "subqueries",
+    "WHERE and ORDER BY",
+    "Transactions"
+  ],
+  "objectives": [
+    "Understand SELECT",
+    "Understand WHERE",
+    "Understand JOIN",
+    "Understand GROUP BY",
+    "Understand indexes",
+    "Understand subqueries"
+  ],
+  "prerequisites": [
+    "TypeScript"
+  ],
+  "codeExample": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+  "simulation": {
+    "type": "sql",
+    "title": "Live SQL query runner (toy database)"
+  },
+  "video": {
+    "file": "./media/videos/sql.mp4",
+    "poster": "./media/posters/sql.png",
+    "captions": "./media/captions/sql.vtt",
+    "scriptFile": "./media/scripts/sql.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #16  ·  PHASE 2 · INTERMEDIATE",
+        "title": "SQL",
+        "body": "The language for asking questions of relational databases.",
+        "foot": "50 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use SQL",
+        "body": "Every app with orders, users, or analytics queries its data with SQL.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "SELECT",
+          "WHERE",
+          "JOIN",
+          "GROUP BY",
+          "indexes",
+          "subqueries",
+          "WHERE and ORDER BY"
+        ],
+        "foot": "Study one concept at a time · 50 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "SQL in action",
+        "body": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live SQL query runner (toy database)",
+        "body": "After you complete SQL, install the next concept:",
+        "foot": "nexora install db-design"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 16, SQL. The language for asking questions of relational databases."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Every app with orders, users, or analytics queries its data with SQL."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: SELECT, WHERE, JOIN, GROUP BY, indexes, subqueries, WHERE and ORDER BY."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is SQL in action. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live SQL query runner (toy database). After you complete SQL, install the next concept: nexora install db-design"
+      }
+    ],
+    "script": "Concept 16, SQL. The language for asking questions of relational databases.\nWhy it matters: Every app with orders, users, or analytics queries its data with SQL.\nYou'll learn: SELECT, WHERE, JOIN, GROUP BY, indexes, subqueries, WHERE and ORDER BY.\nHere is SQL in action. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;\nLive SQL query runner (toy database). After you complete SQL, install the next concept: nexora install db-design"
+  },
+  "research": [
+    {
+      "title": "PostgreSQL Tutorial",
+      "url": "https://www.postgresql.org/docs/current/tutorial.html",
+      "note": "Canonical reference for SQL"
+    },
+    {
+      "title": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "note": "Canonical reference for SQL"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet SELECT",
+      "type": "video",
+      "topic": "SELECT",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply SELECT within SQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of SELECT. The language for asking questions of relational databases.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the SELECT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of SELECT?",
+        "options": [
+          "Ignore SELECT and guess the output",
+          "SELECT: The language for asking questions of relational databases",
+          "Memorize syntax without testing SELECT",
+          "Apply SELECT only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "SELECT: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on SELECT; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of SELECT. The language for asking questions of relational databases. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 10,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 2,
+      "title": "See WHERE work",
+      "type": "simulation",
+      "topic": "WHERE",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply WHERE within SQL.",
+      "explanation": "Interact with the visual simulation to observe WHERE step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust WHERE?",
+        "options": [
+          "Ignore WHERE and guess the output",
+          "Memorize syntax without testing WHERE",
+          "Apply WHERE only on desktop devices",
+          "Use WHERE correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use WHERE correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on WHERE; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe WHERE step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 12,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 3,
+      "title": "Your first JOIN example",
+      "type": "live example",
+      "topic": "JOIN",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply JOIN within SQL.",
+      "explanation": "Run and edit a real example of JOIN in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the JOIN example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the JOIN example produce?",
+        "options": [
+          "Ignore JOIN and guess the output",
+          "Use JOIN correctly and verify the result",
+          "Memorize syntax without testing JOIN",
+          "Apply JOIN only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use JOIN correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JOIN; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of JOIN in the live playground. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 14,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 4,
+      "title": "GROUP BY in the real world",
+      "type": "real world",
+      "topic": "GROUP BY",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply GROUP BY within SQL.",
+      "explanation": "Connect GROUP BY to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the GROUP BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on GROUP BY?",
+        "options": [
+          "Ignore GROUP BY and guess the output",
+          "Memorize syntax without testing GROUP BY",
+          "Apply GROUP BY only on desktop devices",
+          "Use GROUP BY correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use GROUP BY correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on GROUP BY; look at the key idea example and the simulation.",
+      "solution": "Connect GROUP BY to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 16,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 5,
+      "title": "Spot the indexes mistake",
+      "type": "bug hunt",
+      "topic": "indexes",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply indexes within SQL.",
+      "explanation": "Find and fix a classic mistake developers make with indexes. Classic pitfall: Not using transactions for multi-step writes.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the indexes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles indexes?",
+        "options": [
+          "Ignore indexes and guess the output",
+          "Use indexes correctly and verify the result",
+          "Memorize syntax without testing indexes",
+          "Apply indexes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use indexes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on indexes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with indexes. Classic pitfall: Not using transactions for multi-step writes. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 18,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 6,
+      "title": "Practice: subqueries",
+      "type": "practice",
+      "topic": "subqueries",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply subqueries within SQL.",
+      "explanation": "Solve a hands-on task using subqueries and check your understanding. Apply subqueries to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the subqueries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the subqueries task?",
+        "options": [
+          "Ignore subqueries and guess the output",
+          "Memorize syntax without testing subqueries",
+          "Apply subqueries only on desktop devices",
+          "Use subqueries correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use subqueries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on subqueries; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using subqueries and check your understanding. Apply subqueries to a small, concrete problem and verify the result. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 20,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 7,
+      "title": "WHERE and ORDER BY checkpoint",
+      "type": "quiz",
+      "topic": "WHERE and ORDER BY",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply WHERE and ORDER BY within SQL.",
+      "explanation": "Confirm you understand WHERE and ORDER BY before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE and ORDER BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of WHERE and ORDER BY?",
+        "options": [
+          "Ignore WHERE and ORDER BY and guess the output",
+          "WHERE and ORDER BY: The language for asking questions of relational databases",
+          "Memorize syntax without testing WHERE and ORDER BY",
+          "Apply WHERE and ORDER BY only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "WHERE and ORDER BY: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on WHERE and ORDER BY; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand WHERE and ORDER BY before moving on. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 22,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 8,
+      "title": "Meet Transactions",
+      "type": "video",
+      "topic": "Transactions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Transactions within SQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Transactions. The language for asking questions of relational databases.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the Transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Transactions?",
+        "options": [
+          "Transactions: The language for asking questions of relational databases",
+          "Ignore Transactions and guess the output",
+          "Memorize syntax without testing Transactions",
+          "Apply Transactions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Transactions: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on Transactions; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Transactions. The language for asking questions of relational databases. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 10,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 9,
+      "title": "See SELECT work",
+      "type": "simulation",
+      "topic": "SELECT",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply SELECT within SQL.",
+      "explanation": "Interact with the visual simulation to observe SELECT step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the SELECT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the SELECT simulation demonstrate?",
+        "options": [
+          "Ignore SELECT and guess the output",
+          "Memorize syntax without testing SELECT",
+          "Use SELECT correctly and verify the result",
+          "Apply SELECT only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use SELECT correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SELECT; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe SELECT step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 12,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 10,
+      "title": "Your first WHERE example",
+      "type": "live example",
+      "topic": "WHERE",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply WHERE within SQL.",
+      "explanation": "Run and edit a real example of WHERE in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements WHERE?",
+        "options": [
+          "Use WHERE correctly and verify the result",
+          "Ignore WHERE and guess the output",
+          "Memorize syntax without testing WHERE",
+          "Apply WHERE only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use WHERE correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on WHERE; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of WHERE in the live playground. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 14,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 11,
+      "title": "JOIN in the real world",
+      "type": "real world",
+      "topic": "JOIN",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply JOIN within SQL.",
+      "explanation": "Connect JOIN to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the JOIN example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does JOIN solve in production?",
+        "options": [
+          "Ignore JOIN and guess the output",
+          "Memorize syntax without testing JOIN",
+          "Use JOIN correctly and verify the result",
+          "Apply JOIN only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use JOIN correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JOIN; look at the key idea example and the simulation.",
+      "solution": "Connect JOIN to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 16,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 12,
+      "title": "Spot the GROUP BY mistake",
+      "type": "bug hunt",
+      "topic": "GROUP BY",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply GROUP BY within SQL.",
+      "explanation": "Find and fix a classic mistake developers make with GROUP BY. Classic pitfall: Forgetting an index on a frequently filtered column.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the GROUP BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the GROUP BY example?",
+        "options": [
+          "Use GROUP BY correctly and verify the result",
+          "Ignore GROUP BY and guess the output",
+          "Memorize syntax without testing GROUP BY",
+          "Apply GROUP BY only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use GROUP BY correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on GROUP BY; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with GROUP BY. Classic pitfall: Forgetting an index on a frequently filtered column. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 18,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 13,
+      "title": "Practice: indexes",
+      "type": "practice",
+      "topic": "indexes",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply indexes within SQL.",
+      "explanation": "Solve a hands-on task using indexes and check your understanding. Apply indexes to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the indexes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for indexes?",
+        "options": [
+          "Ignore indexes and guess the output",
+          "Memorize syntax without testing indexes",
+          "Use indexes correctly and verify the result",
+          "Apply indexes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use indexes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on indexes; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using indexes and check your understanding. Apply indexes to a small, concrete problem and verify the result. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 20,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 14,
+      "title": "subqueries checkpoint",
+      "type": "quiz",
+      "topic": "subqueries",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply subqueries within SQL.",
+      "explanation": "Confirm you understand subqueries before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the subqueries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes subqueries?",
+        "options": [
+          "subqueries: The language for asking questions of relational databases",
+          "Ignore subqueries and guess the output",
+          "Memorize syntax without testing subqueries",
+          "Apply subqueries only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "subqueries: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on subqueries; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand subqueries before moving on. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 22,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 15,
+      "title": "Meet WHERE and ORDER BY",
+      "type": "video",
+      "topic": "WHERE and ORDER BY",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply WHERE and ORDER BY within SQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of WHERE and ORDER BY. The language for asking questions of relational databases.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE and ORDER BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe WHERE and ORDER BY?",
+        "options": [
+          "Ignore WHERE and ORDER BY and guess the output",
+          "Memorize syntax without testing WHERE and ORDER BY",
+          "Apply WHERE and ORDER BY only on desktop devices",
+          "WHERE and ORDER BY: The language for asking questions of relational databases"
+        ],
+        "answer": 3,
+        "why": "WHERE and ORDER BY: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on WHERE and ORDER BY; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of WHERE and ORDER BY. The language for asking questions of relational databases. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 10,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 16,
+      "title": "See Transactions work",
+      "type": "simulation",
+      "topic": "Transactions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Transactions within SQL.",
+      "explanation": "Interact with the visual simulation to observe Transactions step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the Transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Transactions?",
+        "options": [
+          "Ignore Transactions and guess the output",
+          "Use Transactions correctly and verify the result",
+          "Memorize syntax without testing Transactions",
+          "Apply Transactions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Transactions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transactions; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Transactions step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 12,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 17,
+      "title": "Your first SELECT example",
+      "type": "live example",
+      "topic": "SELECT",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply SELECT within SQL.",
+      "explanation": "Run and edit a real example of SELECT in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the SELECT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the SELECT result?",
+        "options": [
+          "Ignore SELECT and guess the output",
+          "Memorize syntax without testing SELECT",
+          "Apply SELECT only on desktop devices",
+          "Use SELECT correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use SELECT correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SELECT; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of SELECT in the live playground. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 14,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 18,
+      "title": "WHERE in the real world",
+      "type": "real world",
+      "topic": "WHERE",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply WHERE within SQL.",
+      "explanation": "Connect WHERE to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is WHERE commonly used?",
+        "options": [
+          "Ignore WHERE and guess the output",
+          "Use WHERE correctly and verify the result",
+          "Memorize syntax without testing WHERE",
+          "Apply WHERE only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use WHERE correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on WHERE; look at the key idea example and the simulation.",
+      "solution": "Connect WHERE to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 16,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 19,
+      "title": "Spot the JOIN mistake",
+      "type": "bug hunt",
+      "topic": "JOIN",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply JOIN within SQL.",
+      "explanation": "Find and fix a classic mistake developers make with JOIN. Classic pitfall: String-concatenating SQL instead of using parameters.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the JOIN example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this JOIN mistake?",
+        "options": [
+          "Ignore JOIN and guess the output",
+          "Memorize syntax without testing JOIN",
+          "Apply JOIN only on desktop devices",
+          "Use JOIN correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use JOIN correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JOIN; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with JOIN. Classic pitfall: String-concatenating SQL instead of using parameters. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 18,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 20,
+      "title": "Practice: GROUP BY",
+      "type": "practice",
+      "topic": "GROUP BY",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply GROUP BY within SQL.",
+      "explanation": "Solve a hands-on task using GROUP BY and check your understanding. Apply GROUP BY to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the GROUP BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your GROUP BY solution?",
+        "options": [
+          "Ignore GROUP BY and guess the output",
+          "Use GROUP BY correctly and verify the result",
+          "Memorize syntax without testing GROUP BY",
+          "Apply GROUP BY only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use GROUP BY correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on GROUP BY; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using GROUP BY and check your understanding. Apply GROUP BY to a small, concrete problem and verify the result. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 20,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 21,
+      "title": "indexes checkpoint",
+      "type": "quiz",
+      "topic": "indexes",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply indexes within SQL.",
+      "explanation": "Confirm you understand indexes before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the indexes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about indexes is true?",
+        "options": [
+          "Ignore indexes and guess the output",
+          "Memorize syntax without testing indexes",
+          "Apply indexes only on desktop devices",
+          "indexes: The language for asking questions of relational databases"
+        ],
+        "answer": 3,
+        "why": "indexes: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on indexes; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand indexes before moving on. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 22,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 22,
+      "title": "Meet subqueries",
+      "type": "video",
+      "topic": "subqueries",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply subqueries within SQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of subqueries. The language for asking questions of relational databases.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the subqueries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of subqueries?",
+        "options": [
+          "Ignore subqueries and guess the output",
+          "Memorize syntax without testing subqueries",
+          "subqueries: The language for asking questions of relational databases",
+          "Apply subqueries only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "subqueries: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on subqueries; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of subqueries. The language for asking questions of relational databases. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 10,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 23,
+      "title": "See WHERE and ORDER BY work",
+      "type": "simulation",
+      "topic": "WHERE and ORDER BY",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply WHERE and ORDER BY within SQL.",
+      "explanation": "Interact with the visual simulation to observe WHERE and ORDER BY step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE and ORDER BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust WHERE and ORDER BY?",
+        "options": [
+          "Use WHERE and ORDER BY correctly and verify the result",
+          "Ignore WHERE and ORDER BY and guess the output",
+          "Memorize syntax without testing WHERE and ORDER BY",
+          "Apply WHERE and ORDER BY only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use WHERE and ORDER BY correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on WHERE and ORDER BY; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe WHERE and ORDER BY step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 12,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 24,
+      "title": "Your first Transactions example",
+      "type": "live example",
+      "topic": "Transactions",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Transactions within SQL.",
+      "explanation": "Run and edit a real example of Transactions in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the Transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Transactions example produce?",
+        "options": [
+          "Ignore Transactions and guess the output",
+          "Memorize syntax without testing Transactions",
+          "Use Transactions correctly and verify the result",
+          "Apply Transactions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Transactions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transactions; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Transactions in the live playground. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 14,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 25,
+      "title": "SELECT in the real world",
+      "type": "real world",
+      "topic": "SELECT",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply SELECT within SQL.",
+      "explanation": "Connect SELECT to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the SELECT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on SELECT?",
+        "options": [
+          "Use SELECT correctly and verify the result",
+          "Ignore SELECT and guess the output",
+          "Memorize syntax without testing SELECT",
+          "Apply SELECT only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use SELECT correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SELECT; look at the key idea example and the simulation.",
+      "solution": "Connect SELECT to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 16,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 26,
+      "title": "Spot the WHERE mistake",
+      "type": "bug hunt",
+      "topic": "WHERE",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply WHERE within SQL.",
+      "explanation": "Find and fix a classic mistake developers make with WHERE. Classic pitfall: Not using transactions for multi-step writes.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles WHERE?",
+        "options": [
+          "Ignore WHERE and guess the output",
+          "Memorize syntax without testing WHERE",
+          "Use WHERE correctly and verify the result",
+          "Apply WHERE only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use WHERE correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on WHERE; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with WHERE. Classic pitfall: Not using transactions for multi-step writes. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 18,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 27,
+      "title": "Practice: JOIN",
+      "type": "practice",
+      "topic": "JOIN",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply JOIN within SQL.",
+      "explanation": "Solve a hands-on task using JOIN and check your understanding. Apply JOIN to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the JOIN example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the JOIN task?",
+        "options": [
+          "Use JOIN correctly and verify the result",
+          "Ignore JOIN and guess the output",
+          "Memorize syntax without testing JOIN",
+          "Apply JOIN only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use JOIN correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JOIN; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using JOIN and check your understanding. Apply JOIN to a small, concrete problem and verify the result. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 20,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 28,
+      "title": "GROUP BY checkpoint",
+      "type": "quiz",
+      "topic": "GROUP BY",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply GROUP BY within SQL.",
+      "explanation": "Confirm you understand GROUP BY before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the GROUP BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of GROUP BY?",
+        "options": [
+          "Ignore GROUP BY and guess the output",
+          "Memorize syntax without testing GROUP BY",
+          "GROUP BY: The language for asking questions of relational databases",
+          "Apply GROUP BY only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "GROUP BY: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on GROUP BY; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand GROUP BY before moving on. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 22,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 29,
+      "title": "Meet indexes",
+      "type": "video",
+      "topic": "indexes",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply indexes within SQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of indexes. The language for asking questions of relational databases.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the indexes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use indexes?",
+        "options": [
+          "Ignore indexes and guess the output",
+          "indexes: The language for asking questions of relational databases",
+          "Memorize syntax without testing indexes",
+          "Apply indexes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "indexes: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on indexes; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of indexes. The language for asking questions of relational databases. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 10,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 30,
+      "title": "See subqueries work",
+      "type": "simulation",
+      "topic": "subqueries",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply subqueries within SQL.",
+      "explanation": "Interact with the visual simulation to observe subqueries step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the subqueries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the subqueries simulation demonstrate?",
+        "options": [
+          "Ignore subqueries and guess the output",
+          "Memorize syntax without testing subqueries",
+          "Apply subqueries only on desktop devices",
+          "Use subqueries correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use subqueries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on subqueries; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe subqueries step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 12,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 31,
+      "title": "Your first WHERE and ORDER BY example",
+      "type": "live example",
+      "topic": "WHERE and ORDER BY",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply WHERE and ORDER BY within SQL.",
+      "explanation": "Run and edit a real example of WHERE and ORDER BY in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE and ORDER BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements WHERE and ORDER BY?",
+        "options": [
+          "Ignore WHERE and ORDER BY and guess the output",
+          "Use WHERE and ORDER BY correctly and verify the result",
+          "Memorize syntax without testing WHERE and ORDER BY",
+          "Apply WHERE and ORDER BY only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use WHERE and ORDER BY correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on WHERE and ORDER BY; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of WHERE and ORDER BY in the live playground. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 14,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 32,
+      "title": "Transactions in the real world",
+      "type": "real world",
+      "topic": "Transactions",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Transactions within SQL.",
+      "explanation": "Connect Transactions to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the Transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Transactions solve in production?",
+        "options": [
+          "Ignore Transactions and guess the output",
+          "Memorize syntax without testing Transactions",
+          "Apply Transactions only on desktop devices",
+          "Use Transactions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Transactions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transactions; look at the key idea example and the simulation.",
+      "solution": "Connect Transactions to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 16,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 33,
+      "title": "Spot the SELECT mistake",
+      "type": "bug hunt",
+      "topic": "SELECT",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply SELECT within SQL.",
+      "explanation": "Find and fix a classic mistake developers make with SELECT. Classic pitfall: Forgetting an index on a frequently filtered column.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the SELECT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the SELECT example?",
+        "options": [
+          "Ignore SELECT and guess the output",
+          "Use SELECT correctly and verify the result",
+          "Memorize syntax without testing SELECT",
+          "Apply SELECT only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use SELECT correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SELECT; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with SELECT. Classic pitfall: Forgetting an index on a frequently filtered column. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 18,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 34,
+      "title": "Practice: WHERE",
+      "type": "practice",
+      "topic": "WHERE",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply WHERE within SQL.",
+      "explanation": "Solve a hands-on task using WHERE and check your understanding. Apply WHERE to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for WHERE?",
+        "options": [
+          "Ignore WHERE and guess the output",
+          "Memorize syntax without testing WHERE",
+          "Apply WHERE only on desktop devices",
+          "Use WHERE correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use WHERE correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on WHERE; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using WHERE and check your understanding. Apply WHERE to a small, concrete problem and verify the result. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 20,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 35,
+      "title": "JOIN checkpoint",
+      "type": "quiz",
+      "topic": "JOIN",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply JOIN within SQL.",
+      "explanation": "Confirm you understand JOIN before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the JOIN example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes JOIN?",
+        "options": [
+          "Ignore JOIN and guess the output",
+          "JOIN: The language for asking questions of relational databases",
+          "Memorize syntax without testing JOIN",
+          "Apply JOIN only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "JOIN: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on JOIN; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand JOIN before moving on. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 22,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 36,
+      "title": "Meet GROUP BY",
+      "type": "video",
+      "topic": "GROUP BY",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply GROUP BY within SQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of GROUP BY. The language for asking questions of relational databases.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the GROUP BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe GROUP BY?",
+        "options": [
+          "GROUP BY: The language for asking questions of relational databases",
+          "Ignore GROUP BY and guess the output",
+          "Memorize syntax without testing GROUP BY",
+          "Apply GROUP BY only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "GROUP BY: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on GROUP BY; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of GROUP BY. The language for asking questions of relational databases. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 10,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 37,
+      "title": "See indexes work",
+      "type": "simulation",
+      "topic": "indexes",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply indexes within SQL.",
+      "explanation": "Interact with the visual simulation to observe indexes step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the indexes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using indexes?",
+        "options": [
+          "Ignore indexes and guess the output",
+          "Memorize syntax without testing indexes",
+          "Use indexes correctly and verify the result",
+          "Apply indexes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use indexes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on indexes; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe indexes step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 12,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 38,
+      "title": "Your first subqueries example",
+      "type": "live example",
+      "topic": "subqueries",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply subqueries within SQL.",
+      "explanation": "Run and edit a real example of subqueries in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the subqueries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the subqueries result?",
+        "options": [
+          "Use subqueries correctly and verify the result",
+          "Ignore subqueries and guess the output",
+          "Memorize syntax without testing subqueries",
+          "Apply subqueries only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use subqueries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on subqueries; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of subqueries in the live playground. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 14,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 39,
+      "title": "WHERE and ORDER BY in the real world",
+      "type": "real world",
+      "topic": "WHERE and ORDER BY",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply WHERE and ORDER BY within SQL.",
+      "explanation": "Connect WHERE and ORDER BY to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE and ORDER BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is WHERE and ORDER BY commonly used?",
+        "options": [
+          "Ignore WHERE and ORDER BY and guess the output",
+          "Memorize syntax without testing WHERE and ORDER BY",
+          "Use WHERE and ORDER BY correctly and verify the result",
+          "Apply WHERE and ORDER BY only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use WHERE and ORDER BY correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on WHERE and ORDER BY; look at the key idea example and the simulation.",
+      "solution": "Connect WHERE and ORDER BY to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 16,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 40,
+      "title": "Spot the Transactions mistake",
+      "type": "bug hunt",
+      "topic": "Transactions",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Transactions within SQL.",
+      "explanation": "Find and fix a classic mistake developers make with Transactions. Classic pitfall: String-concatenating SQL instead of using parameters.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the Transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Transactions mistake?",
+        "options": [
+          "Use Transactions correctly and verify the result",
+          "Ignore Transactions and guess the output",
+          "Memorize syntax without testing Transactions",
+          "Apply Transactions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Transactions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transactions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Transactions. Classic pitfall: String-concatenating SQL instead of using parameters. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 18,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 41,
+      "title": "Practice: SELECT",
+      "type": "practice",
+      "topic": "SELECT",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply SELECT within SQL.",
+      "explanation": "Solve a hands-on task using SELECT and check your understanding. Apply SELECT to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the SELECT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your SELECT solution?",
+        "options": [
+          "Ignore SELECT and guess the output",
+          "Memorize syntax without testing SELECT",
+          "Use SELECT correctly and verify the result",
+          "Apply SELECT only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use SELECT correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SELECT; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using SELECT and check your understanding. Apply SELECT to a small, concrete problem and verify the result. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 20,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 42,
+      "title": "WHERE checkpoint",
+      "type": "quiz",
+      "topic": "WHERE",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply WHERE within SQL.",
+      "explanation": "Confirm you understand WHERE before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about WHERE is true?",
+        "options": [
+          "WHERE: The language for asking questions of relational databases",
+          "Ignore WHERE and guess the output",
+          "Memorize syntax without testing WHERE",
+          "Apply WHERE only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "WHERE: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on WHERE; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand WHERE before moving on. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 22,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 43,
+      "title": "Meet JOIN",
+      "type": "video",
+      "topic": "JOIN",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply JOIN within SQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of JOIN. The language for asking questions of relational databases.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the JOIN example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of JOIN?",
+        "options": [
+          "Ignore JOIN and guess the output",
+          "Memorize syntax without testing JOIN",
+          "Apply JOIN only on desktop devices",
+          "JOIN: The language for asking questions of relational databases"
+        ],
+        "answer": 3,
+        "why": "JOIN: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on JOIN; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of JOIN. The language for asking questions of relational databases. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 10,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 44,
+      "title": "See GROUP BY work",
+      "type": "simulation",
+      "topic": "GROUP BY",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply GROUP BY within SQL.",
+      "explanation": "Interact with the visual simulation to observe GROUP BY step by step. Open the Live SQL query runner (toy database) below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the GROUP BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust GROUP BY?",
+        "options": [
+          "Ignore GROUP BY and guess the output",
+          "Use GROUP BY correctly and verify the result",
+          "Memorize syntax without testing GROUP BY",
+          "Apply GROUP BY only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use GROUP BY correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on GROUP BY; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe GROUP BY step by step. Open the Live SQL query runner (toy database) below and observe the behavior. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 12,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 45,
+      "title": "Your first indexes example",
+      "type": "live example",
+      "topic": "indexes",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply indexes within SQL.",
+      "explanation": "Run and edit a real example of indexes in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the indexes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the indexes example produce?",
+        "options": [
+          "Ignore indexes and guess the output",
+          "Memorize syntax without testing indexes",
+          "Apply indexes only on desktop devices",
+          "Use indexes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use indexes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on indexes; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of indexes in the live playground. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 14,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 46,
+      "title": "subqueries in the real world",
+      "type": "real world",
+      "topic": "subqueries",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply subqueries within SQL.",
+      "explanation": "Connect subqueries to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the subqueries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on subqueries?",
+        "options": [
+          "Ignore subqueries and guess the output",
+          "Use subqueries correctly and verify the result",
+          "Memorize syntax without testing subqueries",
+          "Apply subqueries only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use subqueries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on subqueries; look at the key idea example and the simulation.",
+      "solution": "Connect subqueries to how real engineering teams use it in production. Every app with orders, users, or analytics queries its data with SQL. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 16,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 47,
+      "title": "Spot the WHERE and ORDER BY mistake",
+      "type": "bug hunt",
+      "topic": "WHERE and ORDER BY",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply WHERE and ORDER BY within SQL.",
+      "explanation": "Find and fix a classic mistake developers make with WHERE and ORDER BY. Classic pitfall: Not using transactions for multi-step writes.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE and ORDER BY example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles WHERE and ORDER BY?",
+        "options": [
+          "Ignore WHERE and ORDER BY and guess the output",
+          "Memorize syntax without testing WHERE and ORDER BY",
+          "Apply WHERE and ORDER BY only on desktop devices",
+          "Use WHERE and ORDER BY correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use WHERE and ORDER BY correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on WHERE and ORDER BY; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with WHERE and ORDER BY. Classic pitfall: Not using transactions for multi-step writes. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 18,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 48,
+      "title": "Practice: Transactions",
+      "type": "practice",
+      "topic": "Transactions",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Transactions within SQL.",
+      "explanation": "Solve a hands-on task using Transactions and check your understanding. Apply Transactions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the Transactions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Transactions task?",
+        "options": [
+          "Ignore Transactions and guess the output",
+          "Use Transactions correctly and verify the result",
+          "Memorize syntax without testing Transactions",
+          "Apply Transactions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Transactions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transactions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Transactions and check your understanding. Apply Transactions to a small, concrete problem and verify the result. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 20,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 49,
+      "title": "SELECT checkpoint",
+      "type": "quiz",
+      "topic": "SELECT",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply SELECT within SQL.",
+      "explanation": "Confirm you understand SELECT before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the SELECT example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of SELECT?",
+        "options": [
+          "Ignore SELECT and guess the output",
+          "Memorize syntax without testing SELECT",
+          "Apply SELECT only on desktop devices",
+          "SELECT: The language for asking questions of relational databases"
+        ],
+        "answer": 3,
+        "why": "SELECT: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on SELECT; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand SELECT before moving on. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 22,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 50,
+      "title": "Meet WHERE",
+      "type": "video",
+      "topic": "WHERE",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply WHERE within SQL.",
+      "explanation": "Watch the focused concept lesson to build the mental model of WHERE. The language for asking questions of relational databases.",
+      "example": {
+        "lang": "text",
+        "code": "SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;"
+      },
+      "task": "Try the WHERE example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use WHERE?",
+        "options": [
+          "Ignore WHERE and guess the output",
+          "Memorize syntax without testing WHERE",
+          "WHERE: The language for asking questions of relational databases",
+          "Apply WHERE only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "WHERE: The language for asking questions of relational databases"
+      },
+      "hint": "Re-read the lesson on WHERE; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of WHERE. The language for asking questions of relational databases. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;",
+      "xp": 10,
+      "commonMistake": "Not using transactions for multi-step writes"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of WHERE and ORDER BY?",
+      "options": [
+        "Ignore WHERE and ORDER BY and guess the output",
+        "WHERE and ORDER BY: The language for asking questions of relational databases",
+        "Memorize syntax without testing WHERE and ORDER BY",
+        "Apply WHERE and ORDER BY only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "WHERE and ORDER BY: The language for asking questions of relational databases"
+    },
+    {
+      "question": "Which best describes subqueries?",
+      "options": [
+        "subqueries: The language for asking questions of relational databases",
+        "Ignore subqueries and guess the output",
+        "Memorize syntax without testing subqueries",
+        "Apply subqueries only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "subqueries: The language for asking questions of relational databases"
+    },
+    {
+      "question": "Which statement about indexes is true?",
+      "options": [
+        "Ignore indexes and guess the output",
+        "Memorize syntax without testing indexes",
+        "Apply indexes only on desktop devices",
+        "indexes: The language for asking questions of relational databases"
+      ],
+      "answer": 3,
+      "why": "indexes: The language for asking questions of relational databases"
+    },
+    {
+      "question": "What is a key property of GROUP BY?",
+      "options": [
+        "Ignore GROUP BY and guess the output",
+        "Memorize syntax without testing GROUP BY",
+        "GROUP BY: The language for asking questions of relational databases",
+        "Apply GROUP BY only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "GROUP BY: The language for asking questions of relational databases"
+    },
+    {
+      "question": "Which best describes JOIN?",
+      "options": [
+        "Ignore JOIN and guess the output",
+        "JOIN: The language for asking questions of relational databases",
+        "Memorize syntax without testing JOIN",
+        "Apply JOIN only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "JOIN: The language for asking questions of relational databases"
+    },
+    {
+      "question": "Which statement about WHERE is true?",
+      "options": [
+        "WHERE: The language for asking questions of relational databases",
+        "Ignore WHERE and guess the output",
+        "Memorize syntax without testing WHERE",
+        "Apply WHERE only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "WHERE: The language for asking questions of relational databases"
+    },
+    {
+      "question": "What is a key property of SELECT?",
+      "options": [
+        "Ignore SELECT and guess the output",
+        "Memorize syntax without testing SELECT",
+        "Apply SELECT only on desktop devices",
+        "SELECT: The language for asking questions of relational databases"
+      ],
+      "answer": 3,
+      "why": "SELECT: The language for asking questions of relational databases"
+    }
+  ]
+}

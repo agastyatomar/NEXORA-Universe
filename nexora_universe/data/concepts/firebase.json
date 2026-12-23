@@ -1,0 +1,605 @@
+{
+  "id": "firebase",
+  "seq": 90,
+  "phase": 4,
+  "name": "Firebase",
+  "category": "Cloud",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "ai-fundamentals",
+  "nextName": "AI Fundamentals",
+  "summary": "Google's app platform for auth, Firestore, hosting, and realtime sync.",
+  "whyItMatters": "Mobile apps ship realtime features quickly with Firebase Auth and Firestore.",
+  "tagline": "Google's app platform for auth, Firestore, hosting, and realtime sync.",
+  "topics": [
+    "Auth",
+    "Firestore",
+    "hosting",
+    "realtime basics",
+    "Realtime",
+    "Security rules"
+  ],
+  "objectives": [
+    "Understand Auth",
+    "Understand Firestore",
+    "Understand hosting",
+    "Understand realtime basics",
+    "Understand Realtime",
+    "Understand Security rules"
+  ],
+  "prerequisites": [
+    "AWS Basics"
+  ],
+  "codeExample": "db.collection('notes').add({ text: 'Hi' });",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/firebase.mp4",
+    "poster": "./media/posters/firebase.png",
+    "captions": "./media/captions/firebase.vtt",
+    "scriptFile": "./media/scripts/firebase.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #90  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Firebase",
+        "body": "Google's app platform for auth, Firestore, hosting, and realtime sync.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Firebase",
+        "body": "Mobile apps ship realtime features quickly with Firebase Auth and Firestore.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Auth",
+          "Firestore",
+          "hosting",
+          "realtime basics",
+          "Realtime",
+          "Security rules"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Firebase in action",
+        "body": "db.collection('notes').add({ text: 'Hi' });",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete Firebase, install the next concept:",
+        "foot": "nexora install ai-fundamentals"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 90, Firebase. Google's app platform for auth, Firestore, hosting, and realtime sync."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Mobile apps ship realtime features quickly with Firebase Auth and Firestore."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Auth, Firestore, hosting, realtime basics, Realtime, Security rules."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Firebase in action. db.collection('notes').add({ text: 'Hi' });"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete Firebase, install the next concept: nexora install ai-fundamentals"
+      }
+    ],
+    "script": "Concept 90, Firebase. Google's app platform for auth, Firestore, hosting, and realtime sync.\nWhy it matters: Mobile apps ship realtime features quickly with Firebase Auth and Firestore.\nYou'll learn: Auth, Firestore, hosting, realtime basics, Realtime, Security rules.\nHere is Firebase in action. db.collection('notes').add({ text: 'Hi' });\nLive web request: Browser → DNS → Server. After you complete Firebase, install the next concept: nexora install ai-fundamentals"
+  },
+  "research": [
+    {
+      "title": "AWS Documentation",
+      "url": "https://docs.aws.amazon.com/",
+      "note": "Canonical reference for Firebase"
+    },
+    {
+      "title": "Google Cloud Architecture Center",
+      "url": "https://cloud.google.com/architecture",
+      "note": "Canonical reference for Firebase"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Auth",
+      "type": "video",
+      "topic": "Auth",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Auth within Firebase.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Auth. Google's app platform for auth, Firestore, hosting, and realtime sync.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the Auth example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Auth?",
+        "options": [
+          "Ignore Auth and guess the output",
+          "Memorize syntax without testing Auth",
+          "Apply Auth only on desktop devices",
+          "Auth: Google's app platform for auth, Firestore, hosting, and realtime sync"
+        ],
+        "answer": 3,
+        "why": "Auth: Google's app platform for auth, Firestore, hosting, and realtime sync"
+      },
+      "hint": "Re-read the lesson on Auth; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Auth. Google's app platform for auth, Firestore, hosting, and realtime sync. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 10,
+      "commonMistake": "Leaving storage buckets public"
+    },
+    {
+      "num": 2,
+      "title": "See Firestore work",
+      "type": "simulation",
+      "topic": "Firestore",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Firestore within Firebase.",
+      "explanation": "Interact with the visual simulation to observe Firestore step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the Firestore example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Firestore?",
+        "options": [
+          "Ignore Firestore and guess the output",
+          "Use Firestore correctly and verify the result",
+          "Memorize syntax without testing Firestore",
+          "Apply Firestore only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Firestore correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Firestore; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Firestore step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 12,
+      "commonMistake": "Ignoring region and failure domains"
+    },
+    {
+      "num": 3,
+      "title": "Your first hosting example",
+      "type": "live example",
+      "topic": "hosting",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply hosting within Firebase.",
+      "explanation": "Run and edit a real example of hosting in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the hosting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the hosting example produce?",
+        "options": [
+          "Ignore hosting and guess the output",
+          "Memorize syntax without testing hosting",
+          "Apply hosting only on desktop devices",
+          "Use hosting correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use hosting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on hosting; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of hosting in the live playground. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 14,
+      "commonMistake": "Over-provisioning resources and leaking cost"
+    },
+    {
+      "num": 4,
+      "title": "realtime basics in the real world",
+      "type": "real world",
+      "topic": "realtime basics",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply realtime basics within Firebase.",
+      "explanation": "Connect realtime basics to how real engineering teams use it in production. Mobile apps ship realtime features quickly with Firebase Auth and Firestore.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the realtime basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on realtime basics?",
+        "options": [
+          "Ignore realtime basics and guess the output",
+          "Use realtime basics correctly and verify the result",
+          "Memorize syntax without testing realtime basics",
+          "Apply realtime basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use realtime basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on realtime basics; look at the key idea example and the simulation.",
+      "solution": "Connect realtime basics to how real engineering teams use it in production. Mobile apps ship realtime features quickly with Firebase Auth and Firestore. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 16,
+      "commonMistake": "Leaving storage buckets public"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Realtime mistake",
+      "type": "bug hunt",
+      "topic": "Realtime",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Realtime within Firebase.",
+      "explanation": "Find and fix a classic mistake developers make with Realtime. Classic pitfall: Ignoring region and failure domains.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the Realtime example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Realtime?",
+        "options": [
+          "Ignore Realtime and guess the output",
+          "Memorize syntax without testing Realtime",
+          "Apply Realtime only on desktop devices",
+          "Use Realtime correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Realtime correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Realtime; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Realtime. Classic pitfall: Ignoring region and failure domains. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 18,
+      "commonMistake": "Ignoring region and failure domains"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Security rules",
+      "type": "practice",
+      "topic": "Security rules",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Security rules within Firebase.",
+      "explanation": "Solve a hands-on task using Security rules and check your understanding. Apply Security rules to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the Security rules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Security rules task?",
+        "options": [
+          "Ignore Security rules and guess the output",
+          "Use Security rules correctly and verify the result",
+          "Memorize syntax without testing Security rules",
+          "Apply Security rules only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Security rules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Security rules; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Security rules and check your understanding. Apply Security rules to a small, concrete problem and verify the result. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 20,
+      "commonMistake": "Over-provisioning resources and leaking cost"
+    },
+    {
+      "num": 7,
+      "title": "Auth checkpoint",
+      "type": "quiz",
+      "topic": "Auth",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Auth within Firebase.",
+      "explanation": "Confirm you understand Auth before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the Auth example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Auth?",
+        "options": [
+          "Ignore Auth and guess the output",
+          "Memorize syntax without testing Auth",
+          "Apply Auth only on desktop devices",
+          "Auth: Google's app platform for auth, Firestore, hosting, and realtime sync"
+        ],
+        "answer": 3,
+        "why": "Auth: Google's app platform for auth, Firestore, hosting, and realtime sync"
+      },
+      "hint": "Re-read the lesson on Auth; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Auth before moving on. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 22,
+      "commonMistake": "Leaving storage buckets public"
+    },
+    {
+      "num": 8,
+      "title": "Meet Firestore",
+      "type": "video",
+      "topic": "Firestore",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Firestore within Firebase.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Firestore. Google's app platform for auth, Firestore, hosting, and realtime sync.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the Firestore example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Firestore?",
+        "options": [
+          "Ignore Firestore and guess the output",
+          "Memorize syntax without testing Firestore",
+          "Firestore: Google's app platform for auth, Firestore, hosting, and realtime sync",
+          "Apply Firestore only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Firestore: Google's app platform for auth, Firestore, hosting, and realtime sync"
+      },
+      "hint": "Re-read the lesson on Firestore; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Firestore. Google's app platform for auth, Firestore, hosting, and realtime sync. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 10,
+      "commonMistake": "Ignoring region and failure domains"
+    },
+    {
+      "num": 9,
+      "title": "See hosting work",
+      "type": "simulation",
+      "topic": "hosting",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply hosting within Firebase.",
+      "explanation": "Interact with the visual simulation to observe hosting step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the hosting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the hosting simulation demonstrate?",
+        "options": [
+          "Use hosting correctly and verify the result",
+          "Ignore hosting and guess the output",
+          "Memorize syntax without testing hosting",
+          "Apply hosting only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use hosting correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on hosting; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe hosting step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 12,
+      "commonMistake": "Over-provisioning resources and leaking cost"
+    },
+    {
+      "num": 10,
+      "title": "Your first realtime basics example",
+      "type": "live example",
+      "topic": "realtime basics",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply realtime basics within Firebase.",
+      "explanation": "Run and edit a real example of realtime basics in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the realtime basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements realtime basics?",
+        "options": [
+          "Ignore realtime basics and guess the output",
+          "Memorize syntax without testing realtime basics",
+          "Use realtime basics correctly and verify the result",
+          "Apply realtime basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use realtime basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on realtime basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of realtime basics in the live playground. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 14,
+      "commonMistake": "Leaving storage buckets public"
+    },
+    {
+      "num": 11,
+      "title": "Realtime in the real world",
+      "type": "real world",
+      "topic": "Realtime",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Realtime within Firebase.",
+      "explanation": "Connect Realtime to how real engineering teams use it in production. Mobile apps ship realtime features quickly with Firebase Auth and Firestore.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the Realtime example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Realtime solve in production?",
+        "options": [
+          "Use Realtime correctly and verify the result",
+          "Ignore Realtime and guess the output",
+          "Memorize syntax without testing Realtime",
+          "Apply Realtime only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Realtime correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Realtime; look at the key idea example and the simulation.",
+      "solution": "Connect Realtime to how real engineering teams use it in production. Mobile apps ship realtime features quickly with Firebase Auth and Firestore. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 16,
+      "commonMistake": "Ignoring region and failure domains"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Security rules mistake",
+      "type": "bug hunt",
+      "topic": "Security rules",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Security rules within Firebase.",
+      "explanation": "Find and fix a classic mistake developers make with Security rules. Classic pitfall: Over-provisioning resources and leaking cost.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the Security rules example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Security rules example?",
+        "options": [
+          "Ignore Security rules and guess the output",
+          "Memorize syntax without testing Security rules",
+          "Use Security rules correctly and verify the result",
+          "Apply Security rules only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Security rules correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Security rules; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Security rules. Classic pitfall: Over-provisioning resources and leaking cost. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 18,
+      "commonMistake": "Over-provisioning resources and leaking cost"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Auth",
+      "type": "practice",
+      "topic": "Auth",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Auth within Firebase.",
+      "explanation": "Solve a hands-on task using Auth and check your understanding. Apply Auth to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the Auth example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Auth?",
+        "options": [
+          "Use Auth correctly and verify the result",
+          "Ignore Auth and guess the output",
+          "Memorize syntax without testing Auth",
+          "Apply Auth only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Auth correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Auth; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Auth and check your understanding. Apply Auth to a small, concrete problem and verify the result. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 20,
+      "commonMistake": "Leaving storage buckets public"
+    },
+    {
+      "num": 14,
+      "title": "Firestore checkpoint",
+      "type": "quiz",
+      "topic": "Firestore",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Firestore within Firebase.",
+      "explanation": "Confirm you understand Firestore before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the Firestore example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Firestore?",
+        "options": [
+          "Ignore Firestore and guess the output",
+          "Memorize syntax without testing Firestore",
+          "Firestore: Google's app platform for auth, Firestore, hosting, and realtime sync",
+          "Apply Firestore only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Firestore: Google's app platform for auth, Firestore, hosting, and realtime sync"
+      },
+      "hint": "Re-read the lesson on Firestore; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Firestore before moving on. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 22,
+      "commonMistake": "Ignoring region and failure domains"
+    },
+    {
+      "num": 15,
+      "title": "Meet hosting",
+      "type": "video",
+      "topic": "hosting",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply hosting within Firebase.",
+      "explanation": "Watch the focused concept lesson to build the mental model of hosting. Google's app platform for auth, Firestore, hosting, and realtime sync.",
+      "example": {
+        "lang": "text",
+        "code": "db.collection('notes').add({ text: 'Hi' });"
+      },
+      "task": "Try the hosting example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe hosting?",
+        "options": [
+          "Ignore hosting and guess the output",
+          "hosting: Google's app platform for auth, Firestore, hosting, and realtime sync",
+          "Memorize syntax without testing hosting",
+          "Apply hosting only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "hosting: Google's app platform for auth, Firestore, hosting, and realtime sync"
+      },
+      "hint": "Re-read the lesson on hosting; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of hosting. Google's app platform for auth, Firestore, hosting, and realtime sync. db.collection('notes').add({ text: 'Hi' });",
+      "xp": 10,
+      "commonMistake": "Over-provisioning resources and leaking cost"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Auth?",
+      "options": [
+        "Ignore Auth and guess the output",
+        "Memorize syntax without testing Auth",
+        "Apply Auth only on desktop devices",
+        "Auth: Google's app platform for auth, Firestore, hosting, and realtime sync"
+      ],
+      "answer": 3,
+      "why": "Auth: Google's app platform for auth, Firestore, hosting, and realtime sync"
+    },
+    {
+      "question": "Which best describes Firestore?",
+      "options": [
+        "Ignore Firestore and guess the output",
+        "Memorize syntax without testing Firestore",
+        "Firestore: Google's app platform for auth, Firestore, hosting, and realtime sync",
+        "Apply Firestore only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Firestore: Google's app platform for auth, Firestore, hosting, and realtime sync"
+    }
+  ]
+}

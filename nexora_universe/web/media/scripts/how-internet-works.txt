@@ -1,0 +1,5 @@
+Concept 2, How the Internet Works. How browsers, DNS, servers, packets and IP addresses deliver a web page.
+Why it matters: Typing a URL triggers DNS lookup, a TCP connection, an HTTP request, and a response that the browser renders.
+You'll learn: Browsers, servers, DNS, requests end-to-end, IP addresses, DNS lookup, TCP handshake.
+Here is How the Internet Works in action. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML
+Live web request: Browser → DNS → Server. After you complete How the Internet Works, install the next concept: nexora install html

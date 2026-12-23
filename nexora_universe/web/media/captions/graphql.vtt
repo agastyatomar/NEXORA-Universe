@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 114, GraphQL. Query language where clients request exactly the fields they need.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Apps with many entities use GraphQL to avoid over-fetching REST data.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Queries, mutations, schema, vs REST, Resolvers, Subscriptions.
+
+00:00:15.000 --> 00:00:20.000
+Here is GraphQL in action. query { user(id: 1) { name levels } }
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete GraphQL, install the next concept: nexora install monitoring

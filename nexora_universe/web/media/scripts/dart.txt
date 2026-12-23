@@ -1,0 +1,5 @@
+Concept 71, Dart. Optimized client language powering Flutter apps.
+Why it matters: Flutter compiles Dart to native ARM code for Android and iOS.
+You'll learn: Syntax, async, Flutter base, Types, Async futures, Streams, Classes.
+Here is Dart in action. final text = 'Hello'; print('$text 👋');
+Live JavaScript runner. After you complete Dart, install the next concept: nexora install spring-boot

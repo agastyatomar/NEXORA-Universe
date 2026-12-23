@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 4, CSS. How pages look: selectors, layout, colors, spacing, and responsive design.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Selectors, box model, flexbox, grid, responsive, animations, variables.
+
+00:00:15.000 --> 00:00:20.000
+Here is CSS in action. .card { padding: 20px; border-radius: 12px; }, .card:hover { transform: translateY(-2px); }
+
+00:00:20.000 --> 00:00:25.000
+Live layout & style sandbox. After you complete CSS, install the next concept: nexora install javascript

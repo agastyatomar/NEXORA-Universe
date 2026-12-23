@@ -1,0 +1,1388 @@
+{
+  "id": "typescript",
+  "seq": 15,
+  "phase": 2,
+  "name": "TypeScript",
+  "category": "Web Foundations",
+  "priority": "P1",
+  "plannedLevels": 40,
+  "nextId": "sql",
+  "nextName": "SQL",
+  "summary": "JavaScript with static types to catch bugs before code runs.",
+  "whyItMatters": "Large apps and teams use TS to document shapes and prevent undefined errors.",
+  "tagline": "JavaScript with static types to catch bugs before code runs.",
+  "topics": [
+    "Types",
+    "interfaces",
+    "generics",
+    "unions",
+    "narrowing",
+    "TS with JS/React/Node",
+    "Basic types",
+    "Unions and narrowing",
+    "Type inference",
+    "TS with React/Node"
+  ],
+  "objectives": [
+    "Understand Types",
+    "Understand interfaces",
+    "Understand generics",
+    "Understand unions",
+    "Understand narrowing",
+    "Understand TS with JS/React/Node"
+  ],
+  "prerequisites": [
+    "Python"
+  ],
+  "codeExample": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+  "simulation": {
+    "type": "js",
+    "title": "Live JavaScript runner"
+  },
+  "video": {
+    "file": "./media/videos/typescript.mp4",
+    "poster": "./media/posters/typescript.png",
+    "captions": "./media/captions/typescript.vtt",
+    "scriptFile": "./media/scripts/typescript.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #15  ·  PHASE 2 · INTERMEDIATE",
+        "title": "TypeScript",
+        "body": "JavaScript with static types to catch bugs before code runs.",
+        "foot": "40 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use TypeScript",
+        "body": "Large apps and teams use TS to document shapes and prevent undefined errors.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Types",
+          "interfaces",
+          "generics",
+          "unions",
+          "narrowing",
+          "TS with JS/React/Node",
+          "Basic types"
+        ],
+        "foot": "Study one concept at a time · 40 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "TypeScript in action",
+        "body": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live JavaScript runner",
+        "body": "After you complete TypeScript, install the next concept:",
+        "foot": "nexora install sql"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 15, TypeScript. JavaScript with static types to catch bugs before code runs."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Large apps and teams use TS to document shapes and prevent undefined errors."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Types, interfaces, generics, unions, narrowing, TS with JS/React/Node, Basic types."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is TypeScript in action. interface User { id: number; name: string }, const u: User = { id: 1, name: 'Aadi' };"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live JavaScript runner. After you complete TypeScript, install the next concept: nexora install sql"
+      }
+    ],
+    "script": "Concept 15, TypeScript. JavaScript with static types to catch bugs before code runs.\nWhy it matters: Large apps and teams use TS to document shapes and prevent undefined errors.\nYou'll learn: Types, interfaces, generics, unions, narrowing, TS with JS/React/Node, Basic types.\nHere is TypeScript in action. interface User { id: number; name: string }, const u: User = { id: 1, name: 'Aadi' };\nLive JavaScript runner. After you complete TypeScript, install the next concept: nexora install sql"
+  },
+  "research": [
+    {
+      "title": "TypeScript Handbook",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "note": "Canonical reference for TypeScript"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Types",
+      "type": "video",
+      "topic": "Types",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Types within TypeScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Types. JavaScript with static types to catch bugs before code runs.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Types?",
+        "options": [
+          "Types: JavaScript with static types to catch bugs before code runs",
+          "Ignore Types and guess the output",
+          "Memorize syntax without testing Types",
+          "Apply Types only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Types: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on Types; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Types. JavaScript with static types to catch bugs before code runs. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 2,
+      "title": "See interfaces work",
+      "type": "simulation",
+      "topic": "interfaces",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply interfaces within TypeScript.",
+      "explanation": "Interact with the visual simulation to observe interfaces step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust interfaces?",
+        "options": [
+          "Ignore interfaces and guess the output",
+          "Memorize syntax without testing interfaces",
+          "Use interfaces correctly and verify the result",
+          "Apply interfaces only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use interfaces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on interfaces; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe interfaces step by step. Open the Live JavaScript runner below and observe the behavior. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 3,
+      "title": "Your first generics example",
+      "type": "live example",
+      "topic": "generics",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply generics within TypeScript.",
+      "explanation": "Run and edit a real example of generics in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the generics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the generics example produce?",
+        "options": [
+          "Use generics correctly and verify the result",
+          "Ignore generics and guess the output",
+          "Memorize syntax without testing generics",
+          "Apply generics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use generics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on generics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of generics in the live playground. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 4,
+      "title": "unions in the real world",
+      "type": "real world",
+      "topic": "unions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply unions within TypeScript.",
+      "explanation": "Connect unions to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the unions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on unions?",
+        "options": [
+          "Ignore unions and guess the output",
+          "Memorize syntax without testing unions",
+          "Use unions correctly and verify the result",
+          "Apply unions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use unions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on unions; look at the key idea example and the simulation.",
+      "solution": "Connect unions to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 5,
+      "title": "Spot the narrowing mistake",
+      "type": "bug hunt",
+      "topic": "narrowing",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply narrowing within TypeScript.",
+      "explanation": "Find and fix a classic mistake developers make with narrowing. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the narrowing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles narrowing?",
+        "options": [
+          "Use narrowing correctly and verify the result",
+          "Ignore narrowing and guess the output",
+          "Memorize syntax without testing narrowing",
+          "Apply narrowing only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use narrowing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on narrowing; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with narrowing. Classic pitfall: Ignoring mobile viewport and relative units. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 6,
+      "title": "Practice: TS with JS/React/Node",
+      "type": "practice",
+      "topic": "TS with JS/React/Node",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply TS with JS/React/Node within TypeScript.",
+      "explanation": "Solve a hands-on task using TS with JS/React/Node and check your understanding. Apply TS with JS/React/Node to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the TS with JS/React/Node example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the TS with JS/React/Node task?",
+        "options": [
+          "Ignore TS with JS/React/Node and guess the output",
+          "Memorize syntax without testing TS with JS/React/Node",
+          "Use TS with JS/React/Node correctly and verify the result",
+          "Apply TS with JS/React/Node only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use TS with JS/React/Node correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TS with JS/React/Node; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using TS with JS/React/Node and check your understanding. Apply TS with JS/React/Node to a small, concrete problem and verify the result. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 7,
+      "title": "Basic types checkpoint",
+      "type": "quiz",
+      "topic": "Basic types",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Basic types within TypeScript.",
+      "explanation": "Confirm you understand Basic types before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Basic types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Basic types?",
+        "options": [
+          "Basic types: JavaScript with static types to catch bugs before code runs",
+          "Ignore Basic types and guess the output",
+          "Memorize syntax without testing Basic types",
+          "Apply Basic types only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Basic types: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on Basic types; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Basic types before moving on. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 8,
+      "title": "Meet Unions and narrowing",
+      "type": "video",
+      "topic": "Unions and narrowing",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Unions and narrowing within TypeScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Unions and narrowing. JavaScript with static types to catch bugs before code runs.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Unions and narrowing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Unions and narrowing?",
+        "options": [
+          "Ignore Unions and narrowing and guess the output",
+          "Memorize syntax without testing Unions and narrowing",
+          "Apply Unions and narrowing only on desktop devices",
+          "Unions and narrowing: JavaScript with static types to catch bugs before code runs"
+        ],
+        "answer": 3,
+        "why": "Unions and narrowing: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on Unions and narrowing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Unions and narrowing. JavaScript with static types to catch bugs before code runs. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 9,
+      "title": "See Type inference work",
+      "type": "simulation",
+      "topic": "Type inference",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Type inference within TypeScript.",
+      "explanation": "Interact with the visual simulation to observe Type inference step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Type inference example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Type inference simulation demonstrate?",
+        "options": [
+          "Ignore Type inference and guess the output",
+          "Use Type inference correctly and verify the result",
+          "Memorize syntax without testing Type inference",
+          "Apply Type inference only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Type inference correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Type inference; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Type inference step by step. Open the Live JavaScript runner below and observe the behavior. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 10,
+      "title": "Your first TS with React/Node example",
+      "type": "live example",
+      "topic": "TS with React/Node",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply TS with React/Node within TypeScript.",
+      "explanation": "Run and edit a real example of TS with React/Node in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the TS with React/Node example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements TS with React/Node?",
+        "options": [
+          "Ignore TS with React/Node and guess the output",
+          "Memorize syntax without testing TS with React/Node",
+          "Apply TS with React/Node only on desktop devices",
+          "Use TS with React/Node correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use TS with React/Node correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TS with React/Node; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of TS with React/Node in the live playground. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 11,
+      "title": "Types in the real world",
+      "type": "real world",
+      "topic": "Types",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Types within TypeScript.",
+      "explanation": "Connect Types to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Types solve in production?",
+        "options": [
+          "Ignore Types and guess the output",
+          "Use Types correctly and verify the result",
+          "Memorize syntax without testing Types",
+          "Apply Types only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Types; look at the key idea example and the simulation.",
+      "solution": "Connect Types to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 12,
+      "title": "Spot the interfaces mistake",
+      "type": "bug hunt",
+      "topic": "interfaces",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply interfaces within TypeScript.",
+      "explanation": "Find and fix a classic mistake developers make with interfaces. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the interfaces example?",
+        "options": [
+          "Ignore interfaces and guess the output",
+          "Memorize syntax without testing interfaces",
+          "Apply interfaces only on desktop devices",
+          "Use interfaces correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use interfaces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on interfaces; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with interfaces. Classic pitfall: Forgetting to close or nest tags correctly. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 13,
+      "title": "Practice: generics",
+      "type": "practice",
+      "topic": "generics",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply generics within TypeScript.",
+      "explanation": "Solve a hands-on task using generics and check your understanding. Apply generics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the generics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for generics?",
+        "options": [
+          "Ignore generics and guess the output",
+          "Use generics correctly and verify the result",
+          "Memorize syntax without testing generics",
+          "Apply generics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use generics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on generics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using generics and check your understanding. Apply generics to a small, concrete problem and verify the result. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 14,
+      "title": "unions checkpoint",
+      "type": "quiz",
+      "topic": "unions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply unions within TypeScript.",
+      "explanation": "Confirm you understand unions before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the unions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes unions?",
+        "options": [
+          "Ignore unions and guess the output",
+          "Memorize syntax without testing unions",
+          "Apply unions only on desktop devices",
+          "unions: JavaScript with static types to catch bugs before code runs"
+        ],
+        "answer": 3,
+        "why": "unions: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on unions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand unions before moving on. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 15,
+      "title": "Meet narrowing",
+      "type": "video",
+      "topic": "narrowing",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply narrowing within TypeScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of narrowing. JavaScript with static types to catch bugs before code runs.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the narrowing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe narrowing?",
+        "options": [
+          "Ignore narrowing and guess the output",
+          "Memorize syntax without testing narrowing",
+          "narrowing: JavaScript with static types to catch bugs before code runs",
+          "Apply narrowing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "narrowing: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on narrowing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of narrowing. JavaScript with static types to catch bugs before code runs. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 16,
+      "title": "See TS with JS/React/Node work",
+      "type": "simulation",
+      "topic": "TS with JS/React/Node",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply TS with JS/React/Node within TypeScript.",
+      "explanation": "Interact with the visual simulation to observe TS with JS/React/Node step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the TS with JS/React/Node example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using TS with JS/React/Node?",
+        "options": [
+          "Use TS with JS/React/Node correctly and verify the result",
+          "Ignore TS with JS/React/Node and guess the output",
+          "Memorize syntax without testing TS with JS/React/Node",
+          "Apply TS with JS/React/Node only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use TS with JS/React/Node correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TS with JS/React/Node; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe TS with JS/React/Node step by step. Open the Live JavaScript runner below and observe the behavior. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 17,
+      "title": "Your first Basic types example",
+      "type": "live example",
+      "topic": "Basic types",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Basic types within TypeScript.",
+      "explanation": "Run and edit a real example of Basic types in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Basic types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Basic types result?",
+        "options": [
+          "Ignore Basic types and guess the output",
+          "Memorize syntax without testing Basic types",
+          "Use Basic types correctly and verify the result",
+          "Apply Basic types only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Basic types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Basic types; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Basic types in the live playground. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 18,
+      "title": "Unions and narrowing in the real world",
+      "type": "real world",
+      "topic": "Unions and narrowing",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Unions and narrowing within TypeScript.",
+      "explanation": "Connect Unions and narrowing to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Unions and narrowing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Unions and narrowing commonly used?",
+        "options": [
+          "Use Unions and narrowing correctly and verify the result",
+          "Ignore Unions and narrowing and guess the output",
+          "Memorize syntax without testing Unions and narrowing",
+          "Apply Unions and narrowing only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Unions and narrowing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Unions and narrowing; look at the key idea example and the simulation.",
+      "solution": "Connect Unions and narrowing to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Type inference mistake",
+      "type": "bug hunt",
+      "topic": "Type inference",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Type inference within TypeScript.",
+      "explanation": "Find and fix a classic mistake developers make with Type inference. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Type inference example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Type inference mistake?",
+        "options": [
+          "Ignore Type inference and guess the output",
+          "Memorize syntax without testing Type inference",
+          "Use Type inference correctly and verify the result",
+          "Apply Type inference only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Type inference correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Type inference; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Type inference. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 20,
+      "title": "Practice: TS with React/Node",
+      "type": "practice",
+      "topic": "TS with React/Node",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply TS with React/Node within TypeScript.",
+      "explanation": "Solve a hands-on task using TS with React/Node and check your understanding. Apply TS with React/Node to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the TS with React/Node example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your TS with React/Node solution?",
+        "options": [
+          "Use TS with React/Node correctly and verify the result",
+          "Ignore TS with React/Node and guess the output",
+          "Memorize syntax without testing TS with React/Node",
+          "Apply TS with React/Node only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use TS with React/Node correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TS with React/Node; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using TS with React/Node and check your understanding. Apply TS with React/Node to a small, concrete problem and verify the result. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 21,
+      "title": "Types checkpoint",
+      "type": "quiz",
+      "topic": "Types",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Types within TypeScript.",
+      "explanation": "Confirm you understand Types before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Types is true?",
+        "options": [
+          "Ignore Types and guess the output",
+          "Memorize syntax without testing Types",
+          "Types: JavaScript with static types to catch bugs before code runs",
+          "Apply Types only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Types: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on Types; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Types before moving on. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 22,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 22,
+      "title": "Meet interfaces",
+      "type": "video",
+      "topic": "interfaces",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply interfaces within TypeScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of interfaces. JavaScript with static types to catch bugs before code runs.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of interfaces?",
+        "options": [
+          "Ignore interfaces and guess the output",
+          "interfaces: JavaScript with static types to catch bugs before code runs",
+          "Memorize syntax without testing interfaces",
+          "Apply interfaces only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "interfaces: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on interfaces; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of interfaces. JavaScript with static types to catch bugs before code runs. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 23,
+      "title": "See generics work",
+      "type": "simulation",
+      "topic": "generics",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply generics within TypeScript.",
+      "explanation": "Interact with the visual simulation to observe generics step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the generics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust generics?",
+        "options": [
+          "Ignore generics and guess the output",
+          "Memorize syntax without testing generics",
+          "Apply generics only on desktop devices",
+          "Use generics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use generics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on generics; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe generics step by step. Open the Live JavaScript runner below and observe the behavior. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 24,
+      "title": "Your first unions example",
+      "type": "live example",
+      "topic": "unions",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply unions within TypeScript.",
+      "explanation": "Run and edit a real example of unions in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the unions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the unions example produce?",
+        "options": [
+          "Ignore unions and guess the output",
+          "Use unions correctly and verify the result",
+          "Memorize syntax without testing unions",
+          "Apply unions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use unions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on unions; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of unions in the live playground. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 25,
+      "title": "narrowing in the real world",
+      "type": "real world",
+      "topic": "narrowing",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply narrowing within TypeScript.",
+      "explanation": "Connect narrowing to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the narrowing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on narrowing?",
+        "options": [
+          "Ignore narrowing and guess the output",
+          "Memorize syntax without testing narrowing",
+          "Apply narrowing only on desktop devices",
+          "Use narrowing correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use narrowing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on narrowing; look at the key idea example and the simulation.",
+      "solution": "Connect narrowing to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 26,
+      "title": "Spot the TS with JS/React/Node mistake",
+      "type": "bug hunt",
+      "topic": "TS with JS/React/Node",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply TS with JS/React/Node within TypeScript.",
+      "explanation": "Find and fix a classic mistake developers make with TS with JS/React/Node. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the TS with JS/React/Node example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles TS with JS/React/Node?",
+        "options": [
+          "Ignore TS with JS/React/Node and guess the output",
+          "Use TS with JS/React/Node correctly and verify the result",
+          "Memorize syntax without testing TS with JS/React/Node",
+          "Apply TS with JS/React/Node only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use TS with JS/React/Node correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TS with JS/React/Node; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with TS with JS/React/Node. Classic pitfall: Ignoring mobile viewport and relative units. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Basic types",
+      "type": "practice",
+      "topic": "Basic types",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Basic types within TypeScript.",
+      "explanation": "Solve a hands-on task using Basic types and check your understanding. Apply Basic types to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Basic types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Basic types task?",
+        "options": [
+          "Ignore Basic types and guess the output",
+          "Memorize syntax without testing Basic types",
+          "Apply Basic types only on desktop devices",
+          "Use Basic types correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Basic types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Basic types; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Basic types and check your understanding. Apply Basic types to a small, concrete problem and verify the result. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 28,
+      "title": "Unions and narrowing checkpoint",
+      "type": "quiz",
+      "topic": "Unions and narrowing",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Unions and narrowing within TypeScript.",
+      "explanation": "Confirm you understand Unions and narrowing before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Unions and narrowing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Unions and narrowing?",
+        "options": [
+          "Ignore Unions and narrowing and guess the output",
+          "Unions and narrowing: JavaScript with static types to catch bugs before code runs",
+          "Memorize syntax without testing Unions and narrowing",
+          "Apply Unions and narrowing only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Unions and narrowing: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on Unions and narrowing; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Unions and narrowing before moving on. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 29,
+      "title": "Meet Type inference",
+      "type": "video",
+      "topic": "Type inference",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Type inference within TypeScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Type inference. JavaScript with static types to catch bugs before code runs.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Type inference example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Type inference?",
+        "options": [
+          "Type inference: JavaScript with static types to catch bugs before code runs",
+          "Ignore Type inference and guess the output",
+          "Memorize syntax without testing Type inference",
+          "Apply Type inference only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Type inference: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on Type inference; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Type inference. JavaScript with static types to catch bugs before code runs. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 30,
+      "title": "See TS with React/Node work",
+      "type": "simulation",
+      "topic": "TS with React/Node",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply TS with React/Node within TypeScript.",
+      "explanation": "Interact with the visual simulation to observe TS with React/Node step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the TS with React/Node example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the TS with React/Node simulation demonstrate?",
+        "options": [
+          "Ignore TS with React/Node and guess the output",
+          "Memorize syntax without testing TS with React/Node",
+          "Use TS with React/Node correctly and verify the result",
+          "Apply TS with React/Node only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use TS with React/Node correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TS with React/Node; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe TS with React/Node step by step. Open the Live JavaScript runner below and observe the behavior. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 31,
+      "title": "Your first Types example",
+      "type": "live example",
+      "topic": "Types",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Types within TypeScript.",
+      "explanation": "Run and edit a real example of Types in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Types?",
+        "options": [
+          "Use Types correctly and verify the result",
+          "Ignore Types and guess the output",
+          "Memorize syntax without testing Types",
+          "Apply Types only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Types; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Types in the live playground. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 32,
+      "title": "interfaces in the real world",
+      "type": "real world",
+      "topic": "interfaces",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply interfaces within TypeScript.",
+      "explanation": "Connect interfaces to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the interfaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does interfaces solve in production?",
+        "options": [
+          "Ignore interfaces and guess the output",
+          "Memorize syntax without testing interfaces",
+          "Use interfaces correctly and verify the result",
+          "Apply interfaces only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use interfaces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on interfaces; look at the key idea example and the simulation.",
+      "solution": "Connect interfaces to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 33,
+      "title": "Spot the generics mistake",
+      "type": "bug hunt",
+      "topic": "generics",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply generics within TypeScript.",
+      "explanation": "Find and fix a classic mistake developers make with generics. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the generics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the generics example?",
+        "options": [
+          "Use generics correctly and verify the result",
+          "Ignore generics and guess the output",
+          "Memorize syntax without testing generics",
+          "Apply generics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use generics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on generics; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with generics. Classic pitfall: Forgetting to close or nest tags correctly. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 34,
+      "title": "Practice: unions",
+      "type": "practice",
+      "topic": "unions",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply unions within TypeScript.",
+      "explanation": "Solve a hands-on task using unions and check your understanding. Apply unions to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the unions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for unions?",
+        "options": [
+          "Ignore unions and guess the output",
+          "Memorize syntax without testing unions",
+          "Use unions correctly and verify the result",
+          "Apply unions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use unions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on unions; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using unions and check your understanding. Apply unions to a small, concrete problem and verify the result. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 35,
+      "title": "narrowing checkpoint",
+      "type": "quiz",
+      "topic": "narrowing",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply narrowing within TypeScript.",
+      "explanation": "Confirm you understand narrowing before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the narrowing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes narrowing?",
+        "options": [
+          "narrowing: JavaScript with static types to catch bugs before code runs",
+          "Ignore narrowing and guess the output",
+          "Memorize syntax without testing narrowing",
+          "Apply narrowing only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "narrowing: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on narrowing; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand narrowing before moving on. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 36,
+      "title": "Meet TS with JS/React/Node",
+      "type": "video",
+      "topic": "TS with JS/React/Node",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply TS with JS/React/Node within TypeScript.",
+      "explanation": "Watch the focused concept lesson to build the mental model of TS with JS/React/Node. JavaScript with static types to catch bugs before code runs.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the TS with JS/React/Node example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe TS with JS/React/Node?",
+        "options": [
+          "Ignore TS with JS/React/Node and guess the output",
+          "Memorize syntax without testing TS with JS/React/Node",
+          "Apply TS with JS/React/Node only on desktop devices",
+          "TS with JS/React/Node: JavaScript with static types to catch bugs before code runs"
+        ],
+        "answer": 3,
+        "why": "TS with JS/React/Node: JavaScript with static types to catch bugs before code runs"
+      },
+      "hint": "Re-read the lesson on TS with JS/React/Node; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of TS with JS/React/Node. JavaScript with static types to catch bugs before code runs. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 37,
+      "title": "See Basic types work",
+      "type": "simulation",
+      "topic": "Basic types",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Basic types within TypeScript.",
+      "explanation": "Interact with the visual simulation to observe Basic types step by step. Open the Live JavaScript runner below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Basic types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Basic types?",
+        "options": [
+          "Ignore Basic types and guess the output",
+          "Use Basic types correctly and verify the result",
+          "Memorize syntax without testing Basic types",
+          "Apply Basic types only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Basic types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Basic types; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Basic types step by step. Open the Live JavaScript runner below and observe the behavior. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 38,
+      "title": "Your first Unions and narrowing example",
+      "type": "live example",
+      "topic": "Unions and narrowing",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Unions and narrowing within TypeScript.",
+      "explanation": "Run and edit a real example of Unions and narrowing in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Unions and narrowing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Unions and narrowing result?",
+        "options": [
+          "Ignore Unions and narrowing and guess the output",
+          "Memorize syntax without testing Unions and narrowing",
+          "Apply Unions and narrowing only on desktop devices",
+          "Use Unions and narrowing correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Unions and narrowing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Unions and narrowing; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Unions and narrowing in the live playground. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 39,
+      "title": "Type inference in the real world",
+      "type": "real world",
+      "topic": "Type inference",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Type inference within TypeScript.",
+      "explanation": "Connect Type inference to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the Type inference example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Type inference commonly used?",
+        "options": [
+          "Ignore Type inference and guess the output",
+          "Use Type inference correctly and verify the result",
+          "Memorize syntax without testing Type inference",
+          "Apply Type inference only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Type inference correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Type inference; look at the key idea example and the simulation.",
+      "solution": "Connect Type inference to how real engineering teams use it in production. Large apps and teams use TS to document shapes and prevent undefined errors. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 40,
+      "title": "Spot the TS with React/Node mistake",
+      "type": "bug hunt",
+      "topic": "TS with React/Node",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply TS with React/Node within TypeScript.",
+      "explanation": "Find and fix a classic mistake developers make with TS with React/Node. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": "interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };"
+      },
+      "task": "Try the TS with React/Node example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this TS with React/Node mistake?",
+        "options": [
+          "Ignore TS with React/Node and guess the output",
+          "Memorize syntax without testing TS with React/Node",
+          "Apply TS with React/Node only on desktop devices",
+          "Use TS with React/Node correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use TS with React/Node correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TS with React/Node; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with TS with React/Node. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. interface User { id: number; name: string }\nconst u: User = { id: 1, name: 'Aadi' };",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Basic types?",
+      "options": [
+        "Basic types: JavaScript with static types to catch bugs before code runs",
+        "Ignore Basic types and guess the output",
+        "Memorize syntax without testing Basic types",
+        "Apply Basic types only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Basic types: JavaScript with static types to catch bugs before code runs"
+    },
+    {
+      "question": "Which best describes unions?",
+      "options": [
+        "Ignore unions and guess the output",
+        "Memorize syntax without testing unions",
+        "Apply unions only on desktop devices",
+        "unions: JavaScript with static types to catch bugs before code runs"
+      ],
+      "answer": 3,
+      "why": "unions: JavaScript with static types to catch bugs before code runs"
+    },
+    {
+      "question": "Which statement about Types is true?",
+      "options": [
+        "Ignore Types and guess the output",
+        "Memorize syntax without testing Types",
+        "Types: JavaScript with static types to catch bugs before code runs",
+        "Apply Types only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Types: JavaScript with static types to catch bugs before code runs"
+    },
+    {
+      "question": "What is a key property of Unions and narrowing?",
+      "options": [
+        "Ignore Unions and narrowing and guess the output",
+        "Unions and narrowing: JavaScript with static types to catch bugs before code runs",
+        "Memorize syntax without testing Unions and narrowing",
+        "Apply Unions and narrowing only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Unions and narrowing: JavaScript with static types to catch bugs before code runs"
+    },
+    {
+      "question": "Which best describes narrowing?",
+      "options": [
+        "narrowing: JavaScript with static types to catch bugs before code runs",
+        "Ignore narrowing and guess the output",
+        "Memorize syntax without testing narrowing",
+        "Apply narrowing only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "narrowing: JavaScript with static types to catch bugs before code runs"
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "id": "api-auth",
+  "seq": 47,
+  "phase": 3,
+  "name": "API Authentication",
+  "category": "Backend",
+  "priority": "P2",
+  "plannedLevels": 10,
+  "nextId": "postgresql",
+  "nextName": "PostgreSQL",
+  "summary": "Secure API calls with keys, tokens, scopes, and rotation.",
+  "whyItMatters": "Third-party integrations use scoped API keys that can be revoked safely.",
+  "tagline": "Secure API calls with keys, tokens, scopes, and rotation.",
+  "topics": [
+    "API keys",
+    "OAuth",
+    "JWT flows",
+    "Bearer tokens",
+    "Scopes",
+    "Key rotation",
+    "Rate limits",
+    "Secret storage"
+  ],
+  "objectives": [
+    "Understand API keys",
+    "Understand OAuth",
+    "Understand JWT flows",
+    "Understand Bearer tokens",
+    "Understand Scopes",
+    "Understand Key rotation"
+  ],
+  "prerequisites": [
+    "Auth & Identity"
+  ],
+  "codeExample": "X-API-Key: ****\n# never commit keys to Git",
+  "simulation": {
+    "type": "security",
+    "title": "Request threat & defense simulator"
+  },
+  "video": {
+    "file": "./media/videos/api-auth.mp4",
+    "poster": "./media/posters/api-auth.png",
+    "captions": "./media/captions/api-auth.vtt",
+    "scriptFile": "./media/scripts/api-auth.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #47  ·  PHASE 3 · ADVANCED",
+        "title": "API Authentication",
+        "body": "Secure API calls with keys, tokens, scopes, and rotation.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use API Authentication",
+        "body": "Third-party integrations use scoped API keys that can be revoked safely.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "API keys",
+          "OAuth",
+          "JWT flows",
+          "Bearer tokens",
+          "Scopes",
+          "Key rotation",
+          "Rate limits"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "API Authentication in action",
+        "body": "X-API-Key: ****\n# never commit keys to Git",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Request threat & defense simulator",
+        "body": "After you complete API Authentication, install the next concept:",
+        "foot": "nexora install postgresql"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 47, API Authentication. Secure API calls with keys, tokens, scopes, and rotation."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Third-party integrations use scoped API keys that can be revoked safely."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: API keys, OAuth, JWT flows, Bearer tokens, Scopes, Key rotation, Rate limits."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is API Authentication in action. X-API-Key: ****, # never commit keys to Git"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Request threat & defense simulator. After you complete API Authentication, install the next concept: nexora install postgresql"
+      }
+    ],
+    "script": "Concept 47, API Authentication. Secure API calls with keys, tokens, scopes, and rotation.\nWhy it matters: Third-party integrations use scoped API keys that can be revoked safely.\nYou'll learn: API keys, OAuth, JWT flows, Bearer tokens, Scopes, Key rotation, Rate limits.\nHere is API Authentication in action. X-API-Key: ****, # never commit keys to Git\nRequest threat & defense simulator. After you complete API Authentication, install the next concept: nexora install postgresql"
+  },
+  "research": [
+    {
+      "title": "MDN Server-side Programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_server-side",
+      "note": "Canonical reference for API Authentication"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "note": "Canonical reference for API Authentication"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet API keys",
+      "type": "video",
+      "topic": "API keys",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply API keys within API Authentication.",
+      "explanation": "Watch the focused concept lesson to build the mental model of API keys. Secure API calls with keys, tokens, scopes, and rotation.",
+      "example": {
+        "lang": "code",
+        "code": "X-API-Key: ****\n# never commit keys to Git"
+      },
+      "task": "Try the API keys example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of API keys?",
+        "options": [
+          "API keys: Secure API calls with keys, tokens, scopes, and rotation",
+          "Ignore API keys and guess the output",
+          "Memorize syntax without testing API keys",
+          "Apply API keys only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "API keys: Secure API calls with keys, tokens, scopes, and rotation"
+      },
+      "hint": "Re-read the lesson on API keys; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of API keys. Secure API calls with keys, tokens, scopes, and rotation. X-API-Key: ****\n# never commit keys to Git",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See OAuth work",
+      "type": "simulation",
+      "topic": "OAuth",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply OAuth within API Authentication.",
+      "explanation": "Interact with the visual simulation to observe OAuth step by step. Open the Request threat & defense simulator below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "X-API-Key: ****\n# never commit keys to Git"
+      },
+      "task": "Try the OAuth example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust OAuth?",
+        "options": [
+          "Ignore OAuth and guess the output",
+          "Memorize syntax without testing OAuth",
+          "Use OAuth correctly and verify the result",
+          "Apply OAuth only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use OAuth correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OAuth; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe OAuth step by step. Open the Request threat & defense simulator below and observe the behavior. X-API-Key: ****\n# never commit keys to Git",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first JWT flows example",
+      "type": "live example",
+      "topic": "JWT flows",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply JWT flows within API Authentication.",
+      "explanation": "Run and edit a real example of JWT flows in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "X-API-Key: ****\n# never commit keys to Git"
+      },
+      "task": "Try the JWT flows example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the JWT flows example produce?",
+        "options": [
+          "Use JWT flows correctly and verify the result",
+          "Ignore JWT flows and guess the output",
+          "Memorize syntax without testing JWT flows",
+          "Apply JWT flows only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use JWT flows correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JWT flows; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of JWT flows in the live playground. X-API-Key: ****\n# never commit keys to Git",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "Bearer tokens in the real world",
+      "type": "real world",
+      "topic": "Bearer tokens",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Bearer tokens within API Authentication.",
+      "explanation": "Connect Bearer tokens to how real engineering teams use it in production. Third-party integrations use scoped API keys that can be revoked safely.",
+      "example": {
+        "lang": "code",
+        "code": "X-API-Key: ****\n# never commit keys to Git"
+      },
+      "task": "Try the Bearer tokens example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Bearer tokens?",
+        "options": [
+          "Ignore Bearer tokens and guess the output",
+          "Memorize syntax without testing Bearer tokens",
+          "Use Bearer tokens correctly and verify the result",
+          "Apply Bearer tokens only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Bearer tokens correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Bearer tokens; look at the key idea example and the simulation.",
+      "solution": "Connect Bearer tokens to how real engineering teams use it in production. Third-party integrations use scoped API keys that can be revoked safely. X-API-Key: ****\n# never commit keys to Git",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Scopes mistake",
+      "type": "bug hunt",
+      "topic": "Scopes",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Scopes within API Authentication.",
+      "explanation": "Find and fix a classic mistake developers make with Scopes. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "code",
+        "code": "X-API-Key: ****\n# never commit keys to Git"
+      },
+      "task": "Try the Scopes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Scopes?",
+        "options": [
+          "Use Scopes correctly and verify the result",
+          "Ignore Scopes and guess the output",
+          "Memorize syntax without testing Scopes",
+          "Apply Scopes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Scopes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Scopes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Scopes. Classic pitfall: Forgetting to handle errors and timeouts. X-API-Key: ****\n# never commit keys to Git",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Key rotation",
+      "type": "practice",
+      "topic": "Key rotation",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Key rotation within API Authentication.",
+      "explanation": "Solve a hands-on task using Key rotation and check your understanding. Apply Key rotation to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "X-API-Key: ****\n# never commit keys to Git"
+      },
+      "task": "Try the Key rotation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Key rotation task?",
+        "options": [
+          "Ignore Key rotation and guess the output",
+          "Memorize syntax without testing Key rotation",
+          "Use Key rotation correctly and verify the result",
+          "Apply Key rotation only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Key rotation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Key rotation; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Key rotation and check your understanding. Apply Key rotation to a small, concrete problem and verify the result. X-API-Key: ****\n# never commit keys to Git",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Rate limits checkpoint",
+      "type": "quiz",
+      "topic": "Rate limits",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Rate limits within API Authentication.",
+      "explanation": "Confirm you understand Rate limits before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "X-API-Key: ****\n# never commit keys to Git"
+      },
+      "task": "Try the Rate limits example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Rate limits?",
+        "options": [
+          "Rate limits: Secure API calls with keys, tokens, scopes, and rotation",
+          "Ignore Rate limits and guess the output",
+          "Memorize syntax without testing Rate limits",
+          "Apply Rate limits only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Rate limits: Secure API calls with keys, tokens, scopes, and rotation"
+      },
+      "hint": "Re-read the lesson on Rate limits; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Rate limits before moving on. X-API-Key: ****\n# never commit keys to Git",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Secret storage",
+      "type": "video",
+      "topic": "Secret storage",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Secret storage within API Authentication.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Secret storage. Secure API calls with keys, tokens, scopes, and rotation.",
+      "example": {
+        "lang": "code",
+        "code": "X-API-Key: ****\n# never commit keys to Git"
+      },
+      "task": "Try the Secret storage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Secret storage?",
+        "options": [
+          "Ignore Secret storage and guess the output",
+          "Memorize syntax without testing Secret storage",
+          "Apply Secret storage only on desktop devices",
+          "Secret storage: Secure API calls with keys, tokens, scopes, and rotation"
+        ],
+        "answer": 3,
+        "why": "Secret storage: Secure API calls with keys, tokens, scopes, and rotation"
+      },
+      "hint": "Re-read the lesson on Secret storage; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Secret storage. Secure API calls with keys, tokens, scopes, and rotation. X-API-Key: ****\n# never commit keys to Git",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See API keys work",
+      "type": "simulation",
+      "topic": "API keys",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply API keys within API Authentication.",
+      "explanation": "Interact with the visual simulation to observe API keys step by step. Open the Request threat & defense simulator below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "X-API-Key: ****\n# never commit keys to Git"
+      },
+      "task": "Try the API keys example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the API keys simulation demonstrate?",
+        "options": [
+          "Ignore API keys and guess the output",
+          "Use API keys correctly and verify the result",
+          "Memorize syntax without testing API keys",
+          "Apply API keys only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use API keys correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on API keys; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe API keys step by step. Open the Request threat & defense simulator below and observe the behavior. X-API-Key: ****\n# never commit keys to Git",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first OAuth example",
+      "type": "live example",
+      "topic": "OAuth",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply OAuth within API Authentication.",
+      "explanation": "Run and edit a real example of OAuth in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "X-API-Key: ****\n# never commit keys to Git"
+      },
+      "task": "Try the OAuth example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements OAuth?",
+        "options": [
+          "Ignore OAuth and guess the output",
+          "Memorize syntax without testing OAuth",
+          "Apply OAuth only on desktop devices",
+          "Use OAuth correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use OAuth correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OAuth; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of OAuth in the live playground. X-API-Key: ****\n# never commit keys to Git",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Rate limits?",
+      "options": [
+        "Rate limits: Secure API calls with keys, tokens, scopes, and rotation",
+        "Ignore Rate limits and guess the output",
+        "Memorize syntax without testing Rate limits",
+        "Apply Rate limits only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Rate limits: Secure API calls with keys, tokens, scopes, and rotation"
+    }
+  ]
+}

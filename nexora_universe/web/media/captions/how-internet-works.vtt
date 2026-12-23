@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 2, How the Internet Works. How browsers, DNS, servers, packets and IP addresses deliver a web page.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Typing a URL triggers DNS lookup, a TCP connection, an HTTP request, and a response that the browser renders.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Browsers, servers, DNS, requests end-to-end, IP addresses, DNS lookup, TCP handshake.
+
+00:00:15.000 --> 00:00:20.000
+Here is How the Internet Works in action. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete How the Internet Works, install the next concept: nexora install html

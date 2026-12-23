@@ -1,0 +1,5 @@
+Concept 111, Interview Prep (Coding). Practice algorithmic patterns and clear communication for interviews.
+Why it matters: Coding interviews test arrays, trees, graphs, DP, and reasoning.
+You'll learn: Patterns, DSA drills, explanations, Arrays/two pointers, Sliding window, Trees, Graphs.
+Here is Interview Prep (Coding) in action. Clarify → Plan → Code → Test → Optimize
+Algorithm & sorting bar visualizer. After you complete Interview Prep (Coding), install the next concept: nexora install open-source

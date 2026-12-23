@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 51, Web Accessibility (A11y). Make software usable by everyone, including keyboard and screen-reader users.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Proper labels, contrast, and focus order help every user, not only assistive tech.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: ARIA, keyboard nav, contrast, screen readers, semantic patterns, Semantic elements, Keyboard navigation.
+
+00:00:15.000 --> 00:00:20.000
+Here is Web Accessibility (A11y) in action. <button aria-label="Close">×</button>
+
+00:00:20.000 --> 00:00:25.000
+Live HTML/DOM preview. After you complete Web Accessibility (A11y), install the next concept: nexora install web-performance

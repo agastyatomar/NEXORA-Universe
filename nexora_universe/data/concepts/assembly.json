@@ -1,0 +1,444 @@
+{
+  "id": "assembly",
+  "seq": 105,
+  "phase": 4,
+  "name": "Assembly Basics",
+  "category": "Other Languages",
+  "priority": "P3",
+  "plannedLevels": 10,
+  "nextId": "lua",
+  "nextName": "Lua",
+  "summary": "Human-readable instructions closest to machine code.",
+  "whyItMatters": "Bootloaders, exploits, and compiler output are inspected in assembly.",
+  "tagline": "Human-readable instructions closest to machine code.",
+  "topics": [
+    "Registers",
+    "instructions",
+    "stack (conceptual)",
+    "Stack",
+    "Calling convention",
+    "Flags"
+  ],
+  "objectives": [
+    "Understand Registers",
+    "Understand instructions",
+    "Understand stack (conceptual)",
+    "Understand Stack",
+    "Understand Calling convention",
+    "Understand Flags"
+  ],
+  "prerequisites": [
+    "Shaders Basics"
+  ],
+  "codeExample": "MOV R0, #5\nADD R0, R0, #3",
+  "simulation": {
+    "type": "memory",
+    "title": "Stack, heap & pointer visualizer"
+  },
+  "video": {
+    "file": "./media/videos/assembly.mp4",
+    "poster": "./media/posters/assembly.png",
+    "captions": "./media/captions/assembly.vtt",
+    "scriptFile": "./media/scripts/assembly.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #105  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Assembly Basics",
+        "body": "Human-readable instructions closest to machine code.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Assembly Basics",
+        "body": "Bootloaders, exploits, and compiler output are inspected in assembly.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Registers",
+          "instructions",
+          "stack (conceptual)",
+          "Stack",
+          "Calling convention",
+          "Flags"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Assembly Basics in action",
+        "body": "MOV R0, #5\nADD R0, R0, #3",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Stack, heap & pointer visualizer",
+        "body": "After you complete Assembly Basics, install the next concept:",
+        "foot": "nexora install lua"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 105, Assembly Basics. Human-readable instructions closest to machine code."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Bootloaders, exploits, and compiler output are inspected in assembly."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Registers, instructions, stack (conceptual), Stack, Calling convention, Flags."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Assembly Basics in action. MOV R0, #5, ADD R0, R0, #3"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Stack, heap & pointer visualizer. After you complete Assembly Basics, install the next concept: nexora install lua"
+      }
+    ],
+    "script": "Concept 105, Assembly Basics. Human-readable instructions closest to machine code.\nWhy it matters: Bootloaders, exploits, and compiler output are inspected in assembly.\nYou'll learn: Registers, instructions, stack (conceptual), Stack, Calling convention, Flags.\nHere is Assembly Basics in action. MOV R0, #5, ADD R0, R0, #3\nStack, heap & pointer visualizer. After you complete Assembly Basics, install the next concept: nexora install lua"
+  },
+  "research": [
+    {
+      "title": "Rosetta Code",
+      "url": "https://rosettacode.org/wiki/Rosetta_Code",
+      "note": "Canonical reference for Assembly Basics"
+    },
+    {
+      "title": "Learn X in Y Minutes",
+      "url": "https://learnxinyminutes.com/",
+      "note": "Canonical reference for Assembly Basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Registers",
+      "type": "video",
+      "topic": "Registers",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Registers within Assembly Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Registers. Human-readable instructions closest to machine code.",
+      "example": {
+        "lang": "code",
+        "code": "MOV R0, #5\nADD R0, R0, #3"
+      },
+      "task": "Try the Registers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Registers?",
+        "options": [
+          "Ignore Registers and guess the output",
+          "Memorize syntax without testing Registers",
+          "Registers: Human-readable instructions closest to machine code",
+          "Apply Registers only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Registers: Human-readable instructions closest to machine code"
+      },
+      "hint": "Re-read the lesson on Registers; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Registers. Human-readable instructions closest to machine code. MOV R0, #5\nADD R0, R0, #3",
+      "xp": 10,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 2,
+      "title": "See instructions work",
+      "type": "simulation",
+      "topic": "instructions",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply instructions within Assembly Basics.",
+      "explanation": "Interact with the visual simulation to observe instructions step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "MOV R0, #5\nADD R0, R0, #3"
+      },
+      "task": "Try the instructions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust instructions?",
+        "options": [
+          "Use instructions correctly and verify the result",
+          "Ignore instructions and guess the output",
+          "Memorize syntax without testing instructions",
+          "Apply instructions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use instructions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on instructions; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe instructions step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. MOV R0, #5\nADD R0, R0, #3",
+      "xp": 12,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 3,
+      "title": "Your first stack (conceptual) example",
+      "type": "live example",
+      "topic": "stack (conceptual)",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply stack (conceptual) within Assembly Basics.",
+      "explanation": "Run and edit a real example of stack (conceptual) in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "MOV R0, #5\nADD R0, R0, #3"
+      },
+      "task": "Try the stack (conceptual) example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the stack (conceptual) example produce?",
+        "options": [
+          "Ignore stack (conceptual) and guess the output",
+          "Memorize syntax without testing stack (conceptual)",
+          "Use stack (conceptual) correctly and verify the result",
+          "Apply stack (conceptual) only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use stack (conceptual) correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on stack (conceptual); look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of stack (conceptual) in the live playground. MOV R0, #5\nADD R0, R0, #3",
+      "xp": 14,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 4,
+      "title": "Stack in the real world",
+      "type": "real world",
+      "topic": "Stack",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Stack within Assembly Basics.",
+      "explanation": "Connect Stack to how real engineering teams use it in production. Bootloaders, exploits, and compiler output are inspected in assembly.",
+      "example": {
+        "lang": "code",
+        "code": "MOV R0, #5\nADD R0, R0, #3"
+      },
+      "task": "Try the Stack example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Stack?",
+        "options": [
+          "Use Stack correctly and verify the result",
+          "Ignore Stack and guess the output",
+          "Memorize syntax without testing Stack",
+          "Apply Stack only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Stack correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Stack; look at the key idea example and the simulation.",
+      "solution": "Connect Stack to how real engineering teams use it in production. Bootloaders, exploits, and compiler output are inspected in assembly. MOV R0, #5\nADD R0, R0, #3",
+      "xp": 16,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Calling convention mistake",
+      "type": "bug hunt",
+      "topic": "Calling convention",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Calling convention within Assembly Basics.",
+      "explanation": "Find and fix a classic mistake developers make with Calling convention. Classic pitfall: Forgetting memory or ownership rules.",
+      "example": {
+        "lang": "code",
+        "code": "MOV R0, #5\nADD R0, R0, #3"
+      },
+      "task": "Try the Calling convention example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Calling convention?",
+        "options": [
+          "Ignore Calling convention and guess the output",
+          "Memorize syntax without testing Calling convention",
+          "Use Calling convention correctly and verify the result",
+          "Apply Calling convention only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Calling convention correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Calling convention; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Calling convention. Classic pitfall: Forgetting memory or ownership rules. MOV R0, #5\nADD R0, R0, #3",
+      "xp": 18,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Flags",
+      "type": "practice",
+      "topic": "Flags",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Flags within Assembly Basics.",
+      "explanation": "Solve a hands-on task using Flags and check your understanding. Apply Flags to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "MOV R0, #5\nADD R0, R0, #3"
+      },
+      "task": "Try the Flags example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Flags task?",
+        "options": [
+          "Use Flags correctly and verify the result",
+          "Ignore Flags and guess the output",
+          "Memorize syntax without testing Flags",
+          "Apply Flags only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Flags correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Flags; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Flags and check your understanding. Apply Flags to a small, concrete problem and verify the result. MOV R0, #5\nADD R0, R0, #3",
+      "xp": 20,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 7,
+      "title": "Registers checkpoint",
+      "type": "quiz",
+      "topic": "Registers",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Registers within Assembly Basics.",
+      "explanation": "Confirm you understand Registers before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "MOV R0, #5\nADD R0, R0, #3"
+      },
+      "task": "Try the Registers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Registers?",
+        "options": [
+          "Ignore Registers and guess the output",
+          "Memorize syntax without testing Registers",
+          "Registers: Human-readable instructions closest to machine code",
+          "Apply Registers only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Registers: Human-readable instructions closest to machine code"
+      },
+      "hint": "Re-read the lesson on Registers; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Registers before moving on. MOV R0, #5\nADD R0, R0, #3",
+      "xp": 22,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 8,
+      "title": "Meet instructions",
+      "type": "video",
+      "topic": "instructions",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply instructions within Assembly Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of instructions. Human-readable instructions closest to machine code.",
+      "example": {
+        "lang": "code",
+        "code": "MOV R0, #5\nADD R0, R0, #3"
+      },
+      "task": "Try the instructions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use instructions?",
+        "options": [
+          "Ignore instructions and guess the output",
+          "instructions: Human-readable instructions closest to machine code",
+          "Memorize syntax without testing instructions",
+          "Apply instructions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "instructions: Human-readable instructions closest to machine code"
+      },
+      "hint": "Re-read the lesson on instructions; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of instructions. Human-readable instructions closest to machine code. MOV R0, #5\nADD R0, R0, #3",
+      "xp": 10,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 9,
+      "title": "See stack (conceptual) work",
+      "type": "simulation",
+      "topic": "stack (conceptual)",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply stack (conceptual) within Assembly Basics.",
+      "explanation": "Interact with the visual simulation to observe stack (conceptual) step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "MOV R0, #5\nADD R0, R0, #3"
+      },
+      "task": "Try the stack (conceptual) example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the stack (conceptual) simulation demonstrate?",
+        "options": [
+          "Ignore stack (conceptual) and guess the output",
+          "Memorize syntax without testing stack (conceptual)",
+          "Apply stack (conceptual) only on desktop devices",
+          "Use stack (conceptual) correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use stack (conceptual) correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on stack (conceptual); look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe stack (conceptual) step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. MOV R0, #5\nADD R0, R0, #3",
+      "xp": 12,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 10,
+      "title": "Your first Stack example",
+      "type": "live example",
+      "topic": "Stack",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Stack within Assembly Basics.",
+      "explanation": "Run and edit a real example of Stack in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "MOV R0, #5\nADD R0, R0, #3"
+      },
+      "task": "Try the Stack example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Stack?",
+        "options": [
+          "Ignore Stack and guess the output",
+          "Use Stack correctly and verify the result",
+          "Memorize syntax without testing Stack",
+          "Apply Stack only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Stack correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Stack; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Stack in the live playground. MOV R0, #5\nADD R0, R0, #3",
+      "xp": 14,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Registers?",
+      "options": [
+        "Ignore Registers and guess the output",
+        "Memorize syntax without testing Registers",
+        "Registers: Human-readable instructions closest to machine code",
+        "Apply Registers only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Registers: Human-readable instructions closest to machine code"
+    }
+  ]
+}

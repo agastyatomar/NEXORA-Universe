@@ -1,0 +1,387 @@
+{
+  "id": "mobile-ui-ux",
+  "seq": 118,
+  "phase": 4,
+  "name": "Mobile UI/UX Basics",
+  "category": "Mobile",
+  "priority": "P3",
+  "plannedLevels": 8,
+  "nextId": "sockets",
+  "nextName": "Networking in Code",
+  "summary": "Design touch-friendly, accessible, calm mobile interfaces.",
+  "whyItMatters": "Thumb reach, tap targets, and clear feedback make mobile apps feel good.",
+  "tagline": "Design touch-friendly, accessible, calm mobile interfaces.",
+  "topics": [
+    "Layouts",
+    "touch",
+    "accessibility",
+    "Touch targets",
+    "Navigation",
+    "Typography",
+    "Feedback",
+    "Adaptivity"
+  ],
+  "objectives": [
+    "Understand Layouts",
+    "Understand touch",
+    "Understand accessibility",
+    "Understand Touch targets",
+    "Understand Navigation",
+    "Understand Typography"
+  ],
+  "prerequisites": [
+    "SQL for Data Analysis"
+  ],
+  "codeExample": "44px+ tap targets · clear hierarchy · instant feedback",
+  "simulation": {
+    "type": "mobile",
+    "title": "Responsive device & touch preview"
+  },
+  "video": {
+    "file": "./media/videos/mobile-ui-ux.mp4",
+    "poster": "./media/posters/mobile-ui-ux.png",
+    "captions": "./media/captions/mobile-ui-ux.vtt",
+    "scriptFile": "./media/scripts/mobile-ui-ux.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #118  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Mobile UI/UX Basics",
+        "body": "Design touch-friendly, accessible, calm mobile interfaces.",
+        "foot": "8 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Mobile UI/UX Basics",
+        "body": "Thumb reach, tap targets, and clear feedback make mobile apps feel good.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Layouts",
+          "touch",
+          "accessibility",
+          "Touch targets",
+          "Navigation",
+          "Typography",
+          "Feedback"
+        ],
+        "foot": "Study one concept at a time · 8 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Mobile UI/UX Basics in action",
+        "body": "44px+ tap targets · clear hierarchy · instant feedback",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Responsive device & touch preview",
+        "body": "After you complete Mobile UI/UX Basics, install the next concept:",
+        "foot": "nexora install sockets"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 118, Mobile UI/UX Basics. Design touch-friendly, accessible, calm mobile interfaces."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Thumb reach, tap targets, and clear feedback make mobile apps feel good."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Layouts, touch, accessibility, Touch targets, Navigation, Typography, Feedback."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Mobile UI/UX Basics in action. 44px+ tap targets · clear hierarchy · instant feedback"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Responsive device & touch preview. After you complete Mobile UI/UX Basics, install the next concept: nexora install sockets"
+      }
+    ],
+    "script": "Concept 118, Mobile UI/UX Basics. Design touch-friendly, accessible, calm mobile interfaces.\nWhy it matters: Thumb reach, tap targets, and clear feedback make mobile apps feel good.\nYou'll learn: Layouts, touch, accessibility, Touch targets, Navigation, Typography, Feedback.\nHere is Mobile UI/UX Basics in action. 44px+ tap targets · clear hierarchy · instant feedback\nResponsive device & touch preview. After you complete Mobile UI/UX Basics, install the next concept: nexora install sockets"
+  },
+  "research": [
+    {
+      "title": "Android Developers",
+      "url": "https://developer.android.com/docs",
+      "note": "Canonical reference for Mobile UI/UX Basics"
+    },
+    {
+      "title": "Apple Developer Documentation",
+      "url": "https://developer.apple.com/documentation",
+      "note": "Canonical reference for Mobile UI/UX Basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Layouts",
+      "type": "video",
+      "topic": "Layouts",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Layouts within Mobile UI/UX Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Layouts. Design touch-friendly, accessible, calm mobile interfaces.",
+      "example": {
+        "lang": "text",
+        "code": "44px+ tap targets · clear hierarchy · instant feedback"
+      },
+      "task": "Try the Layouts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Layouts?",
+        "options": [
+          "Ignore Layouts and guess the output",
+          "Memorize syntax without testing Layouts",
+          "Apply Layouts only on desktop devices",
+          "Layouts: Design touch-friendly, accessible, calm mobile interfaces"
+        ],
+        "answer": 3,
+        "why": "Layouts: Design touch-friendly, accessible, calm mobile interfaces"
+      },
+      "hint": "Re-read the lesson on Layouts; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Layouts. Design touch-friendly, accessible, calm mobile interfaces. 44px+ tap targets · clear hierarchy · instant feedback",
+      "xp": 10,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 2,
+      "title": "See touch work",
+      "type": "simulation",
+      "topic": "touch",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply touch within Mobile UI/UX Basics.",
+      "explanation": "Interact with the visual simulation to observe touch step by step. Open the Responsive device & touch preview below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "44px+ tap targets · clear hierarchy · instant feedback"
+      },
+      "task": "Try the touch example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust touch?",
+        "options": [
+          "Ignore touch and guess the output",
+          "Use touch correctly and verify the result",
+          "Memorize syntax without testing touch",
+          "Apply touch only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use touch correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on touch; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe touch step by step. Open the Responsive device & touch preview below and observe the behavior. 44px+ tap targets · clear hierarchy · instant feedback",
+      "xp": 12,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 3,
+      "title": "Your first accessibility example",
+      "type": "live example",
+      "topic": "accessibility",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply accessibility within Mobile UI/UX Basics.",
+      "explanation": "Run and edit a real example of accessibility in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "44px+ tap targets · clear hierarchy · instant feedback"
+      },
+      "task": "Try the accessibility example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the accessibility example produce?",
+        "options": [
+          "Ignore accessibility and guess the output",
+          "Memorize syntax without testing accessibility",
+          "Apply accessibility only on desktop devices",
+          "Use accessibility correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use accessibility correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on accessibility; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of accessibility in the live playground. 44px+ tap targets · clear hierarchy · instant feedback",
+      "xp": 14,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 4,
+      "title": "Touch targets in the real world",
+      "type": "real world",
+      "topic": "Touch targets",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Touch targets within Mobile UI/UX Basics.",
+      "explanation": "Connect Touch targets to how real engineering teams use it in production. Thumb reach, tap targets, and clear feedback make mobile apps feel good.",
+      "example": {
+        "lang": "text",
+        "code": "44px+ tap targets · clear hierarchy · instant feedback"
+      },
+      "task": "Try the Touch targets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Touch targets?",
+        "options": [
+          "Ignore Touch targets and guess the output",
+          "Use Touch targets correctly and verify the result",
+          "Memorize syntax without testing Touch targets",
+          "Apply Touch targets only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Touch targets correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Touch targets; look at the key idea example and the simulation.",
+      "solution": "Connect Touch targets to how real engineering teams use it in production. Thumb reach, tap targets, and clear feedback make mobile apps feel good. 44px+ tap targets · clear hierarchy · instant feedback",
+      "xp": 16,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Navigation mistake",
+      "type": "bug hunt",
+      "topic": "Navigation",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Navigation within Mobile UI/UX Basics.",
+      "explanation": "Find and fix a classic mistake developers make with Navigation. Classic pitfall: Using fixed sizes that break on different screens.",
+      "example": {
+        "lang": "text",
+        "code": "44px+ tap targets · clear hierarchy · instant feedback"
+      },
+      "task": "Try the Navigation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Navigation?",
+        "options": [
+          "Ignore Navigation and guess the output",
+          "Memorize syntax without testing Navigation",
+          "Apply Navigation only on desktop devices",
+          "Use Navigation correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Navigation correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Navigation; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Navigation. Classic pitfall: Using fixed sizes that break on different screens. 44px+ tap targets · clear hierarchy · instant feedback",
+      "xp": 18,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Typography",
+      "type": "practice",
+      "topic": "Typography",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Typography within Mobile UI/UX Basics.",
+      "explanation": "Solve a hands-on task using Typography and check your understanding. Apply Typography to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "44px+ tap targets · clear hierarchy · instant feedback"
+      },
+      "task": "Try the Typography example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Typography task?",
+        "options": [
+          "Ignore Typography and guess the output",
+          "Use Typography correctly and verify the result",
+          "Memorize syntax without testing Typography",
+          "Apply Typography only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Typography correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Typography; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Typography and check your understanding. Apply Typography to a small, concrete problem and verify the result. 44px+ tap targets · clear hierarchy · instant feedback",
+      "xp": 20,
+      "commonMistake": "Ignoring lifecycle and state restoration"
+    },
+    {
+      "num": 7,
+      "title": "Feedback checkpoint",
+      "type": "quiz",
+      "topic": "Feedback",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Feedback within Mobile UI/UX Basics.",
+      "explanation": "Confirm you understand Feedback before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "44px+ tap targets · clear hierarchy · instant feedback"
+      },
+      "task": "Try the Feedback example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Feedback?",
+        "options": [
+          "Ignore Feedback and guess the output",
+          "Memorize syntax without testing Feedback",
+          "Apply Feedback only on desktop devices",
+          "Feedback: Design touch-friendly, accessible, calm mobile interfaces"
+        ],
+        "answer": 3,
+        "why": "Feedback: Design touch-friendly, accessible, calm mobile interfaces"
+      },
+      "hint": "Re-read the lesson on Feedback; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Feedback before moving on. 44px+ tap targets · clear hierarchy · instant feedback",
+      "xp": 22,
+      "commonMistake": "Blocking the UI thread"
+    },
+    {
+      "num": 8,
+      "title": "Meet Adaptivity",
+      "type": "video",
+      "topic": "Adaptivity",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Adaptivity within Mobile UI/UX Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Adaptivity. Design touch-friendly, accessible, calm mobile interfaces.",
+      "example": {
+        "lang": "text",
+        "code": "44px+ tap targets · clear hierarchy · instant feedback"
+      },
+      "task": "Try the Adaptivity example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Adaptivity?",
+        "options": [
+          "Ignore Adaptivity and guess the output",
+          "Memorize syntax without testing Adaptivity",
+          "Adaptivity: Design touch-friendly, accessible, calm mobile interfaces",
+          "Apply Adaptivity only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Adaptivity: Design touch-friendly, accessible, calm mobile interfaces"
+      },
+      "hint": "Re-read the lesson on Adaptivity; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Adaptivity. Design touch-friendly, accessible, calm mobile interfaces. 44px+ tap targets · clear hierarchy · instant feedback",
+      "xp": 10,
+      "commonMistake": "Using fixed sizes that break on different screens"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Feedback?",
+      "options": [
+        "Ignore Feedback and guess the output",
+        "Memorize syntax without testing Feedback",
+        "Apply Feedback only on desktop devices",
+        "Feedback: Design touch-friendly, accessible, calm mobile interfaces"
+      ],
+      "answer": 3,
+      "why": "Feedback: Design touch-friendly, accessible, calm mobile interfaces"
+    }
+  ]
+}

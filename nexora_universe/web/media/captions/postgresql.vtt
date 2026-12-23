@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 48, PostgreSQL. A powerful open-source relational DB with JSONB and advanced SQL.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Startups and enterprises use Postgres as their primary transactional store.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Advanced SQL, JSONB, indexes, transactions, Architecture, Window functions, Transactions/MVCC.
+
+00:00:15.000 --> 00:00:20.000
+Here is PostgreSQL in action. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';
+
+00:00:20.000 --> 00:00:25.000
+Live SQL query runner (toy database). After you complete PostgreSQL, install the next concept: nexora install mongodb

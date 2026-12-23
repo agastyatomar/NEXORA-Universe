@@ -1,0 +1,5 @@
+Concept 97, Prompt Engineering / LLM Basics. How large language models use tokens, prompts, and retrieval safely.
+Why it matters: Assistants, code completion, and search summarization use LLMs + evals.
+You'll learn: Prompts, tokens, evals, safety, RAG concepts, Prompt design, Context windows.
+Here is Prompt Engineering / LLM Basics in action. prompt + context (RAG) → model → verify output
+Structured data inspector. After you complete Prompt Engineering / LLM Basics, install the next concept: nexora install design-patterns

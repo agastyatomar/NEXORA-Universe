@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 50, Redis. In-memory key-value store for caching, queues, and rate limits.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: High-traffic apps cache hot queries in Redis to keep databases fast.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Keys, caching, TTL, pub/sub basics, Key-value, Caching patterns, Pub/Sub.
+
+00:00:15.000 --> 00:00:20.000
+Here is Redis in action. SET session:42 'data' EX 3600
+
+00:00:20.000 --> 00:00:25.000
+Stack, heap & pointer visualizer. After you complete Redis, install the next concept: nexora install accessibility

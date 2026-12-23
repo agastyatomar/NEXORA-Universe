@@ -1,0 +1,5 @@
+Concept 70, R. Language and environment built for statistics and data analysis.
+Why it matters: Researchers and analysts use R for statistical modeling and plots.
+You'll learn: Data analysis, vectors, data frames, plots, Base plotting,  Packages, Statistics.
+Here is R in action. summary(mtcars); plot(mtcars$wt, mtcars$mpg)
+Complexity / metrics chart. After you complete R, install the next concept: nexora install dart

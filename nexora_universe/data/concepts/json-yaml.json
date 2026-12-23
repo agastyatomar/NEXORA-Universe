@@ -1,0 +1,388 @@
+{
+  "id": "json-yaml",
+  "seq": 12,
+  "phase": 1,
+  "name": "JSON & YAML",
+  "category": "Data/Formats",
+  "priority": "P1",
+  "plannedLevels": 8,
+  "nextId": "regex",
+  "nextName": "Regex",
+  "summary": "Lightweight data formats for configs, APIs, and automation files.",
+  "whyItMatters": "API responses, package manifests, and CI pipelines are written in JSON or YAML.",
+  "tagline": "Lightweight data formats for configs, APIs, and automation files.",
+  "topics": [
+    "Structure",
+    "parsing",
+    "schemas",
+    "use cases",
+    "JSON syntax",
+    "Objects and arrays",
+    "YAML indentation",
+    "Parsing and validation",
+    "When to use which"
+  ],
+  "objectives": [
+    "Understand Structure",
+    "Understand parsing",
+    "Understand schemas",
+    "Understand use cases",
+    "Understand JSON syntax",
+    "Understand Objects and arrays"
+  ],
+  "prerequisites": [
+    "Boolean Logic"
+  ],
+  "codeExample": "{\"name\": \"NEXORA\", \"levels\": 2797}",
+  "simulation": {
+    "type": "data",
+    "title": "Structured data inspector"
+  },
+  "video": {
+    "file": "./media/videos/json-yaml.mp4",
+    "poster": "./media/posters/json-yaml.png",
+    "captions": "./media/captions/json-yaml.vtt",
+    "scriptFile": "./media/scripts/json-yaml.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #12  ·  PHASE 1 · BASIC",
+        "title": "JSON & YAML",
+        "body": "Lightweight data formats for configs, APIs, and automation files.",
+        "foot": "8 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use JSON & YAML",
+        "body": "API responses, package manifests, and CI pipelines are written in JSON or YAML.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Structure",
+          "parsing",
+          "schemas",
+          "use cases",
+          "JSON syntax",
+          "Objects and arrays",
+          "YAML indentation"
+        ],
+        "foot": "Study one concept at a time · 8 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "JSON & YAML in action",
+        "body": "{\"name\": \"NEXORA\", \"levels\": 2797}",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Structured data inspector",
+        "body": "After you complete JSON & YAML, install the next concept:",
+        "foot": "nexora install regex"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 12, JSON & YAML. Lightweight data formats for configs, APIs, and automation files."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: API responses, package manifests, and CI pipelines are written in JSON or YAML."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Structure, parsing, schemas, use cases, JSON syntax, Objects and arrays, YAML indentation."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is JSON & YAML in action. {\"name\": \"NEXORA\", \"levels\": 2797}"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Structured data inspector. After you complete JSON & YAML, install the next concept: nexora install regex"
+      }
+    ],
+    "script": "Concept 12, JSON & YAML. Lightweight data formats for configs, APIs, and automation files.\nWhy it matters: API responses, package manifests, and CI pipelines are written in JSON or YAML.\nYou'll learn: Structure, parsing, schemas, use cases, JSON syntax, Objects and arrays, YAML indentation.\nHere is JSON & YAML in action. {\"name\": \"NEXORA\", \"levels\": 2797}\nStructured data inspector. After you complete JSON & YAML, install the next concept: nexora install regex"
+  },
+  "research": [
+    {
+      "title": "MDN — JSON",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON",
+      "note": "Canonical reference for JSON & YAML"
+    },
+    {
+      "title": "regex101 — Regex Tester & Reference",
+      "url": "https://regex101.com/",
+      "note": "Canonical reference for JSON & YAML"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Structure",
+      "type": "video",
+      "topic": "Structure",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Structure within JSON & YAML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Structure. Lightweight data formats for configs, APIs, and automation files.",
+      "example": {
+        "lang": "text",
+        "code": "{\"name\": \"NEXORA\", \"levels\": 2797}"
+      },
+      "task": "Try the Structure example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Structure?",
+        "options": [
+          "Ignore Structure and guess the output",
+          "Structure: Lightweight data formats for configs, APIs, and automation files",
+          "Memorize syntax without testing Structure",
+          "Apply Structure only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Structure: Lightweight data formats for configs, APIs, and automation files"
+      },
+      "hint": "Re-read the lesson on Structure; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Structure. Lightweight data formats for configs, APIs, and automation files. {\"name\": \"NEXORA\", \"levels\": 2797}",
+      "xp": 10,
+      "commonMistake": "Depending on indentation in YAML"
+    },
+    {
+      "num": 2,
+      "title": "See parsing work",
+      "type": "simulation",
+      "topic": "parsing",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply parsing within JSON & YAML.",
+      "explanation": "Interact with the visual simulation to observe parsing step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "{\"name\": \"NEXORA\", \"levels\": 2797}"
+      },
+      "task": "Try the parsing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust parsing?",
+        "options": [
+          "Ignore parsing and guess the output",
+          "Memorize syntax without testing parsing",
+          "Apply parsing only on desktop devices",
+          "Use parsing correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use parsing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on parsing; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe parsing step by step. Open the Structured data inspector below and observe the behavior. {\"name\": \"NEXORA\", \"levels\": 2797}",
+      "xp": 12,
+      "commonMistake": "Unescaped characters breaking parsers"
+    },
+    {
+      "num": 3,
+      "title": "Your first schemas example",
+      "type": "live example",
+      "topic": "schemas",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply schemas within JSON & YAML.",
+      "explanation": "Run and edit a real example of schemas in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "{\"name\": \"NEXORA\", \"levels\": 2797}"
+      },
+      "task": "Try the schemas example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the schemas example produce?",
+        "options": [
+          "Ignore schemas and guess the output",
+          "Use schemas correctly and verify the result",
+          "Memorize syntax without testing schemas",
+          "Apply schemas only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use schemas correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on schemas; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of schemas in the live playground. {\"name\": \"NEXORA\", \"levels\": 2797}",
+      "xp": 14,
+      "commonMistake": "Trailing commas in JSON"
+    },
+    {
+      "num": 4,
+      "title": "use cases in the real world",
+      "type": "real world",
+      "topic": "use cases",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply use cases within JSON & YAML.",
+      "explanation": "Connect use cases to how real engineering teams use it in production. API responses, package manifests, and CI pipelines are written in JSON or YAML.",
+      "example": {
+        "lang": "text",
+        "code": "{\"name\": \"NEXORA\", \"levels\": 2797}"
+      },
+      "task": "Try the use cases example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on use cases?",
+        "options": [
+          "Ignore use cases and guess the output",
+          "Memorize syntax without testing use cases",
+          "Apply use cases only on desktop devices",
+          "Use use cases correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use use cases correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on use cases; look at the key idea example and the simulation.",
+      "solution": "Connect use cases to how real engineering teams use it in production. API responses, package manifests, and CI pipelines are written in JSON or YAML. {\"name\": \"NEXORA\", \"levels\": 2797}",
+      "xp": 16,
+      "commonMistake": "Depending on indentation in YAML"
+    },
+    {
+      "num": 5,
+      "title": "Spot the JSON syntax mistake",
+      "type": "bug hunt",
+      "topic": "JSON syntax",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply JSON syntax within JSON & YAML.",
+      "explanation": "Find and fix a classic mistake developers make with JSON syntax. Classic pitfall: Unescaped characters breaking parsers.",
+      "example": {
+        "lang": "text",
+        "code": "{\"name\": \"NEXORA\", \"levels\": 2797}"
+      },
+      "task": "Try the JSON syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles JSON syntax?",
+        "options": [
+          "Ignore JSON syntax and guess the output",
+          "Use JSON syntax correctly and verify the result",
+          "Memorize syntax without testing JSON syntax",
+          "Apply JSON syntax only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use JSON syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on JSON syntax; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with JSON syntax. Classic pitfall: Unescaped characters breaking parsers. {\"name\": \"NEXORA\", \"levels\": 2797}",
+      "xp": 18,
+      "commonMistake": "Unescaped characters breaking parsers"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Objects and arrays",
+      "type": "practice",
+      "topic": "Objects and arrays",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Objects and arrays within JSON & YAML.",
+      "explanation": "Solve a hands-on task using Objects and arrays and check your understanding. Apply Objects and arrays to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "{\"name\": \"NEXORA\", \"levels\": 2797}"
+      },
+      "task": "Try the Objects and arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Objects and arrays task?",
+        "options": [
+          "Ignore Objects and arrays and guess the output",
+          "Memorize syntax without testing Objects and arrays",
+          "Apply Objects and arrays only on desktop devices",
+          "Use Objects and arrays correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Objects and arrays correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Objects and arrays; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Objects and arrays and check your understanding. Apply Objects and arrays to a small, concrete problem and verify the result. {\"name\": \"NEXORA\", \"levels\": 2797}",
+      "xp": 20,
+      "commonMistake": "Trailing commas in JSON"
+    },
+    {
+      "num": 7,
+      "title": "YAML indentation checkpoint",
+      "type": "quiz",
+      "topic": "YAML indentation",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply YAML indentation within JSON & YAML.",
+      "explanation": "Confirm you understand YAML indentation before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "{\"name\": \"NEXORA\", \"levels\": 2797}"
+      },
+      "task": "Try the YAML indentation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of YAML indentation?",
+        "options": [
+          "Ignore YAML indentation and guess the output",
+          "YAML indentation: Lightweight data formats for configs, APIs, and automation files",
+          "Memorize syntax without testing YAML indentation",
+          "Apply YAML indentation only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "YAML indentation: Lightweight data formats for configs, APIs, and automation files"
+      },
+      "hint": "Re-read the lesson on YAML indentation; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand YAML indentation before moving on. {\"name\": \"NEXORA\", \"levels\": 2797}",
+      "xp": 22,
+      "commonMistake": "Depending on indentation in YAML"
+    },
+    {
+      "num": 8,
+      "title": "Meet Parsing and validation",
+      "type": "video",
+      "topic": "Parsing and validation",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Parsing and validation within JSON & YAML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Parsing and validation. Lightweight data formats for configs, APIs, and automation files.",
+      "example": {
+        "lang": "text",
+        "code": "{\"name\": \"NEXORA\", \"levels\": 2797}"
+      },
+      "task": "Try the Parsing and validation example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Parsing and validation?",
+        "options": [
+          "Parsing and validation: Lightweight data formats for configs, APIs, and automation files",
+          "Ignore Parsing and validation and guess the output",
+          "Memorize syntax without testing Parsing and validation",
+          "Apply Parsing and validation only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Parsing and validation: Lightweight data formats for configs, APIs, and automation files"
+      },
+      "hint": "Re-read the lesson on Parsing and validation; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Parsing and validation. Lightweight data formats for configs, APIs, and automation files. {\"name\": \"NEXORA\", \"levels\": 2797}",
+      "xp": 10,
+      "commonMistake": "Unescaped characters breaking parsers"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of YAML indentation?",
+      "options": [
+        "Ignore YAML indentation and guess the output",
+        "YAML indentation: Lightweight data formats for configs, APIs, and automation files",
+        "Memorize syntax without testing YAML indentation",
+        "Apply YAML indentation only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "YAML indentation: Lightweight data formats for configs, APIs, and automation files"
+    }
+  ]
+}

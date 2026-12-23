@@ -1,0 +1,608 @@
+{
+  "id": "ai-fundamentals",
+  "seq": 91,
+  "phase": 4,
+  "name": "AI Fundamentals",
+  "category": "AI / Data",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "machine-learning",
+  "nextName": "Machine Learning",
+  "summary": "What AI, machine learning, and deep learning are — and their limits.",
+  "whyItMatters": "Spam filters, recommendations, and assistants are AI systems trained on data.",
+  "tagline": "What AI, machine learning, and deep learning are — and their limits.",
+  "topics": [
+    "What is AI/ML/DL",
+    "use cases",
+    "limits",
+    "ethics",
+    "AI vs ML vs DL",
+    "Training data",
+    "Models",
+    "Inference"
+  ],
+  "objectives": [
+    "Understand What is AI/ML/DL",
+    "Understand use cases",
+    "Understand limits",
+    "Understand ethics",
+    "Understand AI vs ML vs DL",
+    "Understand Training data"
+  ],
+  "prerequisites": [
+    "Firebase"
+  ],
+  "codeExample": "AI ⊃ Machine Learning ⊃ Deep Learning",
+  "simulation": {
+    "type": "chart",
+    "title": "Complexity / metrics chart"
+  },
+  "video": {
+    "file": "./media/videos/ai-fundamentals.mp4",
+    "poster": "./media/posters/ai-fundamentals.png",
+    "captions": "./media/captions/ai-fundamentals.vtt",
+    "scriptFile": "./media/scripts/ai-fundamentals.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #91  ·  PHASE 4 · PROFESSIONAL",
+        "title": "AI Fundamentals",
+        "body": "What AI, machine learning, and deep learning are — and their limits.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use AI Fundamentals",
+        "body": "Spam filters, recommendations, and assistants are AI systems trained on data.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "What is AI/ML/DL",
+          "use cases",
+          "limits",
+          "ethics",
+          "AI vs ML vs DL",
+          "Training data",
+          "Models"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "AI Fundamentals in action",
+        "body": "AI ⊃ Machine Learning ⊃ Deep Learning",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Complexity / metrics chart",
+        "body": "After you complete AI Fundamentals, install the next concept:",
+        "foot": "nexora install machine-learning"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 91, AI Fundamentals. What AI, machine learning, and deep learning are — and their limits."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Spam filters, recommendations, and assistants are AI systems trained on data."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: What is AI/ML/DL, use cases, limits, ethics, AI vs ML vs DL, Training data, Models."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is AI Fundamentals in action. AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Complexity / metrics chart. After you complete AI Fundamentals, install the next concept: nexora install machine-learning"
+      }
+    ],
+    "script": "Concept 91, AI Fundamentals. What AI, machine learning, and deep learning are — and their limits.\nWhy it matters: Spam filters, recommendations, and assistants are AI systems trained on data.\nYou'll learn: What is AI/ML/DL, use cases, limits, ethics, AI vs ML vs DL, Training data, Models.\nHere is AI Fundamentals in action. AI ⊃ Machine Learning ⊃ Deep Learning\nComplexity / metrics chart. After you complete AI Fundamentals, install the next concept: nexora install machine-learning"
+  },
+  "research": [
+    {
+      "title": "scikit-learn User Guide",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "note": "Canonical reference for AI Fundamentals"
+    },
+    {
+      "title": "3Blue1Brown — Neural Networks",
+      "url": "https://www.3blue1brown.com/topics/neural-networks",
+      "note": "Canonical reference for AI Fundamentals"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet What is AI/ML/DL",
+      "type": "video",
+      "topic": "What is AI/ML/DL",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply What is AI/ML/DL within AI Fundamentals.",
+      "explanation": "Watch the focused concept lesson to build the mental model of What is AI/ML/DL. What AI, machine learning, and deep learning are — and their limits.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the What is AI/ML/DL example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of What is AI/ML/DL?",
+        "options": [
+          "What is AI/ML/DL: What AI, machine learning, and deep learning are — and their limits",
+          "Ignore What is AI/ML/DL and guess the output",
+          "Memorize syntax without testing What is AI/ML/DL",
+          "Apply What is AI/ML/DL only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "What is AI/ML/DL: What AI, machine learning, and deep learning are — and their limits"
+      },
+      "hint": "Re-read the lesson on What is AI/ML/DL; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of What is AI/ML/DL. What AI, machine learning, and deep learning are — and their limits. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 10,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 2,
+      "title": "See use cases work",
+      "type": "simulation",
+      "topic": "use cases",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply use cases within AI Fundamentals.",
+      "explanation": "Interact with the visual simulation to observe use cases step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the use cases example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust use cases?",
+        "options": [
+          "Ignore use cases and guess the output",
+          "Memorize syntax without testing use cases",
+          "Use use cases correctly and verify the result",
+          "Apply use cases only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use use cases correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on use cases; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe use cases step by step. Open the Complexity / metrics chart below and observe the behavior. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 12,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 3,
+      "title": "Your first limits example",
+      "type": "live example",
+      "topic": "limits",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply limits within AI Fundamentals.",
+      "explanation": "Run and edit a real example of limits in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the limits example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the limits example produce?",
+        "options": [
+          "Use limits correctly and verify the result",
+          "Ignore limits and guess the output",
+          "Memorize syntax without testing limits",
+          "Apply limits only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use limits correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on limits; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of limits in the live playground. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 14,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 4,
+      "title": "ethics in the real world",
+      "type": "real world",
+      "topic": "ethics",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply ethics within AI Fundamentals.",
+      "explanation": "Connect ethics to how real engineering teams use it in production. Spam filters, recommendations, and assistants are AI systems trained on data.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the ethics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on ethics?",
+        "options": [
+          "Ignore ethics and guess the output",
+          "Memorize syntax without testing ethics",
+          "Use ethics correctly and verify the result",
+          "Apply ethics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use ethics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ethics; look at the key idea example and the simulation.",
+      "solution": "Connect ethics to how real engineering teams use it in production. Spam filters, recommendations, and assistants are AI systems trained on data. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 16,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 5,
+      "title": "Spot the AI vs ML vs DL mistake",
+      "type": "bug hunt",
+      "topic": "AI vs ML vs DL",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply AI vs ML vs DL within AI Fundamentals.",
+      "explanation": "Find and fix a classic mistake developers make with AI vs ML vs DL. Classic pitfall: Skipping data cleaning before modeling.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the AI vs ML vs DL example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles AI vs ML vs DL?",
+        "options": [
+          "Use AI vs ML vs DL correctly and verify the result",
+          "Ignore AI vs ML vs DL and guess the output",
+          "Memorize syntax without testing AI vs ML vs DL",
+          "Apply AI vs ML vs DL only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use AI vs ML vs DL correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on AI vs ML vs DL; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with AI vs ML vs DL. Classic pitfall: Skipping data cleaning before modeling. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 18,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Training data",
+      "type": "practice",
+      "topic": "Training data",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Training data within AI Fundamentals.",
+      "explanation": "Solve a hands-on task using Training data and check your understanding. Apply Training data to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the Training data example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Training data task?",
+        "options": [
+          "Ignore Training data and guess the output",
+          "Memorize syntax without testing Training data",
+          "Use Training data correctly and verify the result",
+          "Apply Training data only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Training data correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Training data; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Training data and check your understanding. Apply Training data to a small, concrete problem and verify the result. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 20,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 7,
+      "title": "Models checkpoint",
+      "type": "quiz",
+      "topic": "Models",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Models within AI Fundamentals.",
+      "explanation": "Confirm you understand Models before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the Models example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Models?",
+        "options": [
+          "Models: What AI, machine learning, and deep learning are — and their limits",
+          "Ignore Models and guess the output",
+          "Memorize syntax without testing Models",
+          "Apply Models only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Models: What AI, machine learning, and deep learning are — and their limits"
+      },
+      "hint": "Re-read the lesson on Models; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Models before moving on. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 22,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 8,
+      "title": "Meet Inference",
+      "type": "video",
+      "topic": "Inference",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Inference within AI Fundamentals.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Inference. What AI, machine learning, and deep learning are — and their limits.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the Inference example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Inference?",
+        "options": [
+          "Ignore Inference and guess the output",
+          "Memorize syntax without testing Inference",
+          "Apply Inference only on desktop devices",
+          "Inference: What AI, machine learning, and deep learning are — and their limits"
+        ],
+        "answer": 3,
+        "why": "Inference: What AI, machine learning, and deep learning are — and their limits"
+      },
+      "hint": "Re-read the lesson on Inference; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Inference. What AI, machine learning, and deep learning are — and their limits. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 10,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 9,
+      "title": "See What is AI/ML/DL work",
+      "type": "simulation",
+      "topic": "What is AI/ML/DL",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply What is AI/ML/DL within AI Fundamentals.",
+      "explanation": "Interact with the visual simulation to observe What is AI/ML/DL step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the What is AI/ML/DL example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the What is AI/ML/DL simulation demonstrate?",
+        "options": [
+          "Ignore What is AI/ML/DL and guess the output",
+          "Use What is AI/ML/DL correctly and verify the result",
+          "Memorize syntax without testing What is AI/ML/DL",
+          "Apply What is AI/ML/DL only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use What is AI/ML/DL correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on What is AI/ML/DL; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe What is AI/ML/DL step by step. Open the Complexity / metrics chart below and observe the behavior. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 12,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 10,
+      "title": "Your first use cases example",
+      "type": "live example",
+      "topic": "use cases",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply use cases within AI Fundamentals.",
+      "explanation": "Run and edit a real example of use cases in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the use cases example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements use cases?",
+        "options": [
+          "Ignore use cases and guess the output",
+          "Memorize syntax without testing use cases",
+          "Apply use cases only on desktop devices",
+          "Use use cases correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use use cases correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on use cases; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of use cases in the live playground. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 14,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 11,
+      "title": "limits in the real world",
+      "type": "real world",
+      "topic": "limits",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply limits within AI Fundamentals.",
+      "explanation": "Connect limits to how real engineering teams use it in production. Spam filters, recommendations, and assistants are AI systems trained on data.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the limits example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does limits solve in production?",
+        "options": [
+          "Ignore limits and guess the output",
+          "Use limits correctly and verify the result",
+          "Memorize syntax without testing limits",
+          "Apply limits only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use limits correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on limits; look at the key idea example and the simulation.",
+      "solution": "Connect limits to how real engineering teams use it in production. Spam filters, recommendations, and assistants are AI systems trained on data. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 16,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 12,
+      "title": "Spot the ethics mistake",
+      "type": "bug hunt",
+      "topic": "ethics",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply ethics within AI Fundamentals.",
+      "explanation": "Find and fix a classic mistake developers make with ethics. Classic pitfall: Training and testing on the same data.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the ethics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the ethics example?",
+        "options": [
+          "Ignore ethics and guess the output",
+          "Memorize syntax without testing ethics",
+          "Apply ethics only on desktop devices",
+          "Use ethics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use ethics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ethics; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with ethics. Classic pitfall: Training and testing on the same data. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 18,
+      "commonMistake": "Training and testing on the same data"
+    },
+    {
+      "num": 13,
+      "title": "Practice: AI vs ML vs DL",
+      "type": "practice",
+      "topic": "AI vs ML vs DL",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply AI vs ML vs DL within AI Fundamentals.",
+      "explanation": "Solve a hands-on task using AI vs ML vs DL and check your understanding. Apply AI vs ML vs DL to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the AI vs ML vs DL example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for AI vs ML vs DL?",
+        "options": [
+          "Ignore AI vs ML vs DL and guess the output",
+          "Use AI vs ML vs DL correctly and verify the result",
+          "Memorize syntax without testing AI vs ML vs DL",
+          "Apply AI vs ML vs DL only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use AI vs ML vs DL correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on AI vs ML vs DL; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using AI vs ML vs DL and check your understanding. Apply AI vs ML vs DL to a small, concrete problem and verify the result. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 20,
+      "commonMistake": "Leaking target information into features"
+    },
+    {
+      "num": 14,
+      "title": "Training data checkpoint",
+      "type": "quiz",
+      "topic": "Training data",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Training data within AI Fundamentals.",
+      "explanation": "Confirm you understand Training data before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the Training data example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Training data?",
+        "options": [
+          "Ignore Training data and guess the output",
+          "Memorize syntax without testing Training data",
+          "Apply Training data only on desktop devices",
+          "Training data: What AI, machine learning, and deep learning are — and their limits"
+        ],
+        "answer": 3,
+        "why": "Training data: What AI, machine learning, and deep learning are — and their limits"
+      },
+      "hint": "Re-read the lesson on Training data; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Training data before moving on. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 22,
+      "commonMistake": "Skipping data cleaning before modeling"
+    },
+    {
+      "num": 15,
+      "title": "Meet Models",
+      "type": "video",
+      "topic": "Models",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Models within AI Fundamentals.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Models. What AI, machine learning, and deep learning are — and their limits.",
+      "example": {
+        "lang": "text",
+        "code": "AI ⊃ Machine Learning ⊃ Deep Learning"
+      },
+      "task": "Try the Models example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Models?",
+        "options": [
+          "Ignore Models and guess the output",
+          "Memorize syntax without testing Models",
+          "Models: What AI, machine learning, and deep learning are — and their limits",
+          "Apply Models only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Models: What AI, machine learning, and deep learning are — and their limits"
+      },
+      "hint": "Re-read the lesson on Models; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Models. What AI, machine learning, and deep learning are — and their limits. AI ⊃ Machine Learning ⊃ Deep Learning",
+      "xp": 10,
+      "commonMistake": "Training and testing on the same data"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Models?",
+      "options": [
+        "Models: What AI, machine learning, and deep learning are — and their limits",
+        "Ignore Models and guess the output",
+        "Memorize syntax without testing Models",
+        "Apply Models only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Models: What AI, machine learning, and deep learning are — and their limits"
+    },
+    {
+      "question": "Which best describes Training data?",
+      "options": [
+        "Ignore Training data and guess the output",
+        "Memorize syntax without testing Training data",
+        "Apply Training data only on desktop devices",
+        "Training data: What AI, machine learning, and deep learning are — and their limits"
+      ],
+      "answer": 3,
+      "why": "Training data: What AI, machine learning, and deep learning are — and their limits"
+    }
+  ]
+}

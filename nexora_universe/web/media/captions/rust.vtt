@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 62, Rust. Memory-safe systems language with ownership instead of a garbage collector.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Browsers, game engines, and system tools use Rust for speed without leaks.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Ownership, borrowing, lifetimes, safety, cargo, Enums, Pattern matching.
+
+00:00:15.000 --> 00:00:20.000
+Here is Rust in action. let s = String::from('hi'); let r = &s; // borrow
+
+00:00:20.000 --> 00:00:25.000
+Stack, heap & pointer visualizer. After you complete Rust, install the next concept: nexora install csharp

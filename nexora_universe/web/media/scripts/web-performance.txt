@@ -1,0 +1,5 @@
+Concept 52, SEO & Web Performance. Make pages load fast and feel instant on real devices.
+Why it matters: Core Web Vitals measure loading, responsiveness, and visual stability.
+You'll learn: Meta, Core Web Vitals, lazy load, caching, lighthouse mindset, Lazy loading, Bundling.
+Here is SEO & Web Performance in action. lazy load + compress + cache → faster LCP
+Complexity / metrics chart. After you complete SEO & Web Performance, install the next concept: nexora install nextjs

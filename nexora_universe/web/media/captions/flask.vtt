@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 74, Flask. Minimal Python web framework for small services and APIs.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Prototypes and microservices start with a few Flask routes.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Routes, templates, APIs, small apps, Request/response, Blueprints, Extensions.
+
+00:00:15.000 --> 00:00:20.000
+Here is Flask in action. @app.route('/api/hi'), def hi(): return {'ok': True}
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete Flask, install the next concept: nexora install angular

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 22, HTTP & APIs. How clients and servers exchange structured data over HTTP.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Mobile apps talk to backends through JSON REST endpoints and status codes.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Methods, status codes, headers, REST, JSON, auth, JSON payloads.
+
+00:00:15.000 --> 00:00:20.000
+Here is HTTP & APIs in action. GET /api/users/1 → 200 OK { "name": "Aadi" }
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete HTTP & APIs, install the next concept: nexora install react

@@ -1,0 +1,446 @@
+{
+  "id": "elixir",
+  "seq": 108,
+  "phase": 4,
+  "name": "Elixir Basics",
+  "category": "Other Languages",
+  "priority": "P3",
+  "plannedLevels": 10,
+  "nextId": "perl",
+  "nextName": "Perl Basics",
+  "summary": "Functional, fault-tolerant language on the Erlang BEAM VM.",
+  "whyItMatters": "Realtime messaging systems handle millions of connections with Elixir.",
+  "tagline": "Functional, fault-tolerant language on the Erlang BEAM VM.",
+  "topics": [
+    "Functional",
+    "concurrency concepts",
+    "Pattern matching",
+    "Processes",
+    "OTP",
+    "Supervisors",
+    "Phoenix"
+  ],
+  "objectives": [
+    "Understand Functional",
+    "Understand concurrency concepts",
+    "Understand Pattern matching",
+    "Understand Processes",
+    "Understand OTP",
+    "Understand Supervisors"
+  ],
+  "prerequisites": [
+    "Haskell Basics"
+  ],
+  "codeExample": "Enum.map(1..5, &(&1 * 2))",
+  "simulation": {
+    "type": "containers",
+    "title": "Container & image layer flow"
+  },
+  "video": {
+    "file": "./media/videos/elixir.mp4",
+    "poster": "./media/posters/elixir.png",
+    "captions": "./media/captions/elixir.vtt",
+    "scriptFile": "./media/scripts/elixir.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #108  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Elixir Basics",
+        "body": "Functional, fault-tolerant language on the Erlang BEAM VM.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Elixir Basics",
+        "body": "Realtime messaging systems handle millions of connections with Elixir.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Functional",
+          "concurrency concepts",
+          "Pattern matching",
+          "Processes",
+          "OTP",
+          "Supervisors",
+          "Phoenix"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Elixir Basics in action",
+        "body": "Enum.map(1..5, &(&1 * 2))",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Container & image layer flow",
+        "body": "After you complete Elixir Basics, install the next concept:",
+        "foot": "nexora install perl"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 108, Elixir Basics. Functional, fault-tolerant language on the Erlang BEAM VM."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Realtime messaging systems handle millions of connections with Elixir."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Functional, concurrency concepts, Pattern matching, Processes, OTP, Supervisors, Phoenix."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Elixir Basics in action. Enum.map(1..5, &(&1 * 2))"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Container & image layer flow. After you complete Elixir Basics, install the next concept: nexora install perl"
+      }
+    ],
+    "script": "Concept 108, Elixir Basics. Functional, fault-tolerant language on the Erlang BEAM VM.\nWhy it matters: Realtime messaging systems handle millions of connections with Elixir.\nYou'll learn: Functional, concurrency concepts, Pattern matching, Processes, OTP, Supervisors, Phoenix.\nHere is Elixir Basics in action. Enum.map(1..5, &(&1 * 2))\nContainer & image layer flow. After you complete Elixir Basics, install the next concept: nexora install perl"
+  },
+  "research": [
+    {
+      "title": "Rosetta Code",
+      "url": "https://rosettacode.org/wiki/Rosetta_Code",
+      "note": "Canonical reference for Elixir Basics"
+    },
+    {
+      "title": "Learn X in Y Minutes",
+      "url": "https://learnxinyminutes.com/",
+      "note": "Canonical reference for Elixir Basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Functional",
+      "type": "video",
+      "topic": "Functional",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Functional within Elixir Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Functional. Functional, fault-tolerant language on the Erlang BEAM VM.",
+      "example": {
+        "lang": "text",
+        "code": "Enum.map(1..5, &(&1 * 2))"
+      },
+      "task": "Try the Functional example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Functional?",
+        "options": [
+          "Ignore Functional and guess the output",
+          "Functional: Functional, fault-tolerant language on the Erlang BEAM VM",
+          "Memorize syntax without testing Functional",
+          "Apply Functional only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Functional: Functional, fault-tolerant language on the Erlang BEAM VM"
+      },
+      "hint": "Re-read the lesson on Functional; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Functional. Functional, fault-tolerant language on the Erlang BEAM VM. Enum.map(1..5, &(&1 * 2))",
+      "xp": 10,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 2,
+      "title": "See concurrency concepts work",
+      "type": "simulation",
+      "topic": "concurrency concepts",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply concurrency concepts within Elixir Basics.",
+      "explanation": "Interact with the visual simulation to observe concurrency concepts step by step. Open the Container & image layer flow below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Enum.map(1..5, &(&1 * 2))"
+      },
+      "task": "Try the concurrency concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust concurrency concepts?",
+        "options": [
+          "Ignore concurrency concepts and guess the output",
+          "Memorize syntax without testing concurrency concepts",
+          "Apply concurrency concepts only on desktop devices",
+          "Use concurrency concepts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use concurrency concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on concurrency concepts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe concurrency concepts step by step. Open the Container & image layer flow below and observe the behavior. Enum.map(1..5, &(&1 * 2))",
+      "xp": 12,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 3,
+      "title": "Your first Pattern matching example",
+      "type": "live example",
+      "topic": "Pattern matching",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Pattern matching within Elixir Basics.",
+      "explanation": "Run and edit a real example of Pattern matching in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Enum.map(1..5, &(&1 * 2))"
+      },
+      "task": "Try the Pattern matching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Pattern matching example produce?",
+        "options": [
+          "Ignore Pattern matching and guess the output",
+          "Use Pattern matching correctly and verify the result",
+          "Memorize syntax without testing Pattern matching",
+          "Apply Pattern matching only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Pattern matching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pattern matching; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Pattern matching in the live playground. Enum.map(1..5, &(&1 * 2))",
+      "xp": 14,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 4,
+      "title": "Processes in the real world",
+      "type": "real world",
+      "topic": "Processes",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Processes within Elixir Basics.",
+      "explanation": "Connect Processes to how real engineering teams use it in production. Realtime messaging systems handle millions of connections with Elixir.",
+      "example": {
+        "lang": "text",
+        "code": "Enum.map(1..5, &(&1 * 2))"
+      },
+      "task": "Try the Processes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Processes?",
+        "options": [
+          "Ignore Processes and guess the output",
+          "Memorize syntax without testing Processes",
+          "Apply Processes only on desktop devices",
+          "Use Processes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Processes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Processes; look at the key idea example and the simulation.",
+      "solution": "Connect Processes to how real engineering teams use it in production. Realtime messaging systems handle millions of connections with Elixir. Enum.map(1..5, &(&1 * 2))",
+      "xp": 16,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 5,
+      "title": "Spot the OTP mistake",
+      "type": "bug hunt",
+      "topic": "OTP",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply OTP within Elixir Basics.",
+      "explanation": "Find and fix a classic mistake developers make with OTP. Classic pitfall: Forgetting memory or ownership rules.",
+      "example": {
+        "lang": "text",
+        "code": "Enum.map(1..5, &(&1 * 2))"
+      },
+      "task": "Try the OTP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles OTP?",
+        "options": [
+          "Ignore OTP and guess the output",
+          "Use OTP correctly and verify the result",
+          "Memorize syntax without testing OTP",
+          "Apply OTP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use OTP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OTP; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with OTP. Classic pitfall: Forgetting memory or ownership rules. Enum.map(1..5, &(&1 * 2))",
+      "xp": 18,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Supervisors",
+      "type": "practice",
+      "topic": "Supervisors",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Supervisors within Elixir Basics.",
+      "explanation": "Solve a hands-on task using Supervisors and check your understanding. Apply Supervisors to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Enum.map(1..5, &(&1 * 2))"
+      },
+      "task": "Try the Supervisors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Supervisors task?",
+        "options": [
+          "Ignore Supervisors and guess the output",
+          "Memorize syntax without testing Supervisors",
+          "Apply Supervisors only on desktop devices",
+          "Use Supervisors correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Supervisors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Supervisors; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Supervisors and check your understanding. Apply Supervisors to a small, concrete problem and verify the result. Enum.map(1..5, &(&1 * 2))",
+      "xp": 20,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 7,
+      "title": "Phoenix checkpoint",
+      "type": "quiz",
+      "topic": "Phoenix",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Phoenix within Elixir Basics.",
+      "explanation": "Confirm you understand Phoenix before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Enum.map(1..5, &(&1 * 2))"
+      },
+      "task": "Try the Phoenix example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Phoenix?",
+        "options": [
+          "Ignore Phoenix and guess the output",
+          "Phoenix: Functional, fault-tolerant language on the Erlang BEAM VM",
+          "Memorize syntax without testing Phoenix",
+          "Apply Phoenix only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Phoenix: Functional, fault-tolerant language on the Erlang BEAM VM"
+      },
+      "hint": "Re-read the lesson on Phoenix; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Phoenix before moving on. Enum.map(1..5, &(&1 * 2))",
+      "xp": 22,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    },
+    {
+      "num": 8,
+      "title": "Meet Functional",
+      "type": "video",
+      "topic": "Functional",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Functional within Elixir Basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Functional. Functional, fault-tolerant language on the Erlang BEAM VM.",
+      "example": {
+        "lang": "text",
+        "code": "Enum.map(1..5, &(&1 * 2))"
+      },
+      "task": "Try the Functional example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Functional?",
+        "options": [
+          "Functional: Functional, fault-tolerant language on the Erlang BEAM VM",
+          "Ignore Functional and guess the output",
+          "Memorize syntax without testing Functional",
+          "Apply Functional only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Functional: Functional, fault-tolerant language on the Erlang BEAM VM"
+      },
+      "hint": "Re-read the lesson on Functional; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Functional. Functional, fault-tolerant language on the Erlang BEAM VM. Enum.map(1..5, &(&1 * 2))",
+      "xp": 10,
+      "commonMistake": "Forgetting memory or ownership rules"
+    },
+    {
+      "num": 9,
+      "title": "See concurrency concepts work",
+      "type": "simulation",
+      "topic": "concurrency concepts",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply concurrency concepts within Elixir Basics.",
+      "explanation": "Interact with the visual simulation to observe concurrency concepts step by step. Open the Container & image layer flow below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Enum.map(1..5, &(&1 * 2))"
+      },
+      "task": "Try the concurrency concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the concurrency concepts simulation demonstrate?",
+        "options": [
+          "Ignore concurrency concepts and guess the output",
+          "Memorize syntax without testing concurrency concepts",
+          "Use concurrency concepts correctly and verify the result",
+          "Apply concurrency concepts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use concurrency concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on concurrency concepts; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe concurrency concepts step by step. Open the Container & image layer flow below and observe the behavior. Enum.map(1..5, &(&1 * 2))",
+      "xp": 12,
+      "commonMistake": "Assuming syntax from another language works identically"
+    },
+    {
+      "num": 10,
+      "title": "Your first Pattern matching example",
+      "type": "live example",
+      "topic": "Pattern matching",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Pattern matching within Elixir Basics.",
+      "explanation": "Run and edit a real example of Pattern matching in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Enum.map(1..5, &(&1 * 2))"
+      },
+      "task": "Try the Pattern matching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Pattern matching?",
+        "options": [
+          "Use Pattern matching correctly and verify the result",
+          "Ignore Pattern matching and guess the output",
+          "Memorize syntax without testing Pattern matching",
+          "Apply Pattern matching only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Pattern matching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pattern matching; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Pattern matching in the live playground. Enum.map(1..5, &(&1 * 2))",
+      "xp": 14,
+      "commonMistake": "Ignoring the language's idiomatic idioms"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Phoenix?",
+      "options": [
+        "Ignore Phoenix and guess the output",
+        "Phoenix: Functional, fault-tolerant language on the Erlang BEAM VM",
+        "Memorize syntax without testing Phoenix",
+        "Apply Phoenix only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Phoenix: Functional, fault-tolerant language on the Erlang BEAM VM"
+    }
+  ]
+}

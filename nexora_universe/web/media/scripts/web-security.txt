@@ -1,0 +1,5 @@
+Concept 44, Web Security. Defend web apps against XSS, CSRF, SQL injection, and broken auth.
+Why it matters: Unescaped user input can steal sessions or drop entire tables.
+You'll learn: XSS, CSRF, SQLi, CORS, auth, OWASP Top 10, SQL injection.
+Here is Web Security in action. const safe = escapeHtml(userInput); // never trust input
+Request threat & defense simulator. After you complete Web Security, install the next concept: nexora install cryptography

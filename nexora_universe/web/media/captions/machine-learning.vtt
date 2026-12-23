@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 92, Machine Learning. Train models to find patterns and make predictions from data.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Fraud detection and demand forecasting use supervised learning models.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Supervised/unsupervised, features, training, evaluation, Supervised, Unsupervised, Train/test split.
+
+00:00:15.000 --> 00:00:20.000
+Here is Machine Learning in action. model.fit(X_train, y_train); model.predict(X_test)
+
+00:00:20.000 --> 00:00:25.000
+Complexity / metrics chart. After you complete Machine Learning, install the next concept: nexora install deep-learning

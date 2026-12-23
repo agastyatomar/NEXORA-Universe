@@ -1,0 +1,5 @@
+Concept 93, Deep Learning. Stacked neural networks that learn layered representations.
+Why it matters: Image recognition, speech, and language models are built with neural nets.
+You'll learn: Neural nets, backprop intuition, CNN/RNN basics, Neurons, Activation, Backpropagation, CNN.
+Here is Deep Learning in action. input → hidden layers → output (loss → backprop)
+Complexity / metrics chart. After you complete Deep Learning, install the next concept: nexora install data-science

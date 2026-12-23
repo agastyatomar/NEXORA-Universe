@@ -1,0 +1,5 @@
+Concept 15, TypeScript. JavaScript with static types to catch bugs before code runs.
+Why it matters: Large apps and teams use TS to document shapes and prevent undefined errors.
+You'll learn: Types, interfaces, generics, unions, narrowing, TS with JS/React/Node, Basic types.
+Here is TypeScript in action. interface User { id: number; name: string }, const u: User = { id: 1, name: 'Aadi' };
+Live JavaScript runner. After you complete TypeScript, install the next concept: nexora install sql

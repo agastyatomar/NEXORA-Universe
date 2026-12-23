@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 10, Binary & Number Systems. How numbers, text, colors, and everything else become bits and bytes.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: IPv4 addresses, file permissions, and Unicode characters are all binary patterns.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Binary, hex, bits, bytes, conversions, Bits and bytes, Decimal to binary.
+
+00:00:15.000 --> 00:00:20.000
+Here is Binary & Number Systems in action. 0b1010 == 10, 0xFF == 255, 'A' -> 65 (0x41)
+
+00:00:20.000 --> 00:00:25.000
+Binary & hex bit toggler. After you complete Binary & Number Systems, install the next concept: nexora install boolean-logic

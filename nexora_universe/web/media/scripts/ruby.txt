@@ -1,0 +1,5 @@
+Concept 65, Ruby. Expressive dynamic language built for developer happiness.
+Why it matters: Ruby on Rails startups use Ruby for rapid product development.
+You'll learn: Syntax, OOP, blocks, gems, Objects, Modules, Mixins.
+Here is Ruby in action. users.select { |u| u.xp > 100 }.map(&:name)
+Live JavaScript runner. After you complete Ruby, install the next concept: nexora install rails

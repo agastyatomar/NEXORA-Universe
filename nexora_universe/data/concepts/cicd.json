@@ -1,0 +1,609 @@
+{
+  "id": "cicd",
+  "seq": 42,
+  "phase": 3,
+  "name": "CI/CD",
+  "category": "DevOps",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "cybersecurity",
+  "nextName": "Cybersecurity Basics",
+  "summary": "Automate build, test, and deploy whenever code changes.",
+  "whyItMatters": "Every push to GitHub can run tests and publish a verified artifact.",
+  "tagline": "Automate build, test, and deploy whenever code changes.",
+  "topics": [
+    "Pipelines",
+    "testing",
+    "build",
+    "deploy",
+    "Triggers",
+    "Jobs and stages",
+    "Artifacts",
+    "Secrets",
+    "Rollback"
+  ],
+  "objectives": [
+    "Understand Pipelines",
+    "Understand testing",
+    "Understand build",
+    "Understand deploy",
+    "Understand Triggers",
+    "Understand Jobs and stages"
+  ],
+  "prerequisites": [
+    "Docker"
+  ],
+  "codeExample": "push → lint → test → build → deploy",
+  "simulation": {
+    "type": "pipeline",
+    "title": "Build / CI pipeline flow"
+  },
+  "video": {
+    "file": "./media/videos/cicd.mp4",
+    "poster": "./media/posters/cicd.png",
+    "captions": "./media/captions/cicd.vtt",
+    "scriptFile": "./media/scripts/cicd.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #42  ·  PHASE 3 · ADVANCED",
+        "title": "CI/CD",
+        "body": "Automate build, test, and deploy whenever code changes.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use CI/CD",
+        "body": "Every push to GitHub can run tests and publish a verified artifact.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Pipelines",
+          "testing",
+          "build",
+          "deploy",
+          "Triggers",
+          "Jobs and stages",
+          "Artifacts"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "CI/CD in action",
+        "body": "push → lint → test → build → deploy",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Build / CI pipeline flow",
+        "body": "After you complete CI/CD, install the next concept:",
+        "foot": "nexora install cybersecurity"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 42, CI/CD. Automate build, test, and deploy whenever code changes."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Every push to GitHub can run tests and publish a verified artifact."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Pipelines, testing, build, deploy, Triggers, Jobs and stages, Artifacts."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is CI/CD in action. push → lint → test → build → deploy"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Build / CI pipeline flow. After you complete CI/CD, install the next concept: nexora install cybersecurity"
+      }
+    ],
+    "script": "Concept 42, CI/CD. Automate build, test, and deploy whenever code changes.\nWhy it matters: Every push to GitHub can run tests and publish a verified artifact.\nYou'll learn: Pipelines, testing, build, deploy, Triggers, Jobs and stages, Artifacts.\nHere is CI/CD in action. push → lint → test → build → deploy\nBuild / CI pipeline flow. After you complete CI/CD, install the next concept: nexora install cybersecurity"
+  },
+  "research": [
+    {
+      "title": "Docker Documentation",
+      "url": "https://docs.docker.com/",
+      "note": "Canonical reference for CI/CD"
+    },
+    {
+      "title": "GitHub Actions Docs",
+      "url": "https://docs.github.com/en/actions",
+      "note": "Canonical reference for CI/CD"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Pipelines",
+      "type": "video",
+      "topic": "Pipelines",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Pipelines within CI/CD.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Pipelines. Automate build, test, and deploy whenever code changes.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the Pipelines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Pipelines?",
+        "options": [
+          "Ignore Pipelines and guess the output",
+          "Memorize syntax without testing Pipelines",
+          "Apply Pipelines only on desktop devices",
+          "Pipelines: Automate build, test, and deploy whenever code changes"
+        ],
+        "answer": 3,
+        "why": "Pipelines: Automate build, test, and deploy whenever code changes"
+      },
+      "hint": "Re-read the lesson on Pipelines; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Pipelines. Automate build, test, and deploy whenever code changes. push → lint → test → build → deploy",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 2,
+      "title": "See testing work",
+      "type": "simulation",
+      "topic": "testing",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply testing within CI/CD.",
+      "explanation": "Interact with the visual simulation to observe testing step by step. Open the Build / CI pipeline flow below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the testing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust testing?",
+        "options": [
+          "Ignore testing and guess the output",
+          "Use testing correctly and verify the result",
+          "Memorize syntax without testing testing",
+          "Apply testing only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use testing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on testing; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe testing step by step. Open the Build / CI pipeline flow below and observe the behavior. push → lint → test → build → deploy",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 3,
+      "title": "Your first build example",
+      "type": "live example",
+      "topic": "build",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply build within CI/CD.",
+      "explanation": "Run and edit a real example of build in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the build example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the build example produce?",
+        "options": [
+          "Ignore build and guess the output",
+          "Memorize syntax without testing build",
+          "Apply build only on desktop devices",
+          "Use build correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use build correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on build; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of build in the live playground. push → lint → test → build → deploy",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 4,
+      "title": "deploy in the real world",
+      "type": "real world",
+      "topic": "deploy",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply deploy within CI/CD.",
+      "explanation": "Connect deploy to how real engineering teams use it in production. Every push to GitHub can run tests and publish a verified artifact.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the deploy example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on deploy?",
+        "options": [
+          "Ignore deploy and guess the output",
+          "Use deploy correctly and verify the result",
+          "Memorize syntax without testing deploy",
+          "Apply deploy only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use deploy correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on deploy; look at the key idea example and the simulation.",
+      "solution": "Connect deploy to how real engineering teams use it in production. Every push to GitHub can run tests and publish a verified artifact. push → lint → test → build → deploy",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Triggers mistake",
+      "type": "bug hunt",
+      "topic": "Triggers",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Triggers within CI/CD.",
+      "explanation": "Find and fix a classic mistake developers make with Triggers. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the Triggers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Triggers?",
+        "options": [
+          "Ignore Triggers and guess the output",
+          "Memorize syntax without testing Triggers",
+          "Apply Triggers only on desktop devices",
+          "Use Triggers correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Triggers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Triggers; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Triggers. Classic pitfall: Not pinning dependency versions. push → lint → test → build → deploy",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Jobs and stages",
+      "type": "practice",
+      "topic": "Jobs and stages",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Jobs and stages within CI/CD.",
+      "explanation": "Solve a hands-on task using Jobs and stages and check your understanding. Apply Jobs and stages to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the Jobs and stages example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Jobs and stages task?",
+        "options": [
+          "Ignore Jobs and stages and guess the output",
+          "Use Jobs and stages correctly and verify the result",
+          "Memorize syntax without testing Jobs and stages",
+          "Apply Jobs and stages only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Jobs and stages correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Jobs and stages; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Jobs and stages and check your understanding. Apply Jobs and stages to a small, concrete problem and verify the result. push → lint → test → build → deploy",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 7,
+      "title": "Artifacts checkpoint",
+      "type": "quiz",
+      "topic": "Artifacts",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Artifacts within CI/CD.",
+      "explanation": "Confirm you understand Artifacts before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the Artifacts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Artifacts?",
+        "options": [
+          "Ignore Artifacts and guess the output",
+          "Memorize syntax without testing Artifacts",
+          "Apply Artifacts only on desktop devices",
+          "Artifacts: Automate build, test, and deploy whenever code changes"
+        ],
+        "answer": 3,
+        "why": "Artifacts: Automate build, test, and deploy whenever code changes"
+      },
+      "hint": "Re-read the lesson on Artifacts; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Artifacts before moving on. push → lint → test → build → deploy",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 8,
+      "title": "Meet Secrets",
+      "type": "video",
+      "topic": "Secrets",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Secrets within CI/CD.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Secrets. Automate build, test, and deploy whenever code changes.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the Secrets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Secrets?",
+        "options": [
+          "Ignore Secrets and guess the output",
+          "Memorize syntax without testing Secrets",
+          "Secrets: Automate build, test, and deploy whenever code changes",
+          "Apply Secrets only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Secrets: Automate build, test, and deploy whenever code changes"
+      },
+      "hint": "Re-read the lesson on Secrets; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Secrets. Automate build, test, and deploy whenever code changes. push → lint → test → build → deploy",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 9,
+      "title": "See Rollback work",
+      "type": "simulation",
+      "topic": "Rollback",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Rollback within CI/CD.",
+      "explanation": "Interact with the visual simulation to observe Rollback step by step. Open the Build / CI pipeline flow below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the Rollback example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Rollback simulation demonstrate?",
+        "options": [
+          "Use Rollback correctly and verify the result",
+          "Ignore Rollback and guess the output",
+          "Memorize syntax without testing Rollback",
+          "Apply Rollback only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Rollback correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Rollback; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Rollback step by step. Open the Build / CI pipeline flow below and observe the behavior. push → lint → test → build → deploy",
+      "xp": 12,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 10,
+      "title": "Your first Pipelines example",
+      "type": "live example",
+      "topic": "Pipelines",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Pipelines within CI/CD.",
+      "explanation": "Run and edit a real example of Pipelines in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the Pipelines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Pipelines?",
+        "options": [
+          "Ignore Pipelines and guess the output",
+          "Memorize syntax without testing Pipelines",
+          "Use Pipelines correctly and verify the result",
+          "Apply Pipelines only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Pipelines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pipelines; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Pipelines in the live playground. push → lint → test → build → deploy",
+      "xp": 14,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 11,
+      "title": "testing in the real world",
+      "type": "real world",
+      "topic": "testing",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply testing within CI/CD.",
+      "explanation": "Connect testing to how real engineering teams use it in production. Every push to GitHub can run tests and publish a verified artifact.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the testing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does testing solve in production?",
+        "options": [
+          "Use testing correctly and verify the result",
+          "Ignore testing and guess the output",
+          "Memorize syntax without testing testing",
+          "Apply testing only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use testing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on testing; look at the key idea example and the simulation.",
+      "solution": "Connect testing to how real engineering teams use it in production. Every push to GitHub can run tests and publish a verified artifact. push → lint → test → build → deploy",
+      "xp": 16,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 12,
+      "title": "Spot the build mistake",
+      "type": "bug hunt",
+      "topic": "build",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply build within CI/CD.",
+      "explanation": "Find and fix a classic mistake developers make with build. Classic pitfall: Committing secrets to the repository.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the build example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the build example?",
+        "options": [
+          "Ignore build and guess the output",
+          "Memorize syntax without testing build",
+          "Use build correctly and verify the result",
+          "Apply build only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use build correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on build; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with build. Classic pitfall: Committing secrets to the repository. push → lint → test → build → deploy",
+      "xp": 18,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 13,
+      "title": "Practice: deploy",
+      "type": "practice",
+      "topic": "deploy",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply deploy within CI/CD.",
+      "explanation": "Solve a hands-on task using deploy and check your understanding. Apply deploy to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the deploy example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for deploy?",
+        "options": [
+          "Use deploy correctly and verify the result",
+          "Ignore deploy and guess the output",
+          "Memorize syntax without testing deploy",
+          "Apply deploy only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use deploy correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on deploy; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using deploy and check your understanding. Apply deploy to a small, concrete problem and verify the result. push → lint → test → build → deploy",
+      "xp": 20,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 14,
+      "title": "Triggers checkpoint",
+      "type": "quiz",
+      "topic": "Triggers",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Triggers within CI/CD.",
+      "explanation": "Confirm you understand Triggers before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the Triggers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Triggers?",
+        "options": [
+          "Ignore Triggers and guess the output",
+          "Memorize syntax without testing Triggers",
+          "Triggers: Automate build, test, and deploy whenever code changes",
+          "Apply Triggers only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Triggers: Automate build, test, and deploy whenever code changes"
+      },
+      "hint": "Re-read the lesson on Triggers; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Triggers before moving on. push → lint → test → build → deploy",
+      "xp": 22,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 15,
+      "title": "Meet Jobs and stages",
+      "type": "video",
+      "topic": "Jobs and stages",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Jobs and stages within CI/CD.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Jobs and stages. Automate build, test, and deploy whenever code changes.",
+      "example": {
+        "lang": "text",
+        "code": "push → lint → test → build → deploy"
+      },
+      "task": "Try the Jobs and stages example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Jobs and stages?",
+        "options": [
+          "Ignore Jobs and stages and guess the output",
+          "Jobs and stages: Automate build, test, and deploy whenever code changes",
+          "Memorize syntax without testing Jobs and stages",
+          "Apply Jobs and stages only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Jobs and stages: Automate build, test, and deploy whenever code changes"
+      },
+      "hint": "Re-read the lesson on Jobs and stages; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Jobs and stages. Automate build, test, and deploy whenever code changes. push → lint → test → build → deploy",
+      "xp": 10,
+      "commonMistake": "Committing secrets to the repository"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Artifacts?",
+      "options": [
+        "Ignore Artifacts and guess the output",
+        "Memorize syntax without testing Artifacts",
+        "Apply Artifacts only on desktop devices",
+        "Artifacts: Automate build, test, and deploy whenever code changes"
+      ],
+      "answer": 3,
+      "why": "Artifacts: Automate build, test, and deploy whenever code changes"
+    },
+    {
+      "question": "Which best describes Triggers?",
+      "options": [
+        "Ignore Triggers and guess the output",
+        "Memorize syntax without testing Triggers",
+        "Triggers: Automate build, test, and deploy whenever code changes",
+        "Apply Triggers only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Triggers: Automate build, test, and deploy whenever code changes"
+    }
+  ]
+}

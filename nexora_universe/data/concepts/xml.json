@@ -1,0 +1,327 @@
+{
+  "id": "xml",
+  "seq": 113,
+  "phase": 4,
+  "name": "XML",
+  "category": "Data/Formats",
+  "priority": "P3",
+  "plannedLevels": 6,
+  "nextId": "graphql",
+  "nextName": "GraphQL",
+  "summary": "Markup language for structured, self-describing documents.",
+  "whyItMatters": "Config files, SVG, and enterprise integrations still use XML.",
+  "tagline": "Markup language for structured, self-describing documents.",
+  "topics": [
+    "Structure",
+    "XPath basics",
+    "usage",
+    "Elements and attributes",
+    "Namespaces",
+    "XPath",
+    "Schemas",
+    "XML vs JSON"
+  ],
+  "objectives": [
+    "Understand Structure",
+    "Understand XPath basics",
+    "Understand usage",
+    "Understand Elements and attributes",
+    "Understand Namespaces",
+    "Understand XPath"
+  ],
+  "prerequisites": [
+    "Open Source & Collaboration"
+  ],
+  "codeExample": "<book><title>NEXORA</title></book>",
+  "simulation": {
+    "type": "data",
+    "title": "Structured data inspector"
+  },
+  "video": {
+    "file": "./media/videos/xml.mp4",
+    "poster": "./media/posters/xml.png",
+    "captions": "./media/captions/xml.vtt",
+    "scriptFile": "./media/scripts/xml.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #113  ·  PHASE 4 · PROFESSIONAL",
+        "title": "XML",
+        "body": "Markup language for structured, self-describing documents.",
+        "foot": "6 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use XML",
+        "body": "Config files, SVG, and enterprise integrations still use XML.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Structure",
+          "XPath basics",
+          "usage",
+          "Elements and attributes",
+          "Namespaces",
+          "XPath",
+          "Schemas"
+        ],
+        "foot": "Study one concept at a time · 6 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "XML in action",
+        "body": "<book><title>NEXORA</title></book>",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Structured data inspector",
+        "body": "After you complete XML, install the next concept:",
+        "foot": "nexora install graphql"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 113, XML. Markup language for structured, self-describing documents."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Config files, SVG, and enterprise integrations still use XML."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Structure, XPath basics, usage, Elements and attributes, Namespaces, XPath, Schemas."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is XML in action. <book><title>NEXORA</title></book>"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Structured data inspector. After you complete XML, install the next concept: nexora install graphql"
+      }
+    ],
+    "script": "Concept 113, XML. Markup language for structured, self-describing documents.\nWhy it matters: Config files, SVG, and enterprise integrations still use XML.\nYou'll learn: Structure, XPath basics, usage, Elements and attributes, Namespaces, XPath, Schemas.\nHere is XML in action. <book><title>NEXORA</title></book>\nStructured data inspector. After you complete XML, install the next concept: nexora install graphql"
+  },
+  "research": [
+    {
+      "title": "MDN — JSON",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON",
+      "note": "Canonical reference for XML"
+    },
+    {
+      "title": "regex101 — Regex Tester & Reference",
+      "url": "https://regex101.com/",
+      "note": "Canonical reference for XML"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Structure",
+      "type": "video",
+      "topic": "Structure",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Structure within XML.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Structure. Markup language for structured, self-describing documents.",
+      "example": {
+        "lang": "text",
+        "code": "<book><title>NEXORA</title></book>"
+      },
+      "task": "Try the Structure example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Structure?",
+        "options": [
+          "Ignore Structure and guess the output",
+          "Memorize syntax without testing Structure",
+          "Structure: Markup language for structured, self-describing documents",
+          "Apply Structure only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Structure: Markup language for structured, self-describing documents"
+      },
+      "hint": "Re-read the lesson on Structure; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Structure. Markup language for structured, self-describing documents. <book><title>NEXORA</title></book>",
+      "xp": 10,
+      "commonMistake": "Depending on indentation in YAML"
+    },
+    {
+      "num": 2,
+      "title": "See XPath basics work",
+      "type": "simulation",
+      "topic": "XPath basics",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply XPath basics within XML.",
+      "explanation": "Interact with the visual simulation to observe XPath basics step by step. Open the Structured data inspector below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "<book><title>NEXORA</title></book>"
+      },
+      "task": "Try the XPath basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust XPath basics?",
+        "options": [
+          "Use XPath basics correctly and verify the result",
+          "Ignore XPath basics and guess the output",
+          "Memorize syntax without testing XPath basics",
+          "Apply XPath basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use XPath basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on XPath basics; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe XPath basics step by step. Open the Structured data inspector below and observe the behavior. <book><title>NEXORA</title></book>",
+      "xp": 12,
+      "commonMistake": "Unescaped characters breaking parsers"
+    },
+    {
+      "num": 3,
+      "title": "Your first usage example",
+      "type": "live example",
+      "topic": "usage",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply usage within XML.",
+      "explanation": "Run and edit a real example of usage in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "<book><title>NEXORA</title></book>"
+      },
+      "task": "Try the usage example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the usage example produce?",
+        "options": [
+          "Ignore usage and guess the output",
+          "Memorize syntax without testing usage",
+          "Use usage correctly and verify the result",
+          "Apply usage only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use usage correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on usage; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of usage in the live playground. <book><title>NEXORA</title></book>",
+      "xp": 14,
+      "commonMistake": "Trailing commas in JSON"
+    },
+    {
+      "num": 4,
+      "title": "Elements and attributes in the real world",
+      "type": "real world",
+      "topic": "Elements and attributes",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Elements and attributes within XML.",
+      "explanation": "Connect Elements and attributes to how real engineering teams use it in production. Config files, SVG, and enterprise integrations still use XML.",
+      "example": {
+        "lang": "text",
+        "code": "<book><title>NEXORA</title></book>"
+      },
+      "task": "Try the Elements and attributes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Elements and attributes?",
+        "options": [
+          "Use Elements and attributes correctly and verify the result",
+          "Ignore Elements and attributes and guess the output",
+          "Memorize syntax without testing Elements and attributes",
+          "Apply Elements and attributes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Elements and attributes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Elements and attributes; look at the key idea example and the simulation.",
+      "solution": "Connect Elements and attributes to how real engineering teams use it in production. Config files, SVG, and enterprise integrations still use XML. <book><title>NEXORA</title></book>",
+      "xp": 16,
+      "commonMistake": "Depending on indentation in YAML"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Namespaces mistake",
+      "type": "bug hunt",
+      "topic": "Namespaces",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Namespaces within XML.",
+      "explanation": "Find and fix a classic mistake developers make with Namespaces. Classic pitfall: Unescaped characters breaking parsers.",
+      "example": {
+        "lang": "text",
+        "code": "<book><title>NEXORA</title></book>"
+      },
+      "task": "Try the Namespaces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Namespaces?",
+        "options": [
+          "Ignore Namespaces and guess the output",
+          "Memorize syntax without testing Namespaces",
+          "Use Namespaces correctly and verify the result",
+          "Apply Namespaces only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Namespaces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Namespaces; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Namespaces. Classic pitfall: Unescaped characters breaking parsers. <book><title>NEXORA</title></book>",
+      "xp": 18,
+      "commonMistake": "Unescaped characters breaking parsers"
+    },
+    {
+      "num": 6,
+      "title": "Practice: XPath",
+      "type": "practice",
+      "topic": "XPath",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply XPath within XML.",
+      "explanation": "Solve a hands-on task using XPath and check your understanding. Apply XPath to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "<book><title>NEXORA</title></book>"
+      },
+      "task": "Try the XPath example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the XPath task?",
+        "options": [
+          "Use XPath correctly and verify the result",
+          "Ignore XPath and guess the output",
+          "Memorize syntax without testing XPath",
+          "Apply XPath only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use XPath correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on XPath; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using XPath and check your understanding. Apply XPath to a small, concrete problem and verify the result. <book><title>NEXORA</title></book>",
+      "xp": 20,
+      "commonMistake": "Trailing commas in JSON"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which approach best solves the XPath task?",
+      "options": [
+        "Use XPath correctly and verify the result",
+        "Ignore XPath and guess the output",
+        "Memorize syntax without testing XPath",
+        "Apply XPath only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Use XPath correctly and verify the result"
+    }
+  ]
+}

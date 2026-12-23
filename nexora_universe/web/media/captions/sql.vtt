@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 16, SQL. The language for asking questions of relational databases.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Every app with orders, users, or analytics queries its data with SQL.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: SELECT, WHERE, JOIN, GROUP BY, indexes, subqueries, WHERE and ORDER BY.
+
+00:00:15.000 --> 00:00:20.000
+Here is SQL in action. SELECT name FROM users WHERE xp > 1000 ORDER BY xp DESC;
+
+00:00:20.000 --> 00:00:25.000
+Live SQL query runner (toy database). After you complete SQL, install the next concept: nexora install db-design

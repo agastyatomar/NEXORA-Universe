@@ -1,0 +1,5 @@
+Concept 91, AI Fundamentals. What AI, machine learning, and deep learning are — and their limits.
+Why it matters: Spam filters, recommendations, and assistants are AI systems trained on data.
+You'll learn: What is AI/ML/DL, use cases, limits, ethics, AI vs ML vs DL, Training data, Models.
+Here is AI Fundamentals in action. AI ⊃ Machine Learning ⊃ Deep Learning
+Complexity / metrics chart. After you complete AI Fundamentals, install the next concept: nexora install machine-learning

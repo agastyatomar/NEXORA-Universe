@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 56, PWA / Offline Apps. Web apps that install like native apps and work offline.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: NEXORA Universe itself is a PWA: manifest + service worker + offline cache.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Manifest, service worker, caching, Web app manifest, Service workers, Cache strategies, Install prompt.
+
+00:00:15.000 --> 00:00:20.000
+Here is PWA / Offline Apps in action. manifest.webmanifest + sw.js → installable offline app
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete PWA / Offline Apps, install the next concept: nexora install canvas-2d

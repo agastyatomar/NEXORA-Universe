@@ -1,0 +1,1079 @@
+{
+  "id": "kotlin",
+  "seq": 67,
+  "phase": 4,
+  "name": "Kotlin",
+  "category": "Backend",
+  "priority": "P2",
+  "plannedLevels": 30,
+  "nextId": "swift",
+  "nextName": "Swift",
+  "summary": "Modern, null-safe language for Android, backend, and multiplatform.",
+  "whyItMatters": "Android's preferred language and Spring backend services use Kotlin.",
+  "tagline": "Modern, null-safe language for Android, backend, and multiplatform.",
+  "topics": [
+    "Syntax",
+    "null safety",
+    "OOP",
+    "Android basics",
+    "Data classes",
+    "Coroutines",
+    "Extension functions"
+  ],
+  "objectives": [
+    "Understand Syntax",
+    "Understand null safety",
+    "Understand OOP",
+    "Understand Android basics",
+    "Understand Data classes",
+    "Understand Coroutines"
+  ],
+  "prerequisites": [
+    "Ruby on Rails"
+  ],
+  "codeExample": "val name: String? = null\nval len = name?.length ?: 0",
+  "simulation": {
+    "type": "memory",
+    "title": "Stack, heap & pointer visualizer"
+  },
+  "video": {
+    "file": "./media/videos/kotlin.mp4",
+    "poster": "./media/posters/kotlin.png",
+    "captions": "./media/captions/kotlin.vtt",
+    "scriptFile": "./media/scripts/kotlin.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #67  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Kotlin",
+        "body": "Modern, null-safe language for Android, backend, and multiplatform.",
+        "foot": "30 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Kotlin",
+        "body": "Android's preferred language and Spring backend services use Kotlin.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Syntax",
+          "null safety",
+          "OOP",
+          "Android basics",
+          "Data classes",
+          "Coroutines",
+          "Extension functions"
+        ],
+        "foot": "Study one concept at a time · 30 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Kotlin in action",
+        "body": "val name: String? = null\nval len = name?.length ?: 0",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Stack, heap & pointer visualizer",
+        "body": "After you complete Kotlin, install the next concept:",
+        "foot": "nexora install swift"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 67, Kotlin. Modern, null-safe language for Android, backend, and multiplatform."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Android's preferred language and Spring backend services use Kotlin."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Syntax, null safety, OOP, Android basics, Data classes, Coroutines, Extension functions."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Kotlin in action. val name: String? = null, val len = name?.length ?: 0"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Stack, heap & pointer visualizer. After you complete Kotlin, install the next concept: nexora install swift"
+      }
+    ],
+    "script": "Concept 67, Kotlin. Modern, null-safe language for Android, backend, and multiplatform.\nWhy it matters: Android's preferred language and Spring backend services use Kotlin.\nYou'll learn: Syntax, null safety, OOP, Android basics, Data classes, Coroutines, Extension functions.\nHere is Kotlin in action. val name: String? = null, val len = name?.length ?: 0\nStack, heap & pointer visualizer. After you complete Kotlin, install the next concept: nexora install swift"
+  },
+  "research": [
+    {
+      "title": "MDN Server-side Programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_server-side",
+      "note": "Canonical reference for Kotlin"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "note": "Canonical reference for Kotlin"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Kotlin.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Modern, null-safe language for Android, backend, and multiplatform.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Syntax?",
+        "options": [
+          "Syntax: Modern, null-safe language for Android, backend, and multiplatform",
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Syntax: Modern, null-safe language for Android, backend, and multiplatform"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Modern, null-safe language for Android, backend, and multiplatform. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See null safety work",
+      "type": "simulation",
+      "topic": "null safety",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply null safety within Kotlin.",
+      "explanation": "Interact with the visual simulation to observe null safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the null safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust null safety?",
+        "options": [
+          "Ignore null safety and guess the output",
+          "Memorize syntax without testing null safety",
+          "Use null safety correctly and verify the result",
+          "Apply null safety only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use null safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on null safety; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe null safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first OOP example",
+      "type": "live example",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply OOP within Kotlin.",
+      "explanation": "Run and edit a real example of OOP in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the OOP example produce?",
+        "options": [
+          "Use OOP correctly and verify the result",
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of OOP in the live playground. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "Android basics in the real world",
+      "type": "real world",
+      "topic": "Android basics",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Android basics within Kotlin.",
+      "explanation": "Connect Android basics to how real engineering teams use it in production. Android's preferred language and Spring backend services use Kotlin.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Android basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Android basics?",
+        "options": [
+          "Ignore Android basics and guess the output",
+          "Memorize syntax without testing Android basics",
+          "Use Android basics correctly and verify the result",
+          "Apply Android basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Android basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Android basics; look at the key idea example and the simulation.",
+      "solution": "Connect Android basics to how real engineering teams use it in production. Android's preferred language and Spring backend services use Kotlin. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Data classes mistake",
+      "type": "bug hunt",
+      "topic": "Data classes",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Data classes within Kotlin.",
+      "explanation": "Find and fix a classic mistake developers make with Data classes. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Data classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Data classes?",
+        "options": [
+          "Use Data classes correctly and verify the result",
+          "Ignore Data classes and guess the output",
+          "Memorize syntax without testing Data classes",
+          "Apply Data classes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Data classes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Data classes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Data classes. Classic pitfall: Forgetting to handle errors and timeouts. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Coroutines",
+      "type": "practice",
+      "topic": "Coroutines",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Coroutines within Kotlin.",
+      "explanation": "Solve a hands-on task using Coroutines and check your understanding. Apply Coroutines to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Coroutines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Coroutines task?",
+        "options": [
+          "Ignore Coroutines and guess the output",
+          "Memorize syntax without testing Coroutines",
+          "Use Coroutines correctly and verify the result",
+          "Apply Coroutines only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Coroutines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Coroutines; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Coroutines and check your understanding. Apply Coroutines to a small, concrete problem and verify the result. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Extension functions checkpoint",
+      "type": "quiz",
+      "topic": "Extension functions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Extension functions within Kotlin.",
+      "explanation": "Confirm you understand Extension functions before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Extension functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Extension functions?",
+        "options": [
+          "Extension functions: Modern, null-safe language for Android, backend, and multiplatform",
+          "Ignore Extension functions and guess the output",
+          "Memorize syntax without testing Extension functions",
+          "Apply Extension functions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
+      },
+      "hint": "Re-read the lesson on Extension functions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Extension functions before moving on. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Kotlin.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Modern, null-safe language for Android, backend, and multiplatform.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Syntax: Modern, null-safe language for Android, backend, and multiplatform"
+        ],
+        "answer": 3,
+        "why": "Syntax: Modern, null-safe language for Android, backend, and multiplatform"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Modern, null-safe language for Android, backend, and multiplatform. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See null safety work",
+      "type": "simulation",
+      "topic": "null safety",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply null safety within Kotlin.",
+      "explanation": "Interact with the visual simulation to observe null safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the null safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the null safety simulation demonstrate?",
+        "options": [
+          "Ignore null safety and guess the output",
+          "Use null safety correctly and verify the result",
+          "Memorize syntax without testing null safety",
+          "Apply null safety only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use null safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on null safety; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe null safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first OOP example",
+      "type": "live example",
+      "topic": "OOP",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply OOP within Kotlin.",
+      "explanation": "Run and edit a real example of OOP in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements OOP?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices",
+          "Use OOP correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of OOP in the live playground. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "Android basics in the real world",
+      "type": "real world",
+      "topic": "Android basics",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Android basics within Kotlin.",
+      "explanation": "Connect Android basics to how real engineering teams use it in production. Android's preferred language and Spring backend services use Kotlin.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Android basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Android basics solve in production?",
+        "options": [
+          "Ignore Android basics and guess the output",
+          "Use Android basics correctly and verify the result",
+          "Memorize syntax without testing Android basics",
+          "Apply Android basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Android basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Android basics; look at the key idea example and the simulation.",
+      "solution": "Connect Android basics to how real engineering teams use it in production. Android's preferred language and Spring backend services use Kotlin. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Data classes mistake",
+      "type": "bug hunt",
+      "topic": "Data classes",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Data classes within Kotlin.",
+      "explanation": "Find and fix a classic mistake developers make with Data classes. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Data classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Data classes example?",
+        "options": [
+          "Ignore Data classes and guess the output",
+          "Memorize syntax without testing Data classes",
+          "Apply Data classes only on desktop devices",
+          "Use Data classes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Data classes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Data classes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Data classes. Classic pitfall: Trusting client input without validation. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Coroutines",
+      "type": "practice",
+      "topic": "Coroutines",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Coroutines within Kotlin.",
+      "explanation": "Solve a hands-on task using Coroutines and check your understanding. Apply Coroutines to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Coroutines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Coroutines?",
+        "options": [
+          "Ignore Coroutines and guess the output",
+          "Use Coroutines correctly and verify the result",
+          "Memorize syntax without testing Coroutines",
+          "Apply Coroutines only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Coroutines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Coroutines; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Coroutines and check your understanding. Apply Coroutines to a small, concrete problem and verify the result. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Extension functions checkpoint",
+      "type": "quiz",
+      "topic": "Extension functions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Extension functions within Kotlin.",
+      "explanation": "Confirm you understand Extension functions before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Extension functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Extension functions?",
+        "options": [
+          "Ignore Extension functions and guess the output",
+          "Memorize syntax without testing Extension functions",
+          "Apply Extension functions only on desktop devices",
+          "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
+        ],
+        "answer": 3,
+        "why": "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
+      },
+      "hint": "Re-read the lesson on Extension functions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Extension functions before moving on. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Kotlin.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Modern, null-safe language for Android, backend, and multiplatform.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Syntax: Modern, null-safe language for Android, backend, and multiplatform",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Syntax: Modern, null-safe language for Android, backend, and multiplatform"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Modern, null-safe language for Android, backend, and multiplatform. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See null safety work",
+      "type": "simulation",
+      "topic": "null safety",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply null safety within Kotlin.",
+      "explanation": "Interact with the visual simulation to observe null safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the null safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using null safety?",
+        "options": [
+          "Use null safety correctly and verify the result",
+          "Ignore null safety and guess the output",
+          "Memorize syntax without testing null safety",
+          "Apply null safety only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use null safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on null safety; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe null safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first OOP example",
+      "type": "live example",
+      "topic": "OOP",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply OOP within Kotlin.",
+      "explanation": "Run and edit a real example of OOP in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the OOP result?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Memorize syntax without testing OOP",
+          "Use OOP correctly and verify the result",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of OOP in the live playground. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "Android basics in the real world",
+      "type": "real world",
+      "topic": "Android basics",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Android basics within Kotlin.",
+      "explanation": "Connect Android basics to how real engineering teams use it in production. Android's preferred language and Spring backend services use Kotlin.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Android basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Android basics commonly used?",
+        "options": [
+          "Use Android basics correctly and verify the result",
+          "Ignore Android basics and guess the output",
+          "Memorize syntax without testing Android basics",
+          "Apply Android basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Android basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Android basics; look at the key idea example and the simulation.",
+      "solution": "Connect Android basics to how real engineering teams use it in production. Android's preferred language and Spring backend services use Kotlin. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Data classes mistake",
+      "type": "bug hunt",
+      "topic": "Data classes",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Data classes within Kotlin.",
+      "explanation": "Find and fix a classic mistake developers make with Data classes. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Data classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Data classes mistake?",
+        "options": [
+          "Ignore Data classes and guess the output",
+          "Memorize syntax without testing Data classes",
+          "Use Data classes correctly and verify the result",
+          "Apply Data classes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Data classes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Data classes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Data classes. Classic pitfall: Blocking the event loop with heavy synchronous work. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Coroutines",
+      "type": "practice",
+      "topic": "Coroutines",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Coroutines within Kotlin.",
+      "explanation": "Solve a hands-on task using Coroutines and check your understanding. Apply Coroutines to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Coroutines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Coroutines solution?",
+        "options": [
+          "Use Coroutines correctly and verify the result",
+          "Ignore Coroutines and guess the output",
+          "Memorize syntax without testing Coroutines",
+          "Apply Coroutines only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Coroutines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Coroutines; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Coroutines and check your understanding. Apply Coroutines to a small, concrete problem and verify the result. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 21,
+      "title": "Extension functions checkpoint",
+      "type": "quiz",
+      "topic": "Extension functions",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Extension functions within Kotlin.",
+      "explanation": "Confirm you understand Extension functions before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Extension functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Extension functions is true?",
+        "options": [
+          "Ignore Extension functions and guess the output",
+          "Memorize syntax without testing Extension functions",
+          "Extension functions: Modern, null-safe language for Android, backend, and multiplatform",
+          "Apply Extension functions only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
+      },
+      "hint": "Re-read the lesson on Extension functions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Extension functions before moving on. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 22,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Kotlin.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Modern, null-safe language for Android, backend, and multiplatform.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Syntax: Modern, null-safe language for Android, backend, and multiplatform",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Syntax: Modern, null-safe language for Android, backend, and multiplatform"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Modern, null-safe language for Android, backend, and multiplatform. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 23,
+      "title": "See null safety work",
+      "type": "simulation",
+      "topic": "null safety",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply null safety within Kotlin.",
+      "explanation": "Interact with the visual simulation to observe null safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the null safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust null safety?",
+        "options": [
+          "Ignore null safety and guess the output",
+          "Memorize syntax without testing null safety",
+          "Apply null safety only on desktop devices",
+          "Use null safety correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use null safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on null safety; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe null safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 24,
+      "title": "Your first OOP example",
+      "type": "live example",
+      "topic": "OOP",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply OOP within Kotlin.",
+      "explanation": "Run and edit a real example of OOP in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the OOP example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the OOP example produce?",
+        "options": [
+          "Ignore OOP and guess the output",
+          "Use OOP correctly and verify the result",
+          "Memorize syntax without testing OOP",
+          "Apply OOP only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use OOP correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on OOP; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of OOP in the live playground. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 25,
+      "title": "Android basics in the real world",
+      "type": "real world",
+      "topic": "Android basics",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Android basics within Kotlin.",
+      "explanation": "Connect Android basics to how real engineering teams use it in production. Android's preferred language and Spring backend services use Kotlin.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Android basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Android basics?",
+        "options": [
+          "Ignore Android basics and guess the output",
+          "Memorize syntax without testing Android basics",
+          "Apply Android basics only on desktop devices",
+          "Use Android basics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Android basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Android basics; look at the key idea example and the simulation.",
+      "solution": "Connect Android basics to how real engineering teams use it in production. Android's preferred language and Spring backend services use Kotlin. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 26,
+      "title": "Spot the Data classes mistake",
+      "type": "bug hunt",
+      "topic": "Data classes",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Data classes within Kotlin.",
+      "explanation": "Find and fix a classic mistake developers make with Data classes. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Data classes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Data classes?",
+        "options": [
+          "Ignore Data classes and guess the output",
+          "Use Data classes correctly and verify the result",
+          "Memorize syntax without testing Data classes",
+          "Apply Data classes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Data classes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Data classes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Data classes. Classic pitfall: Forgetting to handle errors and timeouts. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Coroutines",
+      "type": "practice",
+      "topic": "Coroutines",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Coroutines within Kotlin.",
+      "explanation": "Solve a hands-on task using Coroutines and check your understanding. Apply Coroutines to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Coroutines example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Coroutines task?",
+        "options": [
+          "Ignore Coroutines and guess the output",
+          "Memorize syntax without testing Coroutines",
+          "Apply Coroutines only on desktop devices",
+          "Use Coroutines correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Coroutines correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Coroutines; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Coroutines and check your understanding. Apply Coroutines to a small, concrete problem and verify the result. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 28,
+      "title": "Extension functions checkpoint",
+      "type": "quiz",
+      "topic": "Extension functions",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Extension functions within Kotlin.",
+      "explanation": "Confirm you understand Extension functions before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Extension functions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Extension functions?",
+        "options": [
+          "Ignore Extension functions and guess the output",
+          "Extension functions: Modern, null-safe language for Android, backend, and multiplatform",
+          "Memorize syntax without testing Extension functions",
+          "Apply Extension functions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
+      },
+      "hint": "Re-read the lesson on Extension functions; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Extension functions before moving on. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 29,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Kotlin.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Modern, null-safe language for Android, backend, and multiplatform.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Syntax?",
+        "options": [
+          "Syntax: Modern, null-safe language for Android, backend, and multiplatform",
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Syntax: Modern, null-safe language for Android, backend, and multiplatform"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Modern, null-safe language for Android, backend, and multiplatform. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 30,
+      "title": "See null safety work",
+      "type": "simulation",
+      "topic": "null safety",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply null safety within Kotlin.",
+      "explanation": "Interact with the visual simulation to observe null safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "val name: String? = null\nval len = name?.length ?: 0"
+      },
+      "task": "Try the null safety example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the null safety simulation demonstrate?",
+        "options": [
+          "Ignore null safety and guess the output",
+          "Memorize syntax without testing null safety",
+          "Use null safety correctly and verify the result",
+          "Apply null safety only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use null safety correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on null safety; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe null safety step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. val name: String? = null\nval len = name?.length ?: 0",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Extension functions?",
+      "options": [
+        "Extension functions: Modern, null-safe language for Android, backend, and multiplatform",
+        "Ignore Extension functions and guess the output",
+        "Memorize syntax without testing Extension functions",
+        "Apply Extension functions only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
+    },
+    {
+      "question": "Which best describes Extension functions?",
+      "options": [
+        "Ignore Extension functions and guess the output",
+        "Memorize syntax without testing Extension functions",
+        "Apply Extension functions only on desktop devices",
+        "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
+      ],
+      "answer": 3,
+      "why": "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
+    },
+    {
+      "question": "Which statement about Extension functions is true?",
+      "options": [
+        "Ignore Extension functions and guess the output",
+        "Memorize syntax without testing Extension functions",
+        "Extension functions: Modern, null-safe language for Android, backend, and multiplatform",
+        "Apply Extension functions only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
+    },
+    {
+      "question": "What is a key property of Extension functions?",
+      "options": [
+        "Ignore Extension functions and guess the output",
+        "Extension functions: Modern, null-safe language for Android, backend, and multiplatform",
+        "Memorize syntax without testing Extension functions",
+        "Apply Extension functions only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
+    }
+  ]
+}

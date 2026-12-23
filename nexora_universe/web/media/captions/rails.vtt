@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 66, Ruby on Rails. Full-stack Ruby framework following convention over configuration.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Rails apps ship CRUD, auth, and background jobs quickly.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: MVC, ActiveRecord, routes, CRUD, Migrations, Views, Jobs.
+
+00:00:15.000 --> 00:00:20.000
+Here is Ruby on Rails in action. rails generate scaffold Post title:string body:text
+
+00:00:20.000 --> 00:00:25.000
+Build / CI pipeline flow. After you complete Ruby on Rails, install the next concept: nexora install kotlin

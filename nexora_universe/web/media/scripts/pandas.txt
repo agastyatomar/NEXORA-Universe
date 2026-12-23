@@ -1,0 +1,5 @@
+Concept 96, Pandas. DataFrame tools for tabular data cleaning and analysis.
+Why it matters: Spreadsheet-like transformations on millions of rows run in Pandas.
+You'll learn: DataFrames, filtering, grouping, cleaning, Series and DataFrame, GroupBy, Joins.
+Here is Pandas in action. df[df.xp > 100].groupby('track').size()
+Complexity / metrics chart. After you complete Pandas, install the next concept: nexora install llm-basics

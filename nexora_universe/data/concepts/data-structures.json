@@ -1,0 +1,2024 @@
+{
+  "id": "data-structures",
+  "seq": 25,
+  "phase": 2,
+  "name": "Data Structures",
+  "category": "CS Fundamentals",
+  "priority": "P1",
+  "plannedLevels": 60,
+  "nextId": "algorithms",
+  "nextName": "Algorithms",
+  "summary": "Organized ways to store data for fast access and manipulation.",
+  "whyItMatters": "Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+  "tagline": "Organized ways to store data for fast access and manipulation.",
+  "topics": [
+    "Arrays",
+    "linked lists",
+    "stacks",
+    "queues",
+    "trees",
+    "graphs",
+    "heaps",
+    "hash tables"
+  ],
+  "objectives": [
+    "Understand Arrays",
+    "Understand linked lists",
+    "Understand stacks",
+    "Understand queues",
+    "Understand trees",
+    "Understand graphs"
+  ],
+  "prerequisites": [
+    "Tailwind CSS"
+  ],
+  "codeExample": "stack.push('edit'); stack.pop(); // undo",
+  "simulation": {
+    "type": "sort",
+    "title": "Algorithm & sorting bar visualizer"
+  },
+  "video": {
+    "file": "./media/videos/data-structures.mp4",
+    "poster": "./media/posters/data-structures.png",
+    "captions": "./media/captions/data-structures.vtt",
+    "scriptFile": "./media/scripts/data-structures.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #25  ·  PHASE 2 · INTERMEDIATE",
+        "title": "Data Structures",
+        "body": "Organized ways to store data for fast access and manipulation.",
+        "foot": "60 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Data Structures",
+        "body": "Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Arrays",
+          "linked lists",
+          "stacks",
+          "queues",
+          "trees",
+          "graphs",
+          "heaps"
+        ],
+        "foot": "Study one concept at a time · 60 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Data Structures in action",
+        "body": "stack.push('edit'); stack.pop(); // undo",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Algorithm & sorting bar visualizer",
+        "body": "After you complete Data Structures, install the next concept:",
+        "foot": "nexora install algorithms"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 25, Data Structures. Organized ways to store data for fast access and manipulation."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Autocomplete uses tries, feeds use graphs, and undo stacks use stacks."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Arrays, linked lists, stacks, queues, trees, graphs, heaps."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Data Structures in action. stack.push('edit'); stack.pop(); // undo"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Algorithm & sorting bar visualizer. After you complete Data Structures, install the next concept: nexora install algorithms"
+      }
+    ],
+    "script": "Concept 25, Data Structures. Organized ways to store data for fast access and manipulation.\nWhy it matters: Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.\nYou'll learn: Arrays, linked lists, stacks, queues, trees, graphs, heaps.\nHere is Data Structures in action. stack.push('edit'); stack.pop(); // undo\nAlgorithm & sorting bar visualizer. After you complete Data Structures, install the next concept: nexora install algorithms"
+  },
+  "research": [
+    {
+      "title": "MIT OCW — Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "note": "Canonical reference for Data Structures"
+    },
+    {
+      "title": "VisuAlgo — Visualize Data Structures",
+      "url": "https://visualgo.net/",
+      "note": "Canonical reference for Data Structures"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Arrays",
+      "type": "video",
+      "topic": "Arrays",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays within Data Structures.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Arrays. Organized ways to store data for fast access and manipulation.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Arrays?",
+        "options": [
+          "Ignore Arrays and guess the output",
+          "Memorize syntax without testing Arrays",
+          "Arrays: Organized ways to store data for fast access and manipulation",
+          "Apply Arrays only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Arrays: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Arrays. Organized ways to store data for fast access and manipulation. stack.push('edit'); stack.pop(); // undo",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 2,
+      "title": "See linked lists work",
+      "type": "simulation",
+      "topic": "linked lists",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply linked lists within Data Structures.",
+      "explanation": "Interact with the visual simulation to observe linked lists step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the linked lists example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust linked lists?",
+        "options": [
+          "Use linked lists correctly and verify the result",
+          "Ignore linked lists and guess the output",
+          "Memorize syntax without testing linked lists",
+          "Apply linked lists only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use linked lists correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on linked lists; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe linked lists step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. stack.push('edit'); stack.pop(); // undo",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 3,
+      "title": "Your first stacks example",
+      "type": "live example",
+      "topic": "stacks",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply stacks within Data Structures.",
+      "explanation": "Run and edit a real example of stacks in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the stacks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the stacks example produce?",
+        "options": [
+          "Ignore stacks and guess the output",
+          "Memorize syntax without testing stacks",
+          "Use stacks correctly and verify the result",
+          "Apply stacks only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use stacks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on stacks; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of stacks in the live playground. stack.push('edit'); stack.pop(); // undo",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 4,
+      "title": "queues in the real world",
+      "type": "real world",
+      "topic": "queues",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply queues within Data Structures.",
+      "explanation": "Connect queues to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the queues example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on queues?",
+        "options": [
+          "Use queues correctly and verify the result",
+          "Ignore queues and guess the output",
+          "Memorize syntax without testing queues",
+          "Apply queues only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use queues correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on queues; look at the key idea example and the simulation.",
+      "solution": "Connect queues to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks. stack.push('edit'); stack.pop(); // undo",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 5,
+      "title": "Spot the trees mistake",
+      "type": "bug hunt",
+      "topic": "trees",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply trees within Data Structures.",
+      "explanation": "Find and fix a classic mistake developers make with trees. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the trees example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles trees?",
+        "options": [
+          "Ignore trees and guess the output",
+          "Memorize syntax without testing trees",
+          "Use trees correctly and verify the result",
+          "Apply trees only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use trees correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on trees; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with trees. Classic pitfall: Ignoring worst-case complexity. stack.push('edit'); stack.pop(); // undo",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 6,
+      "title": "Practice: graphs",
+      "type": "practice",
+      "topic": "graphs",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply graphs within Data Structures.",
+      "explanation": "Solve a hands-on task using graphs and check your understanding. Apply graphs to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the graphs task?",
+        "options": [
+          "Use graphs correctly and verify the result",
+          "Ignore graphs and guess the output",
+          "Memorize syntax without testing graphs",
+          "Apply graphs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use graphs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on graphs; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using graphs and check your understanding. Apply graphs to a small, concrete problem and verify the result. stack.push('edit'); stack.pop(); // undo",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 7,
+      "title": "heaps checkpoint",
+      "type": "quiz",
+      "topic": "heaps",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply heaps within Data Structures.",
+      "explanation": "Confirm you understand heaps before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the heaps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of heaps?",
+        "options": [
+          "Ignore heaps and guess the output",
+          "Memorize syntax without testing heaps",
+          "heaps: Organized ways to store data for fast access and manipulation",
+          "Apply heaps only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "heaps: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on heaps; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand heaps before moving on. stack.push('edit'); stack.pop(); // undo",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 8,
+      "title": "Meet hash tables",
+      "type": "video",
+      "topic": "hash tables",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply hash tables within Data Structures.",
+      "explanation": "Watch the focused concept lesson to build the mental model of hash tables. Organized ways to store data for fast access and manipulation.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the hash tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use hash tables?",
+        "options": [
+          "Ignore hash tables and guess the output",
+          "hash tables: Organized ways to store data for fast access and manipulation",
+          "Memorize syntax without testing hash tables",
+          "Apply hash tables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "hash tables: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on hash tables; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of hash tables. Organized ways to store data for fast access and manipulation. stack.push('edit'); stack.pop(); // undo",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 9,
+      "title": "See Arrays work",
+      "type": "simulation",
+      "topic": "Arrays",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Arrays within Data Structures.",
+      "explanation": "Interact with the visual simulation to observe Arrays step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Arrays simulation demonstrate?",
+        "options": [
+          "Ignore Arrays and guess the output",
+          "Memorize syntax without testing Arrays",
+          "Apply Arrays only on desktop devices",
+          "Use Arrays correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Arrays correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Arrays step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. stack.push('edit'); stack.pop(); // undo",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 10,
+      "title": "Your first linked lists example",
+      "type": "live example",
+      "topic": "linked lists",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply linked lists within Data Structures.",
+      "explanation": "Run and edit a real example of linked lists in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the linked lists example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements linked lists?",
+        "options": [
+          "Ignore linked lists and guess the output",
+          "Use linked lists correctly and verify the result",
+          "Memorize syntax without testing linked lists",
+          "Apply linked lists only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use linked lists correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on linked lists; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of linked lists in the live playground. stack.push('edit'); stack.pop(); // undo",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 11,
+      "title": "stacks in the real world",
+      "type": "real world",
+      "topic": "stacks",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply stacks within Data Structures.",
+      "explanation": "Connect stacks to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the stacks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does stacks solve in production?",
+        "options": [
+          "Ignore stacks and guess the output",
+          "Memorize syntax without testing stacks",
+          "Apply stacks only on desktop devices",
+          "Use stacks correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use stacks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on stacks; look at the key idea example and the simulation.",
+      "solution": "Connect stacks to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks. stack.push('edit'); stack.pop(); // undo",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 12,
+      "title": "Spot the queues mistake",
+      "type": "bug hunt",
+      "topic": "queues",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply queues within Data Structures.",
+      "explanation": "Find and fix a classic mistake developers make with queues. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the queues example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the queues example?",
+        "options": [
+          "Ignore queues and guess the output",
+          "Use queues correctly and verify the result",
+          "Memorize syntax without testing queues",
+          "Apply queues only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use queues correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on queues; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with queues. Classic pitfall: Off-by-one errors in loops and indices. stack.push('edit'); stack.pop(); // undo",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 13,
+      "title": "Practice: trees",
+      "type": "practice",
+      "topic": "trees",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply trees within Data Structures.",
+      "explanation": "Solve a hands-on task using trees and check your understanding. Apply trees to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the trees example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for trees?",
+        "options": [
+          "Ignore trees and guess the output",
+          "Memorize syntax without testing trees",
+          "Apply trees only on desktop devices",
+          "Use trees correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use trees correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on trees; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using trees and check your understanding. Apply trees to a small, concrete problem and verify the result. stack.push('edit'); stack.pop(); // undo",
+      "xp": 20,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 14,
+      "title": "graphs checkpoint",
+      "type": "quiz",
+      "topic": "graphs",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply graphs within Data Structures.",
+      "explanation": "Confirm you understand graphs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes graphs?",
+        "options": [
+          "Ignore graphs and guess the output",
+          "graphs: Organized ways to store data for fast access and manipulation",
+          "Memorize syntax without testing graphs",
+          "Apply graphs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "graphs: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on graphs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand graphs before moving on. stack.push('edit'); stack.pop(); // undo",
+      "xp": 22,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 15,
+      "title": "Meet heaps",
+      "type": "video",
+      "topic": "heaps",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply heaps within Data Structures.",
+      "explanation": "Watch the focused concept lesson to build the mental model of heaps. Organized ways to store data for fast access and manipulation.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the heaps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe heaps?",
+        "options": [
+          "heaps: Organized ways to store data for fast access and manipulation",
+          "Ignore heaps and guess the output",
+          "Memorize syntax without testing heaps",
+          "Apply heaps only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "heaps: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on heaps; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of heaps. Organized ways to store data for fast access and manipulation. stack.push('edit'); stack.pop(); // undo",
+      "xp": 10,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 16,
+      "title": "See hash tables work",
+      "type": "simulation",
+      "topic": "hash tables",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply hash tables within Data Structures.",
+      "explanation": "Interact with the visual simulation to observe hash tables step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the hash tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using hash tables?",
+        "options": [
+          "Ignore hash tables and guess the output",
+          "Memorize syntax without testing hash tables",
+          "Use hash tables correctly and verify the result",
+          "Apply hash tables only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use hash tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on hash tables; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe hash tables step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. stack.push('edit'); stack.pop(); // undo",
+      "xp": 12,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 17,
+      "title": "Your first Arrays example",
+      "type": "live example",
+      "topic": "Arrays",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Arrays within Data Structures.",
+      "explanation": "Run and edit a real example of Arrays in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Arrays result?",
+        "options": [
+          "Use Arrays correctly and verify the result",
+          "Ignore Arrays and guess the output",
+          "Memorize syntax without testing Arrays",
+          "Apply Arrays only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Arrays correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Arrays in the live playground. stack.push('edit'); stack.pop(); // undo",
+      "xp": 14,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 18,
+      "title": "linked lists in the real world",
+      "type": "real world",
+      "topic": "linked lists",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply linked lists within Data Structures.",
+      "explanation": "Connect linked lists to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the linked lists example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is linked lists commonly used?",
+        "options": [
+          "Ignore linked lists and guess the output",
+          "Memorize syntax without testing linked lists",
+          "Use linked lists correctly and verify the result",
+          "Apply linked lists only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use linked lists correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on linked lists; look at the key idea example and the simulation.",
+      "solution": "Connect linked lists to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks. stack.push('edit'); stack.pop(); // undo",
+      "xp": 16,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 19,
+      "title": "Spot the stacks mistake",
+      "type": "bug hunt",
+      "topic": "stacks",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply stacks within Data Structures.",
+      "explanation": "Find and fix a classic mistake developers make with stacks. Classic pitfall: Choosing the wrong data structure for the access pattern.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the stacks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this stacks mistake?",
+        "options": [
+          "Use stacks correctly and verify the result",
+          "Ignore stacks and guess the output",
+          "Memorize syntax without testing stacks",
+          "Apply stacks only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use stacks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on stacks; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with stacks. Classic pitfall: Choosing the wrong data structure for the access pattern. stack.push('edit'); stack.pop(); // undo",
+      "xp": 18,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 20,
+      "title": "Practice: queues",
+      "type": "practice",
+      "topic": "queues",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply queues within Data Structures.",
+      "explanation": "Solve a hands-on task using queues and check your understanding. Apply queues to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the queues example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your queues solution?",
+        "options": [
+          "Ignore queues and guess the output",
+          "Memorize syntax without testing queues",
+          "Use queues correctly and verify the result",
+          "Apply queues only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use queues correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on queues; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using queues and check your understanding. Apply queues to a small, concrete problem and verify the result. stack.push('edit'); stack.pop(); // undo",
+      "xp": 20,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 21,
+      "title": "trees checkpoint",
+      "type": "quiz",
+      "topic": "trees",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply trees within Data Structures.",
+      "explanation": "Confirm you understand trees before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the trees example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about trees is true?",
+        "options": [
+          "trees: Organized ways to store data for fast access and manipulation",
+          "Ignore trees and guess the output",
+          "Memorize syntax without testing trees",
+          "Apply trees only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "trees: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on trees; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand trees before moving on. stack.push('edit'); stack.pop(); // undo",
+      "xp": 22,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 22,
+      "title": "Meet graphs",
+      "type": "video",
+      "topic": "graphs",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply graphs within Data Structures.",
+      "explanation": "Watch the focused concept lesson to build the mental model of graphs. Organized ways to store data for fast access and manipulation.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of graphs?",
+        "options": [
+          "Ignore graphs and guess the output",
+          "Memorize syntax without testing graphs",
+          "Apply graphs only on desktop devices",
+          "graphs: Organized ways to store data for fast access and manipulation"
+        ],
+        "answer": 3,
+        "why": "graphs: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on graphs; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of graphs. Organized ways to store data for fast access and manipulation. stack.push('edit'); stack.pop(); // undo",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 23,
+      "title": "See heaps work",
+      "type": "simulation",
+      "topic": "heaps",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply heaps within Data Structures.",
+      "explanation": "Interact with the visual simulation to observe heaps step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the heaps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust heaps?",
+        "options": [
+          "Ignore heaps and guess the output",
+          "Use heaps correctly and verify the result",
+          "Memorize syntax without testing heaps",
+          "Apply heaps only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use heaps correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on heaps; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe heaps step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. stack.push('edit'); stack.pop(); // undo",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 24,
+      "title": "Your first hash tables example",
+      "type": "live example",
+      "topic": "hash tables",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply hash tables within Data Structures.",
+      "explanation": "Run and edit a real example of hash tables in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the hash tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the hash tables example produce?",
+        "options": [
+          "Ignore hash tables and guess the output",
+          "Memorize syntax without testing hash tables",
+          "Apply hash tables only on desktop devices",
+          "Use hash tables correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use hash tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on hash tables; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of hash tables in the live playground. stack.push('edit'); stack.pop(); // undo",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 25,
+      "title": "Arrays in the real world",
+      "type": "real world",
+      "topic": "Arrays",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays within Data Structures.",
+      "explanation": "Connect Arrays to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Arrays?",
+        "options": [
+          "Ignore Arrays and guess the output",
+          "Use Arrays correctly and verify the result",
+          "Memorize syntax without testing Arrays",
+          "Apply Arrays only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Arrays correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Connect Arrays to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks. stack.push('edit'); stack.pop(); // undo",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 26,
+      "title": "Spot the linked lists mistake",
+      "type": "bug hunt",
+      "topic": "linked lists",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply linked lists within Data Structures.",
+      "explanation": "Find and fix a classic mistake developers make with linked lists. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the linked lists example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles linked lists?",
+        "options": [
+          "Ignore linked lists and guess the output",
+          "Memorize syntax without testing linked lists",
+          "Apply linked lists only on desktop devices",
+          "Use linked lists correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use linked lists correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on linked lists; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with linked lists. Classic pitfall: Ignoring worst-case complexity. stack.push('edit'); stack.pop(); // undo",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 27,
+      "title": "Practice: stacks",
+      "type": "practice",
+      "topic": "stacks",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply stacks within Data Structures.",
+      "explanation": "Solve a hands-on task using stacks and check your understanding. Apply stacks to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the stacks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the stacks task?",
+        "options": [
+          "Ignore stacks and guess the output",
+          "Use stacks correctly and verify the result",
+          "Memorize syntax without testing stacks",
+          "Apply stacks only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use stacks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on stacks; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using stacks and check your understanding. Apply stacks to a small, concrete problem and verify the result. stack.push('edit'); stack.pop(); // undo",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 28,
+      "title": "queues checkpoint",
+      "type": "quiz",
+      "topic": "queues",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply queues within Data Structures.",
+      "explanation": "Confirm you understand queues before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the queues example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of queues?",
+        "options": [
+          "Ignore queues and guess the output",
+          "Memorize syntax without testing queues",
+          "Apply queues only on desktop devices",
+          "queues: Organized ways to store data for fast access and manipulation"
+        ],
+        "answer": 3,
+        "why": "queues: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on queues; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand queues before moving on. stack.push('edit'); stack.pop(); // undo",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 29,
+      "title": "Meet trees",
+      "type": "video",
+      "topic": "trees",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply trees within Data Structures.",
+      "explanation": "Watch the focused concept lesson to build the mental model of trees. Organized ways to store data for fast access and manipulation.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the trees example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use trees?",
+        "options": [
+          "Ignore trees and guess the output",
+          "Memorize syntax without testing trees",
+          "trees: Organized ways to store data for fast access and manipulation",
+          "Apply trees only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "trees: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on trees; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of trees. Organized ways to store data for fast access and manipulation. stack.push('edit'); stack.pop(); // undo",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 30,
+      "title": "See graphs work",
+      "type": "simulation",
+      "topic": "graphs",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply graphs within Data Structures.",
+      "explanation": "Interact with the visual simulation to observe graphs step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the graphs simulation demonstrate?",
+        "options": [
+          "Use graphs correctly and verify the result",
+          "Ignore graphs and guess the output",
+          "Memorize syntax without testing graphs",
+          "Apply graphs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use graphs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on graphs; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe graphs step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. stack.push('edit'); stack.pop(); // undo",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 31,
+      "title": "Your first heaps example",
+      "type": "live example",
+      "topic": "heaps",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply heaps within Data Structures.",
+      "explanation": "Run and edit a real example of heaps in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the heaps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements heaps?",
+        "options": [
+          "Ignore heaps and guess the output",
+          "Memorize syntax without testing heaps",
+          "Use heaps correctly and verify the result",
+          "Apply heaps only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use heaps correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on heaps; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of heaps in the live playground. stack.push('edit'); stack.pop(); // undo",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 32,
+      "title": "hash tables in the real world",
+      "type": "real world",
+      "topic": "hash tables",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply hash tables within Data Structures.",
+      "explanation": "Connect hash tables to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the hash tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does hash tables solve in production?",
+        "options": [
+          "Use hash tables correctly and verify the result",
+          "Ignore hash tables and guess the output",
+          "Memorize syntax without testing hash tables",
+          "Apply hash tables only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use hash tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on hash tables; look at the key idea example and the simulation.",
+      "solution": "Connect hash tables to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks. stack.push('edit'); stack.pop(); // undo",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 33,
+      "title": "Spot the Arrays mistake",
+      "type": "bug hunt",
+      "topic": "Arrays",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Arrays within Data Structures.",
+      "explanation": "Find and fix a classic mistake developers make with Arrays. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Arrays example?",
+        "options": [
+          "Ignore Arrays and guess the output",
+          "Memorize syntax without testing Arrays",
+          "Use Arrays correctly and verify the result",
+          "Apply Arrays only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Arrays correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Arrays. Classic pitfall: Off-by-one errors in loops and indices. stack.push('edit'); stack.pop(); // undo",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 34,
+      "title": "Practice: linked lists",
+      "type": "practice",
+      "topic": "linked lists",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply linked lists within Data Structures.",
+      "explanation": "Solve a hands-on task using linked lists and check your understanding. Apply linked lists to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the linked lists example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for linked lists?",
+        "options": [
+          "Use linked lists correctly and verify the result",
+          "Ignore linked lists and guess the output",
+          "Memorize syntax without testing linked lists",
+          "Apply linked lists only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use linked lists correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on linked lists; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using linked lists and check your understanding. Apply linked lists to a small, concrete problem and verify the result. stack.push('edit'); stack.pop(); // undo",
+      "xp": 20,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 35,
+      "title": "stacks checkpoint",
+      "type": "quiz",
+      "topic": "stacks",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply stacks within Data Structures.",
+      "explanation": "Confirm you understand stacks before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the stacks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes stacks?",
+        "options": [
+          "Ignore stacks and guess the output",
+          "Memorize syntax without testing stacks",
+          "stacks: Organized ways to store data for fast access and manipulation",
+          "Apply stacks only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "stacks: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on stacks; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand stacks before moving on. stack.push('edit'); stack.pop(); // undo",
+      "xp": 22,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 36,
+      "title": "Meet queues",
+      "type": "video",
+      "topic": "queues",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply queues within Data Structures.",
+      "explanation": "Watch the focused concept lesson to build the mental model of queues. Organized ways to store data for fast access and manipulation.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the queues example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe queues?",
+        "options": [
+          "Ignore queues and guess the output",
+          "queues: Organized ways to store data for fast access and manipulation",
+          "Memorize syntax without testing queues",
+          "Apply queues only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "queues: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on queues; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of queues. Organized ways to store data for fast access and manipulation. stack.push('edit'); stack.pop(); // undo",
+      "xp": 10,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 37,
+      "title": "See trees work",
+      "type": "simulation",
+      "topic": "trees",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply trees within Data Structures.",
+      "explanation": "Interact with the visual simulation to observe trees step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the trees example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using trees?",
+        "options": [
+          "Ignore trees and guess the output",
+          "Memorize syntax without testing trees",
+          "Apply trees only on desktop devices",
+          "Use trees correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use trees correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on trees; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe trees step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. stack.push('edit'); stack.pop(); // undo",
+      "xp": 12,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 38,
+      "title": "Your first graphs example",
+      "type": "live example",
+      "topic": "graphs",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply graphs within Data Structures.",
+      "explanation": "Run and edit a real example of graphs in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the graphs result?",
+        "options": [
+          "Ignore graphs and guess the output",
+          "Use graphs correctly and verify the result",
+          "Memorize syntax without testing graphs",
+          "Apply graphs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use graphs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on graphs; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of graphs in the live playground. stack.push('edit'); stack.pop(); // undo",
+      "xp": 14,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 39,
+      "title": "heaps in the real world",
+      "type": "real world",
+      "topic": "heaps",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply heaps within Data Structures.",
+      "explanation": "Connect heaps to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the heaps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is heaps commonly used?",
+        "options": [
+          "Ignore heaps and guess the output",
+          "Memorize syntax without testing heaps",
+          "Apply heaps only on desktop devices",
+          "Use heaps correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use heaps correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on heaps; look at the key idea example and the simulation.",
+      "solution": "Connect heaps to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks. stack.push('edit'); stack.pop(); // undo",
+      "xp": 16,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 40,
+      "title": "Spot the hash tables mistake",
+      "type": "bug hunt",
+      "topic": "hash tables",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply hash tables within Data Structures.",
+      "explanation": "Find and fix a classic mistake developers make with hash tables. Classic pitfall: Choosing the wrong data structure for the access pattern.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the hash tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this hash tables mistake?",
+        "options": [
+          "Ignore hash tables and guess the output",
+          "Use hash tables correctly and verify the result",
+          "Memorize syntax without testing hash tables",
+          "Apply hash tables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use hash tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on hash tables; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with hash tables. Classic pitfall: Choosing the wrong data structure for the access pattern. stack.push('edit'); stack.pop(); // undo",
+      "xp": 18,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 41,
+      "title": "Practice: Arrays",
+      "type": "practice",
+      "topic": "Arrays",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Arrays within Data Structures.",
+      "explanation": "Solve a hands-on task using Arrays and check your understanding. Apply Arrays to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Arrays solution?",
+        "options": [
+          "Ignore Arrays and guess the output",
+          "Memorize syntax without testing Arrays",
+          "Apply Arrays only on desktop devices",
+          "Use Arrays correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Arrays correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Arrays and check your understanding. Apply Arrays to a small, concrete problem and verify the result. stack.push('edit'); stack.pop(); // undo",
+      "xp": 20,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 42,
+      "title": "linked lists checkpoint",
+      "type": "quiz",
+      "topic": "linked lists",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply linked lists within Data Structures.",
+      "explanation": "Confirm you understand linked lists before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the linked lists example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about linked lists is true?",
+        "options": [
+          "Ignore linked lists and guess the output",
+          "linked lists: Organized ways to store data for fast access and manipulation",
+          "Memorize syntax without testing linked lists",
+          "Apply linked lists only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "linked lists: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on linked lists; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand linked lists before moving on. stack.push('edit'); stack.pop(); // undo",
+      "xp": 22,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 43,
+      "title": "Meet stacks",
+      "type": "video",
+      "topic": "stacks",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply stacks within Data Structures.",
+      "explanation": "Watch the focused concept lesson to build the mental model of stacks. Organized ways to store data for fast access and manipulation.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the stacks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of stacks?",
+        "options": [
+          "stacks: Organized ways to store data for fast access and manipulation",
+          "Ignore stacks and guess the output",
+          "Memorize syntax without testing stacks",
+          "Apply stacks only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "stacks: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on stacks; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of stacks. Organized ways to store data for fast access and manipulation. stack.push('edit'); stack.pop(); // undo",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 44,
+      "title": "See queues work",
+      "type": "simulation",
+      "topic": "queues",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply queues within Data Structures.",
+      "explanation": "Interact with the visual simulation to observe queues step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the queues example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust queues?",
+        "options": [
+          "Ignore queues and guess the output",
+          "Memorize syntax without testing queues",
+          "Use queues correctly and verify the result",
+          "Apply queues only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use queues correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on queues; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe queues step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. stack.push('edit'); stack.pop(); // undo",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 45,
+      "title": "Your first trees example",
+      "type": "live example",
+      "topic": "trees",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply trees within Data Structures.",
+      "explanation": "Run and edit a real example of trees in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the trees example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the trees example produce?",
+        "options": [
+          "Use trees correctly and verify the result",
+          "Ignore trees and guess the output",
+          "Memorize syntax without testing trees",
+          "Apply trees only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use trees correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on trees; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of trees in the live playground. stack.push('edit'); stack.pop(); // undo",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 46,
+      "title": "graphs in the real world",
+      "type": "real world",
+      "topic": "graphs",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply graphs within Data Structures.",
+      "explanation": "Connect graphs to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on graphs?",
+        "options": [
+          "Ignore graphs and guess the output",
+          "Memorize syntax without testing graphs",
+          "Use graphs correctly and verify the result",
+          "Apply graphs only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use graphs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on graphs; look at the key idea example and the simulation.",
+      "solution": "Connect graphs to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks. stack.push('edit'); stack.pop(); // undo",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 47,
+      "title": "Spot the heaps mistake",
+      "type": "bug hunt",
+      "topic": "heaps",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply heaps within Data Structures.",
+      "explanation": "Find and fix a classic mistake developers make with heaps. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the heaps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles heaps?",
+        "options": [
+          "Use heaps correctly and verify the result",
+          "Ignore heaps and guess the output",
+          "Memorize syntax without testing heaps",
+          "Apply heaps only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use heaps correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on heaps; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with heaps. Classic pitfall: Ignoring worst-case complexity. stack.push('edit'); stack.pop(); // undo",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 48,
+      "title": "Practice: hash tables",
+      "type": "practice",
+      "topic": "hash tables",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply hash tables within Data Structures.",
+      "explanation": "Solve a hands-on task using hash tables and check your understanding. Apply hash tables to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the hash tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the hash tables task?",
+        "options": [
+          "Ignore hash tables and guess the output",
+          "Memorize syntax without testing hash tables",
+          "Use hash tables correctly and verify the result",
+          "Apply hash tables only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use hash tables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on hash tables; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using hash tables and check your understanding. Apply hash tables to a small, concrete problem and verify the result. stack.push('edit'); stack.pop(); // undo",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 49,
+      "title": "Arrays checkpoint",
+      "type": "quiz",
+      "topic": "Arrays",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays within Data Structures.",
+      "explanation": "Confirm you understand Arrays before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Arrays?",
+        "options": [
+          "Arrays: Organized ways to store data for fast access and manipulation",
+          "Ignore Arrays and guess the output",
+          "Memorize syntax without testing Arrays",
+          "Apply Arrays only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Arrays: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Arrays before moving on. stack.push('edit'); stack.pop(); // undo",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 50,
+      "title": "Meet linked lists",
+      "type": "video",
+      "topic": "linked lists",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply linked lists within Data Structures.",
+      "explanation": "Watch the focused concept lesson to build the mental model of linked lists. Organized ways to store data for fast access and manipulation.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the linked lists example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use linked lists?",
+        "options": [
+          "Ignore linked lists and guess the output",
+          "Memorize syntax without testing linked lists",
+          "Apply linked lists only on desktop devices",
+          "linked lists: Organized ways to store data for fast access and manipulation"
+        ],
+        "answer": 3,
+        "why": "linked lists: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on linked lists; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of linked lists. Organized ways to store data for fast access and manipulation. stack.push('edit'); stack.pop(); // undo",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 51,
+      "title": "See stacks work",
+      "type": "simulation",
+      "topic": "stacks",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply stacks within Data Structures.",
+      "explanation": "Interact with the visual simulation to observe stacks step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the stacks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the stacks simulation demonstrate?",
+        "options": [
+          "Ignore stacks and guess the output",
+          "Use stacks correctly and verify the result",
+          "Memorize syntax without testing stacks",
+          "Apply stacks only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use stacks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on stacks; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe stacks step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. stack.push('edit'); stack.pop(); // undo",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 52,
+      "title": "Your first queues example",
+      "type": "live example",
+      "topic": "queues",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply queues within Data Structures.",
+      "explanation": "Run and edit a real example of queues in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the queues example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements queues?",
+        "options": [
+          "Ignore queues and guess the output",
+          "Memorize syntax without testing queues",
+          "Apply queues only on desktop devices",
+          "Use queues correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use queues correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on queues; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of queues in the live playground. stack.push('edit'); stack.pop(); // undo",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 53,
+      "title": "trees in the real world",
+      "type": "real world",
+      "topic": "trees",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply trees within Data Structures.",
+      "explanation": "Connect trees to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the trees example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does trees solve in production?",
+        "options": [
+          "Ignore trees and guess the output",
+          "Use trees correctly and verify the result",
+          "Memorize syntax without testing trees",
+          "Apply trees only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use trees correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on trees; look at the key idea example and the simulation.",
+      "solution": "Connect trees to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks. stack.push('edit'); stack.pop(); // undo",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 54,
+      "title": "Spot the graphs mistake",
+      "type": "bug hunt",
+      "topic": "graphs",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply graphs within Data Structures.",
+      "explanation": "Find and fix a classic mistake developers make with graphs. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the graphs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the graphs example?",
+        "options": [
+          "Ignore graphs and guess the output",
+          "Memorize syntax without testing graphs",
+          "Apply graphs only on desktop devices",
+          "Use graphs correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use graphs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on graphs; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with graphs. Classic pitfall: Off-by-one errors in loops and indices. stack.push('edit'); stack.pop(); // undo",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 55,
+      "title": "Practice: heaps",
+      "type": "practice",
+      "topic": "heaps",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply heaps within Data Structures.",
+      "explanation": "Solve a hands-on task using heaps and check your understanding. Apply heaps to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the heaps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for heaps?",
+        "options": [
+          "Ignore heaps and guess the output",
+          "Use heaps correctly and verify the result",
+          "Memorize syntax without testing heaps",
+          "Apply heaps only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use heaps correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on heaps; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using heaps and check your understanding. Apply heaps to a small, concrete problem and verify the result. stack.push('edit'); stack.pop(); // undo",
+      "xp": 20,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 56,
+      "title": "hash tables checkpoint",
+      "type": "quiz",
+      "topic": "hash tables",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply hash tables within Data Structures.",
+      "explanation": "Confirm you understand hash tables before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the hash tables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes hash tables?",
+        "options": [
+          "Ignore hash tables and guess the output",
+          "Memorize syntax without testing hash tables",
+          "Apply hash tables only on desktop devices",
+          "hash tables: Organized ways to store data for fast access and manipulation"
+        ],
+        "answer": 3,
+        "why": "hash tables: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on hash tables; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand hash tables before moving on. stack.push('edit'); stack.pop(); // undo",
+      "xp": 22,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 57,
+      "title": "Meet Arrays",
+      "type": "video",
+      "topic": "Arrays",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Arrays within Data Structures.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Arrays. Organized ways to store data for fast access and manipulation.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the Arrays example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Arrays?",
+        "options": [
+          "Ignore Arrays and guess the output",
+          "Memorize syntax without testing Arrays",
+          "Arrays: Organized ways to store data for fast access and manipulation",
+          "Apply Arrays only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Arrays: Organized ways to store data for fast access and manipulation"
+      },
+      "hint": "Re-read the lesson on Arrays; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Arrays. Organized ways to store data for fast access and manipulation. stack.push('edit'); stack.pop(); // undo",
+      "xp": 10,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 58,
+      "title": "See linked lists work",
+      "type": "simulation",
+      "topic": "linked lists",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply linked lists within Data Structures.",
+      "explanation": "Interact with the visual simulation to observe linked lists step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the linked lists example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using linked lists?",
+        "options": [
+          "Use linked lists correctly and verify the result",
+          "Ignore linked lists and guess the output",
+          "Memorize syntax without testing linked lists",
+          "Apply linked lists only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use linked lists correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on linked lists; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe linked lists step by step. Open the Algorithm & sorting bar visualizer below and observe the behavior. stack.push('edit'); stack.pop(); // undo",
+      "xp": 12,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 59,
+      "title": "Your first stacks example",
+      "type": "live example",
+      "topic": "stacks",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply stacks within Data Structures.",
+      "explanation": "Run and edit a real example of stacks in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the stacks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the stacks result?",
+        "options": [
+          "Ignore stacks and guess the output",
+          "Memorize syntax without testing stacks",
+          "Use stacks correctly and verify the result",
+          "Apply stacks only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use stacks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on stacks; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of stacks in the live playground. stack.push('edit'); stack.pop(); // undo",
+      "xp": 14,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 60,
+      "title": "queues in the real world",
+      "type": "real world",
+      "topic": "queues",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply queues within Data Structures.",
+      "explanation": "Connect queues to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks.",
+      "example": {
+        "lang": "text",
+        "code": "stack.push('edit'); stack.pop(); // undo"
+      },
+      "task": "Try the queues example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is queues commonly used?",
+        "options": [
+          "Use queues correctly and verify the result",
+          "Ignore queues and guess the output",
+          "Memorize syntax without testing queues",
+          "Apply queues only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use queues correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on queues; look at the key idea example and the simulation.",
+      "solution": "Connect queues to how real engineering teams use it in production. Autocomplete uses tries, feeds use graphs, and undo stacks use stacks. stack.push('edit'); stack.pop(); // undo",
+      "xp": 16,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of heaps?",
+      "options": [
+        "Ignore heaps and guess the output",
+        "Memorize syntax without testing heaps",
+        "heaps: Organized ways to store data for fast access and manipulation",
+        "Apply heaps only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "heaps: Organized ways to store data for fast access and manipulation"
+    },
+    {
+      "question": "Which best describes graphs?",
+      "options": [
+        "Ignore graphs and guess the output",
+        "graphs: Organized ways to store data for fast access and manipulation",
+        "Memorize syntax without testing graphs",
+        "Apply graphs only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "graphs: Organized ways to store data for fast access and manipulation"
+    },
+    {
+      "question": "Which statement about trees is true?",
+      "options": [
+        "trees: Organized ways to store data for fast access and manipulation",
+        "Ignore trees and guess the output",
+        "Memorize syntax without testing trees",
+        "Apply trees only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "trees: Organized ways to store data for fast access and manipulation"
+    },
+    {
+      "question": "What is a key property of queues?",
+      "options": [
+        "Ignore queues and guess the output",
+        "Memorize syntax without testing queues",
+        "Apply queues only on desktop devices",
+        "queues: Organized ways to store data for fast access and manipulation"
+      ],
+      "answer": 3,
+      "why": "queues: Organized ways to store data for fast access and manipulation"
+    },
+    {
+      "question": "Which best describes stacks?",
+      "options": [
+        "Ignore stacks and guess the output",
+        "Memorize syntax without testing stacks",
+        "stacks: Organized ways to store data for fast access and manipulation",
+        "Apply stacks only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "stacks: Organized ways to store data for fast access and manipulation"
+    },
+    {
+      "question": "Which statement about linked lists is true?",
+      "options": [
+        "Ignore linked lists and guess the output",
+        "linked lists: Organized ways to store data for fast access and manipulation",
+        "Memorize syntax without testing linked lists",
+        "Apply linked lists only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "linked lists: Organized ways to store data for fast access and manipulation"
+    },
+    {
+      "question": "What is a key property of Arrays?",
+      "options": [
+        "Arrays: Organized ways to store data for fast access and manipulation",
+        "Ignore Arrays and guess the output",
+        "Memorize syntax without testing Arrays",
+        "Apply Arrays only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Arrays: Organized ways to store data for fast access and manipulation"
+    },
+    {
+      "question": "Which best describes hash tables?",
+      "options": [
+        "Ignore hash tables and guess the output",
+        "Memorize syntax without testing hash tables",
+        "Apply hash tables only on desktop devices",
+        "hash tables: Organized ways to store data for fast access and manipulation"
+      ],
+      "answer": 3,
+      "why": "hash tables: Organized ways to store data for fast access and manipulation"
+    }
+  ]
+}

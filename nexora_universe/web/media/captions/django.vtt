@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 73, Django. Batteries-included Python web framework with ORM and admin.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Content platforms and internal tools ship fast with Django's admin and ORM.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Models, views, templates, ORM, auth, admin, Views and URLs.
+
+00:00:15.000 --> 00:00:20.000
+Here is Django in action. User.objects.filter(is_active=True).count()
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete Django, install the next concept: nexora install flask

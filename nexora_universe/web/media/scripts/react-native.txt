@@ -1,0 +1,5 @@
+Concept 82, React Native. Build native mobile apps using React and JavaScript.
+Why it matters: Teams share React skills and components across web and mobile.
+You'll learn: Components, navigation, native basics, Core components, Native modules, State, Performance.
+Here is React Native in action. <View><Text>Hello native</Text></View>
+Responsive device & touch preview. After you complete React Native, install the next concept: nexora install compilers

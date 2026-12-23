@@ -1,0 +1,446 @@
+{
+  "id": "nginx",
+  "seq": 87,
+  "phase": 4,
+  "name": "Nginx / Web Servers",
+  "category": "DevOps",
+  "priority": "P3",
+  "plannedLevels": 10,
+  "nextId": "cloud",
+  "nextName": "Cloud Fundamentals",
+  "summary": "Fast web server and reverse proxy handling traffic and TLS.",
+  "whyItMatters": "Nginx sits in front of apps to serve static files and balance load.",
+  "tagline": "Fast web server and reverse proxy handling traffic and TLS.",
+  "topics": [
+    "Reverse proxy",
+    "static serving",
+    "config basics",
+    "Load balancing",
+    "TLS",
+    "Caching",
+    "Config"
+  ],
+  "objectives": [
+    "Understand Reverse proxy",
+    "Understand static serving",
+    "Understand config basics",
+    "Understand Load balancing",
+    "Understand TLS",
+    "Understand Caching"
+  ],
+  "prerequisites": [
+    "Kubernetes basics"
+  ],
+  "codeExample": "location / { proxy_pass http://app:3000; }",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/nginx.mp4",
+    "poster": "./media/posters/nginx.png",
+    "captions": "./media/captions/nginx.vtt",
+    "scriptFile": "./media/scripts/nginx.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #87  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Nginx / Web Servers",
+        "body": "Fast web server and reverse proxy handling traffic and TLS.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Nginx / Web Servers",
+        "body": "Nginx sits in front of apps to serve static files and balance load.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Reverse proxy",
+          "static serving",
+          "config basics",
+          "Load balancing",
+          "TLS",
+          "Caching",
+          "Config"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Nginx / Web Servers in action",
+        "body": "location / { proxy_pass http://app:3000; }",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete Nginx / Web Servers, install the next concept:",
+        "foot": "nexora install cloud"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 87, Nginx / Web Servers. Fast web server and reverse proxy handling traffic and TLS."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Nginx sits in front of apps to serve static files and balance load."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Reverse proxy, static serving, config basics, Load balancing, TLS, Caching, Config."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Nginx / Web Servers in action. location / { proxy_pass http://app:3000; }"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete Nginx / Web Servers, install the next concept: nexora install cloud"
+      }
+    ],
+    "script": "Concept 87, Nginx / Web Servers. Fast web server and reverse proxy handling traffic and TLS.\nWhy it matters: Nginx sits in front of apps to serve static files and balance load.\nYou'll learn: Reverse proxy, static serving, config basics, Load balancing, TLS, Caching, Config.\nHere is Nginx / Web Servers in action. location / { proxy_pass http://app:3000; }\nLive web request: Browser → DNS → Server. After you complete Nginx / Web Servers, install the next concept: nexora install cloud"
+  },
+  "research": [
+    {
+      "title": "Docker Documentation",
+      "url": "https://docs.docker.com/",
+      "note": "Canonical reference for Nginx / Web Servers"
+    },
+    {
+      "title": "GitHub Actions Docs",
+      "url": "https://docs.github.com/en/actions",
+      "note": "Canonical reference for Nginx / Web Servers"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Reverse proxy",
+      "type": "video",
+      "topic": "Reverse proxy",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Reverse proxy within Nginx / Web Servers.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Reverse proxy. Fast web server and reverse proxy handling traffic and TLS.",
+      "example": {
+        "lang": "text",
+        "code": "location / { proxy_pass http://app:3000; }"
+      },
+      "task": "Try the Reverse proxy example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Reverse proxy?",
+        "options": [
+          "Reverse proxy: Fast web server and reverse proxy handling traffic and TLS",
+          "Ignore Reverse proxy and guess the output",
+          "Memorize syntax without testing Reverse proxy",
+          "Apply Reverse proxy only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Reverse proxy: Fast web server and reverse proxy handling traffic and TLS"
+      },
+      "hint": "Re-read the lesson on Reverse proxy; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Reverse proxy. Fast web server and reverse proxy handling traffic and TLS. location / { proxy_pass http://app:3000; }",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 2,
+      "title": "See static serving work",
+      "type": "simulation",
+      "topic": "static serving",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply static serving within Nginx / Web Servers.",
+      "explanation": "Interact with the visual simulation to observe static serving step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "location / { proxy_pass http://app:3000; }"
+      },
+      "task": "Try the static serving example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust static serving?",
+        "options": [
+          "Ignore static serving and guess the output",
+          "Memorize syntax without testing static serving",
+          "Use static serving correctly and verify the result",
+          "Apply static serving only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use static serving correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on static serving; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe static serving step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. location / { proxy_pass http://app:3000; }",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 3,
+      "title": "Your first config basics example",
+      "type": "live example",
+      "topic": "config basics",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply config basics within Nginx / Web Servers.",
+      "explanation": "Run and edit a real example of config basics in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "location / { proxy_pass http://app:3000; }"
+      },
+      "task": "Try the config basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the config basics example produce?",
+        "options": [
+          "Use config basics correctly and verify the result",
+          "Ignore config basics and guess the output",
+          "Memorize syntax without testing config basics",
+          "Apply config basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use config basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on config basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of config basics in the live playground. location / { proxy_pass http://app:3000; }",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 4,
+      "title": "Load balancing in the real world",
+      "type": "real world",
+      "topic": "Load balancing",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Load balancing within Nginx / Web Servers.",
+      "explanation": "Connect Load balancing to how real engineering teams use it in production. Nginx sits in front of apps to serve static files and balance load.",
+      "example": {
+        "lang": "text",
+        "code": "location / { proxy_pass http://app:3000; }"
+      },
+      "task": "Try the Load balancing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Load balancing?",
+        "options": [
+          "Ignore Load balancing and guess the output",
+          "Memorize syntax without testing Load balancing",
+          "Use Load balancing correctly and verify the result",
+          "Apply Load balancing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Load balancing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Load balancing; look at the key idea example and the simulation.",
+      "solution": "Connect Load balancing to how real engineering teams use it in production. Nginx sits in front of apps to serve static files and balance load. location / { proxy_pass http://app:3000; }",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 5,
+      "title": "Spot the TLS mistake",
+      "type": "bug hunt",
+      "topic": "TLS",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply TLS within Nginx / Web Servers.",
+      "explanation": "Find and fix a classic mistake developers make with TLS. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "text",
+        "code": "location / { proxy_pass http://app:3000; }"
+      },
+      "task": "Try the TLS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles TLS?",
+        "options": [
+          "Use TLS correctly and verify the result",
+          "Ignore TLS and guess the output",
+          "Memorize syntax without testing TLS",
+          "Apply TLS only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use TLS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TLS; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with TLS. Classic pitfall: Not pinning dependency versions. location / { proxy_pass http://app:3000; }",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Caching",
+      "type": "practice",
+      "topic": "Caching",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Caching within Nginx / Web Servers.",
+      "explanation": "Solve a hands-on task using Caching and check your understanding. Apply Caching to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "location / { proxy_pass http://app:3000; }"
+      },
+      "task": "Try the Caching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Caching task?",
+        "options": [
+          "Ignore Caching and guess the output",
+          "Memorize syntax without testing Caching",
+          "Use Caching correctly and verify the result",
+          "Apply Caching only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Caching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Caching; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Caching and check your understanding. Apply Caching to a small, concrete problem and verify the result. location / { proxy_pass http://app:3000; }",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 7,
+      "title": "Config checkpoint",
+      "type": "quiz",
+      "topic": "Config",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Config within Nginx / Web Servers.",
+      "explanation": "Confirm you understand Config before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "location / { proxy_pass http://app:3000; }"
+      },
+      "task": "Try the Config example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Config?",
+        "options": [
+          "Config: Fast web server and reverse proxy handling traffic and TLS",
+          "Ignore Config and guess the output",
+          "Memorize syntax without testing Config",
+          "Apply Config only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Config: Fast web server and reverse proxy handling traffic and TLS"
+      },
+      "hint": "Re-read the lesson on Config; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Config before moving on. location / { proxy_pass http://app:3000; }",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 8,
+      "title": "Meet Reverse proxy",
+      "type": "video",
+      "topic": "Reverse proxy",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Reverse proxy within Nginx / Web Servers.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Reverse proxy. Fast web server and reverse proxy handling traffic and TLS.",
+      "example": {
+        "lang": "text",
+        "code": "location / { proxy_pass http://app:3000; }"
+      },
+      "task": "Try the Reverse proxy example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Reverse proxy?",
+        "options": [
+          "Ignore Reverse proxy and guess the output",
+          "Memorize syntax without testing Reverse proxy",
+          "Apply Reverse proxy only on desktop devices",
+          "Reverse proxy: Fast web server and reverse proxy handling traffic and TLS"
+        ],
+        "answer": 3,
+        "why": "Reverse proxy: Fast web server and reverse proxy handling traffic and TLS"
+      },
+      "hint": "Re-read the lesson on Reverse proxy; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Reverse proxy. Fast web server and reverse proxy handling traffic and TLS. location / { proxy_pass http://app:3000; }",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 9,
+      "title": "See static serving work",
+      "type": "simulation",
+      "topic": "static serving",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply static serving within Nginx / Web Servers.",
+      "explanation": "Interact with the visual simulation to observe static serving step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "location / { proxy_pass http://app:3000; }"
+      },
+      "task": "Try the static serving example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the static serving simulation demonstrate?",
+        "options": [
+          "Ignore static serving and guess the output",
+          "Use static serving correctly and verify the result",
+          "Memorize syntax without testing static serving",
+          "Apply static serving only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use static serving correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on static serving; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe static serving step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. location / { proxy_pass http://app:3000; }",
+      "xp": 12,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 10,
+      "title": "Your first config basics example",
+      "type": "live example",
+      "topic": "config basics",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply config basics within Nginx / Web Servers.",
+      "explanation": "Run and edit a real example of config basics in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "location / { proxy_pass http://app:3000; }"
+      },
+      "task": "Try the config basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements config basics?",
+        "options": [
+          "Ignore config basics and guess the output",
+          "Memorize syntax without testing config basics",
+          "Apply config basics only on desktop devices",
+          "Use config basics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use config basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on config basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of config basics in the live playground. location / { proxy_pass http://app:3000; }",
+      "xp": 14,
+      "commonMistake": "Building different images for dev and prod"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Config?",
+      "options": [
+        "Config: Fast web server and reverse proxy handling traffic and TLS",
+        "Ignore Config and guess the output",
+        "Memorize syntax without testing Config",
+        "Apply Config only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Config: Fast web server and reverse proxy handling traffic and TLS"
+    }
+  ]
+}

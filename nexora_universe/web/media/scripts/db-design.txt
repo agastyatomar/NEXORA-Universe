@@ -1,0 +1,5 @@
+Concept 17, Database Design. Structuring tables, keys, and relationships so data stays consistent.
+Why it matters: A well-designed schema prevents duplicate customers and broken orders.
+You'll learn: ERD, normalization, keys, relationships, Entities, Primary keys, Foreign keys.
+Here is Database Design in action. users(id PK) ──< orders(id PK, user_id FK)
+Live SQL query runner (toy database). After you complete Database Design, install the next concept: nexora install mysql

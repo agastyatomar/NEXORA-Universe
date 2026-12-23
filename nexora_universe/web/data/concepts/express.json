@@ -1,0 +1,1076 @@
+{
+  "id": "express",
+  "seq": 21,
+  "phase": 2,
+  "name": "Express.js",
+  "category": "Backend",
+  "priority": "P1",
+  "plannedLevels": 30,
+  "nextId": "http-apis",
+  "nextName": "HTTP & APIs",
+  "summary": "Minimal Node.js framework for routing, middleware, and REST APIs.",
+  "whyItMatters": "Most Node REST services start with Express routes and middleware chains.",
+  "tagline": "Minimal Node.js framework for routing, middleware, and REST APIs.",
+  "topics": [
+    "Routing",
+    "middleware",
+    "REST APIs",
+    "auth basics",
+    "errors",
+    "Request/response",
+    "REST endpoints",
+    "Error handling",
+    "Static files"
+  ],
+  "objectives": [
+    "Understand Routing",
+    "Understand middleware",
+    "Understand REST APIs",
+    "Understand auth basics",
+    "Understand errors",
+    "Understand Request/response"
+  ],
+  "prerequisites": [
+    "Node.js"
+  ],
+  "codeExample": "app.get('/api/levels', (req, res) => res.json(levels));",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/express.mp4",
+    "poster": "./media/posters/express.png",
+    "captions": "./media/captions/express.vtt",
+    "scriptFile": "./media/scripts/express.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #21  ·  PHASE 2 · INTERMEDIATE",
+        "title": "Express.js",
+        "body": "Minimal Node.js framework for routing, middleware, and REST APIs.",
+        "foot": "30 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Express.js",
+        "body": "Most Node REST services start with Express routes and middleware chains.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Routing",
+          "middleware",
+          "REST APIs",
+          "auth basics",
+          "errors",
+          "Request/response",
+          "REST endpoints"
+        ],
+        "foot": "Study one concept at a time · 30 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Express.js in action",
+        "body": "app.get('/api/levels', (req, res) => res.json(levels));",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete Express.js, install the next concept:",
+        "foot": "nexora install http-apis"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 21, Express.js. Minimal Node.js framework for routing, middleware, and REST APIs."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Most Node REST services start with Express routes and middleware chains."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Routing, middleware, REST APIs, auth basics, errors, Request/response, REST endpoints."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Express.js in action. app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete Express.js, install the next concept: nexora install http-apis"
+      }
+    ],
+    "script": "Concept 21, Express.js. Minimal Node.js framework for routing, middleware, and REST APIs.\nWhy it matters: Most Node REST services start with Express routes and middleware chains.\nYou'll learn: Routing, middleware, REST APIs, auth basics, errors, Request/response, REST endpoints.\nHere is Express.js in action. app.get('/api/levels', (req, res) => res.json(levels));\nLive web request: Browser → DNS → Server. After you complete Express.js, install the next concept: nexora install http-apis"
+  },
+  "research": [
+    {
+      "title": "Express Guide",
+      "url": "https://expressjs.com/en/guide/routing.html",
+      "note": "Canonical reference for Express.js"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Routing",
+      "type": "video",
+      "topic": "Routing",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Routing within Express.js.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Routing. Minimal Node.js framework for routing, middleware, and REST APIs.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Routing?",
+        "options": [
+          "Ignore Routing and guess the output",
+          "Memorize syntax without testing Routing",
+          "Routing: Minimal Node",
+          "Apply Routing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Routing: Minimal Node"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Routing. Minimal Node.js framework for routing, middleware, and REST APIs. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See middleware work",
+      "type": "simulation",
+      "topic": "middleware",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply middleware within Express.js.",
+      "explanation": "Interact with the visual simulation to observe middleware step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the middleware example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust middleware?",
+        "options": [
+          "Use middleware correctly and verify the result",
+          "Ignore middleware and guess the output",
+          "Memorize syntax without testing middleware",
+          "Apply middleware only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use middleware correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on middleware; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe middleware step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first REST APIs example",
+      "type": "live example",
+      "topic": "REST APIs",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply REST APIs within Express.js.",
+      "explanation": "Run and edit a real example of REST APIs in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the REST APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the REST APIs example produce?",
+        "options": [
+          "Ignore REST APIs and guess the output",
+          "Memorize syntax without testing REST APIs",
+          "Use REST APIs correctly and verify the result",
+          "Apply REST APIs only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use REST APIs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on REST APIs; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of REST APIs in the live playground. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "auth basics in the real world",
+      "type": "real world",
+      "topic": "auth basics",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply auth basics within Express.js.",
+      "explanation": "Connect auth basics to how real engineering teams use it in production. Most Node REST services start with Express routes and middleware chains.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the auth basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on auth basics?",
+        "options": [
+          "Use auth basics correctly and verify the result",
+          "Ignore auth basics and guess the output",
+          "Memorize syntax without testing auth basics",
+          "Apply auth basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use auth basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on auth basics; look at the key idea example and the simulation.",
+      "solution": "Connect auth basics to how real engineering teams use it in production. Most Node REST services start with Express routes and middleware chains. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the errors mistake",
+      "type": "bug hunt",
+      "topic": "errors",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply errors within Express.js.",
+      "explanation": "Find and fix a classic mistake developers make with errors. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the errors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles errors?",
+        "options": [
+          "Ignore errors and guess the output",
+          "Memorize syntax without testing errors",
+          "Use errors correctly and verify the result",
+          "Apply errors only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use errors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on errors; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with errors. Classic pitfall: Forgetting to handle errors and timeouts. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Request/response",
+      "type": "practice",
+      "topic": "Request/response",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Request/response within Express.js.",
+      "explanation": "Solve a hands-on task using Request/response and check your understanding. Apply Request/response to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Request/response example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Request/response task?",
+        "options": [
+          "Use Request/response correctly and verify the result",
+          "Ignore Request/response and guess the output",
+          "Memorize syntax without testing Request/response",
+          "Apply Request/response only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Request/response correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Request/response; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Request/response and check your understanding. Apply Request/response to a small, concrete problem and verify the result. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "REST endpoints checkpoint",
+      "type": "quiz",
+      "topic": "REST endpoints",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply REST endpoints within Express.js.",
+      "explanation": "Confirm you understand REST endpoints before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the REST endpoints example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of REST endpoints?",
+        "options": [
+          "Ignore REST endpoints and guess the output",
+          "Memorize syntax without testing REST endpoints",
+          "REST endpoints: Minimal Node",
+          "Apply REST endpoints only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "REST endpoints: Minimal Node"
+      },
+      "hint": "Re-read the lesson on REST endpoints; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand REST endpoints before moving on. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Error handling",
+      "type": "video",
+      "topic": "Error handling",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Error handling within Express.js.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Error handling. Minimal Node.js framework for routing, middleware, and REST APIs.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Error handling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Error handling?",
+        "options": [
+          "Ignore Error handling and guess the output",
+          "Error handling: Minimal Node",
+          "Memorize syntax without testing Error handling",
+          "Apply Error handling only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Error handling: Minimal Node"
+      },
+      "hint": "Re-read the lesson on Error handling; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Error handling. Minimal Node.js framework for routing, middleware, and REST APIs. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See Static files work",
+      "type": "simulation",
+      "topic": "Static files",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Static files within Express.js.",
+      "explanation": "Interact with the visual simulation to observe Static files step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Static files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Static files simulation demonstrate?",
+        "options": [
+          "Ignore Static files and guess the output",
+          "Memorize syntax without testing Static files",
+          "Apply Static files only on desktop devices",
+          "Use Static files correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Static files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Static files; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Static files step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first Routing example",
+      "type": "live example",
+      "topic": "Routing",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Routing within Express.js.",
+      "explanation": "Run and edit a real example of Routing in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Routing?",
+        "options": [
+          "Ignore Routing and guess the output",
+          "Use Routing correctly and verify the result",
+          "Memorize syntax without testing Routing",
+          "Apply Routing only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Routing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Routing in the live playground. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "middleware in the real world",
+      "type": "real world",
+      "topic": "middleware",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply middleware within Express.js.",
+      "explanation": "Connect middleware to how real engineering teams use it in production. Most Node REST services start with Express routes and middleware chains.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the middleware example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does middleware solve in production?",
+        "options": [
+          "Ignore middleware and guess the output",
+          "Memorize syntax without testing middleware",
+          "Apply middleware only on desktop devices",
+          "Use middleware correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use middleware correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on middleware; look at the key idea example and the simulation.",
+      "solution": "Connect middleware to how real engineering teams use it in production. Most Node REST services start with Express routes and middleware chains. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the REST APIs mistake",
+      "type": "bug hunt",
+      "topic": "REST APIs",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply REST APIs within Express.js.",
+      "explanation": "Find and fix a classic mistake developers make with REST APIs. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the REST APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the REST APIs example?",
+        "options": [
+          "Ignore REST APIs and guess the output",
+          "Use REST APIs correctly and verify the result",
+          "Memorize syntax without testing REST APIs",
+          "Apply REST APIs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use REST APIs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on REST APIs; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with REST APIs. Classic pitfall: Trusting client input without validation. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: auth basics",
+      "type": "practice",
+      "topic": "auth basics",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply auth basics within Express.js.",
+      "explanation": "Solve a hands-on task using auth basics and check your understanding. Apply auth basics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the auth basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for auth basics?",
+        "options": [
+          "Ignore auth basics and guess the output",
+          "Memorize syntax without testing auth basics",
+          "Apply auth basics only on desktop devices",
+          "Use auth basics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use auth basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on auth basics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using auth basics and check your understanding. Apply auth basics to a small, concrete problem and verify the result. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "errors checkpoint",
+      "type": "quiz",
+      "topic": "errors",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply errors within Express.js.",
+      "explanation": "Confirm you understand errors before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the errors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes errors?",
+        "options": [
+          "Ignore errors and guess the output",
+          "errors: Minimal Node",
+          "Memorize syntax without testing errors",
+          "Apply errors only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "errors: Minimal Node"
+      },
+      "hint": "Re-read the lesson on errors; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand errors before moving on. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Request/response",
+      "type": "video",
+      "topic": "Request/response",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Request/response within Express.js.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Request/response. Minimal Node.js framework for routing, middleware, and REST APIs.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Request/response example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Request/response?",
+        "options": [
+          "Request/response: Minimal Node",
+          "Ignore Request/response and guess the output",
+          "Memorize syntax without testing Request/response",
+          "Apply Request/response only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Request/response: Minimal Node"
+      },
+      "hint": "Re-read the lesson on Request/response; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Request/response. Minimal Node.js framework for routing, middleware, and REST APIs. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See REST endpoints work",
+      "type": "simulation",
+      "topic": "REST endpoints",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply REST endpoints within Express.js.",
+      "explanation": "Interact with the visual simulation to observe REST endpoints step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the REST endpoints example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using REST endpoints?",
+        "options": [
+          "Ignore REST endpoints and guess the output",
+          "Memorize syntax without testing REST endpoints",
+          "Use REST endpoints correctly and verify the result",
+          "Apply REST endpoints only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use REST endpoints correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on REST endpoints; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe REST endpoints step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first Error handling example",
+      "type": "live example",
+      "topic": "Error handling",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Error handling within Express.js.",
+      "explanation": "Run and edit a real example of Error handling in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Error handling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Error handling result?",
+        "options": [
+          "Use Error handling correctly and verify the result",
+          "Ignore Error handling and guess the output",
+          "Memorize syntax without testing Error handling",
+          "Apply Error handling only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Error handling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Error handling; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Error handling in the live playground. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "Static files in the real world",
+      "type": "real world",
+      "topic": "Static files",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Static files within Express.js.",
+      "explanation": "Connect Static files to how real engineering teams use it in production. Most Node REST services start with Express routes and middleware chains.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Static files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Static files commonly used?",
+        "options": [
+          "Ignore Static files and guess the output",
+          "Memorize syntax without testing Static files",
+          "Use Static files correctly and verify the result",
+          "Apply Static files only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Static files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Static files; look at the key idea example and the simulation.",
+      "solution": "Connect Static files to how real engineering teams use it in production. Most Node REST services start with Express routes and middleware chains. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Routing mistake",
+      "type": "bug hunt",
+      "topic": "Routing",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Routing within Express.js.",
+      "explanation": "Find and fix a classic mistake developers make with Routing. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Routing mistake?",
+        "options": [
+          "Use Routing correctly and verify the result",
+          "Ignore Routing and guess the output",
+          "Memorize syntax without testing Routing",
+          "Apply Routing only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Routing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Routing. Classic pitfall: Blocking the event loop with heavy synchronous work. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: middleware",
+      "type": "practice",
+      "topic": "middleware",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply middleware within Express.js.",
+      "explanation": "Solve a hands-on task using middleware and check your understanding. Apply middleware to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the middleware example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your middleware solution?",
+        "options": [
+          "Ignore middleware and guess the output",
+          "Memorize syntax without testing middleware",
+          "Use middleware correctly and verify the result",
+          "Apply middleware only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use middleware correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on middleware; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using middleware and check your understanding. Apply middleware to a small, concrete problem and verify the result. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 21,
+      "title": "REST APIs checkpoint",
+      "type": "quiz",
+      "topic": "REST APIs",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply REST APIs within Express.js.",
+      "explanation": "Confirm you understand REST APIs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the REST APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about REST APIs is true?",
+        "options": [
+          "REST APIs: Minimal Node",
+          "Ignore REST APIs and guess the output",
+          "Memorize syntax without testing REST APIs",
+          "Apply REST APIs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "REST APIs: Minimal Node"
+      },
+      "hint": "Re-read the lesson on REST APIs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand REST APIs before moving on. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 22,
+      "title": "Meet auth basics",
+      "type": "video",
+      "topic": "auth basics",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply auth basics within Express.js.",
+      "explanation": "Watch the focused concept lesson to build the mental model of auth basics. Minimal Node.js framework for routing, middleware, and REST APIs.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the auth basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of auth basics?",
+        "options": [
+          "Ignore auth basics and guess the output",
+          "Memorize syntax without testing auth basics",
+          "Apply auth basics only on desktop devices",
+          "auth basics: Minimal Node"
+        ],
+        "answer": 3,
+        "why": "auth basics: Minimal Node"
+      },
+      "hint": "Re-read the lesson on auth basics; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of auth basics. Minimal Node.js framework for routing, middleware, and REST APIs. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 23,
+      "title": "See errors work",
+      "type": "simulation",
+      "topic": "errors",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply errors within Express.js.",
+      "explanation": "Interact with the visual simulation to observe errors step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the errors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust errors?",
+        "options": [
+          "Ignore errors and guess the output",
+          "Use errors correctly and verify the result",
+          "Memorize syntax without testing errors",
+          "Apply errors only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use errors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on errors; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe errors step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 24,
+      "title": "Your first Request/response example",
+      "type": "live example",
+      "topic": "Request/response",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Request/response within Express.js.",
+      "explanation": "Run and edit a real example of Request/response in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Request/response example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Request/response example produce?",
+        "options": [
+          "Ignore Request/response and guess the output",
+          "Memorize syntax without testing Request/response",
+          "Apply Request/response only on desktop devices",
+          "Use Request/response correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Request/response correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Request/response; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Request/response in the live playground. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 25,
+      "title": "REST endpoints in the real world",
+      "type": "real world",
+      "topic": "REST endpoints",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply REST endpoints within Express.js.",
+      "explanation": "Connect REST endpoints to how real engineering teams use it in production. Most Node REST services start with Express routes and middleware chains.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the REST endpoints example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on REST endpoints?",
+        "options": [
+          "Ignore REST endpoints and guess the output",
+          "Use REST endpoints correctly and verify the result",
+          "Memorize syntax without testing REST endpoints",
+          "Apply REST endpoints only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use REST endpoints correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on REST endpoints; look at the key idea example and the simulation.",
+      "solution": "Connect REST endpoints to how real engineering teams use it in production. Most Node REST services start with Express routes and middleware chains. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 26,
+      "title": "Spot the Error handling mistake",
+      "type": "bug hunt",
+      "topic": "Error handling",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Error handling within Express.js.",
+      "explanation": "Find and fix a classic mistake developers make with Error handling. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Error handling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Error handling?",
+        "options": [
+          "Ignore Error handling and guess the output",
+          "Memorize syntax without testing Error handling",
+          "Apply Error handling only on desktop devices",
+          "Use Error handling correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Error handling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Error handling; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Error handling. Classic pitfall: Forgetting to handle errors and timeouts. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Static files",
+      "type": "practice",
+      "topic": "Static files",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Static files within Express.js.",
+      "explanation": "Solve a hands-on task using Static files and check your understanding. Apply Static files to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Static files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Static files task?",
+        "options": [
+          "Ignore Static files and guess the output",
+          "Use Static files correctly and verify the result",
+          "Memorize syntax without testing Static files",
+          "Apply Static files only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Static files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Static files; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Static files and check your understanding. Apply Static files to a small, concrete problem and verify the result. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 28,
+      "title": "Routing checkpoint",
+      "type": "quiz",
+      "topic": "Routing",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Routing within Express.js.",
+      "explanation": "Confirm you understand Routing before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the Routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Routing?",
+        "options": [
+          "Ignore Routing and guess the output",
+          "Memorize syntax without testing Routing",
+          "Apply Routing only on desktop devices",
+          "Routing: Minimal Node"
+        ],
+        "answer": 3,
+        "why": "Routing: Minimal Node"
+      },
+      "hint": "Re-read the lesson on Routing; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Routing before moving on. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 29,
+      "title": "Meet middleware",
+      "type": "video",
+      "topic": "middleware",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply middleware within Express.js.",
+      "explanation": "Watch the focused concept lesson to build the mental model of middleware. Minimal Node.js framework for routing, middleware, and REST APIs.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the middleware example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use middleware?",
+        "options": [
+          "Ignore middleware and guess the output",
+          "Memorize syntax without testing middleware",
+          "middleware: Minimal Node",
+          "Apply middleware only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "middleware: Minimal Node"
+      },
+      "hint": "Re-read the lesson on middleware; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of middleware. Minimal Node.js framework for routing, middleware, and REST APIs. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 30,
+      "title": "See REST APIs work",
+      "type": "simulation",
+      "topic": "REST APIs",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply REST APIs within Express.js.",
+      "explanation": "Interact with the visual simulation to observe REST APIs step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "app.get('/api/levels', (req, res) => res.json(levels));"
+      },
+      "task": "Try the REST APIs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the REST APIs simulation demonstrate?",
+        "options": [
+          "Use REST APIs correctly and verify the result",
+          "Ignore REST APIs and guess the output",
+          "Memorize syntax without testing REST APIs",
+          "Apply REST APIs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use REST APIs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on REST APIs; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe REST APIs step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. app.get('/api/levels', (req, res) => res.json(levels));",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of REST endpoints?",
+      "options": [
+        "Ignore REST endpoints and guess the output",
+        "Memorize syntax without testing REST endpoints",
+        "REST endpoints: Minimal Node",
+        "Apply REST endpoints only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "REST endpoints: Minimal Node"
+    },
+    {
+      "question": "Which best describes errors?",
+      "options": [
+        "Ignore errors and guess the output",
+        "errors: Minimal Node",
+        "Memorize syntax without testing errors",
+        "Apply errors only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "errors: Minimal Node"
+    },
+    {
+      "question": "Which statement about REST APIs is true?",
+      "options": [
+        "REST APIs: Minimal Node",
+        "Ignore REST APIs and guess the output",
+        "Memorize syntax without testing REST APIs",
+        "Apply REST APIs only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "REST APIs: Minimal Node"
+    },
+    {
+      "question": "What is a key property of Routing?",
+      "options": [
+        "Ignore Routing and guess the output",
+        "Memorize syntax without testing Routing",
+        "Apply Routing only on desktop devices",
+        "Routing: Minimal Node"
+      ],
+      "answer": 3,
+      "why": "Routing: Minimal Node"
+    }
+  ]
+}

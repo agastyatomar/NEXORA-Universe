@@ -1,0 +1,386 @@
+{
+  "id": "monitoring",
+  "seq": 115,
+  "phase": 4,
+  "name": "Monitoring & Logging",
+  "category": "DevOps",
+  "priority": "P3",
+  "plannedLevels": 8,
+  "nextId": "secure-coding",
+  "nextName": "Secure Coding Practices",
+  "summary": "Observe systems with logs, metrics, and alerts before users notice.",
+  "whyItMatters": "Dashboards and alerts catch rising error rates and latency early.",
+  "tagline": "Observe systems with logs, metrics, and alerts before users notice.",
+  "topics": [
+    "Logs",
+    "metrics",
+    "alerts basics",
+    "Traces",
+    "Dashboards",
+    "Alerts",
+    "SLOs"
+  ],
+  "objectives": [
+    "Understand Logs",
+    "Understand metrics",
+    "Understand alerts basics",
+    "Understand Traces",
+    "Understand Dashboards",
+    "Understand Alerts"
+  ],
+  "prerequisites": [
+    "GraphQL"
+  ],
+  "codeExample": "log → metric → dashboard → alert → on-call",
+  "simulation": {
+    "type": "chart",
+    "title": "Complexity / metrics chart"
+  },
+  "video": {
+    "file": "./media/videos/monitoring.mp4",
+    "poster": "./media/posters/monitoring.png",
+    "captions": "./media/captions/monitoring.vtt",
+    "scriptFile": "./media/scripts/monitoring.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #115  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Monitoring & Logging",
+        "body": "Observe systems with logs, metrics, and alerts before users notice.",
+        "foot": "8 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Monitoring & Logging",
+        "body": "Dashboards and alerts catch rising error rates and latency early.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Logs",
+          "metrics",
+          "alerts basics",
+          "Traces",
+          "Dashboards",
+          "Alerts",
+          "SLOs"
+        ],
+        "foot": "Study one concept at a time · 8 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Monitoring & Logging in action",
+        "body": "log → metric → dashboard → alert → on-call",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Complexity / metrics chart",
+        "body": "After you complete Monitoring & Logging, install the next concept:",
+        "foot": "nexora install secure-coding"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 115, Monitoring & Logging. Observe systems with logs, metrics, and alerts before users notice."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Dashboards and alerts catch rising error rates and latency early."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Logs, metrics, alerts basics, Traces, Dashboards, Alerts, SLOs."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Monitoring & Logging in action. log → metric → dashboard → alert → on-call"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Complexity / metrics chart. After you complete Monitoring & Logging, install the next concept: nexora install secure-coding"
+      }
+    ],
+    "script": "Concept 115, Monitoring & Logging. Observe systems with logs, metrics, and alerts before users notice.\nWhy it matters: Dashboards and alerts catch rising error rates and latency early.\nYou'll learn: Logs, metrics, alerts basics, Traces, Dashboards, Alerts, SLOs.\nHere is Monitoring & Logging in action. log → metric → dashboard → alert → on-call\nComplexity / metrics chart. After you complete Monitoring & Logging, install the next concept: nexora install secure-coding"
+  },
+  "research": [
+    {
+      "title": "Docker Documentation",
+      "url": "https://docs.docker.com/",
+      "note": "Canonical reference for Monitoring & Logging"
+    },
+    {
+      "title": "GitHub Actions Docs",
+      "url": "https://docs.github.com/en/actions",
+      "note": "Canonical reference for Monitoring & Logging"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Logs",
+      "type": "video",
+      "topic": "Logs",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Logs within Monitoring & Logging.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Logs. Observe systems with logs, metrics, and alerts before users notice.",
+      "example": {
+        "lang": "text",
+        "code": "log → metric → dashboard → alert → on-call"
+      },
+      "task": "Try the Logs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Logs?",
+        "options": [
+          "Logs: Observe systems with logs, metrics, and alerts before users notice",
+          "Ignore Logs and guess the output",
+          "Memorize syntax without testing Logs",
+          "Apply Logs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Logs: Observe systems with logs, metrics, and alerts before users notice"
+      },
+      "hint": "Re-read the lesson on Logs; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Logs. Observe systems with logs, metrics, and alerts before users notice. log → metric → dashboard → alert → on-call",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 2,
+      "title": "See metrics work",
+      "type": "simulation",
+      "topic": "metrics",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply metrics within Monitoring & Logging.",
+      "explanation": "Interact with the visual simulation to observe metrics step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "log → metric → dashboard → alert → on-call"
+      },
+      "task": "Try the metrics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust metrics?",
+        "options": [
+          "Ignore metrics and guess the output",
+          "Memorize syntax without testing metrics",
+          "Use metrics correctly and verify the result",
+          "Apply metrics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use metrics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on metrics; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe metrics step by step. Open the Complexity / metrics chart below and observe the behavior. log → metric → dashboard → alert → on-call",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 3,
+      "title": "Your first alerts basics example",
+      "type": "live example",
+      "topic": "alerts basics",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply alerts basics within Monitoring & Logging.",
+      "explanation": "Run and edit a real example of alerts basics in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "log → metric → dashboard → alert → on-call"
+      },
+      "task": "Try the alerts basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the alerts basics example produce?",
+        "options": [
+          "Use alerts basics correctly and verify the result",
+          "Ignore alerts basics and guess the output",
+          "Memorize syntax without testing alerts basics",
+          "Apply alerts basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use alerts basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on alerts basics; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of alerts basics in the live playground. log → metric → dashboard → alert → on-call",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 4,
+      "title": "Traces in the real world",
+      "type": "real world",
+      "topic": "Traces",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Traces within Monitoring & Logging.",
+      "explanation": "Connect Traces to how real engineering teams use it in production. Dashboards and alerts catch rising error rates and latency early.",
+      "example": {
+        "lang": "text",
+        "code": "log → metric → dashboard → alert → on-call"
+      },
+      "task": "Try the Traces example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Traces?",
+        "options": [
+          "Ignore Traces and guess the output",
+          "Memorize syntax without testing Traces",
+          "Use Traces correctly and verify the result",
+          "Apply Traces only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Traces correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Traces; look at the key idea example and the simulation.",
+      "solution": "Connect Traces to how real engineering teams use it in production. Dashboards and alerts catch rising error rates and latency early. log → metric → dashboard → alert → on-call",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Dashboards mistake",
+      "type": "bug hunt",
+      "topic": "Dashboards",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Dashboards within Monitoring & Logging.",
+      "explanation": "Find and fix a classic mistake developers make with Dashboards. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "text",
+        "code": "log → metric → dashboard → alert → on-call"
+      },
+      "task": "Try the Dashboards example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Dashboards?",
+        "options": [
+          "Use Dashboards correctly and verify the result",
+          "Ignore Dashboards and guess the output",
+          "Memorize syntax without testing Dashboards",
+          "Apply Dashboards only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Dashboards correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Dashboards; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Dashboards. Classic pitfall: Not pinning dependency versions. log → metric → dashboard → alert → on-call",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Alerts",
+      "type": "practice",
+      "topic": "Alerts",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Alerts within Monitoring & Logging.",
+      "explanation": "Solve a hands-on task using Alerts and check your understanding. Apply Alerts to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "log → metric → dashboard → alert → on-call"
+      },
+      "task": "Try the Alerts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Alerts task?",
+        "options": [
+          "Ignore Alerts and guess the output",
+          "Memorize syntax without testing Alerts",
+          "Use Alerts correctly and verify the result",
+          "Apply Alerts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Alerts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Alerts; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Alerts and check your understanding. Apply Alerts to a small, concrete problem and verify the result. log → metric → dashboard → alert → on-call",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 7,
+      "title": "SLOs checkpoint",
+      "type": "quiz",
+      "topic": "SLOs",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply SLOs within Monitoring & Logging.",
+      "explanation": "Confirm you understand SLOs before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "log → metric → dashboard → alert → on-call"
+      },
+      "task": "Try the SLOs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of SLOs?",
+        "options": [
+          "SLOs: Observe systems with logs, metrics, and alerts before users notice",
+          "Ignore SLOs and guess the output",
+          "Memorize syntax without testing SLOs",
+          "Apply SLOs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "SLOs: Observe systems with logs, metrics, and alerts before users notice"
+      },
+      "hint": "Re-read the lesson on SLOs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand SLOs before moving on. log → metric → dashboard → alert → on-call",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 8,
+      "title": "Meet Logs",
+      "type": "video",
+      "topic": "Logs",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Logs within Monitoring & Logging.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Logs. Observe systems with logs, metrics, and alerts before users notice.",
+      "example": {
+        "lang": "text",
+        "code": "log → metric → dashboard → alert → on-call"
+      },
+      "task": "Try the Logs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Logs?",
+        "options": [
+          "Ignore Logs and guess the output",
+          "Memorize syntax without testing Logs",
+          "Apply Logs only on desktop devices",
+          "Logs: Observe systems with logs, metrics, and alerts before users notice"
+        ],
+        "answer": 3,
+        "why": "Logs: Observe systems with logs, metrics, and alerts before users notice"
+      },
+      "hint": "Re-read the lesson on Logs; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Logs. Observe systems with logs, metrics, and alerts before users notice. log → metric → dashboard → alert → on-call",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of SLOs?",
+      "options": [
+        "SLOs: Observe systems with logs, metrics, and alerts before users notice",
+        "Ignore SLOs and guess the output",
+        "Memorize syntax without testing SLOs",
+        "Apply SLOs only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "SLOs: Observe systems with logs, metrics, and alerts before users notice"
+    }
+  ]
+}

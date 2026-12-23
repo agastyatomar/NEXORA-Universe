@@ -1,0 +1,5 @@
+Concept 89, AWS Basics. Amazon's cloud platform: compute, storage, databases, and IAM.
+Why it matters: EC2, S3, and Lambda are the building blocks of countless production systems.
+You'll learn: EC2, S3, Lambda, IAM concepts, IAM, VPC, RDS.
+Here is AWS Basics in action. aws s3 cp ./dist/ s3://my-bucket/ --recursive
+Container & image layer flow. After you complete AWS Basics, install the next concept: nexora install firebase

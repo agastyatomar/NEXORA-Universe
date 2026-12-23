@@ -1,0 +1,5 @@
+Concept 94, Data Science. Turn raw data into clean analysis, charts, and decisions.
+Why it matters: Analysts clean datasets, explore trends, and communicate findings.
+You'll learn: Cleaning, analysis, visualization, storytelling, Data cleaning, EDA, Statistics.
+Here is Data Science in action. load → clean → explore → model → tell the story
+Complexity / metrics chart. After you complete Data Science, install the next concept: nexora install numpy

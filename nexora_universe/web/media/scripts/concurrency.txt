@@ -1,0 +1,5 @@
+Concept 36, Concurrency & Parallelism. Running multiple tasks safely without races or corruption.
+Why it matters: Servers handle thousands of users at once using threads, async, or actors.
+You'll learn: Threads, async, race conditions, locks, Async/await, Deadlocks, Atomic operations.
+Here is Concurrency & Parallelism in action. lock.acquire(); counter += 1; lock.release();
+Stack, heap & pointer visualizer. After you complete Concurrency & Parallelism, install the next concept: nexora install memory-management

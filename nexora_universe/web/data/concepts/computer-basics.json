@@ -1,0 +1,608 @@
+{
+  "id": "computer-basics",
+  "seq": 1,
+  "phase": 1,
+  "name": "Computer Basics for Beginners",
+  "category": "Career",
+  "priority": "P1",
+  "plannedLevels": 15,
+  "nextId": "how-internet-works",
+  "nextName": "How the Internet Works",
+  "summary": "How a computer stores data, runs programs, and connects input/output.",
+  "whyItMatters": "Saving a photo, opening a browser tab, and running an app all use the same CPU + memory + storage loop.",
+  "tagline": "How a computer stores data, runs programs, and connects input/output.",
+  "topics": [
+    "Files",
+    "browsers",
+    "typing",
+    "how computers work",
+    "Files and folders",
+    "CPU and memory",
+    "Input and output",
+    "Operating system role",
+    "Binary data",
+    "Text encoding"
+  ],
+  "objectives": [
+    "Understand Files",
+    "Understand browsers",
+    "Understand typing",
+    "Understand how computers work",
+    "Understand Files and folders",
+    "Understand CPU and memory"
+  ],
+  "prerequisites": [],
+  "codeExample": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+  "simulation": {
+    "type": "computer",
+    "title": "Computer byte & memory explorer"
+  },
+  "video": {
+    "file": "./media/videos/computer-basics.mp4",
+    "poster": "./media/posters/computer-basics.png",
+    "captions": "./media/captions/computer-basics.vtt",
+    "scriptFile": "./media/scripts/computer-basics.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #1  ·  PHASE 1 · BASIC",
+        "title": "Computer Basics for Beginners",
+        "body": "How a computer stores data, runs programs, and connects input/output.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Computer Basics for Beginners",
+        "body": "Saving a photo, opening a browser tab, and running an app all use the same CPU + memory + storage loop.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Files",
+          "browsers",
+          "typing",
+          "how computers work",
+          "Files and folders",
+          "CPU and memory",
+          "Input and output"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Computer Basics for Beginners in action",
+        "body": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Computer byte & memory explorer",
+        "body": "After you complete Computer Basics for Beginners, install the next concept:",
+        "foot": "nexora install how-internet-works"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 1, Computer Basics for Beginners. How a computer stores data, runs programs, and connects input/output."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Saving a photo, opening a browser tab, and running an app all use the same CPU + memory + storage loop."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Files, browsers, typing, how computers work, Files and folders, CPU and memory, Input and output."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Computer Basics for Beginners in action. 1 byte = 8 bits, 1024 bytes = 1 KB, A file is just a named sequence of bytes."
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Computer byte & memory explorer. After you complete Computer Basics for Beginners, install the next concept: nexora install how-internet-works"
+      }
+    ],
+    "script": "Concept 1, Computer Basics for Beginners. How a computer stores data, runs programs, and connects input/output.\nWhy it matters: Saving a photo, opening a browser tab, and running an app all use the same CPU + memory + storage loop.\nYou'll learn: Files, browsers, typing, how computers work, Files and folders, CPU and memory, Input and output.\nHere is Computer Basics for Beginners in action. 1 byte = 8 bits, 1024 bytes = 1 KB, A file is just a named sequence of bytes.\nComputer byte & memory explorer. After you complete Computer Basics for Beginners, install the next concept: nexora install how-internet-works"
+  },
+  "research": [
+    {
+      "title": "GitHub Docs — Collaborate",
+      "url": "https://docs.github.com/en/get-started",
+      "note": "Canonical reference for Computer Basics for Beginners"
+    },
+    {
+      "title": "MDN — Getting started with the Web",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started",
+      "note": "Canonical reference for Computer Basics for Beginners"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Files",
+      "type": "video",
+      "topic": "Files",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Files within Computer Basics for Beginners.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Files. How a computer stores data, runs programs, and connects input/output.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the Files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Files?",
+        "options": [
+          "Ignore Files and guess the output",
+          "Memorize syntax without testing Files",
+          "Files: How a computer stores data, runs programs, and connects input/output",
+          "Apply Files only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Files: How a computer stores data, runs programs, and connects input/output"
+      },
+      "hint": "Re-read the lesson on Files; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Files. How a computer stores data, runs programs, and connects input/output. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 10,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 2,
+      "title": "See browsers work",
+      "type": "simulation",
+      "topic": "browsers",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply browsers within Computer Basics for Beginners.",
+      "explanation": "Interact with the visual simulation to observe browsers step by step. Open the Computer byte & memory explorer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the browsers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust browsers?",
+        "options": [
+          "Use browsers correctly and verify the result",
+          "Ignore browsers and guess the output",
+          "Memorize syntax without testing browsers",
+          "Apply browsers only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use browsers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on browsers; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe browsers step by step. Open the Computer byte & memory explorer below and observe the behavior. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 12,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 3,
+      "title": "Your first typing example",
+      "type": "live example",
+      "topic": "typing",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply typing within Computer Basics for Beginners.",
+      "explanation": "Run and edit a real example of typing in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the typing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the typing example produce?",
+        "options": [
+          "Ignore typing and guess the output",
+          "Memorize syntax without testing typing",
+          "Use typing correctly and verify the result",
+          "Apply typing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use typing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on typing; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of typing in the live playground. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 14,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 4,
+      "title": "how computers work in the real world",
+      "type": "real world",
+      "topic": "how computers work",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply how computers work within Computer Basics for Beginners.",
+      "explanation": "Connect how computers work to how real engineering teams use it in production. Saving a photo, opening a browser tab, and running an app all use the same CPU + memory + storage loop.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the how computers work example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on how computers work?",
+        "options": [
+          "Use how computers work correctly and verify the result",
+          "Ignore how computers work and guess the output",
+          "Memorize syntax without testing how computers work",
+          "Apply how computers work only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use how computers work correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on how computers work; look at the key idea example and the simulation.",
+      "solution": "Connect how computers work to how real engineering teams use it in production. Saving a photo, opening a browser tab, and running an app all use the same CPU + memory + storage loop. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 16,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Files and folders mistake",
+      "type": "bug hunt",
+      "topic": "Files and folders",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Files and folders within Computer Basics for Beginners.",
+      "explanation": "Find and fix a classic mistake developers make with Files and folders. Classic pitfall: Not testing the solution before submitting.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the Files and folders example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Files and folders?",
+        "options": [
+          "Ignore Files and folders and guess the output",
+          "Memorize syntax without testing Files and folders",
+          "Use Files and folders correctly and verify the result",
+          "Apply Files and folders only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Files and folders correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Files and folders; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Files and folders. Classic pitfall: Not testing the solution before submitting. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 18,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 6,
+      "title": "Practice: CPU and memory",
+      "type": "practice",
+      "topic": "CPU and memory",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply CPU and memory within Computer Basics for Beginners.",
+      "explanation": "Solve a hands-on task using CPU and memory and check your understanding. Apply CPU and memory to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the CPU and memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the CPU and memory task?",
+        "options": [
+          "Use CPU and memory correctly and verify the result",
+          "Ignore CPU and memory and guess the output",
+          "Memorize syntax without testing CPU and memory",
+          "Apply CPU and memory only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use CPU and memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on CPU and memory; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using CPU and memory and check your understanding. Apply CPU and memory to a small, concrete problem and verify the result. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 20,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 7,
+      "title": "Input and output checkpoint",
+      "type": "quiz",
+      "topic": "Input and output",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Input and output within Computer Basics for Beginners.",
+      "explanation": "Confirm you understand Input and output before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the Input and output example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Input and output?",
+        "options": [
+          "Ignore Input and output and guess the output",
+          "Memorize syntax without testing Input and output",
+          "Input and output: How a computer stores data, runs programs, and connects input/output",
+          "Apply Input and output only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Input and output: How a computer stores data, runs programs, and connects input/output"
+      },
+      "hint": "Re-read the lesson on Input and output; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Input and output before moving on. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 22,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 8,
+      "title": "Meet Operating system role",
+      "type": "video",
+      "topic": "Operating system role",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Operating system role within Computer Basics for Beginners.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Operating system role. How a computer stores data, runs programs, and connects input/output.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the Operating system role example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Operating system role?",
+        "options": [
+          "Ignore Operating system role and guess the output",
+          "Operating system role: How a computer stores data, runs programs, and connects input/output",
+          "Memorize syntax without testing Operating system role",
+          "Apply Operating system role only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Operating system role: How a computer stores data, runs programs, and connects input/output"
+      },
+      "hint": "Re-read the lesson on Operating system role; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Operating system role. How a computer stores data, runs programs, and connects input/output. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 10,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 9,
+      "title": "See Binary data work",
+      "type": "simulation",
+      "topic": "Binary data",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Binary data within Computer Basics for Beginners.",
+      "explanation": "Interact with the visual simulation to observe Binary data step by step. Open the Computer byte & memory explorer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the Binary data example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Binary data simulation demonstrate?",
+        "options": [
+          "Ignore Binary data and guess the output",
+          "Memorize syntax without testing Binary data",
+          "Apply Binary data only on desktop devices",
+          "Use Binary data correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Binary data correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Binary data; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Binary data step by step. Open the Computer byte & memory explorer below and observe the behavior. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 12,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 10,
+      "title": "Your first Text encoding example",
+      "type": "live example",
+      "topic": "Text encoding",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Text encoding within Computer Basics for Beginners.",
+      "explanation": "Run and edit a real example of Text encoding in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the Text encoding example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Text encoding?",
+        "options": [
+          "Ignore Text encoding and guess the output",
+          "Use Text encoding correctly and verify the result",
+          "Memorize syntax without testing Text encoding",
+          "Apply Text encoding only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Text encoding correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Text encoding; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Text encoding in the live playground. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 14,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 11,
+      "title": "Files in the real world",
+      "type": "real world",
+      "topic": "Files",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Files within Computer Basics for Beginners.",
+      "explanation": "Connect Files to how real engineering teams use it in production. Saving a photo, opening a browser tab, and running an app all use the same CPU + memory + storage loop.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the Files example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Files solve in production?",
+        "options": [
+          "Ignore Files and guess the output",
+          "Memorize syntax without testing Files",
+          "Apply Files only on desktop devices",
+          "Use Files correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Files correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Files; look at the key idea example and the simulation.",
+      "solution": "Connect Files to how real engineering teams use it in production. Saving a photo, opening a browser tab, and running an app all use the same CPU + memory + storage loop. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 16,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 12,
+      "title": "Spot the browsers mistake",
+      "type": "bug hunt",
+      "topic": "browsers",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply browsers within Computer Basics for Beginners.",
+      "explanation": "Find and fix a classic mistake developers make with browsers. Classic pitfall:  memorizing without building.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the browsers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the browsers example?",
+        "options": [
+          "Ignore browsers and guess the output",
+          "Use browsers correctly and verify the result",
+          "Memorize syntax without testing browsers",
+          "Apply browsers only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use browsers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on browsers; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with browsers. Classic pitfall:  memorizing without building. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 18,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 13,
+      "title": "Practice: typing",
+      "type": "practice",
+      "topic": "typing",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply typing within Computer Basics for Beginners.",
+      "explanation": "Solve a hands-on task using typing and check your understanding. Apply typing to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the typing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for typing?",
+        "options": [
+          "Ignore typing and guess the output",
+          "Memorize syntax without testing typing",
+          "Apply typing only on desktop devices",
+          "Use typing correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use typing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on typing; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using typing and check your understanding. Apply typing to a small, concrete problem and verify the result. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 20,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 14,
+      "title": "how computers work checkpoint",
+      "type": "quiz",
+      "topic": "how computers work",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply how computers work within Computer Basics for Beginners.",
+      "explanation": "Confirm you understand how computers work before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the how computers work example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes how computers work?",
+        "options": [
+          "Ignore how computers work and guess the output",
+          "how computers work: How a computer stores data, runs programs, and connects input/output",
+          "Memorize syntax without testing how computers work",
+          "Apply how computers work only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "how computers work: How a computer stores data, runs programs, and connects input/output"
+      },
+      "hint": "Re-read the lesson on how computers work; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand how computers work before moving on. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 22,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 15,
+      "title": "Meet Files and folders",
+      "type": "video",
+      "topic": "Files and folders",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Files and folders within Computer Basics for Beginners.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Files and folders. How a computer stores data, runs programs, and connects input/output.",
+      "example": {
+        "lang": "code",
+        "code": "1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes."
+      },
+      "task": "Try the Files and folders example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Files and folders?",
+        "options": [
+          "Files and folders: How a computer stores data, runs programs, and connects input/output",
+          "Ignore Files and folders and guess the output",
+          "Memorize syntax without testing Files and folders",
+          "Apply Files and folders only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Files and folders: How a computer stores data, runs programs, and connects input/output"
+      },
+      "hint": "Re-read the lesson on Files and folders; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Files and folders. How a computer stores data, runs programs, and connects input/output. 1 byte = 8 bits\n1024 bytes = 1 KB\nA file is just a named sequence of bytes.",
+      "xp": 10,
+      "commonMistake": " memorizing without building"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Input and output?",
+      "options": [
+        "Ignore Input and output and guess the output",
+        "Memorize syntax without testing Input and output",
+        "Input and output: How a computer stores data, runs programs, and connects input/output",
+        "Apply Input and output only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Input and output: How a computer stores data, runs programs, and connects input/output"
+    },
+    {
+      "question": "Which best describes how computers work?",
+      "options": [
+        "Ignore how computers work and guess the output",
+        "how computers work: How a computer stores data, runs programs, and connects input/output",
+        "Memorize syntax without testing how computers work",
+        "Apply how computers work only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "how computers work: How a computer stores data, runs programs, and connects input/output"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Concept 42, CI/CD. Automate build, test, and deploy whenever code changes.
+Why it matters: Every push to GitHub can run tests and publish a verified artifact.
+You'll learn: Pipelines, testing, build, deploy, Triggers, Jobs and stages, Artifacts.
+Here is CI/CD in action. push → lint → test → build → deploy
+Build / CI pipeline flow. After you complete CI/CD, install the next concept: nexora install cybersecurity

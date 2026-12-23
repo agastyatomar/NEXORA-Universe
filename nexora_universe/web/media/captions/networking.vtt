@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 38, Networking Fundamentals. Layers, IP, routing, TCP, UDP, DNS, and how packets move.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Video calls, games, and APIs all rely on TCP/UDP and IP routing.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: OSI/TCP-IP, IP, DNS, HTTP/HTTPS, ports, packets, OSI and TCP/IP models.
+
+00:00:15.000 --> 00:00:20.000
+Here is Networking Fundamentals in action. TCP: reliable ordered stream · UDP: fast datagrams
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete Networking Fundamentals, install the next concept: nexora install websockets

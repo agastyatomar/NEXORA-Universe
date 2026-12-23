@@ -1,0 +1,5 @@
+Concept 4, CSS. How pages look: selectors, layout, colors, spacing, and responsive design.
+Why it matters: A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.
+You'll learn: Selectors, box model, flexbox, grid, responsive, animations, variables.
+Here is CSS in action. .card { padding: 20px; border-radius: 12px; }, .card:hover { transform: translateY(-2px); }
+Live layout & style sandbox. After you complete CSS, install the next concept: nexora install javascript

@@ -1,0 +1,449 @@
+{
+  "id": "how-internet-works",
+  "seq": 2,
+  "phase": 1,
+  "name": "How the Internet Works",
+  "category": "Career",
+  "priority": "P1",
+  "plannedLevels": 10,
+  "nextId": "html",
+  "nextName": "HTML",
+  "summary": "How browsers, DNS, servers, packets and IP addresses deliver a web page.",
+  "whyItMatters": "Typing a URL triggers DNS lookup, a TCP connection, an HTTP request, and a response that the browser renders.",
+  "tagline": "How browsers, DNS, servers, packets and IP addresses deliver a web page.",
+  "topics": [
+    "Browsers",
+    "servers",
+    "DNS",
+    "requests end-to-end",
+    "IP addresses",
+    "DNS lookup",
+    "TCP handshake",
+    "HTTP request",
+    "HTTP response",
+    "Packets and routing"
+  ],
+  "objectives": [
+    "Understand Browsers",
+    "Understand servers",
+    "Understand DNS",
+    "Understand requests end-to-end",
+    "Understand IP addresses",
+    "Understand DNS lookup"
+  ],
+  "prerequisites": [
+    "Computer Basics for Beginners"
+  ],
+  "codeExample": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+  "simulation": {
+    "type": "network",
+    "title": "Live web request: Browser → DNS → Server"
+  },
+  "video": {
+    "file": "./media/videos/how-internet-works.mp4",
+    "poster": "./media/posters/how-internet-works.png",
+    "captions": "./media/captions/how-internet-works.vtt",
+    "scriptFile": "./media/scripts/how-internet-works.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #2  ·  PHASE 1 · BASIC",
+        "title": "How the Internet Works",
+        "body": "How browsers, DNS, servers, packets and IP addresses deliver a web page.",
+        "foot": "10 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use How the Internet Works",
+        "body": "Typing a URL triggers DNS lookup, a TCP connection, an HTTP request, and a response that the browser renders.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Browsers",
+          "servers",
+          "DNS",
+          "requests end-to-end",
+          "IP addresses",
+          "DNS lookup",
+          "TCP handshake"
+        ],
+        "foot": "Study one concept at a time · 10 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "How the Internet Works in action",
+        "body": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live web request: Browser → DNS → Server",
+        "body": "After you complete How the Internet Works, install the next concept:",
+        "foot": "nexora install html"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 2, How the Internet Works. How browsers, DNS, servers, packets and IP addresses deliver a web page."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Typing a URL triggers DNS lookup, a TCP connection, an HTTP request, and a response that the browser renders."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Browsers, servers, DNS, requests end-to-end, IP addresses, DNS lookup, TCP handshake."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is How the Internet Works in action. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live web request: Browser → DNS → Server. After you complete How the Internet Works, install the next concept: nexora install html"
+      }
+    ],
+    "script": "Concept 2, How the Internet Works. How browsers, DNS, servers, packets and IP addresses deliver a web page.\nWhy it matters: Typing a URL triggers DNS lookup, a TCP connection, an HTTP request, and a response that the browser renders.\nYou'll learn: Browsers, servers, DNS, requests end-to-end, IP addresses, DNS lookup, TCP handshake.\nHere is How the Internet Works in action. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML\nLive web request: Browser → DNS → Server. After you complete How the Internet Works, install the next concept: nexora install html"
+  },
+  "research": [
+    {
+      "title": "GitHub Docs — Collaborate",
+      "url": "https://docs.github.com/en/get-started",
+      "note": "Canonical reference for How the Internet Works"
+    },
+    {
+      "title": "MDN — Getting started with the Web",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started",
+      "note": "Canonical reference for How the Internet Works"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Browsers",
+      "type": "video",
+      "topic": "Browsers",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Browsers within How the Internet Works.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Browsers. How browsers, DNS, servers, packets and IP addresses deliver a web page.",
+      "example": {
+        "lang": "text",
+        "code": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      "task": "Try the Browsers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Browsers?",
+        "options": [
+          "Ignore Browsers and guess the output",
+          "Memorize syntax without testing Browsers",
+          "Apply Browsers only on desktop devices",
+          "Browsers: How browsers, DNS, servers, packets and IP addresses deliver a web page"
+        ],
+        "answer": 3,
+        "why": "Browsers: How browsers, DNS, servers, packets and IP addresses deliver a web page"
+      },
+      "hint": "Re-read the lesson on Browsers; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Browsers. How browsers, DNS, servers, packets and IP addresses deliver a web page. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+      "xp": 10,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 2,
+      "title": "See servers work",
+      "type": "simulation",
+      "topic": "servers",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply servers within How the Internet Works.",
+      "explanation": "Interact with the visual simulation to observe servers step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      "task": "Try the servers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust servers?",
+        "options": [
+          "Ignore servers and guess the output",
+          "Use servers correctly and verify the result",
+          "Memorize syntax without testing servers",
+          "Apply servers only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use servers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on servers; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe servers step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+      "xp": 12,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 3,
+      "title": "Your first DNS example",
+      "type": "live example",
+      "topic": "DNS",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply DNS within How the Internet Works.",
+      "explanation": "Run and edit a real example of DNS in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      "task": "Try the DNS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the DNS example produce?",
+        "options": [
+          "Ignore DNS and guess the output",
+          "Memorize syntax without testing DNS",
+          "Apply DNS only on desktop devices",
+          "Use DNS correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use DNS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DNS; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of DNS in the live playground. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+      "xp": 14,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 4,
+      "title": "requests end-to-end in the real world",
+      "type": "real world",
+      "topic": "requests end-to-end",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply requests end-to-end within How the Internet Works.",
+      "explanation": "Connect requests end-to-end to how real engineering teams use it in production. Typing a URL triggers DNS lookup, a TCP connection, an HTTP request, and a response that the browser renders.",
+      "example": {
+        "lang": "text",
+        "code": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      "task": "Try the requests end-to-end example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on requests end-to-end?",
+        "options": [
+          "Ignore requests end-to-end and guess the output",
+          "Use requests end-to-end correctly and verify the result",
+          "Memorize syntax without testing requests end-to-end",
+          "Apply requests end-to-end only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use requests end-to-end correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on requests end-to-end; look at the key idea example and the simulation.",
+      "solution": "Connect requests end-to-end to how real engineering teams use it in production. Typing a URL triggers DNS lookup, a TCP connection, an HTTP request, and a response that the browser renders. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+      "xp": 16,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 5,
+      "title": "Spot the IP addresses mistake",
+      "type": "bug hunt",
+      "topic": "IP addresses",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply IP addresses within How the Internet Works.",
+      "explanation": "Find and fix a classic mistake developers make with IP addresses. Classic pitfall: Not testing the solution before submitting.",
+      "example": {
+        "lang": "text",
+        "code": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      "task": "Try the IP addresses example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles IP addresses?",
+        "options": [
+          "Ignore IP addresses and guess the output",
+          "Memorize syntax without testing IP addresses",
+          "Apply IP addresses only on desktop devices",
+          "Use IP addresses correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use IP addresses correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on IP addresses; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with IP addresses. Classic pitfall: Not testing the solution before submitting. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+      "xp": 18,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 6,
+      "title": "Practice: DNS lookup",
+      "type": "practice",
+      "topic": "DNS lookup",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply DNS lookup within How the Internet Works.",
+      "explanation": "Solve a hands-on task using DNS lookup and check your understanding. Apply DNS lookup to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      "task": "Try the DNS lookup example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the DNS lookup task?",
+        "options": [
+          "Ignore DNS lookup and guess the output",
+          "Use DNS lookup correctly and verify the result",
+          "Memorize syntax without testing DNS lookup",
+          "Apply DNS lookup only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use DNS lookup correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on DNS lookup; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using DNS lookup and check your understanding. Apply DNS lookup to a small, concrete problem and verify the result. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+      "xp": 20,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 7,
+      "title": "TCP handshake checkpoint",
+      "type": "quiz",
+      "topic": "TCP handshake",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply TCP handshake within How the Internet Works.",
+      "explanation": "Confirm you understand TCP handshake before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      "task": "Try the TCP handshake example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of TCP handshake?",
+        "options": [
+          "Ignore TCP handshake and guess the output",
+          "Memorize syntax without testing TCP handshake",
+          "Apply TCP handshake only on desktop devices",
+          "TCP handshake: How browsers, DNS, servers, packets and IP addresses deliver a web page"
+        ],
+        "answer": 3,
+        "why": "TCP handshake: How browsers, DNS, servers, packets and IP addresses deliver a web page"
+      },
+      "hint": "Re-read the lesson on TCP handshake; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand TCP handshake before moving on. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+      "xp": 22,
+      "commonMistake": "Skipping documentation and communication"
+    },
+    {
+      "num": 8,
+      "title": "Meet HTTP request",
+      "type": "video",
+      "topic": "HTTP request",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply HTTP request within How the Internet Works.",
+      "explanation": "Watch the focused concept lesson to build the mental model of HTTP request. How browsers, DNS, servers, packets and IP addresses deliver a web page.",
+      "example": {
+        "lang": "text",
+        "code": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      "task": "Try the HTTP request example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use HTTP request?",
+        "options": [
+          "Ignore HTTP request and guess the output",
+          "Memorize syntax without testing HTTP request",
+          "HTTP request: How browsers, DNS, servers, packets and IP addresses deliver a web page",
+          "Apply HTTP request only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "HTTP request: How browsers, DNS, servers, packets and IP addresses deliver a web page"
+      },
+      "hint": "Re-read the lesson on HTTP request; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of HTTP request. How browsers, DNS, servers, packets and IP addresses deliver a web page. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+      "xp": 10,
+      "commonMistake": "Not testing the solution before submitting"
+    },
+    {
+      "num": 9,
+      "title": "See HTTP response work",
+      "type": "simulation",
+      "topic": "HTTP response",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply HTTP response within How the Internet Works.",
+      "explanation": "Interact with the visual simulation to observe HTTP response step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      "task": "Try the HTTP response example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the HTTP response simulation demonstrate?",
+        "options": [
+          "Use HTTP response correctly and verify the result",
+          "Ignore HTTP response and guess the output",
+          "Memorize syntax without testing HTTP response",
+          "Apply HTTP response only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use HTTP response correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on HTTP response; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe HTTP response step by step. Open the Live web request: Browser → DNS → Server below and observe the behavior. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+      "xp": 12,
+      "commonMistake": " memorizing without building"
+    },
+    {
+      "num": 10,
+      "title": "Your first Packets and routing example",
+      "type": "live example",
+      "topic": "Packets and routing",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Packets and routing within How the Internet Works.",
+      "explanation": "Run and edit a real example of Packets and routing in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML"
+      },
+      "task": "Try the Packets and routing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Packets and routing?",
+        "options": [
+          "Ignore Packets and routing and guess the output",
+          "Memorize syntax without testing Packets and routing",
+          "Use Packets and routing correctly and verify the result",
+          "Apply Packets and routing only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Packets and routing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Packets and routing; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Packets and routing in the live playground. Browser → DNS → IP → TCP → HTTP GET → 200 OK → HTML",
+      "xp": 14,
+      "commonMistake": "Skipping documentation and communication"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of TCP handshake?",
+      "options": [
+        "Ignore TCP handshake and guess the output",
+        "Memorize syntax without testing TCP handshake",
+        "Apply TCP handshake only on desktop devices",
+        "TCP handshake: How browsers, DNS, servers, packets and IP addresses deliver a web page"
+      ],
+      "answer": 3,
+      "why": "TCP handshake: How browsers, DNS, servers, packets and IP addresses deliver a web page"
+    }
+  ]
+}

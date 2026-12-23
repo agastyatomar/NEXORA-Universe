@@ -1,0 +1,5 @@
+Concept 109, Perl Basics. Text-processing scripting language with powerful regular expressions.
+Why it matters: Legacy log parsing and system administration scripts often use Perl.
+You'll learn: Text processing, scripting, Scalars and arrays, Regex, File handling, CPAN, One-liners.
+Here is Perl Basics in action. while (<>) { print if /ERROR/; }
+Live regex pattern tester. After you complete Perl Basics, install the next concept: nexora install matlab

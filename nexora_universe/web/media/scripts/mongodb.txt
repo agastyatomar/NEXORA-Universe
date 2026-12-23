@@ -1,0 +1,5 @@
+Concept 49, MongoDB. Document-oriented NoSQL storage for flexible schemas.
+Why it matters: Catalogs and content platforms store nested documents as BSON.
+You'll learn: Documents, CRUD, aggregation, schema design, Collections, Indexing.
+Here is MongoDB in action. db.users.insertOne({ name: 'Aadi', skills: ['JS', 'SQL'] })
+Structured data inspector. After you complete MongoDB, install the next concept: nexora install redis

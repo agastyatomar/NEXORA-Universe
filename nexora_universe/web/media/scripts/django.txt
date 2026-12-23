@@ -1,0 +1,5 @@
+Concept 73, Django. Batteries-included Python web framework with ORM and admin.
+Why it matters: Content platforms and internal tools ship fast with Django's admin and ORM.
+You'll learn: Models, views, templates, ORM, auth, admin, Views and URLs.
+Here is Django in action. User.objects.filter(is_active=True).count()
+Live web request: Browser → DNS → Server. After you complete Django, install the next concept: nexora install flask

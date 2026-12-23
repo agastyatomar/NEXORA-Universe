@@ -1,0 +1,5 @@
+Concept 76, Svelte. Compiler-based UI framework that ships tiny, direct DOM updates.
+Why it matters: Svelte apps avoid virtual-DOM overhead by compiling reactivity away.
+You'll learn: Reactivity, components, stores, transitions, Compilation.
+Here is Svelte in action. let count = 0; // $: doubled = count * 2
+Live HTML/DOM preview. After you complete Svelte, install the next concept: nexora install bootstrap

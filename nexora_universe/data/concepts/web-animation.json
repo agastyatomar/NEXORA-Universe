@@ -1,0 +1,507 @@
+{
+  "id": "web-animation",
+  "seq": 58,
+  "phase": 3,
+  "name": "Web Animation",
+  "category": "Web",
+  "priority": "P2",
+  "plannedLevels": 12,
+  "nextId": "clean-code",
+  "nextName": "Clean Code & Refactoring",
+  "summary": "Smooth, performant motion using CSS and the Web Animations API.",
+  "whyItMatters": "Micro-interactions guide attention and make interfaces feel alive.",
+  "tagline": "Smooth, performant motion using CSS and the Web Animations API.",
+  "topics": [
+    "CSS/JS animations",
+    "performance",
+    "Transitions",
+    "Keyframes",
+    "Easing",
+    "WAAPI",
+    "GPU-friendly properties",
+    "Reduced motion"
+  ],
+  "objectives": [
+    "Understand CSS/JS animations",
+    "Understand performance",
+    "Understand Transitions",
+    "Understand Keyframes",
+    "Understand Easing",
+    "Understand WAAPI"
+  ],
+  "prerequisites": [
+    "Canvas 2D"
+  ],
+  "codeExample": "el.animate([{opacity:0},{opacity:1}], {duration:300});",
+  "simulation": {
+    "type": "css",
+    "title": "Live layout & style sandbox"
+  },
+  "video": {
+    "file": "./media/videos/web-animation.mp4",
+    "poster": "./media/posters/web-animation.png",
+    "captions": "./media/captions/web-animation.vtt",
+    "scriptFile": "./media/scripts/web-animation.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #58  ·  PHASE 3 · ADVANCED",
+        "title": "Web Animation",
+        "body": "Smooth, performant motion using CSS and the Web Animations API.",
+        "foot": "12 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Web Animation",
+        "body": "Micro-interactions guide attention and make interfaces feel alive.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "CSS/JS animations",
+          "performance",
+          "Transitions",
+          "Keyframes",
+          "Easing",
+          "WAAPI",
+          "GPU-friendly properties"
+        ],
+        "foot": "Study one concept at a time · 12 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Web Animation in action",
+        "body": "el.animate([{opacity:0},{opacity:1}], {duration:300});",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live layout & style sandbox",
+        "body": "After you complete Web Animation, install the next concept:",
+        "foot": "nexora install clean-code"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 58, Web Animation. Smooth, performant motion using CSS and the Web Animations API."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Micro-interactions guide attention and make interfaces feel alive."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: CSS/JS animations, performance, Transitions, Keyframes, Easing, WAAPI, GPU-friendly properties."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Web Animation in action. el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live layout & style sandbox. After you complete Web Animation, install the next concept: nexora install clean-code"
+      }
+    ],
+    "script": "Concept 58, Web Animation. Smooth, performant motion using CSS and the Web Animations API.\nWhy it matters: Micro-interactions guide attention and make interfaces feel alive.\nYou'll learn: CSS/JS animations, performance, Transitions, Keyframes, Easing, WAAPI, GPU-friendly properties.\nHere is Web Animation in action. el.animate([{opacity:0},{opacity:1}], {duration:300});\nLive layout & style sandbox. After you complete Web Animation, install the next concept: nexora install clean-code"
+  },
+  "research": [
+    {
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web",
+      "note": "Canonical reference for Web Animation"
+    },
+    {
+      "title": "web.dev",
+      "url": "https://web.dev/",
+      "note": "Canonical reference for Web Animation"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet CSS/JS animations",
+      "type": "video",
+      "topic": "CSS/JS animations",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply CSS/JS animations within Web Animation.",
+      "explanation": "Watch the focused concept lesson to build the mental model of CSS/JS animations. Smooth, performant motion using CSS and the Web Animations API.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the CSS/JS animations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of CSS/JS animations?",
+        "options": [
+          "Ignore CSS/JS animations and guess the output",
+          "Memorize syntax without testing CSS/JS animations",
+          "Apply CSS/JS animations only on desktop devices",
+          "CSS/JS animations: Smooth, performant motion using CSS and the Web Animations API"
+        ],
+        "answer": 3,
+        "why": "CSS/JS animations: Smooth, performant motion using CSS and the Web Animations API"
+      },
+      "hint": "Re-read the lesson on CSS/JS animations; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of CSS/JS animations. Smooth, performant motion using CSS and the Web Animations API. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 10,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 2,
+      "title": "See performance work",
+      "type": "simulation",
+      "topic": "performance",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply performance within Web Animation.",
+      "explanation": "Interact with the visual simulation to observe performance step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the performance example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust performance?",
+        "options": [
+          "Ignore performance and guess the output",
+          "Use performance correctly and verify the result",
+          "Memorize syntax without testing performance",
+          "Apply performance only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use performance correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on performance; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe performance step by step. Open the Live layout & style sandbox below and observe the behavior. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 12,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 3,
+      "title": "Your first Transitions example",
+      "type": "live example",
+      "topic": "Transitions",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Transitions within Web Animation.",
+      "explanation": "Run and edit a real example of Transitions in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the Transitions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Transitions example produce?",
+        "options": [
+          "Ignore Transitions and guess the output",
+          "Memorize syntax without testing Transitions",
+          "Apply Transitions only on desktop devices",
+          "Use Transitions correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Transitions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transitions; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Transitions in the live playground. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 14,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 4,
+      "title": "Keyframes in the real world",
+      "type": "real world",
+      "topic": "Keyframes",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Keyframes within Web Animation.",
+      "explanation": "Connect Keyframes to how real engineering teams use it in production. Micro-interactions guide attention and make interfaces feel alive.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the Keyframes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Keyframes?",
+        "options": [
+          "Ignore Keyframes and guess the output",
+          "Use Keyframes correctly and verify the result",
+          "Memorize syntax without testing Keyframes",
+          "Apply Keyframes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Keyframes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Keyframes; look at the key idea example and the simulation.",
+      "solution": "Connect Keyframes to how real engineering teams use it in production. Micro-interactions guide attention and make interfaces feel alive. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 16,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Easing mistake",
+      "type": "bug hunt",
+      "topic": "Easing",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Easing within Web Animation.",
+      "explanation": "Find and fix a classic mistake developers make with Easing. Classic pitfall: Trusting client-side checks alone.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the Easing example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Easing?",
+        "options": [
+          "Ignore Easing and guess the output",
+          "Memorize syntax without testing Easing",
+          "Apply Easing only on desktop devices",
+          "Use Easing correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Easing correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Easing; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Easing. Classic pitfall: Trusting client-side checks alone. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 18,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 6,
+      "title": "Practice: WAAPI",
+      "type": "practice",
+      "topic": "WAAPI",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply WAAPI within Web Animation.",
+      "explanation": "Solve a hands-on task using WAAPI and check your understanding. Apply WAAPI to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the WAAPI example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the WAAPI task?",
+        "options": [
+          "Ignore WAAPI and guess the output",
+          "Use WAAPI correctly and verify the result",
+          "Memorize syntax without testing WAAPI",
+          "Apply WAAPI only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use WAAPI correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on WAAPI; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using WAAPI and check your understanding. Apply WAAPI to a small, concrete problem and verify the result. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 20,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 7,
+      "title": "GPU-friendly properties checkpoint",
+      "type": "quiz",
+      "topic": "GPU-friendly properties",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply GPU-friendly properties within Web Animation.",
+      "explanation": "Confirm you understand GPU-friendly properties before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the GPU-friendly properties example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of GPU-friendly properties?",
+        "options": [
+          "Ignore GPU-friendly properties and guess the output",
+          "Memorize syntax without testing GPU-friendly properties",
+          "Apply GPU-friendly properties only on desktop devices",
+          "GPU-friendly properties: Smooth, performant motion using CSS and the Web Animations API"
+        ],
+        "answer": 3,
+        "why": "GPU-friendly properties: Smooth, performant motion using CSS and the Web Animations API"
+      },
+      "hint": "Re-read the lesson on GPU-friendly properties; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand GPU-friendly properties before moving on. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 22,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 8,
+      "title": "Meet Reduced motion",
+      "type": "video",
+      "topic": "Reduced motion",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Reduced motion within Web Animation.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Reduced motion. Smooth, performant motion using CSS and the Web Animations API.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the Reduced motion example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Reduced motion?",
+        "options": [
+          "Ignore Reduced motion and guess the output",
+          "Memorize syntax without testing Reduced motion",
+          "Reduced motion: Smooth, performant motion using CSS and the Web Animations API",
+          "Apply Reduced motion only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Reduced motion: Smooth, performant motion using CSS and the Web Animations API"
+      },
+      "hint": "Re-read the lesson on Reduced motion; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Reduced motion. Smooth, performant motion using CSS and the Web Animations API. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 10,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 9,
+      "title": "See CSS/JS animations work",
+      "type": "simulation",
+      "topic": "CSS/JS animations",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply CSS/JS animations within Web Animation.",
+      "explanation": "Interact with the visual simulation to observe CSS/JS animations step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the CSS/JS animations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the CSS/JS animations simulation demonstrate?",
+        "options": [
+          "Use CSS/JS animations correctly and verify the result",
+          "Ignore CSS/JS animations and guess the output",
+          "Memorize syntax without testing CSS/JS animations",
+          "Apply CSS/JS animations only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use CSS/JS animations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on CSS/JS animations; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe CSS/JS animations step by step. Open the Live layout & style sandbox below and observe the behavior. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 12,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    },
+    {
+      "num": 10,
+      "title": "Your first performance example",
+      "type": "live example",
+      "topic": "performance",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply performance within Web Animation.",
+      "explanation": "Run and edit a real example of performance in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the performance example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements performance?",
+        "options": [
+          "Ignore performance and guess the output",
+          "Memorize syntax without testing performance",
+          "Use performance correctly and verify the result",
+          "Apply performance only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use performance correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on performance; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of performance in the live playground. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 14,
+      "commonMistake": "Loading huge assets without optimization"
+    },
+    {
+      "num": 11,
+      "title": "Transitions in the real world",
+      "type": "real world",
+      "topic": "Transitions",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Transitions within Web Animation.",
+      "explanation": "Connect Transitions to how real engineering teams use it in production. Micro-interactions guide attention and make interfaces feel alive.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the Transitions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Transitions solve in production?",
+        "options": [
+          "Use Transitions correctly and verify the result",
+          "Ignore Transitions and guess the output",
+          "Memorize syntax without testing Transitions",
+          "Apply Transitions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Transitions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transitions; look at the key idea example and the simulation.",
+      "solution": "Connect Transitions to how real engineering teams use it in production. Micro-interactions guide attention and make interfaces feel alive. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 16,
+      "commonMistake": "Trusting client-side checks alone"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Keyframes mistake",
+      "type": "bug hunt",
+      "topic": "Keyframes",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Keyframes within Web Animation.",
+      "explanation": "Find and fix a classic mistake developers make with Keyframes. Classic pitfall: Ignoring browser compatibility and accessibility.",
+      "example": {
+        "lang": "text",
+        "code": "el.animate([{opacity:0},{opacity:1}], {duration:300});"
+      },
+      "task": "Try the Keyframes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Keyframes example?",
+        "options": [
+          "Ignore Keyframes and guess the output",
+          "Memorize syntax without testing Keyframes",
+          "Use Keyframes correctly and verify the result",
+          "Apply Keyframes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Keyframes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Keyframes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Keyframes. Classic pitfall: Ignoring browser compatibility and accessibility. el.animate([{opacity:0},{opacity:1}], {duration:300});",
+      "xp": 18,
+      "commonMistake": "Ignoring browser compatibility and accessibility"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of GPU-friendly properties?",
+      "options": [
+        "Ignore GPU-friendly properties and guess the output",
+        "Memorize syntax without testing GPU-friendly properties",
+        "Apply GPU-friendly properties only on desktop devices",
+        "GPU-friendly properties: Smooth, performant motion using CSS and the Web Animations API"
+      ],
+      "answer": 3,
+      "why": "GPU-friendly properties: Smooth, performant motion using CSS and the Web Animations API"
+    }
+  ]
+}

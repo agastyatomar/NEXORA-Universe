@@ -1,0 +1,5 @@
+Concept 84, Programming Paradigms. Different ways to structure programs: OOP, functional, procedural, event-driven.
+Why it matters: Choosing the right paradigm simplifies state, concurrency, and reuse.
+You'll learn: OOP, functional, procedural, event-driven, Object-oriented, Declarative, Choosing a paradigm.
+Here is Programming Paradigms in action. OOP: objects · FP: pure functions · Event-driven: reactions
+Structured data inspector. After you complete Programming Paradigms, install the next concept: nexora install grpc

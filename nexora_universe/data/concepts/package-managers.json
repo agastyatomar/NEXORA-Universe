@@ -1,0 +1,387 @@
+{
+  "id": "package-managers",
+  "seq": 30,
+  "phase": 2,
+  "name": "Package Managers (npm/pip)",
+  "category": "Tools",
+  "priority": "P2",
+  "plannedLevels": 8,
+  "nextId": "c",
+  "nextName": "C",
+  "summary": "Tools that install, version, and share libraries reproducibly.",
+  "whyItMatters": "npm and pip resolve dependencies and lock exact versions for builds.",
+  "tagline": "Tools that install, version, and share libraries reproducibly.",
+  "topics": [
+    "Install",
+    "versions",
+    "scripts",
+    "lockfiles",
+    "Dependencies",
+    "Versions and semver",
+    "Registries",
+    "Private packages"
+  ],
+  "objectives": [
+    "Understand Install",
+    "Understand versions",
+    "Understand scripts",
+    "Understand lockfiles",
+    "Understand Dependencies",
+    "Understand Versions and semver"
+  ],
+  "prerequisites": [
+    "Debugging & Problem Solving"
+  ],
+  "codeExample": "npm install react\npip install requests",
+  "simulation": {
+    "type": "terminal",
+    "title": "Interactive command walkthrough"
+  },
+  "video": {
+    "file": "./media/videos/package-managers.mp4",
+    "poster": "./media/posters/package-managers.png",
+    "captions": "./media/captions/package-managers.vtt",
+    "scriptFile": "./media/scripts/package-managers.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #30  ·  PHASE 2 · INTERMEDIATE",
+        "title": "Package Managers (npm/pip)",
+        "body": "Tools that install, version, and share libraries reproducibly.",
+        "foot": "8 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Package Managers (npm/pip)",
+        "body": "npm and pip resolve dependencies and lock exact versions for builds.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Install",
+          "versions",
+          "scripts",
+          "lockfiles",
+          "Dependencies",
+          "Versions and semver",
+          "Registries"
+        ],
+        "foot": "Study one concept at a time · 8 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Package Managers (npm/pip) in action",
+        "body": "npm install react\npip install requests",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Interactive command walkthrough",
+        "body": "After you complete Package Managers (npm/pip), install the next concept:",
+        "foot": "nexora install c"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 30, Package Managers (npm/pip). Tools that install, version, and share libraries reproducibly."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: npm and pip resolve dependencies and lock exact versions for builds."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Install, versions, scripts, lockfiles, Dependencies, Versions and semver, Registries."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Package Managers (npm/pip) in action. npm install react, pip install requests"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Interactive command walkthrough. After you complete Package Managers (npm/pip), install the next concept: nexora install c"
+      }
+    ],
+    "script": "Concept 30, Package Managers (npm/pip). Tools that install, version, and share libraries reproducibly.\nWhy it matters: npm and pip resolve dependencies and lock exact versions for builds.\nYou'll learn: Install, versions, scripts, lockfiles, Dependencies, Versions and semver, Registries.\nHere is Package Managers (npm/pip) in action. npm install react, pip install requests\nInteractive command walkthrough. After you complete Package Managers (npm/pip), install the next concept: nexora install c"
+  },
+  "research": [
+    {
+      "title": "VS Code Docs",
+      "url": "https://code.visualstudio.com/docs",
+      "note": "Canonical reference for Package Managers (npm/pip)"
+    },
+    {
+      "title": "npm Docs",
+      "url": "https://docs.npmjs.com/",
+      "note": "Canonical reference for Package Managers (npm/pip)"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Install",
+      "type": "video",
+      "topic": "Install",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Install within Package Managers (npm/pip).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Install. Tools that install, version, and share libraries reproducibly.",
+      "example": {
+        "lang": "code",
+        "code": "npm install react\npip install requests"
+      },
+      "task": "Try the Install example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Install?",
+        "options": [
+          "Ignore Install and guess the output",
+          "Memorize syntax without testing Install",
+          "Apply Install only on desktop devices",
+          "Install: Tools that install, version, and share libraries reproducibly"
+        ],
+        "answer": 3,
+        "why": "Install: Tools that install, version, and share libraries reproducibly"
+      },
+      "hint": "Re-read the lesson on Install; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Install. Tools that install, version, and share libraries reproducibly. npm install react\npip install requests",
+      "xp": 10,
+      "commonMistake": "Ignoring lockfiles"
+    },
+    {
+      "num": 2,
+      "title": "See versions work",
+      "type": "simulation",
+      "topic": "versions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply versions within Package Managers (npm/pip).",
+      "explanation": "Interact with the visual simulation to observe versions step by step. Open the Interactive command walkthrough below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "npm install react\npip install requests"
+      },
+      "task": "Try the versions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust versions?",
+        "options": [
+          "Ignore versions and guess the output",
+          "Use versions correctly and verify the result",
+          "Memorize syntax without testing versions",
+          "Apply versions only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use versions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on versions; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe versions step by step. Open the Interactive command walkthrough below and observe the behavior. npm install react\npip install requests",
+      "xp": 12,
+      "commonMistake": "Not reading the actual error message"
+    },
+    {
+      "num": 3,
+      "title": "Your first scripts example",
+      "type": "live example",
+      "topic": "scripts",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply scripts within Package Managers (npm/pip).",
+      "explanation": "Run and edit a real example of scripts in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "npm install react\npip install requests"
+      },
+      "task": "Try the scripts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the scripts example produce?",
+        "options": [
+          "Ignore scripts and guess the output",
+          "Memorize syntax without testing scripts",
+          "Apply scripts only on desktop devices",
+          "Use scripts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use scripts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scripts; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of scripts in the live playground. npm install react\npip install requests",
+      "xp": 14,
+      "commonMistake": "Installing packages globally when a local env is better"
+    },
+    {
+      "num": 4,
+      "title": "lockfiles in the real world",
+      "type": "real world",
+      "topic": "lockfiles",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply lockfiles within Package Managers (npm/pip).",
+      "explanation": "Connect lockfiles to how real engineering teams use it in production. npm and pip resolve dependencies and lock exact versions for builds.",
+      "example": {
+        "lang": "code",
+        "code": "npm install react\npip install requests"
+      },
+      "task": "Try the lockfiles example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on lockfiles?",
+        "options": [
+          "Ignore lockfiles and guess the output",
+          "Use lockfiles correctly and verify the result",
+          "Memorize syntax without testing lockfiles",
+          "Apply lockfiles only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use lockfiles correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on lockfiles; look at the key idea example and the simulation.",
+      "solution": "Connect lockfiles to how real engineering teams use it in production. npm and pip resolve dependencies and lock exact versions for builds. npm install react\npip install requests",
+      "xp": 16,
+      "commonMistake": "Ignoring lockfiles"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Dependencies mistake",
+      "type": "bug hunt",
+      "topic": "Dependencies",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Dependencies within Package Managers (npm/pip).",
+      "explanation": "Find and fix a classic mistake developers make with Dependencies. Classic pitfall: Not reading the actual error message.",
+      "example": {
+        "lang": "code",
+        "code": "npm install react\npip install requests"
+      },
+      "task": "Try the Dependencies example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Dependencies?",
+        "options": [
+          "Ignore Dependencies and guess the output",
+          "Memorize syntax without testing Dependencies",
+          "Apply Dependencies only on desktop devices",
+          "Use Dependencies correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Dependencies correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Dependencies; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Dependencies. Classic pitfall: Not reading the actual error message. npm install react\npip install requests",
+      "xp": 18,
+      "commonMistake": "Not reading the actual error message"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Versions and semver",
+      "type": "practice",
+      "topic": "Versions and semver",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Versions and semver within Package Managers (npm/pip).",
+      "explanation": "Solve a hands-on task using Versions and semver and check your understanding. Apply Versions and semver to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "npm install react\npip install requests"
+      },
+      "task": "Try the Versions and semver example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Versions and semver task?",
+        "options": [
+          "Ignore Versions and semver and guess the output",
+          "Use Versions and semver correctly and verify the result",
+          "Memorize syntax without testing Versions and semver",
+          "Apply Versions and semver only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Versions and semver correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Versions and semver; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Versions and semver and check your understanding. Apply Versions and semver to a small, concrete problem and verify the result. npm install react\npip install requests",
+      "xp": 20,
+      "commonMistake": "Installing packages globally when a local env is better"
+    },
+    {
+      "num": 7,
+      "title": "Registries checkpoint",
+      "type": "quiz",
+      "topic": "Registries",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Registries within Package Managers (npm/pip).",
+      "explanation": "Confirm you understand Registries before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "npm install react\npip install requests"
+      },
+      "task": "Try the Registries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Registries?",
+        "options": [
+          "Ignore Registries and guess the output",
+          "Memorize syntax without testing Registries",
+          "Apply Registries only on desktop devices",
+          "Registries: Tools that install, version, and share libraries reproducibly"
+        ],
+        "answer": 3,
+        "why": "Registries: Tools that install, version, and share libraries reproducibly"
+      },
+      "hint": "Re-read the lesson on Registries; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Registries before moving on. npm install react\npip install requests",
+      "xp": 22,
+      "commonMistake": "Ignoring lockfiles"
+    },
+    {
+      "num": 8,
+      "title": "Meet Private packages",
+      "type": "video",
+      "topic": "Private packages",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Private packages within Package Managers (npm/pip).",
+      "explanation": "Watch the focused concept lesson to build the mental model of Private packages. Tools that install, version, and share libraries reproducibly.",
+      "example": {
+        "lang": "code",
+        "code": "npm install react\npip install requests"
+      },
+      "task": "Try the Private packages example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Private packages?",
+        "options": [
+          "Ignore Private packages and guess the output",
+          "Memorize syntax without testing Private packages",
+          "Private packages: Tools that install, version, and share libraries reproducibly",
+          "Apply Private packages only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Private packages: Tools that install, version, and share libraries reproducibly"
+      },
+      "hint": "Re-read the lesson on Private packages; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Private packages. Tools that install, version, and share libraries reproducibly. npm install react\npip install requests",
+      "xp": 10,
+      "commonMistake": "Not reading the actual error message"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Registries?",
+      "options": [
+        "Ignore Registries and guess the output",
+        "Memorize syntax without testing Registries",
+        "Apply Registries only on desktop devices",
+        "Registries: Tools that install, version, and share libraries reproducibly"
+      ],
+      "answer": 3,
+      "why": "Registries: Tools that install, version, and share libraries reproducibly"
+    }
+  ]
+}

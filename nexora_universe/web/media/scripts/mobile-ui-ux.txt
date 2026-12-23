@@ -1,0 +1,5 @@
+Concept 118, Mobile UI/UX Basics. Design touch-friendly, accessible, calm mobile interfaces.
+Why it matters: Thumb reach, tap targets, and clear feedback make mobile apps feel good.
+You'll learn: Layouts, touch, accessibility, Touch targets, Navigation, Typography, Feedback.
+Here is Mobile UI/UX Basics in action. 44px+ tap targets · clear hierarchy · instant feedback
+Responsive device & touch preview. After you complete Mobile UI/UX Basics, install the next concept: nexora install sockets

@@ -1,0 +1,5 @@
+Concept 1, Computer Basics for Beginners. How a computer stores data, runs programs, and connects input/output.
+Why it matters: Saving a photo, opening a browser tab, and running an app all use the same CPU + memory + storage loop.
+You'll learn: Files, browsers, typing, how computers work, Files and folders, CPU and memory, Input and output.
+Here is Computer Basics for Beginners in action. 1 byte = 8 bits, 1024 bytes = 1 KB, A file is just a named sequence of bytes.
+Computer byte & memory explorer. After you complete Computer Basics for Beginners, install the next concept: nexora install how-internet-works

@@ -1,0 +1,1081 @@
+{
+  "id": "swift",
+  "seq": 68,
+  "phase": 4,
+  "name": "Swift",
+  "category": "Backend",
+  "priority": "P2",
+  "plannedLevels": 30,
+  "nextId": "scala",
+  "nextName": "Scala",
+  "summary": "Safe, fast language for iOS, macOS, and server-side Swift.",
+  "whyItMatters": "Every iPhone app is built with Swift and SwiftUI or UIKit.",
+  "tagline": "Safe, fast language for iOS, macOS, and server-side Swift.",
+  "topics": [
+    "Syntax",
+    "optionals",
+    "structs",
+    "iOS basics",
+    "Value types",
+    "Protocols",
+    "Generics",
+    "Concurrency",
+    "SwiftUI basics"
+  ],
+  "objectives": [
+    "Understand Syntax",
+    "Understand optionals",
+    "Understand structs",
+    "Understand iOS basics",
+    "Understand Value types",
+    "Understand Protocols"
+  ],
+  "prerequisites": [
+    "Kotlin"
+  ],
+  "codeExample": "let name: String? = nil\nprint(name ?? 'guest')",
+  "simulation": {
+    "type": "memory",
+    "title": "Stack, heap & pointer visualizer"
+  },
+  "video": {
+    "file": "./media/videos/swift.mp4",
+    "poster": "./media/posters/swift.png",
+    "captions": "./media/captions/swift.vtt",
+    "scriptFile": "./media/scripts/swift.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #68  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Swift",
+        "body": "Safe, fast language for iOS, macOS, and server-side Swift.",
+        "foot": "30 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Swift",
+        "body": "Every iPhone app is built with Swift and SwiftUI or UIKit.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Syntax",
+          "optionals",
+          "structs",
+          "iOS basics",
+          "Value types",
+          "Protocols",
+          "Generics"
+        ],
+        "foot": "Study one concept at a time · 30 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Swift in action",
+        "body": "let name: String? = nil\nprint(name ?? 'guest')",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Stack, heap & pointer visualizer",
+        "body": "After you complete Swift, install the next concept:",
+        "foot": "nexora install scala"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 68, Swift. Safe, fast language for iOS, macOS, and server-side Swift."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Every iPhone app is built with Swift and SwiftUI or UIKit."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Syntax, optionals, structs, iOS basics, Value types, Protocols, Generics."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Swift in action. let name: String? = nil, print(name ?? 'guest')"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Stack, heap & pointer visualizer. After you complete Swift, install the next concept: nexora install scala"
+      }
+    ],
+    "script": "Concept 68, Swift. Safe, fast language for iOS, macOS, and server-side Swift.\nWhy it matters: Every iPhone app is built with Swift and SwiftUI or UIKit.\nYou'll learn: Syntax, optionals, structs, iOS basics, Value types, Protocols, Generics.\nHere is Swift in action. let name: String? = nil, print(name ?? 'guest')\nStack, heap & pointer visualizer. After you complete Swift, install the next concept: nexora install scala"
+  },
+  "research": [
+    {
+      "title": "MDN Server-side Programming",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_server-side",
+      "note": "Canonical reference for Swift"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "note": "Canonical reference for Swift"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Syntax",
+      "type": "video",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Swift.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Syntax. Safe, fast language for iOS, macOS, and server-side Swift.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Syntax: Safe, fast language for iOS, macOS, and server-side Swift",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Syntax: Safe, fast language for iOS, macOS, and server-side Swift"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Syntax. Safe, fast language for iOS, macOS, and server-side Swift. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 2,
+      "title": "See optionals work",
+      "type": "simulation",
+      "topic": "optionals",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply optionals within Swift.",
+      "explanation": "Interact with the visual simulation to observe optionals step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the optionals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust optionals?",
+        "options": [
+          "Ignore optionals and guess the output",
+          "Memorize syntax without testing optionals",
+          "Apply optionals only on desktop devices",
+          "Use optionals correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use optionals correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on optionals; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe optionals step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 3,
+      "title": "Your first structs example",
+      "type": "live example",
+      "topic": "structs",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply structs within Swift.",
+      "explanation": "Run and edit a real example of structs in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the structs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the structs example produce?",
+        "options": [
+          "Ignore structs and guess the output",
+          "Use structs correctly and verify the result",
+          "Memorize syntax without testing structs",
+          "Apply structs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use structs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on structs; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of structs in the live playground. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 4,
+      "title": "iOS basics in the real world",
+      "type": "real world",
+      "topic": "iOS basics",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply iOS basics within Swift.",
+      "explanation": "Connect iOS basics to how real engineering teams use it in production. Every iPhone app is built with Swift and SwiftUI or UIKit.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the iOS basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on iOS basics?",
+        "options": [
+          "Ignore iOS basics and guess the output",
+          "Memorize syntax without testing iOS basics",
+          "Apply iOS basics only on desktop devices",
+          "Use iOS basics correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use iOS basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on iOS basics; look at the key idea example and the simulation.",
+      "solution": "Connect iOS basics to how real engineering teams use it in production. Every iPhone app is built with Swift and SwiftUI or UIKit. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Value types mistake",
+      "type": "bug hunt",
+      "topic": "Value types",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Value types within Swift.",
+      "explanation": "Find and fix a classic mistake developers make with Value types. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Value types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Value types?",
+        "options": [
+          "Ignore Value types and guess the output",
+          "Use Value types correctly and verify the result",
+          "Memorize syntax without testing Value types",
+          "Apply Value types only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Value types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Value types; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Value types. Classic pitfall: Forgetting to handle errors and timeouts. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Protocols",
+      "type": "practice",
+      "topic": "Protocols",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Protocols within Swift.",
+      "explanation": "Solve a hands-on task using Protocols and check your understanding. Apply Protocols to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Protocols example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Protocols task?",
+        "options": [
+          "Ignore Protocols and guess the output",
+          "Memorize syntax without testing Protocols",
+          "Apply Protocols only on desktop devices",
+          "Use Protocols correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Protocols correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Protocols; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Protocols and check your understanding. Apply Protocols to a small, concrete problem and verify the result. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 7,
+      "title": "Generics checkpoint",
+      "type": "quiz",
+      "topic": "Generics",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Generics within Swift.",
+      "explanation": "Confirm you understand Generics before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Generics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Generics?",
+        "options": [
+          "Ignore Generics and guess the output",
+          "Generics: Safe, fast language for iOS, macOS, and server-side Swift",
+          "Memorize syntax without testing Generics",
+          "Apply Generics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Generics: Safe, fast language for iOS, macOS, and server-side Swift"
+      },
+      "hint": "Re-read the lesson on Generics; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Generics before moving on. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 8,
+      "title": "Meet Concurrency",
+      "type": "video",
+      "topic": "Concurrency",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Concurrency within Swift.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Concurrency. Safe, fast language for iOS, macOS, and server-side Swift.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Concurrency example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Concurrency?",
+        "options": [
+          "Concurrency: Safe, fast language for iOS, macOS, and server-side Swift",
+          "Ignore Concurrency and guess the output",
+          "Memorize syntax without testing Concurrency",
+          "Apply Concurrency only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Concurrency: Safe, fast language for iOS, macOS, and server-side Swift"
+      },
+      "hint": "Re-read the lesson on Concurrency; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Concurrency. Safe, fast language for iOS, macOS, and server-side Swift. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 9,
+      "title": "See SwiftUI basics work",
+      "type": "simulation",
+      "topic": "SwiftUI basics",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply SwiftUI basics within Swift.",
+      "explanation": "Interact with the visual simulation to observe SwiftUI basics step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the SwiftUI basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the SwiftUI basics simulation demonstrate?",
+        "options": [
+          "Ignore SwiftUI basics and guess the output",
+          "Memorize syntax without testing SwiftUI basics",
+          "Use SwiftUI basics correctly and verify the result",
+          "Apply SwiftUI basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use SwiftUI basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SwiftUI basics; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe SwiftUI basics step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 10,
+      "title": "Your first Syntax example",
+      "type": "live example",
+      "topic": "Syntax",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Syntax within Swift.",
+      "explanation": "Run and edit a real example of Syntax in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Syntax?",
+        "options": [
+          "Use Syntax correctly and verify the result",
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Syntax in the live playground. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 14,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 11,
+      "title": "optionals in the real world",
+      "type": "real world",
+      "topic": "optionals",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply optionals within Swift.",
+      "explanation": "Connect optionals to how real engineering teams use it in production. Every iPhone app is built with Swift and SwiftUI or UIKit.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the optionals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does optionals solve in production?",
+        "options": [
+          "Ignore optionals and guess the output",
+          "Memorize syntax without testing optionals",
+          "Use optionals correctly and verify the result",
+          "Apply optionals only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use optionals correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on optionals; look at the key idea example and the simulation.",
+      "solution": "Connect optionals to how real engineering teams use it in production. Every iPhone app is built with Swift and SwiftUI or UIKit. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 16,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 12,
+      "title": "Spot the structs mistake",
+      "type": "bug hunt",
+      "topic": "structs",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply structs within Swift.",
+      "explanation": "Find and fix a classic mistake developers make with structs. Classic pitfall: Trusting client input without validation.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the structs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the structs example?",
+        "options": [
+          "Use structs correctly and verify the result",
+          "Ignore structs and guess the output",
+          "Memorize syntax without testing structs",
+          "Apply structs only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use structs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on structs; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with structs. Classic pitfall: Trusting client input without validation. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 18,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 13,
+      "title": "Practice: iOS basics",
+      "type": "practice",
+      "topic": "iOS basics",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply iOS basics within Swift.",
+      "explanation": "Solve a hands-on task using iOS basics and check your understanding. Apply iOS basics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the iOS basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for iOS basics?",
+        "options": [
+          "Ignore iOS basics and guess the output",
+          "Memorize syntax without testing iOS basics",
+          "Use iOS basics correctly and verify the result",
+          "Apply iOS basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use iOS basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on iOS basics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using iOS basics and check your understanding. Apply iOS basics to a small, concrete problem and verify the result. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 20,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 14,
+      "title": "Value types checkpoint",
+      "type": "quiz",
+      "topic": "Value types",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Value types within Swift.",
+      "explanation": "Confirm you understand Value types before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Value types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Value types?",
+        "options": [
+          "Value types: Safe, fast language for iOS, macOS, and server-side Swift",
+          "Ignore Value types and guess the output",
+          "Memorize syntax without testing Value types",
+          "Apply Value types only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Value types: Safe, fast language for iOS, macOS, and server-side Swift"
+      },
+      "hint": "Re-read the lesson on Value types; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Value types before moving on. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 22,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 15,
+      "title": "Meet Protocols",
+      "type": "video",
+      "topic": "Protocols",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Protocols within Swift.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Protocols. Safe, fast language for iOS, macOS, and server-side Swift.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Protocols example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Protocols?",
+        "options": [
+          "Ignore Protocols and guess the output",
+          "Memorize syntax without testing Protocols",
+          "Apply Protocols only on desktop devices",
+          "Protocols: Safe, fast language for iOS, macOS, and server-side Swift"
+        ],
+        "answer": 3,
+        "why": "Protocols: Safe, fast language for iOS, macOS, and server-side Swift"
+      },
+      "hint": "Re-read the lesson on Protocols; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Protocols. Safe, fast language for iOS, macOS, and server-side Swift. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 10,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 16,
+      "title": "See Generics work",
+      "type": "simulation",
+      "topic": "Generics",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Generics within Swift.",
+      "explanation": "Interact with the visual simulation to observe Generics step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Generics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Generics?",
+        "options": [
+          "Ignore Generics and guess the output",
+          "Use Generics correctly and verify the result",
+          "Memorize syntax without testing Generics",
+          "Apply Generics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Generics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Generics; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Generics step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 12,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 17,
+      "title": "Your first Concurrency example",
+      "type": "live example",
+      "topic": "Concurrency",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Concurrency within Swift.",
+      "explanation": "Run and edit a real example of Concurrency in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Concurrency example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Concurrency result?",
+        "options": [
+          "Ignore Concurrency and guess the output",
+          "Memorize syntax without testing Concurrency",
+          "Apply Concurrency only on desktop devices",
+          "Use Concurrency correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Concurrency correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Concurrency; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Concurrency in the live playground. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 14,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 18,
+      "title": "SwiftUI basics in the real world",
+      "type": "real world",
+      "topic": "SwiftUI basics",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply SwiftUI basics within Swift.",
+      "explanation": "Connect SwiftUI basics to how real engineering teams use it in production. Every iPhone app is built with Swift and SwiftUI or UIKit.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the SwiftUI basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is SwiftUI basics commonly used?",
+        "options": [
+          "Ignore SwiftUI basics and guess the output",
+          "Use SwiftUI basics correctly and verify the result",
+          "Memorize syntax without testing SwiftUI basics",
+          "Apply SwiftUI basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use SwiftUI basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SwiftUI basics; look at the key idea example and the simulation.",
+      "solution": "Connect SwiftUI basics to how real engineering teams use it in production. Every iPhone app is built with Swift and SwiftUI or UIKit. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 16,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 19,
+      "title": "Spot the Syntax mistake",
+      "type": "bug hunt",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Syntax within Swift.",
+      "explanation": "Find and fix a classic mistake developers make with Syntax. Classic pitfall: Blocking the event loop with heavy synchronous work.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Syntax mistake?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Apply Syntax only on desktop devices",
+          "Use Syntax correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Syntax correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Syntax. Classic pitfall: Blocking the event loop with heavy synchronous work. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 18,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 20,
+      "title": "Practice: optionals",
+      "type": "practice",
+      "topic": "optionals",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply optionals within Swift.",
+      "explanation": "Solve a hands-on task using optionals and check your understanding. Apply optionals to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the optionals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your optionals solution?",
+        "options": [
+          "Ignore optionals and guess the output",
+          "Use optionals correctly and verify the result",
+          "Memorize syntax without testing optionals",
+          "Apply optionals only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use optionals correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on optionals; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using optionals and check your understanding. Apply optionals to a small, concrete problem and verify the result. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 20,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 21,
+      "title": "structs checkpoint",
+      "type": "quiz",
+      "topic": "structs",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply structs within Swift.",
+      "explanation": "Confirm you understand structs before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the structs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about structs is true?",
+        "options": [
+          "Ignore structs and guess the output",
+          "Memorize syntax without testing structs",
+          "Apply structs only on desktop devices",
+          "structs: Safe, fast language for iOS, macOS, and server-side Swift"
+        ],
+        "answer": 3,
+        "why": "structs: Safe, fast language for iOS, macOS, and server-side Swift"
+      },
+      "hint": "Re-read the lesson on structs; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand structs before moving on. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 22,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 22,
+      "title": "Meet iOS basics",
+      "type": "video",
+      "topic": "iOS basics",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply iOS basics within Swift.",
+      "explanation": "Watch the focused concept lesson to build the mental model of iOS basics. Safe, fast language for iOS, macOS, and server-side Swift.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the iOS basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of iOS basics?",
+        "options": [
+          "Ignore iOS basics and guess the output",
+          "Memorize syntax without testing iOS basics",
+          "iOS basics: Safe, fast language for iOS, macOS, and server-side Swift",
+          "Apply iOS basics only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "iOS basics: Safe, fast language for iOS, macOS, and server-side Swift"
+      },
+      "hint": "Re-read the lesson on iOS basics; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of iOS basics. Safe, fast language for iOS, macOS, and server-side Swift. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 10,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 23,
+      "title": "See Value types work",
+      "type": "simulation",
+      "topic": "Value types",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Value types within Swift.",
+      "explanation": "Interact with the visual simulation to observe Value types step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Value types example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Value types?",
+        "options": [
+          "Use Value types correctly and verify the result",
+          "Ignore Value types and guess the output",
+          "Memorize syntax without testing Value types",
+          "Apply Value types only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Value types correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Value types; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Value types step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 12,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 24,
+      "title": "Your first Protocols example",
+      "type": "live example",
+      "topic": "Protocols",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply Protocols within Swift.",
+      "explanation": "Run and edit a real example of Protocols in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Protocols example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Protocols example produce?",
+        "options": [
+          "Ignore Protocols and guess the output",
+          "Memorize syntax without testing Protocols",
+          "Use Protocols correctly and verify the result",
+          "Apply Protocols only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Protocols correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Protocols; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Protocols in the live playground. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 14,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 25,
+      "title": "Generics in the real world",
+      "type": "real world",
+      "topic": "Generics",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Generics within Swift.",
+      "explanation": "Connect Generics to how real engineering teams use it in production. Every iPhone app is built with Swift and SwiftUI or UIKit.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Generics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Generics?",
+        "options": [
+          "Use Generics correctly and verify the result",
+          "Ignore Generics and guess the output",
+          "Memorize syntax without testing Generics",
+          "Apply Generics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Generics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Generics; look at the key idea example and the simulation.",
+      "solution": "Connect Generics to how real engineering teams use it in production. Every iPhone app is built with Swift and SwiftUI or UIKit. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 16,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 26,
+      "title": "Spot the Concurrency mistake",
+      "type": "bug hunt",
+      "topic": "Concurrency",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Concurrency within Swift.",
+      "explanation": "Find and fix a classic mistake developers make with Concurrency. Classic pitfall: Forgetting to handle errors and timeouts.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Concurrency example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Concurrency?",
+        "options": [
+          "Ignore Concurrency and guess the output",
+          "Memorize syntax without testing Concurrency",
+          "Use Concurrency correctly and verify the result",
+          "Apply Concurrency only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Concurrency correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Concurrency; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Concurrency. Classic pitfall: Forgetting to handle errors and timeouts. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 18,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 27,
+      "title": "Practice: SwiftUI basics",
+      "type": "practice",
+      "topic": "SwiftUI basics",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply SwiftUI basics within Swift.",
+      "explanation": "Solve a hands-on task using SwiftUI basics and check your understanding. Apply SwiftUI basics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the SwiftUI basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the SwiftUI basics task?",
+        "options": [
+          "Use SwiftUI basics correctly and verify the result",
+          "Ignore SwiftUI basics and guess the output",
+          "Memorize syntax without testing SwiftUI basics",
+          "Apply SwiftUI basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use SwiftUI basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on SwiftUI basics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using SwiftUI basics and check your understanding. Apply SwiftUI basics to a small, concrete problem and verify the result. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 20,
+      "commonMistake": "Trusting client input without validation"
+    },
+    {
+      "num": 28,
+      "title": "Syntax checkpoint",
+      "type": "quiz",
+      "topic": "Syntax",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Syntax within Swift.",
+      "explanation": "Confirm you understand Syntax before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the Syntax example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Syntax?",
+        "options": [
+          "Ignore Syntax and guess the output",
+          "Memorize syntax without testing Syntax",
+          "Syntax: Safe, fast language for iOS, macOS, and server-side Swift",
+          "Apply Syntax only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Syntax: Safe, fast language for iOS, macOS, and server-side Swift"
+      },
+      "hint": "Re-read the lesson on Syntax; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Syntax before moving on. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 22,
+      "commonMistake": "Blocking the event loop with heavy synchronous work"
+    },
+    {
+      "num": 29,
+      "title": "Meet optionals",
+      "type": "video",
+      "topic": "optionals",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply optionals within Swift.",
+      "explanation": "Watch the focused concept lesson to build the mental model of optionals. Safe, fast language for iOS, macOS, and server-side Swift.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the optionals example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use optionals?",
+        "options": [
+          "Ignore optionals and guess the output",
+          "optionals: Safe, fast language for iOS, macOS, and server-side Swift",
+          "Memorize syntax without testing optionals",
+          "Apply optionals only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "optionals: Safe, fast language for iOS, macOS, and server-side Swift"
+      },
+      "hint": "Re-read the lesson on optionals; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of optionals. Safe, fast language for iOS, macOS, and server-side Swift. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 10,
+      "commonMistake": "Forgetting to handle errors and timeouts"
+    },
+    {
+      "num": 30,
+      "title": "See structs work",
+      "type": "simulation",
+      "topic": "structs",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply structs within Swift.",
+      "explanation": "Interact with the visual simulation to observe structs step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "let name: String? = nil\nprint(name ?? 'guest')"
+      },
+      "task": "Try the structs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the structs simulation demonstrate?",
+        "options": [
+          "Ignore structs and guess the output",
+          "Memorize syntax without testing structs",
+          "Apply structs only on desktop devices",
+          "Use structs correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use structs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on structs; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe structs step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. let name: String? = nil\nprint(name ?? 'guest')",
+      "xp": 12,
+      "commonMistake": "Trusting client input without validation"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Generics?",
+      "options": [
+        "Ignore Generics and guess the output",
+        "Generics: Safe, fast language for iOS, macOS, and server-side Swift",
+        "Memorize syntax without testing Generics",
+        "Apply Generics only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Generics: Safe, fast language for iOS, macOS, and server-side Swift"
+    },
+    {
+      "question": "Which best describes Value types?",
+      "options": [
+        "Value types: Safe, fast language for iOS, macOS, and server-side Swift",
+        "Ignore Value types and guess the output",
+        "Memorize syntax without testing Value types",
+        "Apply Value types only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Value types: Safe, fast language for iOS, macOS, and server-side Swift"
+    },
+    {
+      "question": "Which statement about structs is true?",
+      "options": [
+        "Ignore structs and guess the output",
+        "Memorize syntax without testing structs",
+        "Apply structs only on desktop devices",
+        "structs: Safe, fast language for iOS, macOS, and server-side Swift"
+      ],
+      "answer": 3,
+      "why": "structs: Safe, fast language for iOS, macOS, and server-side Swift"
+    },
+    {
+      "question": "What is a key property of Syntax?",
+      "options": [
+        "Ignore Syntax and guess the output",
+        "Memorize syntax without testing Syntax",
+        "Syntax: Safe, fast language for iOS, macOS, and server-side Swift",
+        "Apply Syntax only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Syntax: Safe, fast language for iOS, macOS, and server-side Swift"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Concept 112, Open Source & Collaboration. Contribute to and collaborate on software built in the open.
+Why it matters: Filing issues, submitting PRs, and writing docs are core OSS skills.
+You'll learn: Issues, PRs, reviews, docs, Finding issues, Fork and PR, Code review.
+Here is Open Source & Collaboration in action. fork → branch → commit → PR → review
+Interactive commit & branch graph. After you complete Open Source & Collaboration, install the next concept: nexora install xml

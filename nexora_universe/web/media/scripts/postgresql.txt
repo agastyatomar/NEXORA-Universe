@@ -1,0 +1,5 @@
+Concept 48, PostgreSQL. A powerful open-source relational DB with JSONB and advanced SQL.
+Why it matters: Startups and enterprises use Postgres as their primary transactional store.
+You'll learn: Advanced SQL, JSONB, indexes, transactions, Architecture, Window functions, Transactions/MVCC.
+Here is PostgreSQL in action. SELECT data->>'city' FROM events WHERE created_at > now() - interval '7 days';
+Live SQL query runner (toy database). After you complete PostgreSQL, install the next concept: nexora install mongodb

@@ -1,0 +1,5 @@
+Concept 92, Machine Learning. Train models to find patterns and make predictions from data.
+Why it matters: Fraud detection and demand forecasting use supervised learning models.
+You'll learn: Supervised/unsupervised, features, training, evaluation, Supervised, Unsupervised, Train/test split.
+Here is Machine Learning in action. model.fit(X_train, y_train); model.predict(X_test)
+Complexity / metrics chart. After you complete Machine Learning, install the next concept: nexora install deep-learning

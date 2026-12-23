@@ -1,0 +1,602 @@
+{
+  "id": "kubernetes",
+  "seq": 86,
+  "phase": 4,
+  "name": "Kubernetes basics",
+  "category": "DevOps",
+  "priority": "P3",
+  "plannedLevels": 15,
+  "nextId": "nginx",
+  "nextName": "Nginx / Web Servers",
+  "summary": "Orchestrate containers: scheduling, scaling, self-healing, and rollouts.",
+  "whyItMatters": "Production clusters run deployments behind services with health checks.",
+  "tagline": "Orchestrate containers: scheduling, scaling, self-healing, and rollouts.",
+  "topics": [
+    "Pods",
+    "services",
+    "deployments concepts",
+    "Deployments",
+    "Ingress",
+    "ConfigMaps",
+    "Scaling"
+  ],
+  "objectives": [
+    "Understand Pods",
+    "Understand services",
+    "Understand deployments concepts",
+    "Understand Deployments",
+    "Understand Ingress",
+    "Understand ConfigMaps"
+  ],
+  "prerequisites": [
+    "gRPC / Protobuf basics"
+  ],
+  "codeExample": "kubectl get pods\ngit kubectl apply -f deploy.yaml",
+  "simulation": {
+    "type": "containers",
+    "title": "Container & image layer flow"
+  },
+  "video": {
+    "file": "./media/videos/kubernetes.mp4",
+    "poster": "./media/posters/kubernetes.png",
+    "captions": "./media/captions/kubernetes.vtt",
+    "scriptFile": "./media/scripts/kubernetes.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #86  ·  PHASE 4 · PROFESSIONAL",
+        "title": "Kubernetes basics",
+        "body": "Orchestrate containers: scheduling, scaling, self-healing, and rollouts.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Kubernetes basics",
+        "body": "Production clusters run deployments behind services with health checks.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Pods",
+          "services",
+          "deployments concepts",
+          "Deployments",
+          "Ingress",
+          "ConfigMaps",
+          "Scaling"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Kubernetes basics in action",
+        "body": "kubectl get pods\ngit kubectl apply -f deploy.yaml",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Container & image layer flow",
+        "body": "After you complete Kubernetes basics, install the next concept:",
+        "foot": "nexora install nginx"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 86, Kubernetes basics. Orchestrate containers: scheduling, scaling, self-healing, and rollouts."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Production clusters run deployments behind services with health checks."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Pods, services, deployments concepts, Deployments, Ingress, ConfigMaps, Scaling."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Kubernetes basics in action. kubectl get pods, git kubectl apply -f deploy.yaml"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Container & image layer flow. After you complete Kubernetes basics, install the next concept: nexora install nginx"
+      }
+    ],
+    "script": "Concept 86, Kubernetes basics. Orchestrate containers: scheduling, scaling, self-healing, and rollouts.\nWhy it matters: Production clusters run deployments behind services with health checks.\nYou'll learn: Pods, services, deployments concepts, Deployments, Ingress, ConfigMaps, Scaling.\nHere is Kubernetes basics in action. kubectl get pods, git kubectl apply -f deploy.yaml\nContainer & image layer flow. After you complete Kubernetes basics, install the next concept: nexora install nginx"
+  },
+  "research": [
+    {
+      "title": "Kubernetes Concepts",
+      "url": "https://kubernetes.io/docs/concepts/",
+      "note": "Canonical reference for Kubernetes basics"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Pods",
+      "type": "video",
+      "topic": "Pods",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Pods within Kubernetes basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Pods. Orchestrate containers: scheduling, scaling, self-healing, and rollouts.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the Pods example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Pods?",
+        "options": [
+          "Ignore Pods and guess the output",
+          "Memorize syntax without testing Pods",
+          "Apply Pods only on desktop devices",
+          "Pods: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
+        ],
+        "answer": 3,
+        "why": "Pods: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
+      },
+      "hint": "Re-read the lesson on Pods; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Pods. Orchestrate containers: scheduling, scaling, self-healing, and rollouts. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 10,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 2,
+      "title": "See services work",
+      "type": "simulation",
+      "topic": "services",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply services within Kubernetes basics.",
+      "explanation": "Interact with the visual simulation to observe services step by step. Open the Container & image layer flow below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the services example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust services?",
+        "options": [
+          "Ignore services and guess the output",
+          "Use services correctly and verify the result",
+          "Memorize syntax without testing services",
+          "Apply services only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use services correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on services; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe services step by step. Open the Container & image layer flow below and observe the behavior. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 12,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 3,
+      "title": "Your first deployments concepts example",
+      "type": "live example",
+      "topic": "deployments concepts",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply deployments concepts within Kubernetes basics.",
+      "explanation": "Run and edit a real example of deployments concepts in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the deployments concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the deployments concepts example produce?",
+        "options": [
+          "Ignore deployments concepts and guess the output",
+          "Memorize syntax without testing deployments concepts",
+          "Apply deployments concepts only on desktop devices",
+          "Use deployments concepts correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use deployments concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on deployments concepts; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of deployments concepts in the live playground. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 14,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 4,
+      "title": "Deployments in the real world",
+      "type": "real world",
+      "topic": "Deployments",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Deployments within Kubernetes basics.",
+      "explanation": "Connect Deployments to how real engineering teams use it in production. Production clusters run deployments behind services with health checks.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the Deployments example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Deployments?",
+        "options": [
+          "Ignore Deployments and guess the output",
+          "Use Deployments correctly and verify the result",
+          "Memorize syntax without testing Deployments",
+          "Apply Deployments only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Deployments correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Deployments; look at the key idea example and the simulation.",
+      "solution": "Connect Deployments to how real engineering teams use it in production. Production clusters run deployments behind services with health checks. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 16,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Ingress mistake",
+      "type": "bug hunt",
+      "topic": "Ingress",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Ingress within Kubernetes basics.",
+      "explanation": "Find and fix a classic mistake developers make with Ingress. Classic pitfall: Not pinning dependency versions.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the Ingress example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Ingress?",
+        "options": [
+          "Ignore Ingress and guess the output",
+          "Memorize syntax without testing Ingress",
+          "Apply Ingress only on desktop devices",
+          "Use Ingress correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Ingress correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Ingress; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Ingress. Classic pitfall: Not pinning dependency versions. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 18,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 6,
+      "title": "Practice: ConfigMaps",
+      "type": "practice",
+      "topic": "ConfigMaps",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply ConfigMaps within Kubernetes basics.",
+      "explanation": "Solve a hands-on task using ConfigMaps and check your understanding. Apply ConfigMaps to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the ConfigMaps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the ConfigMaps task?",
+        "options": [
+          "Ignore ConfigMaps and guess the output",
+          "Use ConfigMaps correctly and verify the result",
+          "Memorize syntax without testing ConfigMaps",
+          "Apply ConfigMaps only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use ConfigMaps correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ConfigMaps; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using ConfigMaps and check your understanding. Apply ConfigMaps to a small, concrete problem and verify the result. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 20,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 7,
+      "title": "Scaling checkpoint",
+      "type": "quiz",
+      "topic": "Scaling",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Scaling within Kubernetes basics.",
+      "explanation": "Confirm you understand Scaling before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the Scaling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Scaling?",
+        "options": [
+          "Ignore Scaling and guess the output",
+          "Memorize syntax without testing Scaling",
+          "Apply Scaling only on desktop devices",
+          "Scaling: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
+        ],
+        "answer": 3,
+        "why": "Scaling: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
+      },
+      "hint": "Re-read the lesson on Scaling; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Scaling before moving on. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 22,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 8,
+      "title": "Meet Pods",
+      "type": "video",
+      "topic": "Pods",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Pods within Kubernetes basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Pods. Orchestrate containers: scheduling, scaling, self-healing, and rollouts.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the Pods example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Pods?",
+        "options": [
+          "Ignore Pods and guess the output",
+          "Memorize syntax without testing Pods",
+          "Pods: Orchestrate containers: scheduling, scaling, self-healing, and rollouts",
+          "Apply Pods only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Pods: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
+      },
+      "hint": "Re-read the lesson on Pods; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Pods. Orchestrate containers: scheduling, scaling, self-healing, and rollouts. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 10,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 9,
+      "title": "See services work",
+      "type": "simulation",
+      "topic": "services",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply services within Kubernetes basics.",
+      "explanation": "Interact with the visual simulation to observe services step by step. Open the Container & image layer flow below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the services example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the services simulation demonstrate?",
+        "options": [
+          "Use services correctly and verify the result",
+          "Ignore services and guess the output",
+          "Memorize syntax without testing services",
+          "Apply services only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use services correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on services; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe services step by step. Open the Container & image layer flow below and observe the behavior. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 12,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 10,
+      "title": "Your first deployments concepts example",
+      "type": "live example",
+      "topic": "deployments concepts",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply deployments concepts within Kubernetes basics.",
+      "explanation": "Run and edit a real example of deployments concepts in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the deployments concepts example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements deployments concepts?",
+        "options": [
+          "Ignore deployments concepts and guess the output",
+          "Memorize syntax without testing deployments concepts",
+          "Use deployments concepts correctly and verify the result",
+          "Apply deployments concepts only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use deployments concepts correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on deployments concepts; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of deployments concepts in the live playground. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 14,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 11,
+      "title": "Deployments in the real world",
+      "type": "real world",
+      "topic": "Deployments",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Deployments within Kubernetes basics.",
+      "explanation": "Connect Deployments to how real engineering teams use it in production. Production clusters run deployments behind services with health checks.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the Deployments example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Deployments solve in production?",
+        "options": [
+          "Use Deployments correctly and verify the result",
+          "Ignore Deployments and guess the output",
+          "Memorize syntax without testing Deployments",
+          "Apply Deployments only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Deployments correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Deployments; look at the key idea example and the simulation.",
+      "solution": "Connect Deployments to how real engineering teams use it in production. Production clusters run deployments behind services with health checks. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 16,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Ingress mistake",
+      "type": "bug hunt",
+      "topic": "Ingress",
+      "difficulty": "professional",
+      "minutes": 4,
+      "objective": "Understand and apply Ingress within Kubernetes basics.",
+      "explanation": "Find and fix a classic mistake developers make with Ingress. Classic pitfall: Committing secrets to the repository.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the Ingress example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Ingress example?",
+        "options": [
+          "Ignore Ingress and guess the output",
+          "Memorize syntax without testing Ingress",
+          "Use Ingress correctly and verify the result",
+          "Apply Ingress only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Ingress correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Ingress; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Ingress. Classic pitfall: Committing secrets to the repository. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 18,
+      "commonMistake": "Committing secrets to the repository"
+    },
+    {
+      "num": 13,
+      "title": "Practice: ConfigMaps",
+      "type": "practice",
+      "topic": "ConfigMaps",
+      "difficulty": "professional",
+      "minutes": 5,
+      "objective": "Understand and apply ConfigMaps within Kubernetes basics.",
+      "explanation": "Solve a hands-on task using ConfigMaps and check your understanding. Apply ConfigMaps to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the ConfigMaps example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for ConfigMaps?",
+        "options": [
+          "Use ConfigMaps correctly and verify the result",
+          "Ignore ConfigMaps and guess the output",
+          "Memorize syntax without testing ConfigMaps",
+          "Apply ConfigMaps only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use ConfigMaps correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on ConfigMaps; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using ConfigMaps and check your understanding. Apply ConfigMaps to a small, concrete problem and verify the result. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 20,
+      "commonMistake": "Building different images for dev and prod"
+    },
+    {
+      "num": 14,
+      "title": "Scaling checkpoint",
+      "type": "quiz",
+      "topic": "Scaling",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Scaling within Kubernetes basics.",
+      "explanation": "Confirm you understand Scaling before moving on.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the Scaling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Scaling?",
+        "options": [
+          "Ignore Scaling and guess the output",
+          "Memorize syntax without testing Scaling",
+          "Scaling: Orchestrate containers: scheduling, scaling, self-healing, and rollouts",
+          "Apply Scaling only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Scaling: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
+      },
+      "hint": "Re-read the lesson on Scaling; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Scaling before moving on. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 22,
+      "commonMistake": "Not pinning dependency versions"
+    },
+    {
+      "num": 15,
+      "title": "Meet Pods",
+      "type": "video",
+      "topic": "Pods",
+      "difficulty": "professional",
+      "minutes": 3,
+      "objective": "Understand and apply Pods within Kubernetes basics.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Pods. Orchestrate containers: scheduling, scaling, self-healing, and rollouts.",
+      "example": {
+        "lang": "code",
+        "code": "kubectl get pods\ngit kubectl apply -f deploy.yaml"
+      },
+      "task": "Try the Pods example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Pods?",
+        "options": [
+          "Ignore Pods and guess the output",
+          "Pods: Orchestrate containers: scheduling, scaling, self-healing, and rollouts",
+          "Memorize syntax without testing Pods",
+          "Apply Pods only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Pods: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
+      },
+      "hint": "Re-read the lesson on Pods; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Pods. Orchestrate containers: scheduling, scaling, self-healing, and rollouts. kubectl get pods\ngit kubectl apply -f deploy.yaml",
+      "xp": 10,
+      "commonMistake": "Committing secrets to the repository"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Scaling?",
+      "options": [
+        "Ignore Scaling and guess the output",
+        "Memorize syntax without testing Scaling",
+        "Apply Scaling only on desktop devices",
+        "Scaling: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
+      ],
+      "answer": 3,
+      "why": "Scaling: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
+    },
+    {
+      "question": "Which best describes Scaling?",
+      "options": [
+        "Ignore Scaling and guess the output",
+        "Memorize syntax without testing Scaling",
+        "Scaling: Orchestrate containers: scheduling, scaling, self-healing, and rollouts",
+        "Apply Scaling only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Scaling: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
+    }
+  ]
+}

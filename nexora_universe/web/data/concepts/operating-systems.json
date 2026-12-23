@@ -1,0 +1,1241 @@
+{
+  "id": "operating-systems",
+  "seq": 35,
+  "phase": 3,
+  "name": "Operating Systems",
+  "category": "CS Fundamentals",
+  "priority": "P1",
+  "plannedLevels": 35,
+  "nextId": "concurrency",
+  "nextName": "Concurrency & Parallelism",
+  "summary": "How the OS manages processes, threads, memory, and files.",
+  "whyItMatters": "Every app shares one CPU and memory through OS scheduling and isolation.",
+  "tagline": "How the OS manages processes, threads, memory, and files.",
+  "topics": [
+    "Processes",
+    "threads",
+    "memory",
+    "scheduling",
+    "file systems",
+    "Virtual memory",
+    "System calls",
+    "Deadlocks"
+  ],
+  "objectives": [
+    "Understand Processes",
+    "Understand threads",
+    "Understand memory",
+    "Understand scheduling",
+    "Understand file systems",
+    "Understand Virtual memory"
+  ],
+  "prerequisites": [
+    "Computer Architecture"
+  ],
+  "codeExample": "Process = running program · Thread = unit of execution",
+  "simulation": {
+    "type": "memory",
+    "title": "Stack, heap & pointer visualizer"
+  },
+  "video": {
+    "file": "./media/videos/operating-systems.mp4",
+    "poster": "./media/posters/operating-systems.png",
+    "captions": "./media/captions/operating-systems.vtt",
+    "scriptFile": "./media/scripts/operating-systems.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #35  ·  PHASE 3 · ADVANCED",
+        "title": "Operating Systems",
+        "body": "How the OS manages processes, threads, memory, and files.",
+        "foot": "35 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Operating Systems",
+        "body": "Every app shares one CPU and memory through OS scheduling and isolation.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Processes",
+          "threads",
+          "memory",
+          "scheduling",
+          "file systems",
+          "Virtual memory",
+          "System calls"
+        ],
+        "foot": "Study one concept at a time · 35 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Operating Systems in action",
+        "body": "Process = running program · Thread = unit of execution",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Stack, heap & pointer visualizer",
+        "body": "After you complete Operating Systems, install the next concept:",
+        "foot": "nexora install concurrency"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 35, Operating Systems. How the OS manages processes, threads, memory, and files."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Every app shares one CPU and memory through OS scheduling and isolation."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Processes, threads, memory, scheduling, file systems, Virtual memory, System calls."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Operating Systems in action. Process = running program · Thread = unit of execution"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Stack, heap & pointer visualizer. After you complete Operating Systems, install the next concept: nexora install concurrency"
+      }
+    ],
+    "script": "Concept 35, Operating Systems. How the OS manages processes, threads, memory, and files.\nWhy it matters: Every app shares one CPU and memory through OS scheduling and isolation.\nYou'll learn: Processes, threads, memory, scheduling, file systems, Virtual memory, System calls.\nHere is Operating Systems in action. Process = running program · Thread = unit of execution\nStack, heap & pointer visualizer. After you complete Operating Systems, install the next concept: nexora install concurrency"
+  },
+  "research": [
+    {
+      "title": "MIT OCW — Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "note": "Canonical reference for Operating Systems"
+    },
+    {
+      "title": "VisuAlgo — Visualize Data Structures",
+      "url": "https://visualgo.net/",
+      "note": "Canonical reference for Operating Systems"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Processes",
+      "type": "video",
+      "topic": "Processes",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Processes within Operating Systems.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Processes. How the OS manages processes, threads, memory, and files.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Processes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Processes?",
+        "options": [
+          "Processes: How the OS manages processes, threads, memory, and files",
+          "Ignore Processes and guess the output",
+          "Memorize syntax without testing Processes",
+          "Apply Processes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Processes: How the OS manages processes, threads, memory, and files"
+      },
+      "hint": "Re-read the lesson on Processes; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Processes. How the OS manages processes, threads, memory, and files. Process = running program · Thread = unit of execution",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 2,
+      "title": "See threads work",
+      "type": "simulation",
+      "topic": "threads",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply threads within Operating Systems.",
+      "explanation": "Interact with the visual simulation to observe threads step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the threads example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust threads?",
+        "options": [
+          "Ignore threads and guess the output",
+          "Memorize syntax without testing threads",
+          "Use threads correctly and verify the result",
+          "Apply threads only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use threads correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on threads; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe threads step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. Process = running program · Thread = unit of execution",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 3,
+      "title": "Your first memory example",
+      "type": "live example",
+      "topic": "memory",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply memory within Operating Systems.",
+      "explanation": "Run and edit a real example of memory in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the memory example produce?",
+        "options": [
+          "Use memory correctly and verify the result",
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of memory in the live playground. Process = running program · Thread = unit of execution",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 4,
+      "title": "scheduling in the real world",
+      "type": "real world",
+      "topic": "scheduling",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply scheduling within Operating Systems.",
+      "explanation": "Connect scheduling to how real engineering teams use it in production. Every app shares one CPU and memory through OS scheduling and isolation.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the scheduling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on scheduling?",
+        "options": [
+          "Ignore scheduling and guess the output",
+          "Memorize syntax without testing scheduling",
+          "Use scheduling correctly and verify the result",
+          "Apply scheduling only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use scheduling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scheduling; look at the key idea example and the simulation.",
+      "solution": "Connect scheduling to how real engineering teams use it in production. Every app shares one CPU and memory through OS scheduling and isolation. Process = running program · Thread = unit of execution",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 5,
+      "title": "Spot the file systems mistake",
+      "type": "bug hunt",
+      "topic": "file systems",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply file systems within Operating Systems.",
+      "explanation": "Find and fix a classic mistake developers make with file systems. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the file systems example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles file systems?",
+        "options": [
+          "Use file systems correctly and verify the result",
+          "Ignore file systems and guess the output",
+          "Memorize syntax without testing file systems",
+          "Apply file systems only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use file systems correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on file systems; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with file systems. Classic pitfall: Ignoring worst-case complexity. Process = running program · Thread = unit of execution",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Virtual memory",
+      "type": "practice",
+      "topic": "Virtual memory",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Virtual memory within Operating Systems.",
+      "explanation": "Solve a hands-on task using Virtual memory and check your understanding. Apply Virtual memory to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Virtual memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Virtual memory task?",
+        "options": [
+          "Ignore Virtual memory and guess the output",
+          "Memorize syntax without testing Virtual memory",
+          "Use Virtual memory correctly and verify the result",
+          "Apply Virtual memory only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Virtual memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Virtual memory; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Virtual memory and check your understanding. Apply Virtual memory to a small, concrete problem and verify the result. Process = running program · Thread = unit of execution",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 7,
+      "title": "System calls checkpoint",
+      "type": "quiz",
+      "topic": "System calls",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply System calls within Operating Systems.",
+      "explanation": "Confirm you understand System calls before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the System calls example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of System calls?",
+        "options": [
+          "System calls: How the OS manages processes, threads, memory, and files",
+          "Ignore System calls and guess the output",
+          "Memorize syntax without testing System calls",
+          "Apply System calls only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "System calls: How the OS manages processes, threads, memory, and files"
+      },
+      "hint": "Re-read the lesson on System calls; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand System calls before moving on. Process = running program · Thread = unit of execution",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 8,
+      "title": "Meet Deadlocks",
+      "type": "video",
+      "topic": "Deadlocks",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Deadlocks within Operating Systems.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Deadlocks. How the OS manages processes, threads, memory, and files.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Deadlocks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Deadlocks?",
+        "options": [
+          "Ignore Deadlocks and guess the output",
+          "Memorize syntax without testing Deadlocks",
+          "Apply Deadlocks only on desktop devices",
+          "Deadlocks: How the OS manages processes, threads, memory, and files"
+        ],
+        "answer": 3,
+        "why": "Deadlocks: How the OS manages processes, threads, memory, and files"
+      },
+      "hint": "Re-read the lesson on Deadlocks; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Deadlocks. How the OS manages processes, threads, memory, and files. Process = running program · Thread = unit of execution",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 9,
+      "title": "See Processes work",
+      "type": "simulation",
+      "topic": "Processes",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Processes within Operating Systems.",
+      "explanation": "Interact with the visual simulation to observe Processes step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Processes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Processes simulation demonstrate?",
+        "options": [
+          "Ignore Processes and guess the output",
+          "Use Processes correctly and verify the result",
+          "Memorize syntax without testing Processes",
+          "Apply Processes only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Processes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Processes; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Processes step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. Process = running program · Thread = unit of execution",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 10,
+      "title": "Your first threads example",
+      "type": "live example",
+      "topic": "threads",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply threads within Operating Systems.",
+      "explanation": "Run and edit a real example of threads in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the threads example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements threads?",
+        "options": [
+          "Ignore threads and guess the output",
+          "Memorize syntax without testing threads",
+          "Apply threads only on desktop devices",
+          "Use threads correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use threads correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on threads; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of threads in the live playground. Process = running program · Thread = unit of execution",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 11,
+      "title": "memory in the real world",
+      "type": "real world",
+      "topic": "memory",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply memory within Operating Systems.",
+      "explanation": "Connect memory to how real engineering teams use it in production. Every app shares one CPU and memory through OS scheduling and isolation.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does memory solve in production?",
+        "options": [
+          "Ignore memory and guess the output",
+          "Use memory correctly and verify the result",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Connect memory to how real engineering teams use it in production. Every app shares one CPU and memory through OS scheduling and isolation. Process = running program · Thread = unit of execution",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 12,
+      "title": "Spot the scheduling mistake",
+      "type": "bug hunt",
+      "topic": "scheduling",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply scheduling within Operating Systems.",
+      "explanation": "Find and fix a classic mistake developers make with scheduling. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the scheduling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the scheduling example?",
+        "options": [
+          "Ignore scheduling and guess the output",
+          "Memorize syntax without testing scheduling",
+          "Apply scheduling only on desktop devices",
+          "Use scheduling correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use scheduling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scheduling; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with scheduling. Classic pitfall: Off-by-one errors in loops and indices. Process = running program · Thread = unit of execution",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 13,
+      "title": "Practice: file systems",
+      "type": "practice",
+      "topic": "file systems",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply file systems within Operating Systems.",
+      "explanation": "Solve a hands-on task using file systems and check your understanding. Apply file systems to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the file systems example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for file systems?",
+        "options": [
+          "Ignore file systems and guess the output",
+          "Use file systems correctly and verify the result",
+          "Memorize syntax without testing file systems",
+          "Apply file systems only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use file systems correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on file systems; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using file systems and check your understanding. Apply file systems to a small, concrete problem and verify the result. Process = running program · Thread = unit of execution",
+      "xp": 20,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 14,
+      "title": "Virtual memory checkpoint",
+      "type": "quiz",
+      "topic": "Virtual memory",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Virtual memory within Operating Systems.",
+      "explanation": "Confirm you understand Virtual memory before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Virtual memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Virtual memory?",
+        "options": [
+          "Ignore Virtual memory and guess the output",
+          "Memorize syntax without testing Virtual memory",
+          "Apply Virtual memory only on desktop devices",
+          "Virtual memory: How the OS manages processes, threads, memory, and files"
+        ],
+        "answer": 3,
+        "why": "Virtual memory: How the OS manages processes, threads, memory, and files"
+      },
+      "hint": "Re-read the lesson on Virtual memory; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Virtual memory before moving on. Process = running program · Thread = unit of execution",
+      "xp": 22,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 15,
+      "title": "Meet System calls",
+      "type": "video",
+      "topic": "System calls",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply System calls within Operating Systems.",
+      "explanation": "Watch the focused concept lesson to build the mental model of System calls. How the OS manages processes, threads, memory, and files.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the System calls example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe System calls?",
+        "options": [
+          "Ignore System calls and guess the output",
+          "Memorize syntax without testing System calls",
+          "System calls: How the OS manages processes, threads, memory, and files",
+          "Apply System calls only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "System calls: How the OS manages processes, threads, memory, and files"
+      },
+      "hint": "Re-read the lesson on System calls; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of System calls. How the OS manages processes, threads, memory, and files. Process = running program · Thread = unit of execution",
+      "xp": 10,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 16,
+      "title": "See Deadlocks work",
+      "type": "simulation",
+      "topic": "Deadlocks",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Deadlocks within Operating Systems.",
+      "explanation": "Interact with the visual simulation to observe Deadlocks step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Deadlocks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Deadlocks?",
+        "options": [
+          "Use Deadlocks correctly and verify the result",
+          "Ignore Deadlocks and guess the output",
+          "Memorize syntax without testing Deadlocks",
+          "Apply Deadlocks only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Deadlocks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Deadlocks; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Deadlocks step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. Process = running program · Thread = unit of execution",
+      "xp": 12,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 17,
+      "title": "Your first Processes example",
+      "type": "live example",
+      "topic": "Processes",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Processes within Operating Systems.",
+      "explanation": "Run and edit a real example of Processes in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Processes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Processes result?",
+        "options": [
+          "Ignore Processes and guess the output",
+          "Memorize syntax without testing Processes",
+          "Use Processes correctly and verify the result",
+          "Apply Processes only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Processes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Processes; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Processes in the live playground. Process = running program · Thread = unit of execution",
+      "xp": 14,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 18,
+      "title": "threads in the real world",
+      "type": "real world",
+      "topic": "threads",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply threads within Operating Systems.",
+      "explanation": "Connect threads to how real engineering teams use it in production. Every app shares one CPU and memory through OS scheduling and isolation.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the threads example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is threads commonly used?",
+        "options": [
+          "Use threads correctly and verify the result",
+          "Ignore threads and guess the output",
+          "Memorize syntax without testing threads",
+          "Apply threads only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use threads correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on threads; look at the key idea example and the simulation.",
+      "solution": "Connect threads to how real engineering teams use it in production. Every app shares one CPU and memory through OS scheduling and isolation. Process = running program · Thread = unit of execution",
+      "xp": 16,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 19,
+      "title": "Spot the memory mistake",
+      "type": "bug hunt",
+      "topic": "memory",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply memory within Operating Systems.",
+      "explanation": "Find and fix a classic mistake developers make with memory. Classic pitfall: Choosing the wrong data structure for the access pattern.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this memory mistake?",
+        "options": [
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Use memory correctly and verify the result",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with memory. Classic pitfall: Choosing the wrong data structure for the access pattern. Process = running program · Thread = unit of execution",
+      "xp": 18,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 20,
+      "title": "Practice: scheduling",
+      "type": "practice",
+      "topic": "scheduling",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply scheduling within Operating Systems.",
+      "explanation": "Solve a hands-on task using scheduling and check your understanding. Apply scheduling to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the scheduling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your scheduling solution?",
+        "options": [
+          "Use scheduling correctly and verify the result",
+          "Ignore scheduling and guess the output",
+          "Memorize syntax without testing scheduling",
+          "Apply scheduling only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use scheduling correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on scheduling; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using scheduling and check your understanding. Apply scheduling to a small, concrete problem and verify the result. Process = running program · Thread = unit of execution",
+      "xp": 20,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 21,
+      "title": "file systems checkpoint",
+      "type": "quiz",
+      "topic": "file systems",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply file systems within Operating Systems.",
+      "explanation": "Confirm you understand file systems before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the file systems example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about file systems is true?",
+        "options": [
+          "Ignore file systems and guess the output",
+          "Memorize syntax without testing file systems",
+          "file systems: How the OS manages processes, threads, memory, and files",
+          "Apply file systems only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "file systems: How the OS manages processes, threads, memory, and files"
+      },
+      "hint": "Re-read the lesson on file systems; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand file systems before moving on. Process = running program · Thread = unit of execution",
+      "xp": 22,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 22,
+      "title": "Meet Virtual memory",
+      "type": "video",
+      "topic": "Virtual memory",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Virtual memory within Operating Systems.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Virtual memory. How the OS manages processes, threads, memory, and files.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Virtual memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Virtual memory?",
+        "options": [
+          "Ignore Virtual memory and guess the output",
+          "Virtual memory: How the OS manages processes, threads, memory, and files",
+          "Memorize syntax without testing Virtual memory",
+          "Apply Virtual memory only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Virtual memory: How the OS manages processes, threads, memory, and files"
+      },
+      "hint": "Re-read the lesson on Virtual memory; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Virtual memory. How the OS manages processes, threads, memory, and files. Process = running program · Thread = unit of execution",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 23,
+      "title": "See System calls work",
+      "type": "simulation",
+      "topic": "System calls",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply System calls within Operating Systems.",
+      "explanation": "Interact with the visual simulation to observe System calls step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the System calls example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust System calls?",
+        "options": [
+          "Ignore System calls and guess the output",
+          "Memorize syntax without testing System calls",
+          "Apply System calls only on desktop devices",
+          "Use System calls correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use System calls correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on System calls; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe System calls step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. Process = running program · Thread = unit of execution",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 24,
+      "title": "Your first Deadlocks example",
+      "type": "live example",
+      "topic": "Deadlocks",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Deadlocks within Operating Systems.",
+      "explanation": "Run and edit a real example of Deadlocks in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Deadlocks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Deadlocks example produce?",
+        "options": [
+          "Ignore Deadlocks and guess the output",
+          "Use Deadlocks correctly and verify the result",
+          "Memorize syntax without testing Deadlocks",
+          "Apply Deadlocks only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Deadlocks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Deadlocks; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Deadlocks in the live playground. Process = running program · Thread = unit of execution",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 25,
+      "title": "Processes in the real world",
+      "type": "real world",
+      "topic": "Processes",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Processes within Operating Systems.",
+      "explanation": "Connect Processes to how real engineering teams use it in production. Every app shares one CPU and memory through OS scheduling and isolation.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Processes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Processes?",
+        "options": [
+          "Ignore Processes and guess the output",
+          "Memorize syntax without testing Processes",
+          "Apply Processes only on desktop devices",
+          "Use Processes correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Processes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Processes; look at the key idea example and the simulation.",
+      "solution": "Connect Processes to how real engineering teams use it in production. Every app shares one CPU and memory through OS scheduling and isolation. Process = running program · Thread = unit of execution",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 26,
+      "title": "Spot the threads mistake",
+      "type": "bug hunt",
+      "topic": "threads",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply threads within Operating Systems.",
+      "explanation": "Find and fix a classic mistake developers make with threads. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the threads example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles threads?",
+        "options": [
+          "Ignore threads and guess the output",
+          "Use threads correctly and verify the result",
+          "Memorize syntax without testing threads",
+          "Apply threads only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use threads correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on threads; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with threads. Classic pitfall: Ignoring worst-case complexity. Process = running program · Thread = unit of execution",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 27,
+      "title": "Practice: memory",
+      "type": "practice",
+      "topic": "memory",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply memory within Operating Systems.",
+      "explanation": "Solve a hands-on task using memory and check your understanding. Apply memory to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the memory task?",
+        "options": [
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices",
+          "Use memory correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using memory and check your understanding. Apply memory to a small, concrete problem and verify the result. Process = running program · Thread = unit of execution",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 28,
+      "title": "scheduling checkpoint",
+      "type": "quiz",
+      "topic": "scheduling",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply scheduling within Operating Systems.",
+      "explanation": "Confirm you understand scheduling before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the scheduling example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of scheduling?",
+        "options": [
+          "Ignore scheduling and guess the output",
+          "scheduling: How the OS manages processes, threads, memory, and files",
+          "Memorize syntax without testing scheduling",
+          "Apply scheduling only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "scheduling: How the OS manages processes, threads, memory, and files"
+      },
+      "hint": "Re-read the lesson on scheduling; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand scheduling before moving on. Process = running program · Thread = unit of execution",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 29,
+      "title": "Meet file systems",
+      "type": "video",
+      "topic": "file systems",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply file systems within Operating Systems.",
+      "explanation": "Watch the focused concept lesson to build the mental model of file systems. How the OS manages processes, threads, memory, and files.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the file systems example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use file systems?",
+        "options": [
+          "file systems: How the OS manages processes, threads, memory, and files",
+          "Ignore file systems and guess the output",
+          "Memorize syntax without testing file systems",
+          "Apply file systems only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "file systems: How the OS manages processes, threads, memory, and files"
+      },
+      "hint": "Re-read the lesson on file systems; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of file systems. How the OS manages processes, threads, memory, and files. Process = running program · Thread = unit of execution",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 30,
+      "title": "See Virtual memory work",
+      "type": "simulation",
+      "topic": "Virtual memory",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Virtual memory within Operating Systems.",
+      "explanation": "Interact with the visual simulation to observe Virtual memory step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Virtual memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Virtual memory simulation demonstrate?",
+        "options": [
+          "Ignore Virtual memory and guess the output",
+          "Memorize syntax without testing Virtual memory",
+          "Use Virtual memory correctly and verify the result",
+          "Apply Virtual memory only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Virtual memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Virtual memory; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Virtual memory step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. Process = running program · Thread = unit of execution",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 31,
+      "title": "Your first System calls example",
+      "type": "live example",
+      "topic": "System calls",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply System calls within Operating Systems.",
+      "explanation": "Run and edit a real example of System calls in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the System calls example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements System calls?",
+        "options": [
+          "Use System calls correctly and verify the result",
+          "Ignore System calls and guess the output",
+          "Memorize syntax without testing System calls",
+          "Apply System calls only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use System calls correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on System calls; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of System calls in the live playground. Process = running program · Thread = unit of execution",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 32,
+      "title": "Deadlocks in the real world",
+      "type": "real world",
+      "topic": "Deadlocks",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Deadlocks within Operating Systems.",
+      "explanation": "Connect Deadlocks to how real engineering teams use it in production. Every app shares one CPU and memory through OS scheduling and isolation.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Deadlocks example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Deadlocks solve in production?",
+        "options": [
+          "Ignore Deadlocks and guess the output",
+          "Memorize syntax without testing Deadlocks",
+          "Use Deadlocks correctly and verify the result",
+          "Apply Deadlocks only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Deadlocks correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Deadlocks; look at the key idea example and the simulation.",
+      "solution": "Connect Deadlocks to how real engineering teams use it in production. Every app shares one CPU and memory through OS scheduling and isolation. Process = running program · Thread = unit of execution",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 33,
+      "title": "Spot the Processes mistake",
+      "type": "bug hunt",
+      "topic": "Processes",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Processes within Operating Systems.",
+      "explanation": "Find and fix a classic mistake developers make with Processes. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the Processes example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Processes example?",
+        "options": [
+          "Use Processes correctly and verify the result",
+          "Ignore Processes and guess the output",
+          "Memorize syntax without testing Processes",
+          "Apply Processes only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Processes correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Processes; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Processes. Classic pitfall: Off-by-one errors in loops and indices. Process = running program · Thread = unit of execution",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 34,
+      "title": "Practice: threads",
+      "type": "practice",
+      "topic": "threads",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply threads within Operating Systems.",
+      "explanation": "Solve a hands-on task using threads and check your understanding. Apply threads to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the threads example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for threads?",
+        "options": [
+          "Ignore threads and guess the output",
+          "Memorize syntax without testing threads",
+          "Use threads correctly and verify the result",
+          "Apply threads only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use threads correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on threads; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using threads and check your understanding. Apply threads to a small, concrete problem and verify the result. Process = running program · Thread = unit of execution",
+      "xp": 20,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 35,
+      "title": "memory checkpoint",
+      "type": "quiz",
+      "topic": "memory",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply memory within Operating Systems.",
+      "explanation": "Confirm you understand memory before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Process = running program · Thread = unit of execution"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes memory?",
+        "options": [
+          "memory: How the OS manages processes, threads, memory, and files",
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "memory: How the OS manages processes, threads, memory, and files"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand memory before moving on. Process = running program · Thread = unit of execution",
+      "xp": 22,
+      "commonMistake": "Ignoring worst-case complexity"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of System calls?",
+      "options": [
+        "System calls: How the OS manages processes, threads, memory, and files",
+        "Ignore System calls and guess the output",
+        "Memorize syntax without testing System calls",
+        "Apply System calls only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "System calls: How the OS manages processes, threads, memory, and files"
+    },
+    {
+      "question": "Which best describes Virtual memory?",
+      "options": [
+        "Ignore Virtual memory and guess the output",
+        "Memorize syntax without testing Virtual memory",
+        "Apply Virtual memory only on desktop devices",
+        "Virtual memory: How the OS manages processes, threads, memory, and files"
+      ],
+      "answer": 3,
+      "why": "Virtual memory: How the OS manages processes, threads, memory, and files"
+    },
+    {
+      "question": "Which statement about file systems is true?",
+      "options": [
+        "Ignore file systems and guess the output",
+        "Memorize syntax without testing file systems",
+        "file systems: How the OS manages processes, threads, memory, and files",
+        "Apply file systems only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "file systems: How the OS manages processes, threads, memory, and files"
+    },
+    {
+      "question": "What is a key property of scheduling?",
+      "options": [
+        "Ignore scheduling and guess the output",
+        "scheduling: How the OS manages processes, threads, memory, and files",
+        "Memorize syntax without testing scheduling",
+        "Apply scheduling only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "scheduling: How the OS manages processes, threads, memory, and files"
+    },
+    {
+      "question": "Which best describes memory?",
+      "options": [
+        "memory: How the OS manages processes, threads, memory, and files",
+        "Ignore memory and guess the output",
+        "Memorize syntax without testing memory",
+        "Apply memory only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "memory: How the OS manages processes, threads, memory, and files"
+    }
+  ]
+}

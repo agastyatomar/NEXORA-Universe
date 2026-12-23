@@ -1,0 +1,604 @@
+{
+  "id": "redis",
+  "seq": 50,
+  "phase": 3,
+  "name": "Redis",
+  "category": "Database",
+  "priority": "P2",
+  "plannedLevels": 15,
+  "nextId": "accessibility",
+  "nextName": "Web Accessibility (A11y)",
+  "summary": "In-memory key-value store for caching, queues, and rate limits.",
+  "whyItMatters": "High-traffic apps cache hot queries in Redis to keep databases fast.",
+  "tagline": "In-memory key-value store for caching, queues, and rate limits.",
+  "topics": [
+    "Keys",
+    "caching",
+    "TTL",
+    "pub/sub basics",
+    "Key-value",
+    "Caching patterns",
+    "Pub/Sub",
+    "Lists and sets",
+    "Eviction"
+  ],
+  "objectives": [
+    "Understand Keys",
+    "Understand caching",
+    "Understand TTL",
+    "Understand pub/sub basics",
+    "Understand Key-value",
+    "Understand Caching patterns"
+  ],
+  "prerequisites": [
+    "MongoDB"
+  ],
+  "codeExample": "SET session:42 'data' EX 3600",
+  "simulation": {
+    "type": "memory",
+    "title": "Stack, heap & pointer visualizer"
+  },
+  "video": {
+    "file": "./media/videos/redis.mp4",
+    "poster": "./media/posters/redis.png",
+    "captions": "./media/captions/redis.vtt",
+    "scriptFile": "./media/scripts/redis.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #50  ·  PHASE 3 · ADVANCED",
+        "title": "Redis",
+        "body": "In-memory key-value store for caching, queues, and rate limits.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Redis",
+        "body": "High-traffic apps cache hot queries in Redis to keep databases fast.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Keys",
+          "caching",
+          "TTL",
+          "pub/sub basics",
+          "Key-value",
+          "Caching patterns",
+          "Pub/Sub"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Redis in action",
+        "body": "SET session:42 'data' EX 3600",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Stack, heap & pointer visualizer",
+        "body": "After you complete Redis, install the next concept:",
+        "foot": "nexora install accessibility"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 50, Redis. In-memory key-value store for caching, queues, and rate limits."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: High-traffic apps cache hot queries in Redis to keep databases fast."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Keys, caching, TTL, pub/sub basics, Key-value, Caching patterns, Pub/Sub."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Redis in action. SET session:42 'data' EX 3600"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Stack, heap & pointer visualizer. After you complete Redis, install the next concept: nexora install accessibility"
+      }
+    ],
+    "script": "Concept 50, Redis. In-memory key-value store for caching, queues, and rate limits.\nWhy it matters: High-traffic apps cache hot queries in Redis to keep databases fast.\nYou'll learn: Keys, caching, TTL, pub/sub basics, Key-value, Caching patterns, Pub/Sub.\nHere is Redis in action. SET session:42 'data' EX 3600\nStack, heap & pointer visualizer. After you complete Redis, install the next concept: nexora install accessibility"
+  },
+  "research": [
+    {
+      "title": "Redis Docs",
+      "url": "https://redis.io/docs/latest/",
+      "note": "Canonical reference for Redis"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Keys",
+      "type": "video",
+      "topic": "Keys",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Keys within Redis.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Keys. In-memory key-value store for caching, queues, and rate limits.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the Keys example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Keys?",
+        "options": [
+          "Ignore Keys and guess the output",
+          "Memorize syntax without testing Keys",
+          "Apply Keys only on desktop devices",
+          "Keys: In-memory key-value store for caching, queues, and rate limits"
+        ],
+        "answer": 3,
+        "why": "Keys: In-memory key-value store for caching, queues, and rate limits"
+      },
+      "hint": "Re-read the lesson on Keys; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Keys. In-memory key-value store for caching, queues, and rate limits. SET session:42 'data' EX 3600",
+      "xp": 10,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 2,
+      "title": "See caching work",
+      "type": "simulation",
+      "topic": "caching",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply caching within Redis.",
+      "explanation": "Interact with the visual simulation to observe caching step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the caching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust caching?",
+        "options": [
+          "Ignore caching and guess the output",
+          "Use caching correctly and verify the result",
+          "Memorize syntax without testing caching",
+          "Apply caching only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use caching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on caching; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe caching step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. SET session:42 'data' EX 3600",
+      "xp": 12,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 3,
+      "title": "Your first TTL example",
+      "type": "live example",
+      "topic": "TTL",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply TTL within Redis.",
+      "explanation": "Run and edit a real example of TTL in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the TTL example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the TTL example produce?",
+        "options": [
+          "Ignore TTL and guess the output",
+          "Memorize syntax without testing TTL",
+          "Apply TTL only on desktop devices",
+          "Use TTL correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use TTL correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TTL; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of TTL in the live playground. SET session:42 'data' EX 3600",
+      "xp": 14,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 4,
+      "title": "pub/sub basics in the real world",
+      "type": "real world",
+      "topic": "pub/sub basics",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply pub/sub basics within Redis.",
+      "explanation": "Connect pub/sub basics to how real engineering teams use it in production. High-traffic apps cache hot queries in Redis to keep databases fast.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the pub/sub basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on pub/sub basics?",
+        "options": [
+          "Ignore pub/sub basics and guess the output",
+          "Use pub/sub basics correctly and verify the result",
+          "Memorize syntax without testing pub/sub basics",
+          "Apply pub/sub basics only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use pub/sub basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on pub/sub basics; look at the key idea example and the simulation.",
+      "solution": "Connect pub/sub basics to how real engineering teams use it in production. High-traffic apps cache hot queries in Redis to keep databases fast. SET session:42 'data' EX 3600",
+      "xp": 16,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Key-value mistake",
+      "type": "bug hunt",
+      "topic": "Key-value",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Key-value within Redis.",
+      "explanation": "Find and fix a classic mistake developers make with Key-value. Classic pitfall: Not using transactions for multi-step writes.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the Key-value example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Key-value?",
+        "options": [
+          "Ignore Key-value and guess the output",
+          "Memorize syntax without testing Key-value",
+          "Apply Key-value only on desktop devices",
+          "Use Key-value correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Key-value correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Key-value; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Key-value. Classic pitfall: Not using transactions for multi-step writes. SET session:42 'data' EX 3600",
+      "xp": 18,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Caching patterns",
+      "type": "practice",
+      "topic": "Caching patterns",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Caching patterns within Redis.",
+      "explanation": "Solve a hands-on task using Caching patterns and check your understanding. Apply Caching patterns to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the Caching patterns example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Caching patterns task?",
+        "options": [
+          "Ignore Caching patterns and guess the output",
+          "Use Caching patterns correctly and verify the result",
+          "Memorize syntax without testing Caching patterns",
+          "Apply Caching patterns only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Caching patterns correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Caching patterns; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Caching patterns and check your understanding. Apply Caching patterns to a small, concrete problem and verify the result. SET session:42 'data' EX 3600",
+      "xp": 20,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 7,
+      "title": "Pub/Sub checkpoint",
+      "type": "quiz",
+      "topic": "Pub/Sub",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Pub/Sub within Redis.",
+      "explanation": "Confirm you understand Pub/Sub before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the Pub/Sub example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Pub/Sub?",
+        "options": [
+          "Ignore Pub/Sub and guess the output",
+          "Memorize syntax without testing Pub/Sub",
+          "Apply Pub/Sub only on desktop devices",
+          "Pub/Sub: In-memory key-value store for caching, queues, and rate limits"
+        ],
+        "answer": 3,
+        "why": "Pub/Sub: In-memory key-value store for caching, queues, and rate limits"
+      },
+      "hint": "Re-read the lesson on Pub/Sub; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Pub/Sub before moving on. SET session:42 'data' EX 3600",
+      "xp": 22,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 8,
+      "title": "Meet Lists and sets",
+      "type": "video",
+      "topic": "Lists and sets",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Lists and sets within Redis.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Lists and sets. In-memory key-value store for caching, queues, and rate limits.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the Lists and sets example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Lists and sets?",
+        "options": [
+          "Ignore Lists and sets and guess the output",
+          "Memorize syntax without testing Lists and sets",
+          "Lists and sets: In-memory key-value store for caching, queues, and rate limits",
+          "Apply Lists and sets only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Lists and sets: In-memory key-value store for caching, queues, and rate limits"
+      },
+      "hint": "Re-read the lesson on Lists and sets; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Lists and sets. In-memory key-value store for caching, queues, and rate limits. SET session:42 'data' EX 3600",
+      "xp": 10,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 9,
+      "title": "See Eviction work",
+      "type": "simulation",
+      "topic": "Eviction",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Eviction within Redis.",
+      "explanation": "Interact with the visual simulation to observe Eviction step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the Eviction example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Eviction simulation demonstrate?",
+        "options": [
+          "Use Eviction correctly and verify the result",
+          "Ignore Eviction and guess the output",
+          "Memorize syntax without testing Eviction",
+          "Apply Eviction only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Eviction correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Eviction; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Eviction step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. SET session:42 'data' EX 3600",
+      "xp": 12,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 10,
+      "title": "Your first Keys example",
+      "type": "live example",
+      "topic": "Keys",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Keys within Redis.",
+      "explanation": "Run and edit a real example of Keys in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the Keys example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Keys?",
+        "options": [
+          "Ignore Keys and guess the output",
+          "Memorize syntax without testing Keys",
+          "Use Keys correctly and verify the result",
+          "Apply Keys only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Keys correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Keys; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Keys in the live playground. SET session:42 'data' EX 3600",
+      "xp": 14,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 11,
+      "title": "caching in the real world",
+      "type": "real world",
+      "topic": "caching",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply caching within Redis.",
+      "explanation": "Connect caching to how real engineering teams use it in production. High-traffic apps cache hot queries in Redis to keep databases fast.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the caching example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does caching solve in production?",
+        "options": [
+          "Use caching correctly and verify the result",
+          "Ignore caching and guess the output",
+          "Memorize syntax without testing caching",
+          "Apply caching only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use caching correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on caching; look at the key idea example and the simulation.",
+      "solution": "Connect caching to how real engineering teams use it in production. High-traffic apps cache hot queries in Redis to keep databases fast. SET session:42 'data' EX 3600",
+      "xp": 16,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 12,
+      "title": "Spot the TTL mistake",
+      "type": "bug hunt",
+      "topic": "TTL",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply TTL within Redis.",
+      "explanation": "Find and fix a classic mistake developers make with TTL. Classic pitfall: Forgetting an index on a frequently filtered column.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the TTL example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the TTL example?",
+        "options": [
+          "Ignore TTL and guess the output",
+          "Memorize syntax without testing TTL",
+          "Use TTL correctly and verify the result",
+          "Apply TTL only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use TTL correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on TTL; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with TTL. Classic pitfall: Forgetting an index on a frequently filtered column. SET session:42 'data' EX 3600",
+      "xp": 18,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    },
+    {
+      "num": 13,
+      "title": "Practice: pub/sub basics",
+      "type": "practice",
+      "topic": "pub/sub basics",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply pub/sub basics within Redis.",
+      "explanation": "Solve a hands-on task using pub/sub basics and check your understanding. Apply pub/sub basics to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the pub/sub basics example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for pub/sub basics?",
+        "options": [
+          "Use pub/sub basics correctly and verify the result",
+          "Ignore pub/sub basics and guess the output",
+          "Memorize syntax without testing pub/sub basics",
+          "Apply pub/sub basics only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use pub/sub basics correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on pub/sub basics; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using pub/sub basics and check your understanding. Apply pub/sub basics to a small, concrete problem and verify the result. SET session:42 'data' EX 3600",
+      "xp": 20,
+      "commonMistake": "String-concatenating SQL instead of using parameters"
+    },
+    {
+      "num": 14,
+      "title": "Key-value checkpoint",
+      "type": "quiz",
+      "topic": "Key-value",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Key-value within Redis.",
+      "explanation": "Confirm you understand Key-value before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the Key-value example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Key-value?",
+        "options": [
+          "Ignore Key-value and guess the output",
+          "Memorize syntax without testing Key-value",
+          "Key-value: In-memory key-value store for caching, queues, and rate limits",
+          "Apply Key-value only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Key-value: In-memory key-value store for caching, queues, and rate limits"
+      },
+      "hint": "Re-read the lesson on Key-value; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Key-value before moving on. SET session:42 'data' EX 3600",
+      "xp": 22,
+      "commonMistake": "Not using transactions for multi-step writes"
+    },
+    {
+      "num": 15,
+      "title": "Meet Caching patterns",
+      "type": "video",
+      "topic": "Caching patterns",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Caching patterns within Redis.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Caching patterns. In-memory key-value store for caching, queues, and rate limits.",
+      "example": {
+        "lang": "text",
+        "code": "SET session:42 'data' EX 3600"
+      },
+      "task": "Try the Caching patterns example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Caching patterns?",
+        "options": [
+          "Ignore Caching patterns and guess the output",
+          "Caching patterns: In-memory key-value store for caching, queues, and rate limits",
+          "Memorize syntax without testing Caching patterns",
+          "Apply Caching patterns only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Caching patterns: In-memory key-value store for caching, queues, and rate limits"
+      },
+      "hint": "Re-read the lesson on Caching patterns; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Caching patterns. In-memory key-value store for caching, queues, and rate limits. SET session:42 'data' EX 3600",
+      "xp": 10,
+      "commonMistake": "Forgetting an index on a frequently filtered column"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Pub/Sub?",
+      "options": [
+        "Ignore Pub/Sub and guess the output",
+        "Memorize syntax without testing Pub/Sub",
+        "Apply Pub/Sub only on desktop devices",
+        "Pub/Sub: In-memory key-value store for caching, queues, and rate limits"
+      ],
+      "answer": 3,
+      "why": "Pub/Sub: In-memory key-value store for caching, queues, and rate limits"
+    },
+    {
+      "question": "Which best describes Key-value?",
+      "options": [
+        "Ignore Key-value and guess the output",
+        "Memorize syntax without testing Key-value",
+        "Key-value: In-memory key-value store for caching, queues, and rate limits",
+        "Apply Key-value only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "Key-value: In-memory key-value store for caching, queues, and rate limits"
+    }
+  ]
+}

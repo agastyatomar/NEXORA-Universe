@@ -1,0 +1,5 @@
+Concept 28, Testing. Verify code behaves correctly and keep it correct as it changes.
+Why it matters: Automated test suites guard every release of real production software.
+You'll learn: Unit, integration, e2e, TDD basics, Unit tests, Integration tests, Assertions.
+Here is Testing in action. assert(add(2, 3) === 5);
+Error trace & breakpoint walkthrough. After you complete Testing, install the next concept: nexora install debugging

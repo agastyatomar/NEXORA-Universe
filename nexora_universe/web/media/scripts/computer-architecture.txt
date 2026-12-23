@@ -1,0 +1,5 @@
+Concept 34, Computer Architecture. How CPU, memory, cache, and instructions execute a program.
+Why it matters: Understanding cache locality explains why some loops are 10x faster.
+You'll learn: CPU, memory, binary, logic, instruction cycle, Von Neumann model, Registers.
+Here is Computer Architecture in action. Fetch → Decode → Execute → Store  (clock cycle)
+Stack, heap & pointer visualizer. After you complete Computer Architecture, install the next concept: nexora install operating-systems

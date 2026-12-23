@@ -1,0 +1,5 @@
+Concept 8, GitHub. Host Git repos, review pull requests, and automate workflows with the community.
+Why it matters: Open-source projects accept fixes through issues and pull requests on GitHub.
+You'll learn: PRs, issues, actions, collaboration, Repositories, Pull requests, Code review.
+Here is GitHub in action. git push origin main, # Open a PR → review → merge
+Interactive commit & branch graph. After you complete GitHub, install the next concept: nexora install linux

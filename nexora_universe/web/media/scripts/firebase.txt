@@ -1,0 +1,5 @@
+Concept 90, Firebase. Google's app platform for auth, Firestore, hosting, and realtime sync.
+Why it matters: Mobile apps ship realtime features quickly with Firebase Auth and Firestore.
+You'll learn: Auth, Firestore, hosting, realtime basics, Realtime, Security rules.
+Here is Firebase in action. db.collection('notes').add({ text: 'Hi' });
+Live web request: Browser → DNS → Server. After you complete Firebase, install the next concept: nexora install ai-fundamentals

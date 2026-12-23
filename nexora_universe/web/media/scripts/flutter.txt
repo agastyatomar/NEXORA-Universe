@@ -1,0 +1,5 @@
+Concept 81, Flutter. Single codebase compiling to native Android, iOS, web, and desktop.
+Why it matters: Apps use a tree of widgets for pixel-consistent cross-platform UI.
+You'll learn: Widgets, state, layouts, navigation, Layout, Packages, Compilation.
+Here is Flutter in action. Text('Hello', style: TextStyle(fontSize: 24))
+Responsive device & touch preview. After you complete Flutter, install the next concept: nexora install react-native

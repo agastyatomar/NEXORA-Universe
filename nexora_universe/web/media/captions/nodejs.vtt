@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 20, Node.js. JavaScript runtime built on Chrome's V8, designed for network apps.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: APIs, CLIs, build tools, and realtime servers run on Node.js.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Runtime, modules, npm, fs, HTTP, streams, events.
+
+00:00:15.000 --> 00:00:20.000
+Here is Node.js in action. import http from 'node:http';, http.createServer((q,s)=>s.end('Hi')).listen(3000);
+
+00:00:20.000 --> 00:00:25.000
+Live web request: Browser → DNS → Server. After you complete Node.js, install the next concept: nexora install express

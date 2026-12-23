@@ -1,0 +1,5 @@
+Concept 106, Lua. Lightweight scripting language embedded in games and apps.
+Why it matters: Roblox, Neovim, and game engines script behavior with Lua.
+You'll learn: Syntax, tables, scripting for games, Functions, Metatables, Coroutines, Embedding.
+Here is Lua in action. local t = {1,2,3}, for i,v in ipairs(t) do print(v) end
+Live JavaScript runner. After you complete Lua, install the next concept: nexora install haskell

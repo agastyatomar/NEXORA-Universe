@@ -1,0 +1,609 @@
+{
+  "id": "big-o",
+  "seq": 27,
+  "phase": 2,
+  "name": "Big-O / Complexity",
+  "category": "CS Fundamentals",
+  "priority": "P1",
+  "plannedLevels": 15,
+  "nextId": "testing",
+  "nextName": "Testing",
+  "summary": "How to describe runtime and memory growth as input grows.",
+  "whyItMatters": "Choosing an O(n log n) sort over O(n²) matters when sorting millions of rows.",
+  "tagline": "How to describe runtime and memory growth as input grows.",
+  "topics": [
+    "Time/space complexity",
+    "tradeoffs",
+    "analysis",
+    "Constant time",
+    "Linear time",
+    "Logarithmic",
+    "Quadratic",
+    "Space complexity",
+    "Best/average/worst case"
+  ],
+  "objectives": [
+    "Understand Time/space complexity",
+    "Understand tradeoffs",
+    "Understand analysis",
+    "Understand Constant time",
+    "Understand Linear time",
+    "Understand Logarithmic"
+  ],
+  "prerequisites": [
+    "Algorithms"
+  ],
+  "codeExample": "O(1) hash lookup · O(n) scan · O(n²) nested loops",
+  "simulation": {
+    "type": "chart",
+    "title": "Complexity / metrics chart"
+  },
+  "video": {
+    "file": "./media/videos/big-o.mp4",
+    "poster": "./media/posters/big-o.png",
+    "captions": "./media/captions/big-o.vtt",
+    "scriptFile": "./media/scripts/big-o.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #27  ·  PHASE 2 · INTERMEDIATE",
+        "title": "Big-O / Complexity",
+        "body": "How to describe runtime and memory growth as input grows.",
+        "foot": "15 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Big-O / Complexity",
+        "body": "Choosing an O(n log n) sort over O(n²) matters when sorting millions of rows.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Time/space complexity",
+          "tradeoffs",
+          "analysis",
+          "Constant time",
+          "Linear time",
+          "Logarithmic",
+          "Quadratic"
+        ],
+        "foot": "Study one concept at a time · 15 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Big-O / Complexity in action",
+        "body": "O(1) hash lookup · O(n) scan · O(n²) nested loops",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Complexity / metrics chart",
+        "body": "After you complete Big-O / Complexity, install the next concept:",
+        "foot": "nexora install testing"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 27, Big-O / Complexity. How to describe runtime and memory growth as input grows."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Choosing an O(n log n) sort over O(n²) matters when sorting millions of rows."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Time/space complexity, tradeoffs, analysis, Constant time, Linear time, Logarithmic, Quadratic."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Big-O / Complexity in action. O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Complexity / metrics chart. After you complete Big-O / Complexity, install the next concept: nexora install testing"
+      }
+    ],
+    "script": "Concept 27, Big-O / Complexity. How to describe runtime and memory growth as input grows.\nWhy it matters: Choosing an O(n log n) sort over O(n²) matters when sorting millions of rows.\nYou'll learn: Time/space complexity, tradeoffs, analysis, Constant time, Linear time, Logarithmic, Quadratic.\nHere is Big-O / Complexity in action. O(1) hash lookup · O(n) scan · O(n²) nested loops\nComplexity / metrics chart. After you complete Big-O / Complexity, install the next concept: nexora install testing"
+  },
+  "research": [
+    {
+      "title": "MIT OCW — Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "note": "Canonical reference for Big-O / Complexity"
+    },
+    {
+      "title": "VisuAlgo — Visualize Data Structures",
+      "url": "https://visualgo.net/",
+      "note": "Canonical reference for Big-O / Complexity"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Time/space complexity",
+      "type": "video",
+      "topic": "Time/space complexity",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Time/space complexity within Big-O / Complexity.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Time/space complexity. How to describe runtime and memory growth as input grows.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Time/space complexity example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Time/space complexity?",
+        "options": [
+          "Time/space complexity: How to describe runtime and memory growth as input grows",
+          "Ignore Time/space complexity and guess the output",
+          "Memorize syntax without testing Time/space complexity",
+          "Apply Time/space complexity only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Time/space complexity: How to describe runtime and memory growth as input grows"
+      },
+      "hint": "Re-read the lesson on Time/space complexity; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Time/space complexity. How to describe runtime and memory growth as input grows. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 2,
+      "title": "See tradeoffs work",
+      "type": "simulation",
+      "topic": "tradeoffs",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply tradeoffs within Big-O / Complexity.",
+      "explanation": "Interact with the visual simulation to observe tradeoffs step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the tradeoffs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust tradeoffs?",
+        "options": [
+          "Ignore tradeoffs and guess the output",
+          "Memorize syntax without testing tradeoffs",
+          "Use tradeoffs correctly and verify the result",
+          "Apply tradeoffs only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use tradeoffs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tradeoffs; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe tradeoffs step by step. Open the Complexity / metrics chart below and observe the behavior. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 3,
+      "title": "Your first analysis example",
+      "type": "live example",
+      "topic": "analysis",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply analysis within Big-O / Complexity.",
+      "explanation": "Run and edit a real example of analysis in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the analysis example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the analysis example produce?",
+        "options": [
+          "Use analysis correctly and verify the result",
+          "Ignore analysis and guess the output",
+          "Memorize syntax without testing analysis",
+          "Apply analysis only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use analysis correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on analysis; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of analysis in the live playground. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 4,
+      "title": "Constant time in the real world",
+      "type": "real world",
+      "topic": "Constant time",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Constant time within Big-O / Complexity.",
+      "explanation": "Connect Constant time to how real engineering teams use it in production. Choosing an O(n log n) sort over O(n²) matters when sorting millions of rows.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Constant time example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Constant time?",
+        "options": [
+          "Ignore Constant time and guess the output",
+          "Memorize syntax without testing Constant time",
+          "Use Constant time correctly and verify the result",
+          "Apply Constant time only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Constant time correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Constant time; look at the key idea example and the simulation.",
+      "solution": "Connect Constant time to how real engineering teams use it in production. Choosing an O(n log n) sort over O(n²) matters when sorting millions of rows. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 5,
+      "title": "Spot the Linear time mistake",
+      "type": "bug hunt",
+      "topic": "Linear time",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Linear time within Big-O / Complexity.",
+      "explanation": "Find and fix a classic mistake developers make with Linear time. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Linear time example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Linear time?",
+        "options": [
+          "Use Linear time correctly and verify the result",
+          "Ignore Linear time and guess the output",
+          "Memorize syntax without testing Linear time",
+          "Apply Linear time only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Linear time correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Linear time; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Linear time. Classic pitfall: Ignoring worst-case complexity. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Logarithmic",
+      "type": "practice",
+      "topic": "Logarithmic",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Logarithmic within Big-O / Complexity.",
+      "explanation": "Solve a hands-on task using Logarithmic and check your understanding. Apply Logarithmic to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Logarithmic example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Logarithmic task?",
+        "options": [
+          "Ignore Logarithmic and guess the output",
+          "Memorize syntax without testing Logarithmic",
+          "Use Logarithmic correctly and verify the result",
+          "Apply Logarithmic only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Logarithmic correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Logarithmic; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Logarithmic and check your understanding. Apply Logarithmic to a small, concrete problem and verify the result. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 7,
+      "title": "Quadratic checkpoint",
+      "type": "quiz",
+      "topic": "Quadratic",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Quadratic within Big-O / Complexity.",
+      "explanation": "Confirm you understand Quadratic before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Quadratic example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Quadratic?",
+        "options": [
+          "Quadratic: How to describe runtime and memory growth as input grows",
+          "Ignore Quadratic and guess the output",
+          "Memorize syntax without testing Quadratic",
+          "Apply Quadratic only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Quadratic: How to describe runtime and memory growth as input grows"
+      },
+      "hint": "Re-read the lesson on Quadratic; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Quadratic before moving on. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 8,
+      "title": "Meet Space complexity",
+      "type": "video",
+      "topic": "Space complexity",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Space complexity within Big-O / Complexity.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Space complexity. How to describe runtime and memory growth as input grows.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Space complexity example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Space complexity?",
+        "options": [
+          "Ignore Space complexity and guess the output",
+          "Memorize syntax without testing Space complexity",
+          "Apply Space complexity only on desktop devices",
+          "Space complexity: How to describe runtime and memory growth as input grows"
+        ],
+        "answer": 3,
+        "why": "Space complexity: How to describe runtime and memory growth as input grows"
+      },
+      "hint": "Re-read the lesson on Space complexity; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Space complexity. How to describe runtime and memory growth as input grows. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 9,
+      "title": "See Best/average/worst case work",
+      "type": "simulation",
+      "topic": "Best/average/worst case",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply Best/average/worst case within Big-O / Complexity.",
+      "explanation": "Interact with the visual simulation to observe Best/average/worst case step by step. Open the Complexity / metrics chart below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Best/average/worst case example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Best/average/worst case simulation demonstrate?",
+        "options": [
+          "Ignore Best/average/worst case and guess the output",
+          "Use Best/average/worst case correctly and verify the result",
+          "Memorize syntax without testing Best/average/worst case",
+          "Apply Best/average/worst case only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Best/average/worst case correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Best/average/worst case; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Best/average/worst case step by step. Open the Complexity / metrics chart below and observe the behavior. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 10,
+      "title": "Your first Time/space complexity example",
+      "type": "live example",
+      "topic": "Time/space complexity",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Time/space complexity within Big-O / Complexity.",
+      "explanation": "Run and edit a real example of Time/space complexity in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Time/space complexity example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Time/space complexity?",
+        "options": [
+          "Ignore Time/space complexity and guess the output",
+          "Memorize syntax without testing Time/space complexity",
+          "Apply Time/space complexity only on desktop devices",
+          "Use Time/space complexity correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Time/space complexity correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Time/space complexity; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Time/space complexity in the live playground. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 11,
+      "title": "tradeoffs in the real world",
+      "type": "real world",
+      "topic": "tradeoffs",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply tradeoffs within Big-O / Complexity.",
+      "explanation": "Connect tradeoffs to how real engineering teams use it in production. Choosing an O(n log n) sort over O(n²) matters when sorting millions of rows.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the tradeoffs example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does tradeoffs solve in production?",
+        "options": [
+          "Ignore tradeoffs and guess the output",
+          "Use tradeoffs correctly and verify the result",
+          "Memorize syntax without testing tradeoffs",
+          "Apply tradeoffs only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use tradeoffs correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on tradeoffs; look at the key idea example and the simulation.",
+      "solution": "Connect tradeoffs to how real engineering teams use it in production. Choosing an O(n log n) sort over O(n²) matters when sorting millions of rows. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 12,
+      "title": "Spot the analysis mistake",
+      "type": "bug hunt",
+      "topic": "analysis",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply analysis within Big-O / Complexity.",
+      "explanation": "Find and fix a classic mistake developers make with analysis. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the analysis example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the analysis example?",
+        "options": [
+          "Ignore analysis and guess the output",
+          "Memorize syntax without testing analysis",
+          "Apply analysis only on desktop devices",
+          "Use analysis correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use analysis correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on analysis; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with analysis. Classic pitfall: Off-by-one errors in loops and indices. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Constant time",
+      "type": "practice",
+      "topic": "Constant time",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Constant time within Big-O / Complexity.",
+      "explanation": "Solve a hands-on task using Constant time and check your understanding. Apply Constant time to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Constant time example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Constant time?",
+        "options": [
+          "Ignore Constant time and guess the output",
+          "Use Constant time correctly and verify the result",
+          "Memorize syntax without testing Constant time",
+          "Apply Constant time only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Constant time correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Constant time; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Constant time and check your understanding. Apply Constant time to a small, concrete problem and verify the result. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 20,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 14,
+      "title": "Linear time checkpoint",
+      "type": "quiz",
+      "topic": "Linear time",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Linear time within Big-O / Complexity.",
+      "explanation": "Confirm you understand Linear time before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Linear time example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Linear time?",
+        "options": [
+          "Ignore Linear time and guess the output",
+          "Memorize syntax without testing Linear time",
+          "Apply Linear time only on desktop devices",
+          "Linear time: How to describe runtime and memory growth as input grows"
+        ],
+        "answer": 3,
+        "why": "Linear time: How to describe runtime and memory growth as input grows"
+      },
+      "hint": "Re-read the lesson on Linear time; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Linear time before moving on. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 22,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 15,
+      "title": "Meet Logarithmic",
+      "type": "video",
+      "topic": "Logarithmic",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Logarithmic within Big-O / Complexity.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Logarithmic. How to describe runtime and memory growth as input grows.",
+      "example": {
+        "lang": "text",
+        "code": "O(1) hash lookup · O(n) scan · O(n²) nested loops"
+      },
+      "task": "Try the Logarithmic example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe Logarithmic?",
+        "options": [
+          "Ignore Logarithmic and guess the output",
+          "Memorize syntax without testing Logarithmic",
+          "Logarithmic: How to describe runtime and memory growth as input grows",
+          "Apply Logarithmic only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Logarithmic: How to describe runtime and memory growth as input grows"
+      },
+      "hint": "Re-read the lesson on Logarithmic; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Logarithmic. How to describe runtime and memory growth as input grows. O(1) hash lookup · O(n) scan · O(n²) nested loops",
+      "xp": 10,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Quadratic?",
+      "options": [
+        "Quadratic: How to describe runtime and memory growth as input grows",
+        "Ignore Quadratic and guess the output",
+        "Memorize syntax without testing Quadratic",
+        "Apply Quadratic only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Quadratic: How to describe runtime and memory growth as input grows"
+    },
+    {
+      "question": "Which best describes Linear time?",
+      "options": [
+        "Ignore Linear time and guess the output",
+        "Memorize syntax without testing Linear time",
+        "Apply Linear time only on desktop devices",
+        "Linear time: How to describe runtime and memory growth as input grows"
+      ],
+      "answer": 3,
+      "why": "Linear time: How to describe runtime and memory growth as input grows"
+    }
+  ]
+}

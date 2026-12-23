@@ -1,0 +1,5 @@
+Concept 102, Game Dev Basics. Core loop, sprites, collision, and state for interactive games.
+Why it matters: Every game runs an update + render loop reacting to player input.
+You'll learn: Loops, sprites, collision, state, Game loop, Coordinates, State machines.
+Here is Game Dev Basics in action. while (running) { update(dt); render(); }
+Algorithm & sorting bar visualizer. After you complete Game Dev Basics, install the next concept: nexora install webgl

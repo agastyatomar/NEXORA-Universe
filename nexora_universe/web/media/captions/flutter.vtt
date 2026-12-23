@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 81, Flutter. Single codebase compiling to native Android, iOS, web, and desktop.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Apps use a tree of widgets for pixel-consistent cross-platform UI.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Widgets, state, layouts, navigation, Layout, Packages, Compilation.
+
+00:00:15.000 --> 00:00:20.000
+Here is Flutter in action. Text('Hello', style: TextStyle(fontSize: 24))
+
+00:00:20.000 --> 00:00:25.000
+Responsive device & touch preview. After you complete Flutter, install the next concept: nexora install react-native

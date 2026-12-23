@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Concept 42, CI/CD. Automate build, test, and deploy whenever code changes.
+
+00:00:05.000 --> 00:00:10.000
+Why it matters: Every push to GitHub can run tests and publish a verified artifact.
+
+00:00:10.000 --> 00:00:15.000
+You'll learn: Pipelines, testing, build, deploy, Triggers, Jobs and stages, Artifacts.
+
+00:00:15.000 --> 00:00:20.000
+Here is CI/CD in action. push → lint → test → build → deploy
+
+00:00:20.000 --> 00:00:25.000
+Build / CI pipeline flow. After you complete CI/CD, install the next concept: nexora install cybersecurity

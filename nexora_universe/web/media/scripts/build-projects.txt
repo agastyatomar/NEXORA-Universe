@@ -1,0 +1,5 @@
+Concept 60, Build Real Projects. Combine skills into real, portfolio-ready applications.
+Why it matters: A deployed app with auth, data, and tests proves skills better than certificates.
+You'll learn: Portfolio projects combining skills, Idea scoping, Architecture, MVP, Testing, Deployment, Portfolio docs.
+Here is Build Real Projects in action. Plan → Build → Test → Deploy → Document
+Build / CI pipeline flow. After you complete Build Real Projects, install the next concept: nexora install go

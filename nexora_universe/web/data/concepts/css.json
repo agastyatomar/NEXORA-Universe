@@ -1,0 +1,2329 @@
+{
+  "id": "css",
+  "seq": 4,
+  "phase": 1,
+  "name": "CSS",
+  "category": "Web Foundations",
+  "priority": "P1",
+  "plannedLevels": 70,
+  "nextId": "javascript",
+  "nextName": "JavaScript",
+  "summary": "How pages look: selectors, layout, colors, spacing, and responsive design.",
+  "whyItMatters": "A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+  "tagline": "How pages look: selectors, layout, colors, spacing, and responsive design.",
+  "topics": [
+    "Selectors",
+    "box model",
+    "flexbox",
+    "grid",
+    "responsive",
+    "animations",
+    "variables",
+    "modern CSS",
+    "Colors and typography",
+    "CSS Grid",
+    "Responsive media queries",
+    "Transitions",
+    "Custom properties"
+  ],
+  "objectives": [
+    "Understand Selectors",
+    "Understand box model",
+    "Understand flexbox",
+    "Understand grid",
+    "Understand responsive",
+    "Understand animations"
+  ],
+  "prerequisites": [
+    "HTML"
+  ],
+  "codeExample": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+  "simulation": {
+    "type": "css",
+    "title": "Live layout & style sandbox"
+  },
+  "video": {
+    "file": "./media/videos/css.mp4",
+    "poster": "./media/posters/css.png",
+    "captions": "./media/captions/css.vtt",
+    "scriptFile": "./media/scripts/css.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #4  ·  PHASE 1 · BASIC",
+        "title": "CSS",
+        "body": "How pages look: selectors, layout, colors, spacing, and responsive design.",
+        "foot": "70 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use CSS",
+        "body": "A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "Selectors",
+          "box model",
+          "flexbox",
+          "grid",
+          "responsive",
+          "animations",
+          "variables"
+        ],
+        "foot": "Study one concept at a time · 70 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "CSS in action",
+        "body": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Live layout & style sandbox",
+        "body": "After you complete CSS, install the next concept:",
+        "foot": "nexora install javascript"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 4, CSS. How pages look: selectors, layout, colors, spacing, and responsive design."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: A single stylesheet makes the same page work on a phone, tablet, and 4K monitor."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: Selectors, box model, flexbox, grid, responsive, animations, variables."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is CSS in action. .card { padding: 20px; border-radius: 12px; }, .card:hover { transform: translateY(-2px); }"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Live layout & style sandbox. After you complete CSS, install the next concept: nexora install javascript"
+      }
+    ],
+    "script": "Concept 4, CSS. How pages look: selectors, layout, colors, spacing, and responsive design.\nWhy it matters: A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.\nYou'll learn: Selectors, box model, flexbox, grid, responsive, animations, variables.\nHere is CSS in action. .card { padding: 20px; border-radius: 12px; }, .card:hover { transform: translateY(-2px); }\nLive layout & style sandbox. After you complete CSS, install the next concept: nexora install javascript"
+  },
+  "research": [
+    {
+      "title": "MDN — CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+      "note": "Canonical reference for CSS"
+    },
+    {
+      "title": "CSS-Tricks Guides",
+      "url": "https://css-tricks.com/guides/",
+      "note": "Canonical reference for CSS"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet Selectors",
+      "type": "video",
+      "topic": "Selectors",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Selectors within CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Selectors. How pages look: selectors, layout, colors, spacing, and responsive design.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Selectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Selectors?",
+        "options": [
+          "Ignore Selectors and guess the output",
+          "Selectors: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Memorize syntax without testing Selectors",
+          "Apply Selectors only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Selectors: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on Selectors; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Selectors. How pages look: selectors, layout, colors, spacing, and responsive design. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 2,
+      "title": "See box model work",
+      "type": "simulation",
+      "topic": "box model",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply box model within CSS.",
+      "explanation": "Interact with the visual simulation to observe box model step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the box model example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust box model?",
+        "options": [
+          "Ignore box model and guess the output",
+          "Memorize syntax without testing box model",
+          "Apply box model only on desktop devices",
+          "Use box model correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use box model correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on box model; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe box model step by step. Open the Live layout & style sandbox below and observe the behavior. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 3,
+      "title": "Your first flexbox example",
+      "type": "live example",
+      "topic": "flexbox",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply flexbox within CSS.",
+      "explanation": "Run and edit a real example of flexbox in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the flexbox example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the flexbox example produce?",
+        "options": [
+          "Ignore flexbox and guess the output",
+          "Use flexbox correctly and verify the result",
+          "Memorize syntax without testing flexbox",
+          "Apply flexbox only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use flexbox correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on flexbox; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of flexbox in the live playground. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 4,
+      "title": "grid in the real world",
+      "type": "real world",
+      "topic": "grid",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply grid within CSS.",
+      "explanation": "Connect grid to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on grid?",
+        "options": [
+          "Ignore grid and guess the output",
+          "Memorize syntax without testing grid",
+          "Apply grid only on desktop devices",
+          "Use grid correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use grid correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on grid; look at the key idea example and the simulation.",
+      "solution": "Connect grid to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 5,
+      "title": "Spot the responsive mistake",
+      "type": "bug hunt",
+      "topic": "responsive",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply responsive within CSS.",
+      "explanation": "Find and fix a classic mistake developers make with responsive. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the responsive example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles responsive?",
+        "options": [
+          "Ignore responsive and guess the output",
+          "Use responsive correctly and verify the result",
+          "Memorize syntax without testing responsive",
+          "Apply responsive only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use responsive correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on responsive; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with responsive. Classic pitfall: Ignoring mobile viewport and relative units. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 6,
+      "title": "Practice: animations",
+      "type": "practice",
+      "topic": "animations",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply animations within CSS.",
+      "explanation": "Solve a hands-on task using animations and check your understanding. Apply animations to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the animations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the animations task?",
+        "options": [
+          "Ignore animations and guess the output",
+          "Memorize syntax without testing animations",
+          "Apply animations only on desktop devices",
+          "Use animations correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use animations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on animations; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using animations and check your understanding. Apply animations to a small, concrete problem and verify the result. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 7,
+      "title": "variables checkpoint",
+      "type": "quiz",
+      "topic": "variables",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply variables within CSS.",
+      "explanation": "Confirm you understand variables before moving on.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the variables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of variables?",
+        "options": [
+          "Ignore variables and guess the output",
+          "variables: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Memorize syntax without testing variables",
+          "Apply variables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "variables: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on variables; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand variables before moving on. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 8,
+      "title": "Meet modern CSS",
+      "type": "video",
+      "topic": "modern CSS",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply modern CSS within CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of modern CSS. How pages look: selectors, layout, colors, spacing, and responsive design.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the modern CSS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use modern CSS?",
+        "options": [
+          "modern CSS: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Ignore modern CSS and guess the output",
+          "Memorize syntax without testing modern CSS",
+          "Apply modern CSS only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "modern CSS: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on modern CSS; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of modern CSS. How pages look: selectors, layout, colors, spacing, and responsive design. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 9,
+      "title": "See Colors and typography work",
+      "type": "simulation",
+      "topic": "Colors and typography",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Colors and typography within CSS.",
+      "explanation": "Interact with the visual simulation to observe Colors and typography step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Colors and typography example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Colors and typography simulation demonstrate?",
+        "options": [
+          "Ignore Colors and typography and guess the output",
+          "Memorize syntax without testing Colors and typography",
+          "Use Colors and typography correctly and verify the result",
+          "Apply Colors and typography only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Colors and typography correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Colors and typography; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Colors and typography step by step. Open the Live layout & style sandbox below and observe the behavior. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 10,
+      "title": "Your first CSS Grid example",
+      "type": "live example",
+      "topic": "CSS Grid",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply CSS Grid within CSS.",
+      "explanation": "Run and edit a real example of CSS Grid in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the CSS Grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements CSS Grid?",
+        "options": [
+          "Use CSS Grid correctly and verify the result",
+          "Ignore CSS Grid and guess the output",
+          "Memorize syntax without testing CSS Grid",
+          "Apply CSS Grid only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use CSS Grid correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on CSS Grid; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of CSS Grid in the live playground. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 11,
+      "title": "Responsive media queries in the real world",
+      "type": "real world",
+      "topic": "Responsive media queries",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Responsive media queries within CSS.",
+      "explanation": "Connect Responsive media queries to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Responsive media queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Responsive media queries solve in production?",
+        "options": [
+          "Ignore Responsive media queries and guess the output",
+          "Memorize syntax without testing Responsive media queries",
+          "Use Responsive media queries correctly and verify the result",
+          "Apply Responsive media queries only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Responsive media queries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Responsive media queries; look at the key idea example and the simulation.",
+      "solution": "Connect Responsive media queries to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 12,
+      "title": "Spot the Transitions mistake",
+      "type": "bug hunt",
+      "topic": "Transitions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Transitions within CSS.",
+      "explanation": "Find and fix a classic mistake developers make with Transitions. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Transitions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the Transitions example?",
+        "options": [
+          "Use Transitions correctly and verify the result",
+          "Ignore Transitions and guess the output",
+          "Memorize syntax without testing Transitions",
+          "Apply Transitions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Transitions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transitions; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Transitions. Classic pitfall: Forgetting to close or nest tags correctly. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 13,
+      "title": "Practice: Custom properties",
+      "type": "practice",
+      "topic": "Custom properties",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Custom properties within CSS.",
+      "explanation": "Solve a hands-on task using Custom properties and check your understanding. Apply Custom properties to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Custom properties example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for Custom properties?",
+        "options": [
+          "Ignore Custom properties and guess the output",
+          "Memorize syntax without testing Custom properties",
+          "Use Custom properties correctly and verify the result",
+          "Apply Custom properties only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Custom properties correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Custom properties; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Custom properties and check your understanding. Apply Custom properties to a small, concrete problem and verify the result. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 14,
+      "title": "Selectors checkpoint",
+      "type": "quiz",
+      "topic": "Selectors",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Selectors within CSS.",
+      "explanation": "Confirm you understand Selectors before moving on.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Selectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Selectors?",
+        "options": [
+          "Selectors: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Ignore Selectors and guess the output",
+          "Memorize syntax without testing Selectors",
+          "Apply Selectors only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Selectors: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on Selectors; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Selectors before moving on. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 15,
+      "title": "Meet box model",
+      "type": "video",
+      "topic": "box model",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply box model within CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of box model. How pages look: selectors, layout, colors, spacing, and responsive design.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the box model example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe box model?",
+        "options": [
+          "Ignore box model and guess the output",
+          "Memorize syntax without testing box model",
+          "Apply box model only on desktop devices",
+          "box model: How pages look: selectors, layout, colors, spacing, and responsive design"
+        ],
+        "answer": 3,
+        "why": "box model: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on box model; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of box model. How pages look: selectors, layout, colors, spacing, and responsive design. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 16,
+      "title": "See flexbox work",
+      "type": "simulation",
+      "topic": "flexbox",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply flexbox within CSS.",
+      "explanation": "Interact with the visual simulation to observe flexbox step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the flexbox example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using flexbox?",
+        "options": [
+          "Ignore flexbox and guess the output",
+          "Use flexbox correctly and verify the result",
+          "Memorize syntax without testing flexbox",
+          "Apply flexbox only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use flexbox correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on flexbox; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe flexbox step by step. Open the Live layout & style sandbox below and observe the behavior. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 17,
+      "title": "Your first grid example",
+      "type": "live example",
+      "topic": "grid",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply grid within CSS.",
+      "explanation": "Run and edit a real example of grid in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the grid result?",
+        "options": [
+          "Ignore grid and guess the output",
+          "Memorize syntax without testing grid",
+          "Apply grid only on desktop devices",
+          "Use grid correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use grid correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on grid; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of grid in the live playground. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 18,
+      "title": "responsive in the real world",
+      "type": "real world",
+      "topic": "responsive",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply responsive within CSS.",
+      "explanation": "Connect responsive to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the responsive example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is responsive commonly used?",
+        "options": [
+          "Ignore responsive and guess the output",
+          "Use responsive correctly and verify the result",
+          "Memorize syntax without testing responsive",
+          "Apply responsive only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use responsive correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on responsive; look at the key idea example and the simulation.",
+      "solution": "Connect responsive to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 19,
+      "title": "Spot the animations mistake",
+      "type": "bug hunt",
+      "topic": "animations",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply animations within CSS.",
+      "explanation": "Find and fix a classic mistake developers make with animations. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the animations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this animations mistake?",
+        "options": [
+          "Ignore animations and guess the output",
+          "Memorize syntax without testing animations",
+          "Apply animations only on desktop devices",
+          "Use animations correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use animations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on animations; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with animations. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 20,
+      "title": "Practice: variables",
+      "type": "practice",
+      "topic": "variables",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply variables within CSS.",
+      "explanation": "Solve a hands-on task using variables and check your understanding. Apply variables to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the variables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your variables solution?",
+        "options": [
+          "Ignore variables and guess the output",
+          "Use variables correctly and verify the result",
+          "Memorize syntax without testing variables",
+          "Apply variables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use variables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on variables; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using variables and check your understanding. Apply variables to a small, concrete problem and verify the result. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 21,
+      "title": "modern CSS checkpoint",
+      "type": "quiz",
+      "topic": "modern CSS",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply modern CSS within CSS.",
+      "explanation": "Confirm you understand modern CSS before moving on.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the modern CSS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about modern CSS is true?",
+        "options": [
+          "Ignore modern CSS and guess the output",
+          "Memorize syntax without testing modern CSS",
+          "Apply modern CSS only on desktop devices",
+          "modern CSS: How pages look: selectors, layout, colors, spacing, and responsive design"
+        ],
+        "answer": 3,
+        "why": "modern CSS: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on modern CSS; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand modern CSS before moving on. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 22,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 22,
+      "title": "Meet Colors and typography",
+      "type": "video",
+      "topic": "Colors and typography",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Colors and typography within CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Colors and typography. How pages look: selectors, layout, colors, spacing, and responsive design.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Colors and typography example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Colors and typography?",
+        "options": [
+          "Ignore Colors and typography and guess the output",
+          "Memorize syntax without testing Colors and typography",
+          "Colors and typography: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Apply Colors and typography only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Colors and typography: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on Colors and typography; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Colors and typography. How pages look: selectors, layout, colors, spacing, and responsive design. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 23,
+      "title": "See CSS Grid work",
+      "type": "simulation",
+      "topic": "CSS Grid",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply CSS Grid within CSS.",
+      "explanation": "Interact with the visual simulation to observe CSS Grid step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the CSS Grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust CSS Grid?",
+        "options": [
+          "Use CSS Grid correctly and verify the result",
+          "Ignore CSS Grid and guess the output",
+          "Memorize syntax without testing CSS Grid",
+          "Apply CSS Grid only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use CSS Grid correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on CSS Grid; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe CSS Grid step by step. Open the Live layout & style sandbox below and observe the behavior. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 24,
+      "title": "Your first Responsive media queries example",
+      "type": "live example",
+      "topic": "Responsive media queries",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Responsive media queries within CSS.",
+      "explanation": "Run and edit a real example of Responsive media queries in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Responsive media queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Responsive media queries example produce?",
+        "options": [
+          "Ignore Responsive media queries and guess the output",
+          "Memorize syntax without testing Responsive media queries",
+          "Use Responsive media queries correctly and verify the result",
+          "Apply Responsive media queries only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Responsive media queries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Responsive media queries; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Responsive media queries in the live playground. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 25,
+      "title": "Transitions in the real world",
+      "type": "real world",
+      "topic": "Transitions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Transitions within CSS.",
+      "explanation": "Connect Transitions to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Transitions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on Transitions?",
+        "options": [
+          "Use Transitions correctly and verify the result",
+          "Ignore Transitions and guess the output",
+          "Memorize syntax without testing Transitions",
+          "Apply Transitions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Transitions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transitions; look at the key idea example and the simulation.",
+      "solution": "Connect Transitions to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 26,
+      "title": "Spot the Custom properties mistake",
+      "type": "bug hunt",
+      "topic": "Custom properties",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Custom properties within CSS.",
+      "explanation": "Find and fix a classic mistake developers make with Custom properties. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Custom properties example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles Custom properties?",
+        "options": [
+          "Ignore Custom properties and guess the output",
+          "Memorize syntax without testing Custom properties",
+          "Use Custom properties correctly and verify the result",
+          "Apply Custom properties only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Custom properties correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Custom properties; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Custom properties. Classic pitfall: Ignoring mobile viewport and relative units. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 27,
+      "title": "Practice: Selectors",
+      "type": "practice",
+      "topic": "Selectors",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Selectors within CSS.",
+      "explanation": "Solve a hands-on task using Selectors and check your understanding. Apply Selectors to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Selectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Selectors task?",
+        "options": [
+          "Use Selectors correctly and verify the result",
+          "Ignore Selectors and guess the output",
+          "Memorize syntax without testing Selectors",
+          "Apply Selectors only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Selectors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Selectors; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Selectors and check your understanding. Apply Selectors to a small, concrete problem and verify the result. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 28,
+      "title": "box model checkpoint",
+      "type": "quiz",
+      "topic": "box model",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply box model within CSS.",
+      "explanation": "Confirm you understand box model before moving on.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the box model example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of box model?",
+        "options": [
+          "Ignore box model and guess the output",
+          "Memorize syntax without testing box model",
+          "box model: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Apply box model only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "box model: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on box model; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand box model before moving on. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 29,
+      "title": "Meet flexbox",
+      "type": "video",
+      "topic": "flexbox",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply flexbox within CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of flexbox. How pages look: selectors, layout, colors, spacing, and responsive design.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the flexbox example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use flexbox?",
+        "options": [
+          "Ignore flexbox and guess the output",
+          "flexbox: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Memorize syntax without testing flexbox",
+          "Apply flexbox only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "flexbox: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on flexbox; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of flexbox. How pages look: selectors, layout, colors, spacing, and responsive design. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 30,
+      "title": "See grid work",
+      "type": "simulation",
+      "topic": "grid",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply grid within CSS.",
+      "explanation": "Interact with the visual simulation to observe grid step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the grid simulation demonstrate?",
+        "options": [
+          "Ignore grid and guess the output",
+          "Memorize syntax without testing grid",
+          "Apply grid only on desktop devices",
+          "Use grid correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use grid correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on grid; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe grid step by step. Open the Live layout & style sandbox below and observe the behavior. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 31,
+      "title": "Your first responsive example",
+      "type": "live example",
+      "topic": "responsive",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply responsive within CSS.",
+      "explanation": "Run and edit a real example of responsive in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the responsive example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements responsive?",
+        "options": [
+          "Ignore responsive and guess the output",
+          "Use responsive correctly and verify the result",
+          "Memorize syntax without testing responsive",
+          "Apply responsive only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use responsive correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on responsive; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of responsive in the live playground. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 32,
+      "title": "animations in the real world",
+      "type": "real world",
+      "topic": "animations",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply animations within CSS.",
+      "explanation": "Connect animations to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the animations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does animations solve in production?",
+        "options": [
+          "Ignore animations and guess the output",
+          "Memorize syntax without testing animations",
+          "Apply animations only on desktop devices",
+          "Use animations correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use animations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on animations; look at the key idea example and the simulation.",
+      "solution": "Connect animations to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 33,
+      "title": "Spot the variables mistake",
+      "type": "bug hunt",
+      "topic": "variables",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply variables within CSS.",
+      "explanation": "Find and fix a classic mistake developers make with variables. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the variables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the variables example?",
+        "options": [
+          "Ignore variables and guess the output",
+          "Use variables correctly and verify the result",
+          "Memorize syntax without testing variables",
+          "Apply variables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use variables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on variables; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with variables. Classic pitfall: Forgetting to close or nest tags correctly. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 34,
+      "title": "Practice: modern CSS",
+      "type": "practice",
+      "topic": "modern CSS",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply modern CSS within CSS.",
+      "explanation": "Solve a hands-on task using modern CSS and check your understanding. Apply modern CSS to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the modern CSS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for modern CSS?",
+        "options": [
+          "Ignore modern CSS and guess the output",
+          "Memorize syntax without testing modern CSS",
+          "Apply modern CSS only on desktop devices",
+          "Use modern CSS correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use modern CSS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modern CSS; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using modern CSS and check your understanding. Apply modern CSS to a small, concrete problem and verify the result. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 35,
+      "title": "Colors and typography checkpoint",
+      "type": "quiz",
+      "topic": "Colors and typography",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Colors and typography within CSS.",
+      "explanation": "Confirm you understand Colors and typography before moving on.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Colors and typography example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes Colors and typography?",
+        "options": [
+          "Ignore Colors and typography and guess the output",
+          "Colors and typography: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Memorize syntax without testing Colors and typography",
+          "Apply Colors and typography only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Colors and typography: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on Colors and typography; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Colors and typography before moving on. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 36,
+      "title": "Meet CSS Grid",
+      "type": "video",
+      "topic": "CSS Grid",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply CSS Grid within CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of CSS Grid. How pages look: selectors, layout, colors, spacing, and responsive design.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the CSS Grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe CSS Grid?",
+        "options": [
+          "CSS Grid: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Ignore CSS Grid and guess the output",
+          "Memorize syntax without testing CSS Grid",
+          "Apply CSS Grid only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "CSS Grid: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on CSS Grid; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of CSS Grid. How pages look: selectors, layout, colors, spacing, and responsive design. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 37,
+      "title": "See Responsive media queries work",
+      "type": "simulation",
+      "topic": "Responsive media queries",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Responsive media queries within CSS.",
+      "explanation": "Interact with the visual simulation to observe Responsive media queries step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Responsive media queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Responsive media queries?",
+        "options": [
+          "Ignore Responsive media queries and guess the output",
+          "Memorize syntax without testing Responsive media queries",
+          "Use Responsive media queries correctly and verify the result",
+          "Apply Responsive media queries only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Responsive media queries correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Responsive media queries; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Responsive media queries step by step. Open the Live layout & style sandbox below and observe the behavior. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 38,
+      "title": "Your first Transitions example",
+      "type": "live example",
+      "topic": "Transitions",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Transitions within CSS.",
+      "explanation": "Run and edit a real example of Transitions in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Transitions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Transitions result?",
+        "options": [
+          "Use Transitions correctly and verify the result",
+          "Ignore Transitions and guess the output",
+          "Memorize syntax without testing Transitions",
+          "Apply Transitions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Transitions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transitions; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Transitions in the live playground. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 39,
+      "title": "Custom properties in the real world",
+      "type": "real world",
+      "topic": "Custom properties",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Custom properties within CSS.",
+      "explanation": "Connect Custom properties to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Custom properties example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Custom properties commonly used?",
+        "options": [
+          "Ignore Custom properties and guess the output",
+          "Memorize syntax without testing Custom properties",
+          "Use Custom properties correctly and verify the result",
+          "Apply Custom properties only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Custom properties correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Custom properties; look at the key idea example and the simulation.",
+      "solution": "Connect Custom properties to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 40,
+      "title": "Spot the Selectors mistake",
+      "type": "bug hunt",
+      "topic": "Selectors",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Selectors within CSS.",
+      "explanation": "Find and fix a classic mistake developers make with Selectors. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Selectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Selectors mistake?",
+        "options": [
+          "Use Selectors correctly and verify the result",
+          "Ignore Selectors and guess the output",
+          "Memorize syntax without testing Selectors",
+          "Apply Selectors only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Selectors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Selectors; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Selectors. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 41,
+      "title": "Practice: box model",
+      "type": "practice",
+      "topic": "box model",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply box model within CSS.",
+      "explanation": "Solve a hands-on task using box model and check your understanding. Apply box model to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the box model example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your box model solution?",
+        "options": [
+          "Ignore box model and guess the output",
+          "Memorize syntax without testing box model",
+          "Use box model correctly and verify the result",
+          "Apply box model only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use box model correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on box model; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using box model and check your understanding. Apply box model to a small, concrete problem and verify the result. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 42,
+      "title": "flexbox checkpoint",
+      "type": "quiz",
+      "topic": "flexbox",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply flexbox within CSS.",
+      "explanation": "Confirm you understand flexbox before moving on.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the flexbox example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about flexbox is true?",
+        "options": [
+          "flexbox: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Ignore flexbox and guess the output",
+          "Memorize syntax without testing flexbox",
+          "Apply flexbox only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "flexbox: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on flexbox; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand flexbox before moving on. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 22,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 43,
+      "title": "Meet grid",
+      "type": "video",
+      "topic": "grid",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply grid within CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of grid. How pages look: selectors, layout, colors, spacing, and responsive design.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of grid?",
+        "options": [
+          "Ignore grid and guess the output",
+          "Memorize syntax without testing grid",
+          "Apply grid only on desktop devices",
+          "grid: How pages look: selectors, layout, colors, spacing, and responsive design"
+        ],
+        "answer": 3,
+        "why": "grid: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on grid; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of grid. How pages look: selectors, layout, colors, spacing, and responsive design. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 44,
+      "title": "See responsive work",
+      "type": "simulation",
+      "topic": "responsive",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply responsive within CSS.",
+      "explanation": "Interact with the visual simulation to observe responsive step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the responsive example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust responsive?",
+        "options": [
+          "Ignore responsive and guess the output",
+          "Use responsive correctly and verify the result",
+          "Memorize syntax without testing responsive",
+          "Apply responsive only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use responsive correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on responsive; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe responsive step by step. Open the Live layout & style sandbox below and observe the behavior. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 45,
+      "title": "Your first animations example",
+      "type": "live example",
+      "topic": "animations",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply animations within CSS.",
+      "explanation": "Run and edit a real example of animations in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the animations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the animations example produce?",
+        "options": [
+          "Ignore animations and guess the output",
+          "Memorize syntax without testing animations",
+          "Apply animations only on desktop devices",
+          "Use animations correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use animations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on animations; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of animations in the live playground. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 46,
+      "title": "variables in the real world",
+      "type": "real world",
+      "topic": "variables",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply variables within CSS.",
+      "explanation": "Connect variables to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the variables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on variables?",
+        "options": [
+          "Ignore variables and guess the output",
+          "Use variables correctly and verify the result",
+          "Memorize syntax without testing variables",
+          "Apply variables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use variables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on variables; look at the key idea example and the simulation.",
+      "solution": "Connect variables to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 47,
+      "title": "Spot the modern CSS mistake",
+      "type": "bug hunt",
+      "topic": "modern CSS",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply modern CSS within CSS.",
+      "explanation": "Find and fix a classic mistake developers make with modern CSS. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the modern CSS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles modern CSS?",
+        "options": [
+          "Ignore modern CSS and guess the output",
+          "Memorize syntax without testing modern CSS",
+          "Apply modern CSS only on desktop devices",
+          "Use modern CSS correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use modern CSS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modern CSS; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with modern CSS. Classic pitfall: Ignoring mobile viewport and relative units. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 48,
+      "title": "Practice: Colors and typography",
+      "type": "practice",
+      "topic": "Colors and typography",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Colors and typography within CSS.",
+      "explanation": "Solve a hands-on task using Colors and typography and check your understanding. Apply Colors and typography to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Colors and typography example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Colors and typography task?",
+        "options": [
+          "Ignore Colors and typography and guess the output",
+          "Use Colors and typography correctly and verify the result",
+          "Memorize syntax without testing Colors and typography",
+          "Apply Colors and typography only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Colors and typography correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Colors and typography; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Colors and typography and check your understanding. Apply Colors and typography to a small, concrete problem and verify the result. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 49,
+      "title": "CSS Grid checkpoint",
+      "type": "quiz",
+      "topic": "CSS Grid",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply CSS Grid within CSS.",
+      "explanation": "Confirm you understand CSS Grid before moving on.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the CSS Grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of CSS Grid?",
+        "options": [
+          "Ignore CSS Grid and guess the output",
+          "Memorize syntax without testing CSS Grid",
+          "Apply CSS Grid only on desktop devices",
+          "CSS Grid: How pages look: selectors, layout, colors, spacing, and responsive design"
+        ],
+        "answer": 3,
+        "why": "CSS Grid: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on CSS Grid; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand CSS Grid before moving on. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 50,
+      "title": "Meet Responsive media queries",
+      "type": "video",
+      "topic": "Responsive media queries",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Responsive media queries within CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Responsive media queries. How pages look: selectors, layout, colors, spacing, and responsive design.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Responsive media queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Responsive media queries?",
+        "options": [
+          "Ignore Responsive media queries and guess the output",
+          "Memorize syntax without testing Responsive media queries",
+          "Responsive media queries: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Apply Responsive media queries only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Responsive media queries: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on Responsive media queries; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Responsive media queries. How pages look: selectors, layout, colors, spacing, and responsive design. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 10,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 51,
+      "title": "See Transitions work",
+      "type": "simulation",
+      "topic": "Transitions",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Transitions within CSS.",
+      "explanation": "Interact with the visual simulation to observe Transitions step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Transitions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the Transitions simulation demonstrate?",
+        "options": [
+          "Use Transitions correctly and verify the result",
+          "Ignore Transitions and guess the output",
+          "Memorize syntax without testing Transitions",
+          "Apply Transitions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Transitions correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Transitions; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Transitions step by step. Open the Live layout & style sandbox below and observe the behavior. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 12,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 52,
+      "title": "Your first Custom properties example",
+      "type": "live example",
+      "topic": "Custom properties",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Custom properties within CSS.",
+      "explanation": "Run and edit a real example of Custom properties in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Custom properties example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Custom properties?",
+        "options": [
+          "Ignore Custom properties and guess the output",
+          "Memorize syntax without testing Custom properties",
+          "Use Custom properties correctly and verify the result",
+          "Apply Custom properties only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Custom properties correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Custom properties; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Custom properties in the live playground. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 14,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 53,
+      "title": "Selectors in the real world",
+      "type": "real world",
+      "topic": "Selectors",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Selectors within CSS.",
+      "explanation": "Connect Selectors to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Selectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does Selectors solve in production?",
+        "options": [
+          "Use Selectors correctly and verify the result",
+          "Ignore Selectors and guess the output",
+          "Memorize syntax without testing Selectors",
+          "Apply Selectors only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Selectors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Selectors; look at the key idea example and the simulation.",
+      "solution": "Connect Selectors to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 16,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 54,
+      "title": "Spot the box model mistake",
+      "type": "bug hunt",
+      "topic": "box model",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply box model within CSS.",
+      "explanation": "Find and fix a classic mistake developers make with box model. Classic pitfall: Forgetting to close or nest tags correctly.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the box model example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the box model example?",
+        "options": [
+          "Ignore box model and guess the output",
+          "Memorize syntax without testing box model",
+          "Use box model correctly and verify the result",
+          "Apply box model only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use box model correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on box model; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with box model. Classic pitfall: Forgetting to close or nest tags correctly. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 18,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 55,
+      "title": "Practice: flexbox",
+      "type": "practice",
+      "topic": "flexbox",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply flexbox within CSS.",
+      "explanation": "Solve a hands-on task using flexbox and check your understanding. Apply flexbox to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the flexbox example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for flexbox?",
+        "options": [
+          "Use flexbox correctly and verify the result",
+          "Ignore flexbox and guess the output",
+          "Memorize syntax without testing flexbox",
+          "Apply flexbox only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use flexbox correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on flexbox; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using flexbox and check your understanding. Apply flexbox to a small, concrete problem and verify the result. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 20,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 56,
+      "title": "grid checkpoint",
+      "type": "quiz",
+      "topic": "grid",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply grid within CSS.",
+      "explanation": "Confirm you understand grid before moving on.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes grid?",
+        "options": [
+          "Ignore grid and guess the output",
+          "Memorize syntax without testing grid",
+          "grid: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Apply grid only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "grid: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on grid; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand grid before moving on. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 22,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 57,
+      "title": "Meet responsive",
+      "type": "video",
+      "topic": "responsive",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply responsive within CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of responsive. How pages look: selectors, layout, colors, spacing, and responsive design.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the responsive example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe responsive?",
+        "options": [
+          "Ignore responsive and guess the output",
+          "responsive: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Memorize syntax without testing responsive",
+          "Apply responsive only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "responsive: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on responsive; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of responsive. How pages look: selectors, layout, colors, spacing, and responsive design. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 10,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 58,
+      "title": "See animations work",
+      "type": "simulation",
+      "topic": "animations",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply animations within CSS.",
+      "explanation": "Interact with the visual simulation to observe animations step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the animations example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using animations?",
+        "options": [
+          "Ignore animations and guess the output",
+          "Memorize syntax without testing animations",
+          "Apply animations only on desktop devices",
+          "Use animations correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use animations correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on animations; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe animations step by step. Open the Live layout & style sandbox below and observe the behavior. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 12,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 59,
+      "title": "Your first variables example",
+      "type": "live example",
+      "topic": "variables",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply variables within CSS.",
+      "explanation": "Run and edit a real example of variables in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the variables example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the variables result?",
+        "options": [
+          "Ignore variables and guess the output",
+          "Use variables correctly and verify the result",
+          "Memorize syntax without testing variables",
+          "Apply variables only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use variables correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on variables; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of variables in the live playground. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 14,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 60,
+      "title": "modern CSS in the real world",
+      "type": "real world",
+      "topic": "modern CSS",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply modern CSS within CSS.",
+      "explanation": "Connect modern CSS to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the modern CSS example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is modern CSS commonly used?",
+        "options": [
+          "Ignore modern CSS and guess the output",
+          "Memorize syntax without testing modern CSS",
+          "Apply modern CSS only on desktop devices",
+          "Use modern CSS correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use modern CSS correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on modern CSS; look at the key idea example and the simulation.",
+      "solution": "Connect modern CSS to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 16,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 61,
+      "title": "Spot the Colors and typography mistake",
+      "type": "bug hunt",
+      "topic": "Colors and typography",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Colors and typography within CSS.",
+      "explanation": "Find and fix a classic mistake developers make with Colors and typography. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Colors and typography example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this Colors and typography mistake?",
+        "options": [
+          "Ignore Colors and typography and guess the output",
+          "Use Colors and typography correctly and verify the result",
+          "Memorize syntax without testing Colors and typography",
+          "Apply Colors and typography only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Colors and typography correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Colors and typography; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with Colors and typography. Classic pitfall: Using a <div> where a semantic element like <button> or <nav> belongs. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 18,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 62,
+      "title": "Practice: CSS Grid",
+      "type": "practice",
+      "topic": "CSS Grid",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply CSS Grid within CSS.",
+      "explanation": "Solve a hands-on task using CSS Grid and check your understanding. Apply CSS Grid to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the CSS Grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your CSS Grid solution?",
+        "options": [
+          "Ignore CSS Grid and guess the output",
+          "Memorize syntax without testing CSS Grid",
+          "Apply CSS Grid only on desktop devices",
+          "Use CSS Grid correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use CSS Grid correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on CSS Grid; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using CSS Grid and check your understanding. Apply CSS Grid to a small, concrete problem and verify the result. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 20,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 63,
+      "title": "Responsive media queries checkpoint",
+      "type": "quiz",
+      "topic": "Responsive media queries",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Responsive media queries within CSS.",
+      "explanation": "Confirm you understand Responsive media queries before moving on.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Responsive media queries example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about Responsive media queries is true?",
+        "options": [
+          "Ignore Responsive media queries and guess the output",
+          "Responsive media queries: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Memorize syntax without testing Responsive media queries",
+          "Apply Responsive media queries only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Responsive media queries: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on Responsive media queries; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Responsive media queries before moving on. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 22,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 64,
+      "title": "Meet Transitions",
+      "type": "video",
+      "topic": "Transitions",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply Transitions within CSS.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Transitions. How pages look: selectors, layout, colors, spacing, and responsive design.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Transitions example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of Transitions?",
+        "options": [
+          "Transitions: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Ignore Transitions and guess the output",
+          "Memorize syntax without testing Transitions",
+          "Apply Transitions only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Transitions: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on Transitions; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Transitions. How pages look: selectors, layout, colors, spacing, and responsive design. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 10,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 65,
+      "title": "See Custom properties work",
+      "type": "simulation",
+      "topic": "Custom properties",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply Custom properties within CSS.",
+      "explanation": "Interact with the visual simulation to observe Custom properties step by step. Open the Live layout & style sandbox below and observe the behavior.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Custom properties example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust Custom properties?",
+        "options": [
+          "Ignore Custom properties and guess the output",
+          "Memorize syntax without testing Custom properties",
+          "Use Custom properties correctly and verify the result",
+          "Apply Custom properties only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Custom properties correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Custom properties; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Custom properties step by step. Open the Live layout & style sandbox below and observe the behavior. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 12,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 66,
+      "title": "Your first Selectors example",
+      "type": "live example",
+      "topic": "Selectors",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply Selectors within CSS.",
+      "explanation": "Run and edit a real example of Selectors in the live playground.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the Selectors example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the Selectors example produce?",
+        "options": [
+          "Use Selectors correctly and verify the result",
+          "Ignore Selectors and guess the output",
+          "Memorize syntax without testing Selectors",
+          "Apply Selectors only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use Selectors correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Selectors; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Selectors in the live playground. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 14,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 67,
+      "title": "box model in the real world",
+      "type": "real world",
+      "topic": "box model",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply box model within CSS.",
+      "explanation": "Connect box model to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the box model example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on box model?",
+        "options": [
+          "Ignore box model and guess the output",
+          "Memorize syntax without testing box model",
+          "Use box model correctly and verify the result",
+          "Apply box model only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use box model correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on box model; look at the key idea example and the simulation.",
+      "solution": "Connect box model to how real engineering teams use it in production. A single stylesheet makes the same page work on a phone, tablet, and 4K monitor. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 16,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    },
+    {
+      "num": 68,
+      "title": "Spot the flexbox mistake",
+      "type": "bug hunt",
+      "topic": "flexbox",
+      "difficulty": "beginner",
+      "minutes": 4,
+      "objective": "Understand and apply flexbox within CSS.",
+      "explanation": "Find and fix a classic mistake developers make with flexbox. Classic pitfall: Ignoring mobile viewport and relative units.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the flexbox example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles flexbox?",
+        "options": [
+          "Use flexbox correctly and verify the result",
+          "Ignore flexbox and guess the output",
+          "Memorize syntax without testing flexbox",
+          "Apply flexbox only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use flexbox correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on flexbox; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with flexbox. Classic pitfall: Ignoring mobile viewport and relative units. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 18,
+      "commonMistake": "Ignoring mobile viewport and relative units"
+    },
+    {
+      "num": 69,
+      "title": "Practice: grid",
+      "type": "practice",
+      "topic": "grid",
+      "difficulty": "beginner",
+      "minutes": 5,
+      "objective": "Understand and apply grid within CSS.",
+      "explanation": "Solve a hands-on task using grid and check your understanding. Apply grid to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the grid example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the grid task?",
+        "options": [
+          "Ignore grid and guess the output",
+          "Memorize syntax without testing grid",
+          "Use grid correctly and verify the result",
+          "Apply grid only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use grid correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on grid; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using grid and check your understanding. Apply grid to a small, concrete problem and verify the result. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 20,
+      "commonMistake": "Forgetting to close or nest tags correctly"
+    },
+    {
+      "num": 70,
+      "title": "responsive checkpoint",
+      "type": "quiz",
+      "topic": "responsive",
+      "difficulty": "beginner",
+      "minutes": 3,
+      "objective": "Understand and apply responsive within CSS.",
+      "explanation": "Confirm you understand responsive before moving on.",
+      "example": {
+        "lang": "code",
+        "code": ".card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }"
+      },
+      "task": "Try the responsive example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of responsive?",
+        "options": [
+          "responsive: How pages look: selectors, layout, colors, spacing, and responsive design",
+          "Ignore responsive and guess the output",
+          "Memorize syntax without testing responsive",
+          "Apply responsive only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "responsive: How pages look: selectors, layout, colors, spacing, and responsive design"
+      },
+      "hint": "Re-read the lesson on responsive; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand responsive before moving on. .card { padding: 20px; border-radius: 12px; }\n.card:hover { transform: translateY(-2px); }",
+      "xp": 22,
+      "commonMistake": "Using a <div> where a semantic element like <button> or <nav> belongs"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of variables?",
+      "options": [
+        "Ignore variables and guess the output",
+        "variables: How pages look: selectors, layout, colors, spacing, and responsive design",
+        "Memorize syntax without testing variables",
+        "Apply variables only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "variables: How pages look: selectors, layout, colors, spacing, and responsive design"
+    },
+    {
+      "question": "Which best describes Selectors?",
+      "options": [
+        "Selectors: How pages look: selectors, layout, colors, spacing, and responsive design",
+        "Ignore Selectors and guess the output",
+        "Memorize syntax without testing Selectors",
+        "Apply Selectors only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "Selectors: How pages look: selectors, layout, colors, spacing, and responsive design"
+    },
+    {
+      "question": "Which statement about modern CSS is true?",
+      "options": [
+        "Ignore modern CSS and guess the output",
+        "Memorize syntax without testing modern CSS",
+        "Apply modern CSS only on desktop devices",
+        "modern CSS: How pages look: selectors, layout, colors, spacing, and responsive design"
+      ],
+      "answer": 3,
+      "why": "modern CSS: How pages look: selectors, layout, colors, spacing, and responsive design"
+    },
+    {
+      "question": "What is a key property of box model?",
+      "options": [
+        "Ignore box model and guess the output",
+        "Memorize syntax without testing box model",
+        "box model: How pages look: selectors, layout, colors, spacing, and responsive design",
+        "Apply box model only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "box model: How pages look: selectors, layout, colors, spacing, and responsive design"
+    },
+    {
+      "question": "Which best describes Colors and typography?",
+      "options": [
+        "Ignore Colors and typography and guess the output",
+        "Colors and typography: How pages look: selectors, layout, colors, spacing, and responsive design",
+        "Memorize syntax without testing Colors and typography",
+        "Apply Colors and typography only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "Colors and typography: How pages look: selectors, layout, colors, spacing, and responsive design"
+    },
+    {
+      "question": "Which statement about flexbox is true?",
+      "options": [
+        "flexbox: How pages look: selectors, layout, colors, spacing, and responsive design",
+        "Ignore flexbox and guess the output",
+        "Memorize syntax without testing flexbox",
+        "Apply flexbox only on desktop devices"
+      ],
+      "answer": 0,
+      "why": "flexbox: How pages look: selectors, layout, colors, spacing, and responsive design"
+    },
+    {
+      "question": "What is a key property of CSS Grid?",
+      "options": [
+        "Ignore CSS Grid and guess the output",
+        "Memorize syntax without testing CSS Grid",
+        "Apply CSS Grid only on desktop devices",
+        "CSS Grid: How pages look: selectors, layout, colors, spacing, and responsive design"
+      ],
+      "answer": 3,
+      "why": "CSS Grid: How pages look: selectors, layout, colors, spacing, and responsive design"
+    },
+    {
+      "question": "Which best describes grid?",
+      "options": [
+        "Ignore grid and guess the output",
+        "Memorize syntax without testing grid",
+        "grid: How pages look: selectors, layout, colors, spacing, and responsive design",
+        "Apply grid only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "grid: How pages look: selectors, layout, colors, spacing, and responsive design"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Concept 10, Binary & Number Systems. How numbers, text, colors, and everything else become bits and bytes.
+Why it matters: IPv4 addresses, file permissions, and Unicode characters are all binary patterns.
+You'll learn: Binary, hex, bits, bytes, conversions, Bits and bytes, Decimal to binary.
+Here is Binary & Number Systems in action. 0b1010 == 10, 0xFF == 255, 'A' -> 65 (0x41)
+Binary & hex bit toggler. After you complete Binary & Number Systems, install the next concept: nexora install boolean-logic

@@ -1,0 +1,921 @@
+{
+  "id": "computer-architecture",
+  "seq": 34,
+  "phase": 3,
+  "name": "Computer Architecture",
+  "category": "CS Fundamentals",
+  "priority": "P2",
+  "plannedLevels": 25,
+  "nextId": "operating-systems",
+  "nextName": "Operating Systems",
+  "summary": "How CPU, memory, cache, and instructions execute a program.",
+  "whyItMatters": "Understanding cache locality explains why some loops are 10x faster.",
+  "tagline": "How CPU, memory, cache, and instructions execute a program.",
+  "topics": [
+    "CPU",
+    "memory",
+    "binary",
+    "logic",
+    "instruction cycle",
+    "Von Neumann model",
+    "Registers",
+    "Cache hierarchy",
+    "RAM vs ROM",
+    "Pipelining"
+  ],
+  "objectives": [
+    "Understand CPU",
+    "Understand memory",
+    "Understand binary",
+    "Understand logic",
+    "Understand instruction cycle",
+    "Understand Von Neumann model"
+  ],
+  "prerequisites": [
+    "Java"
+  ],
+  "codeExample": "Fetch → Decode → Execute → Store  (clock cycle)",
+  "simulation": {
+    "type": "memory",
+    "title": "Stack, heap & pointer visualizer"
+  },
+  "video": {
+    "file": "./media/videos/computer-architecture.mp4",
+    "poster": "./media/posters/computer-architecture.png",
+    "captions": "./media/captions/computer-architecture.vtt",
+    "scriptFile": "./media/scripts/computer-architecture.txt",
+    "durationSec": 25,
+    "slides": [
+      {
+        "kind": "title",
+        "eyebrow": "NEXORA UNIVERSE  ·  CONCEPT #34  ·  PHASE 3 · ADVANCED",
+        "title": "Computer Architecture",
+        "body": "How CPU, memory, cache, and instructions execute a program.",
+        "foot": "25 levels · video + live examples + simulations"
+      },
+      {
+        "kind": "why",
+        "eyebrow": "WHY IT MATTERS",
+        "title": "Where you'll use Computer Architecture",
+        "body": "Understanding cache locality explains why some loops are 10x faster.",
+        "foot": "Understand the why, not just the syntax."
+      },
+      {
+        "kind": "topics",
+        "eyebrow": "WHAT YOU'LL LEARN",
+        "title": "The roadmap",
+        "body": [
+          "CPU",
+          "memory",
+          "binary",
+          "logic",
+          "instruction cycle",
+          "Von Neumann model",
+          "Registers"
+        ],
+        "foot": "Study one concept at a time · 25 hands-on levels"
+      },
+      {
+        "kind": "code",
+        "eyebrow": "KEY IDEA · LIVE EXAMPLE",
+        "title": "Computer Architecture in action",
+        "body": "Fetch → Decode → Execute → Store  (clock cycle)",
+        "foot": "Try, edit, and break it in the Live Playground."
+      },
+      {
+        "kind": "next",
+        "eyebrow": "SIMULATION & PRACTICE",
+        "title": "Stack, heap & pointer visualizer",
+        "body": "After you complete Computer Architecture, install the next concept:",
+        "foot": "nexora install operating-systems"
+      }
+    ],
+    "captionsData": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Concept 34, Computer Architecture. How CPU, memory, cache, and instructions execute a program."
+      },
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Why it matters: Understanding cache locality explains why some loops are 10x faster."
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "text": "You'll learn: CPU, memory, binary, logic, instruction cycle, Von Neumann model, Registers."
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Here is Computer Architecture in action. Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Stack, heap & pointer visualizer. After you complete Computer Architecture, install the next concept: nexora install operating-systems"
+      }
+    ],
+    "script": "Concept 34, Computer Architecture. How CPU, memory, cache, and instructions execute a program.\nWhy it matters: Understanding cache locality explains why some loops are 10x faster.\nYou'll learn: CPU, memory, binary, logic, instruction cycle, Von Neumann model, Registers.\nHere is Computer Architecture in action. Fetch → Decode → Execute → Store  (clock cycle)\nStack, heap & pointer visualizer. After you complete Computer Architecture, install the next concept: nexora install operating-systems"
+  },
+  "research": [
+    {
+      "title": "MIT OCW — Introduction to Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "note": "Canonical reference for Computer Architecture"
+    },
+    {
+      "title": "VisuAlgo — Visualize Data Structures",
+      "url": "https://visualgo.net/",
+      "note": "Canonical reference for Computer Architecture"
+    }
+  ],
+  "levels": [
+    {
+      "num": 1,
+      "title": "Meet CPU",
+      "type": "video",
+      "topic": "CPU",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply CPU within Computer Architecture.",
+      "explanation": "Watch the focused concept lesson to build the mental model of CPU. How CPU, memory, cache, and instructions execute a program.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the CPU example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of CPU?",
+        "options": [
+          "Ignore CPU and guess the output",
+          "Memorize syntax without testing CPU",
+          "Apply CPU only on desktop devices",
+          "CPU: How CPU, memory, cache, and instructions execute a program"
+        ],
+        "answer": 3,
+        "why": "CPU: How CPU, memory, cache, and instructions execute a program"
+      },
+      "hint": "Re-read the lesson on CPU; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of CPU. How CPU, memory, cache, and instructions execute a program. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 2,
+      "title": "See memory work",
+      "type": "simulation",
+      "topic": "memory",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply memory within Computer Architecture.",
+      "explanation": "Interact with the visual simulation to observe memory step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust memory?",
+        "options": [
+          "Ignore memory and guess the output",
+          "Use memory correctly and verify the result",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe memory step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 3,
+      "title": "Your first binary example",
+      "type": "live example",
+      "topic": "binary",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply binary within Computer Architecture.",
+      "explanation": "Run and edit a real example of binary in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the binary example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the binary example produce?",
+        "options": [
+          "Ignore binary and guess the output",
+          "Memorize syntax without testing binary",
+          "Apply binary only on desktop devices",
+          "Use binary correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use binary correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on binary; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of binary in the live playground. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 4,
+      "title": "logic in the real world",
+      "type": "real world",
+      "topic": "logic",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply logic within Computer Architecture.",
+      "explanation": "Connect logic to how real engineering teams use it in production. Understanding cache locality explains why some loops are 10x faster.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the logic example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on logic?",
+        "options": [
+          "Ignore logic and guess the output",
+          "Use logic correctly and verify the result",
+          "Memorize syntax without testing logic",
+          "Apply logic only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use logic correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on logic; look at the key idea example and the simulation.",
+      "solution": "Connect logic to how real engineering teams use it in production. Understanding cache locality explains why some loops are 10x faster. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 5,
+      "title": "Spot the instruction cycle mistake",
+      "type": "bug hunt",
+      "topic": "instruction cycle",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply instruction cycle within Computer Architecture.",
+      "explanation": "Find and fix a classic mistake developers make with instruction cycle. Classic pitfall: Ignoring worst-case complexity.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the instruction cycle example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which fix correctly handles instruction cycle?",
+        "options": [
+          "Ignore instruction cycle and guess the output",
+          "Memorize syntax without testing instruction cycle",
+          "Apply instruction cycle only on desktop devices",
+          "Use instruction cycle correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use instruction cycle correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on instruction cycle; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with instruction cycle. Classic pitfall: Ignoring worst-case complexity. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 18,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 6,
+      "title": "Practice: Von Neumann model",
+      "type": "practice",
+      "topic": "Von Neumann model",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Von Neumann model within Computer Architecture.",
+      "explanation": "Solve a hands-on task using Von Neumann model and check your understanding. Apply Von Neumann model to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the Von Neumann model example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which approach best solves the Von Neumann model task?",
+        "options": [
+          "Ignore Von Neumann model and guess the output",
+          "Use Von Neumann model correctly and verify the result",
+          "Memorize syntax without testing Von Neumann model",
+          "Apply Von Neumann model only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Von Neumann model correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Von Neumann model; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Von Neumann model and check your understanding. Apply Von Neumann model to a small, concrete problem and verify the result. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 20,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 7,
+      "title": "Registers checkpoint",
+      "type": "quiz",
+      "topic": "Registers",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Registers within Computer Architecture.",
+      "explanation": "Confirm you understand Registers before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the Registers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is a key property of Registers?",
+        "options": [
+          "Ignore Registers and guess the output",
+          "Memorize syntax without testing Registers",
+          "Apply Registers only on desktop devices",
+          "Registers: How CPU, memory, cache, and instructions execute a program"
+        ],
+        "answer": 3,
+        "why": "Registers: How CPU, memory, cache, and instructions execute a program"
+      },
+      "hint": "Re-read the lesson on Registers; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand Registers before moving on. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 22,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 8,
+      "title": "Meet Cache hierarchy",
+      "type": "video",
+      "topic": "Cache hierarchy",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply Cache hierarchy within Computer Architecture.",
+      "explanation": "Watch the focused concept lesson to build the mental model of Cache hierarchy. How CPU, memory, cache, and instructions execute a program.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the Cache hierarchy example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "When should you use Cache hierarchy?",
+        "options": [
+          "Ignore Cache hierarchy and guess the output",
+          "Memorize syntax without testing Cache hierarchy",
+          "Cache hierarchy: How CPU, memory, cache, and instructions execute a program",
+          "Apply Cache hierarchy only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Cache hierarchy: How CPU, memory, cache, and instructions execute a program"
+      },
+      "hint": "Re-read the lesson on Cache hierarchy; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of Cache hierarchy. How CPU, memory, cache, and instructions execute a program. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 10,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 9,
+      "title": "See RAM vs ROM work",
+      "type": "simulation",
+      "topic": "RAM vs ROM",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply RAM vs ROM within Computer Architecture.",
+      "explanation": "Interact with the visual simulation to observe RAM vs ROM step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the RAM vs ROM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What did the RAM vs ROM simulation demonstrate?",
+        "options": [
+          "Use RAM vs ROM correctly and verify the result",
+          "Ignore RAM vs ROM and guess the output",
+          "Memorize syntax without testing RAM vs ROM",
+          "Apply RAM vs ROM only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use RAM vs ROM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on RAM vs ROM; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe RAM vs ROM step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 12,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 10,
+      "title": "Your first Pipelining example",
+      "type": "live example",
+      "topic": "Pipelining",
+      "difficulty": "intermediate",
+      "minutes": 5,
+      "objective": "Understand and apply Pipelining within Computer Architecture.",
+      "explanation": "Run and edit a real example of Pipelining in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the Pipelining example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which part of the example implements Pipelining?",
+        "options": [
+          "Ignore Pipelining and guess the output",
+          "Memorize syntax without testing Pipelining",
+          "Use Pipelining correctly and verify the result",
+          "Apply Pipelining only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use Pipelining correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pipelining; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Pipelining in the live playground. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 14,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 11,
+      "title": "CPU in the real world",
+      "type": "real world",
+      "topic": "CPU",
+      "difficulty": "intermediate",
+      "minutes": 3,
+      "objective": "Understand and apply CPU within Computer Architecture.",
+      "explanation": "Connect CPU to how real engineering teams use it in production. Understanding cache locality explains why some loops are 10x faster.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the CPU example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What problem does CPU solve in production?",
+        "options": [
+          "Use CPU correctly and verify the result",
+          "Ignore CPU and guess the output",
+          "Memorize syntax without testing CPU",
+          "Apply CPU only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use CPU correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on CPU; look at the key idea example and the simulation.",
+      "solution": "Connect CPU to how real engineering teams use it in production. Understanding cache locality explains why some loops are 10x faster. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 16,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 12,
+      "title": "Spot the memory mistake",
+      "type": "bug hunt",
+      "topic": "memory",
+      "difficulty": "intermediate",
+      "minutes": 4,
+      "objective": "Understand and apply memory within Computer Architecture.",
+      "explanation": "Find and fix a classic mistake developers make with memory. Classic pitfall: Off-by-one errors in loops and indices.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What was the bug in the memory example?",
+        "options": [
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Use memory correctly and verify the result",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use memory correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with memory. Classic pitfall: Off-by-one errors in loops and indices. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 18,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 13,
+      "title": "Practice: binary",
+      "type": "practice",
+      "topic": "binary",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply binary within Computer Architecture.",
+      "explanation": "Solve a hands-on task using binary and check your understanding. Apply binary to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the binary example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the correct first step for binary?",
+        "options": [
+          "Use binary correctly and verify the result",
+          "Ignore binary and guess the output",
+          "Memorize syntax without testing binary",
+          "Apply binary only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use binary correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on binary; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using binary and check your understanding. Apply binary to a small, concrete problem and verify the result. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 20,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 14,
+      "title": "logic checkpoint",
+      "type": "quiz",
+      "topic": "logic",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply logic within Computer Architecture.",
+      "explanation": "Confirm you understand logic before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the logic example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which best describes logic?",
+        "options": [
+          "Ignore logic and guess the output",
+          "Memorize syntax without testing logic",
+          "logic: How CPU, memory, cache, and instructions execute a program",
+          "Apply logic only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "logic: How CPU, memory, cache, and instructions execute a program"
+      },
+      "hint": "Re-read the lesson on logic; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand logic before moving on. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 22,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 15,
+      "title": "Meet instruction cycle",
+      "type": "video",
+      "topic": "instruction cycle",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply instruction cycle within Computer Architecture.",
+      "explanation": "Watch the focused concept lesson to build the mental model of instruction cycle. How CPU, memory, cache, and instructions execute a program.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the instruction cycle example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which is the best way to describe instruction cycle?",
+        "options": [
+          "Ignore instruction cycle and guess the output",
+          "instruction cycle: How CPU, memory, cache, and instructions execute a program",
+          "Memorize syntax without testing instruction cycle",
+          "Apply instruction cycle only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "instruction cycle: How CPU, memory, cache, and instructions execute a program"
+      },
+      "hint": "Re-read the lesson on instruction cycle; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of instruction cycle. How CPU, memory, cache, and instructions execute a program. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 10,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 16,
+      "title": "See Von Neumann model work",
+      "type": "simulation",
+      "topic": "Von Neumann model",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply Von Neumann model within Computer Architecture.",
+      "explanation": "Interact with the visual simulation to observe Von Neumann model step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the Von Neumann model example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which step happens first when using Von Neumann model?",
+        "options": [
+          "Ignore Von Neumann model and guess the output",
+          "Memorize syntax without testing Von Neumann model",
+          "Apply Von Neumann model only on desktop devices",
+          "Use Von Neumann model correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Von Neumann model correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Von Neumann model; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe Von Neumann model step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 12,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 17,
+      "title": "Your first Registers example",
+      "type": "live example",
+      "topic": "Registers",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Registers within Computer Architecture.",
+      "explanation": "Run and edit a real example of Registers in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the Registers example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What would you edit to change the Registers result?",
+        "options": [
+          "Ignore Registers and guess the output",
+          "Use Registers correctly and verify the result",
+          "Memorize syntax without testing Registers",
+          "Apply Registers only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use Registers correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Registers; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of Registers in the live playground. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 14,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 18,
+      "title": "Cache hierarchy in the real world",
+      "type": "real world",
+      "topic": "Cache hierarchy",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply Cache hierarchy within Computer Architecture.",
+      "explanation": "Connect Cache hierarchy to how real engineering teams use it in production. Understanding cache locality explains why some loops are 10x faster.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the Cache hierarchy example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Where is Cache hierarchy commonly used?",
+        "options": [
+          "Ignore Cache hierarchy and guess the output",
+          "Memorize syntax without testing Cache hierarchy",
+          "Apply Cache hierarchy only on desktop devices",
+          "Use Cache hierarchy correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Cache hierarchy correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Cache hierarchy; look at the key idea example and the simulation.",
+      "solution": "Connect Cache hierarchy to how real engineering teams use it in production. Understanding cache locality explains why some loops are 10x faster. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 16,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 19,
+      "title": "Spot the RAM vs ROM mistake",
+      "type": "bug hunt",
+      "topic": "RAM vs ROM",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply RAM vs ROM within Computer Architecture.",
+      "explanation": "Find and fix a classic mistake developers make with RAM vs ROM. Classic pitfall: Choosing the wrong data structure for the access pattern.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the RAM vs ROM example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How do you prevent this RAM vs ROM mistake?",
+        "options": [
+          "Ignore RAM vs ROM and guess the output",
+          "Use RAM vs ROM correctly and verify the result",
+          "Memorize syntax without testing RAM vs ROM",
+          "Apply RAM vs ROM only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "Use RAM vs ROM correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on RAM vs ROM; look at the key idea example and the simulation.",
+      "solution": "Find and fix a classic mistake developers make with RAM vs ROM. Classic pitfall: Choosing the wrong data structure for the access pattern. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 18,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 20,
+      "title": "Practice: Pipelining",
+      "type": "practice",
+      "topic": "Pipelining",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply Pipelining within Computer Architecture.",
+      "explanation": "Solve a hands-on task using Pipelining and check your understanding. Apply Pipelining to a small, concrete problem and verify the result.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the Pipelining example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "How would you verify your Pipelining solution?",
+        "options": [
+          "Ignore Pipelining and guess the output",
+          "Memorize syntax without testing Pipelining",
+          "Apply Pipelining only on desktop devices",
+          "Use Pipelining correctly and verify the result"
+        ],
+        "answer": 3,
+        "why": "Use Pipelining correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on Pipelining; look at the key idea example and the simulation.",
+      "solution": "Solve a hands-on task using Pipelining and check your understanding. Apply Pipelining to a small, concrete problem and verify the result. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 20,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 21,
+      "title": "CPU checkpoint",
+      "type": "quiz",
+      "topic": "CPU",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply CPU within Computer Architecture.",
+      "explanation": "Confirm you understand CPU before moving on.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the CPU example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Which statement about CPU is true?",
+        "options": [
+          "Ignore CPU and guess the output",
+          "CPU: How CPU, memory, cache, and instructions execute a program",
+          "Memorize syntax without testing CPU",
+          "Apply CPU only on desktop devices"
+        ],
+        "answer": 1,
+        "why": "CPU: How CPU, memory, cache, and instructions execute a program"
+      },
+      "hint": "Re-read the lesson on CPU; look at the key idea example and the simulation.",
+      "solution": "Confirm you understand CPU before moving on. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 22,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 22,
+      "title": "Meet memory",
+      "type": "video",
+      "topic": "memory",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply memory within Computer Architecture.",
+      "explanation": "Watch the focused concept lesson to build the mental model of memory. How CPU, memory, cache, and instructions execute a program.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the memory example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What is the main purpose of memory?",
+        "options": [
+          "memory: How CPU, memory, cache, and instructions execute a program",
+          "Ignore memory and guess the output",
+          "Memorize syntax without testing memory",
+          "Apply memory only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "memory: How CPU, memory, cache, and instructions execute a program"
+      },
+      "hint": "Re-read the lesson on memory; look at the key idea example and the simulation.",
+      "solution": "Watch the focused concept lesson to build the mental model of memory. How CPU, memory, cache, and instructions execute a program. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 10,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    },
+    {
+      "num": 23,
+      "title": "See binary work",
+      "type": "simulation",
+      "topic": "binary",
+      "difficulty": "advanced",
+      "minutes": 4,
+      "objective": "Understand and apply binary within Computer Architecture.",
+      "explanation": "Interact with the visual simulation to observe binary step by step. Open the Stack, heap & pointer visualizer below and observe the behavior.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the binary example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What changes when you adjust binary?",
+        "options": [
+          "Ignore binary and guess the output",
+          "Memorize syntax without testing binary",
+          "Use binary correctly and verify the result",
+          "Apply binary only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use binary correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on binary; look at the key idea example and the simulation.",
+      "solution": "Interact with the visual simulation to observe binary step by step. Open the Stack, heap & pointer visualizer below and observe the behavior. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 12,
+      "commonMistake": "Ignoring worst-case complexity"
+    },
+    {
+      "num": 24,
+      "title": "Your first logic example",
+      "type": "live example",
+      "topic": "logic",
+      "difficulty": "advanced",
+      "minutes": 5,
+      "objective": "Understand and apply logic within Computer Architecture.",
+      "explanation": "Run and edit a real example of logic in the live playground.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the logic example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "What does the logic example produce?",
+        "options": [
+          "Use logic correctly and verify the result",
+          "Ignore logic and guess the output",
+          "Memorize syntax without testing logic",
+          "Apply logic only on desktop devices"
+        ],
+        "answer": 0,
+        "why": "Use logic correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on logic; look at the key idea example and the simulation.",
+      "solution": "Run and edit a real example of logic in the live playground. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 14,
+      "commonMistake": "Off-by-one errors in loops and indices"
+    },
+    {
+      "num": 25,
+      "title": "instruction cycle in the real world",
+      "type": "real world",
+      "topic": "instruction cycle",
+      "difficulty": "advanced",
+      "minutes": 3,
+      "objective": "Understand and apply instruction cycle within Computer Architecture.",
+      "explanation": "Connect instruction cycle to how real engineering teams use it in production. Understanding cache locality explains why some loops are 10x faster.",
+      "example": {
+        "lang": "text",
+        "code": "Fetch → Decode → Execute → Store  (clock cycle)"
+      },
+      "task": "Try the instruction cycle example, change one detail, and predict the outcome before running it.",
+      "check": {
+        "question": "Why do teams rely on instruction cycle?",
+        "options": [
+          "Ignore instruction cycle and guess the output",
+          "Memorize syntax without testing instruction cycle",
+          "Use instruction cycle correctly and verify the result",
+          "Apply instruction cycle only on desktop devices"
+        ],
+        "answer": 2,
+        "why": "Use instruction cycle correctly and verify the result"
+      },
+      "hint": "Re-read the lesson on instruction cycle; look at the key idea example and the simulation.",
+      "solution": "Connect instruction cycle to how real engineering teams use it in production. Understanding cache locality explains why some loops are 10x faster. Fetch → Decode → Execute → Store  (clock cycle)",
+      "xp": 16,
+      "commonMistake": "Choosing the wrong data structure for the access pattern"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a key property of Registers?",
+      "options": [
+        "Ignore Registers and guess the output",
+        "Memorize syntax without testing Registers",
+        "Apply Registers only on desktop devices",
+        "Registers: How CPU, memory, cache, and instructions execute a program"
+      ],
+      "answer": 3,
+      "why": "Registers: How CPU, memory, cache, and instructions execute a program"
+    },
+    {
+      "question": "Which best describes logic?",
+      "options": [
+        "Ignore logic and guess the output",
+        "Memorize syntax without testing logic",
+        "logic: How CPU, memory, cache, and instructions execute a program",
+        "Apply logic only on desktop devices"
+      ],
+      "answer": 2,
+      "why": "logic: How CPU, memory, cache, and instructions execute a program"
+    },
+    {
+      "question": "Which statement about CPU is true?",
+      "options": [
+        "Ignore CPU and guess the output",
+        "CPU: How CPU, memory, cache, and instructions execute a program",
+        "Memorize syntax without testing CPU",
+        "Apply CPU only on desktop devices"
+      ],
+      "answer": 1,
+      "why": "CPU: How CPU, memory, cache, and instructions execute a program"
+    }
+  ]
+}
