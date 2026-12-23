@@ -25,8 +25,14 @@ if ! $PY -m pip --version >/dev/null 2>&1; then
   $PY -m ensurepip --upgrade >/dev/null 2>&1 || true
 fi
 
-echo "Installing nexora-universe..."
-$PY -m pip install --upgrade nexora-universe
+REPO_URL="https://github.com/mastijuction525-svg/NEXORA-Universe.git"
+if [ -f "./pyproject.toml" ] && grep -q 'name = "nexora-universe"' ./pyproject.toml; then
+  echo "Installing nexora-universe from local checkout..."
+  $PY -m pip install --upgrade .
+else
+  echo "Installing nexora-universe from GitHub..."
+  $PY -m pip install --upgrade "git+${REPO_URL}@main"
+fi
 
 # optional: install a specific concept / phase passed as args
 # e.g. curl ... | bash -s -- html     or     NEXORA_PHASE=1 curl ... | bash

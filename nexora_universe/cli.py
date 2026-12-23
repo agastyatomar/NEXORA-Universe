@@ -105,7 +105,7 @@ def _print_next(st, just_done=None):
         print(f"   Study it, then complete:  nexora complete {cur['id']}")
     if st.get("next"):
         nxt = st["next"]
-        print(f"   Next concept to install:  {st['installCommand']}   (#{nxt['seq']} {nxt['name']})")
+        print(f"   Next step:  {st['installCommand']}   (#{nxt['seq']} {nxt['name']})")
     else:
         print("\n🎉 All 120 concepts complete! You've reached Pro level.")
     print(f"   Progress: {st['completedCount']}/{st['total']} completed · {st['installedCount']} installed\n")

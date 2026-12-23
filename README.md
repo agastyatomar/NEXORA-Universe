@@ -42,13 +42,13 @@ $ nexora complete
 ### Option 1 — pip (recommended: Mac · Windows · Linux · Android/Termux · iOS/Pythonista)
 
 ```bash
-pip install nexora-universe
+pip install git+https://github.com/mastijuction525-svg/NEXORA-Universe.git
 nexora
 ```
 
-Needs **Python 3.9+**. The app opens automatically at `http://127.0.0.1:8777`.
+Needs **Python 3.9+**. The app opens automatically at `http://127.0.0.1:8777`. (Once published on PyPI, this shortens to `pip install nexora-universe`.)
 
-> On some systems use `pip3 install nexora-universe` or `python -m pip install nexora-universe`.
+> On some systems use `pip3 install ...` or `python -m pip install ...`.
 > If `nexora` is not on PATH: `python -m nexora_universe`.
 
 ### Option 2 — curl / wget one-liner (Mac · Linux · Termux)

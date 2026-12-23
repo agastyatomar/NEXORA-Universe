@@ -70,9 +70,10 @@ def get_state(catalog=None):
         cfg.setdefault("mode", "one-by-one")
         save_config(cfg)
 
-    current = next((i for i in installed if i not in completed), None)
-    # next concept = first not-completed concept in sequence (may already be installed)
+    # Ladder head = first not-completed concept in strict sequence, even if
+    # another concept was pre-installed by id/name/phase.
     next_track = next((t for t in tracks if t["id"] not in completed), None)
+    current = next_track["id"] if next_track else None
     install_cmd = f"nexora install {next_track['id']}" if next_track else "nexora phases  # all 120 concepts complete 🎉"
     complete_cmd = f"nexora complete {current}" if current else None
 
