@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a1024" />
+  <meta name="description" content="NEXORA Universe — learn every computer concept with videos, live examples, and real simulations. 1000+ levels, 100+ languages." />
+  <title>NEXORA Universe — Learn to Code, From First Line to Pro</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#/" aria-label="NEXORA Universe home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c6cff"/><stop offset="100%" stop-color="#2dd4bf"/></linearGradient></defs>
+          <path d="M16 2l3.5 7 7.5 1-5.5 5.5 1.3 7.5L16 19.5 9.2 23l1.3-7.5L5 10l7.5-1L16 2z" fill="url(#g1)"/>
+          <circle cx="16" cy="16" r="3" fill="#eaf0ff"/>
+        </svg>
+      </span>
+      <span class="brand-name">NEXORA <span class="brand-sub">Universe</span></span>
+    </a>
+    <nav class="nav">
+      <a href="#/ladder" class="nav-link">My Ladder</a>
+      <a href="#/catalog" class="nav-link">Catalog</a>
+      <a href="#/paths" class="nav-link">Learning Paths</a>
+      <a href="#/playground" class="nav-link">Live Playground</a>
+      <a href="#/install" class="nav-link">Install</a>
+      <a href="#/about" class="nav-link">About</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">
+        <span id="themeIcon">☾</span>
+      </button>
+      <button id="installBtn" class="btn btn-small btn-primary hidden">Install App</button>
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+  <div id="mobileNav" class="mobile-nav hidden">
+    <a href="#/ladder" class="mobile-nav-link">My Ladder</a>
+    <a href="#/catalog" class="mobile-nav-link">Catalog</a>
+    <a href="#/paths" class="mobile-nav-link">Learning Paths</a>
+    <a href="#/playground" class="mobile-nav-link">Live Playground</a>
+    <a href="#/install" class="mobile-nav-link">Install</a>
+    <a href="#/about" class="mobile-nav-link">About</a>
+  </div>
+
+  <main id="app" class="app" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">NEXORA <span>Universe</span></div>
+        <p class="muted">The open learning universe for every computer concept.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/mastijuction525-svg/NEXORA-Universe" target="_blank" rel="noopener">GitHub</a>
+        <a href="#/catalog">Catalog</a>
+        <a href="#/install">Install</a>
+        <a href="#/about">About</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Built by <strong>Aadi</strong> · <a href="https://github.com/agastyatoamar" target="_blank" rel="noopener">@agastyatoamar</a></span>
+      <span class="muted">Runs on Mac · Windows · Linux · Android · iOS — local & offline-ready (PWA)</span>
+    </div>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

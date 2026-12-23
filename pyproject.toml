@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nexora-universe"
+version = "0.1.0"
+description = "NEXORA Universe - 1000+ level coding learning platform (web + PWA, runs local on all devices)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Aadi (@agastyatoamar)"}]
+dependencies = []
+
+[project.scripts]
+nexora = "nexora_universe.cli:main"
+nexora-universe = "nexora_universe.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nexora_universe*"]
+
+[tool.setuptools.package-data]
+nexora_universe = ["web/**/*", "data/**/*"]

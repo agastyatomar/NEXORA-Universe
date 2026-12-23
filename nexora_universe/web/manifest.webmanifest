@@ -1,0 +1,15 @@
+{
+  "name": "NEXORA Universe",
+  "short_name": "NEXORA",
+  "description": "Learn every computer concept with videos, live examples, and real simulations. 1000+ levels, 100+ languages.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8f6",
+  "theme_color": "#0f766e",
+  "orientation": "any",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "categories": ["education", "developer", "productivity"]
+}
