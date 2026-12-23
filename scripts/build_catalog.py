@@ -147,7 +147,7 @@ catalog = {
     "name":"NEXORA Universe",
     "version":"0.1.0",
     "tagline":"Learn every computer concept — from first line to pro.",
-    "developer":{"name":"Aadi","handle":"@agastyatoamar","github":"https://github.com/mastijuction525-svg/NEXORA-Universe"},
+    "developer":{"name":"Aadi","handle":"@agastyatomar","github":"https://github.com/agastyatomar/NEXORA-Universe"},
     "stats":{"tracks":len(tracks_out),"plannedLevels":sum(t['plannedLevels'] for t in tracks_out),"formats":5},
     "tracks":tracks_out,
 }

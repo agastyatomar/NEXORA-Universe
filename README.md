@@ -10,7 +10,7 @@
 
 It works **everywhere** — Mac, Windows, Linux, Android, iOS, and any modern browser as an installable **PWA**. It is built for **first-time learners** and **professional developers / IDE power users** alike.
 
-Built by **Aadi · [@agastyatoamar](https://github.com/agastyatoamar)**.
+Built by **Aadi · [@agastyatomar](https://github.com/agastyatomar)**.
 
 ---
 
@@ -42,7 +42,7 @@ $ nexora complete
 ### Option 1 — pip (recommended: Mac · Windows · Linux · Android/Termux · iOS/Pythonista)
 
 ```bash
-pip install git+https://github.com/mastijuction525-svg/NEXORA-Universe.git
+pip install git+https://github.com/agastyatomar/NEXORA-Universe.git
 nexora
 ```
 
@@ -54,23 +54,23 @@ Needs **Python 3.9+**. The app opens automatically at `http://127.0.0.1:8777`. (
 ### Option 2 — curl / wget one-liner (Mac · Linux · Termux)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mastijuction525-svg/NEXORA-Universe/main/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/agastyatomar/NEXORA-Universe/main/scripts/install.sh | bash
 ```
 
 ```bash
-wget -qO- https://raw.githubusercontent.com/mastijuction525-svg/NEXORA-Universe/main/scripts/install.sh | bash
+wget -qO- https://raw.githubusercontent.com/agastyatomar/NEXORA-Universe/main/scripts/install.sh | bash
 ```
 
 Install a specific concept right away:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mastijuction525-svg/NEXORA-Universe/main/scripts/install.sh | bash -s -- html
+curl -fsSL https://raw.githubusercontent.com/agastyatomar/NEXORA-Universe/main/scripts/install.sh | bash -s -- html
 ```
 
 ### Option 3 — git clone (developers / contributors)
 
 ```bash
-git clone https://github.com/mastijuction525-svg/NEXORA-Universe.git
+git clone https://github.com/agastyatomar/NEXORA-Universe.git
 cd NEXORA-Universe
 python -m nexora_universe          # installs concept #1 + starts local server
 ```
@@ -364,6 +364,6 @@ This release ships **everything for all 120 concepts**: the one-by-one ladder, 2
 
 ## 👤 Developer
 
-**Aadi** · [GitHub @agastyatoamar](https://github.com/agastyatoamar) · [NEXORA-Universe](https://github.com/mastijuction525-svg/NEXORA-Universe)
+**Aadi** · [GitHub @agastyatomar](https://github.com/agastyatomar) · [NEXORA-Universe](https://github.com/agastyatomar/NEXORA-Universe)
 
 MIT License — free to use, learn, and build on.

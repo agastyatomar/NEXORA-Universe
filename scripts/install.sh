@@ -25,7 +25,7 @@ if ! $PY -m pip --version >/dev/null 2>&1; then
   $PY -m ensurepip --upgrade >/dev/null 2>&1 || true
 fi
 
-REPO_URL="https://github.com/mastijuction525-svg/NEXORA-Universe.git"
+REPO_URL="https://github.com/agastyatomar/NEXORA-Universe.git"
 if [ -f "./pyproject.toml" ] && grep -q 'name = "nexora-universe"' ./pyproject.toml; then
   echo "Installing nexora-universe from local checkout..."
   $PY -m pip install --upgrade .

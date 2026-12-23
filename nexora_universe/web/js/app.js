@@ -338,10 +338,10 @@
           <div class="code-card-head"><span>Install in one command</span><span class="muted">pick any</span></div>
           <div class="cmd-block"><div class="cmd-label">pip (all platforms)</div><pre><code>pip install nexora-universe
 nexora</code></pre></div>
-          <div class="cmd-block"><div class="cmd-label">git clone</div><pre><code>git clone https://github.com/mastijuction525-svg/NEXORA-Universe.git
+          <div class="cmd-block"><div class="cmd-label">git clone</div><pre><code>git clone https://github.com/agastyatomar/NEXORA-Universe.git
 cd NEXORA-Universe
 python -m nexora_universe</code></pre></div>
-          <div class="cmd-block"><div class="cmd-label">curl (quick run)</div><pre><code>curl -fsSL https://raw.githubusercontent.com/mastijuction525-svg/NEXORA-Universe/main/scripts/install.sh | bash</code></pre></div>
+          <div class="cmd-block"><div class="cmd-label">curl (quick run)</div><pre><code>curl -fsSL https://raw.githubusercontent.com/agastyatomar/NEXORA-Universe/main/scripts/install.sh | bash</code></pre></div>
         </div>
       </div>
     </section>
@@ -664,7 +664,7 @@ nexora setup --phase 1      # optional: bulk-install a whole phase</code></pre><
         <div class="install-card">
           <div class="install-head"><span class="install-icon">🧰</span><h3>Git clone (developers)</h3></div>
           <p class="muted">Clone the repo and run locally. No dependencies needed.</p>
-          <div class="cmd-block"><div class="cmd-label">Clone & run</div><pre><code>git clone https://github.com/mastijuction525-svg/NEXORA-Universe.git
+          <div class="cmd-block"><div class="cmd-label">Clone & run</div><pre><code>git clone https://github.com/agastyatomar/NEXORA-Universe.git
 cd NEXORA-Universe
 python -m nexora_universe setup --phase 1
 python -m nexora_universe serve</code></pre></div>
@@ -673,8 +673,8 @@ python -m nexora_universe serve</code></pre></div>
         <div class="install-card">
           <div class="install-head"><span class="install-icon">⚡</span><h3>curl / wget quick install</h3></div>
           <p class="muted">One-liner for Mac / Linux / Termux (installs via pip and runs).</p>
-          <div class="cmd-block"><div class="cmd-label">curl</div><pre><code>curl -fsSL https://raw.githubusercontent.com/mastijuction525-svg/NEXORA-Universe/main/scripts/install.sh | bash</code></pre></div>
-          <div class="cmd-block"><div class="cmd-label">wget</div><pre><code>wget -qO- https://raw.githubusercontent.com/mastijuction525-svg/NEXORA-Universe/main/scripts/install.sh | bash</code></pre></div>
+          <div class="cmd-block"><div class="cmd-label">curl</div><pre><code>curl -fsSL https://raw.githubusercontent.com/agastyatomar/NEXORA-Universe/main/scripts/install.sh | bash</code></pre></div>
+          <div class="cmd-block"><div class="cmd-label">wget</div><pre><code>wget -qO- https://raw.githubusercontent.com/agastyatomar/NEXORA-Universe/main/scripts/install.sh | bash</code></pre></div>
         </div>
         <div class="install-card">
           <div class="install-head"><span class="install-icon">📱</span><h3>Install as App (PWA)</h3></div>
@@ -887,11 +887,11 @@ python -m nexora_universe serve</code></pre></div>
         <div class="about-row"><span class="muted">Tracks</span><strong>${c.stats.tracks}+ languages & concepts</strong></div>
         <div class="about-row"><span class="muted">Planned levels</span><strong>${formatNum(c.stats.plannedLevels)}+</strong></div>
         <div class="about-row"><span class="muted">License</span><strong>MIT</strong></div>
-        <div class="about-row"><span class="muted">Developer</span><strong>Aadi · <a href="https://github.com/agastyatoamar" target="_blank" rel="noopener">@agastyatoamar</a></strong></div>
-        <div class="about-row"><span class="muted">GitHub</span><strong><a href="https://github.com/mastijuction525-svg/NEXORA-Universe" target="_blank" rel="noopener">mastijuction525-svg/NEXORA-Universe</a></strong></div>
+        <div class="about-row"><span class="muted">Developer</span><strong>Aadi · <a href="https://github.com/agastyatomar" target="_blank" rel="noopener">@agastyatomar</a></strong></div>
+        <div class="about-row"><span class="muted">GitHub</span><strong><a href="https://github.com/agastyatomar/NEXORA-Universe" target="_blank" rel="noopener">agastyatomar/NEXORA-Universe</a></strong></div>
         <div style="margin-top:18px; display:flex; gap:10px; flex-wrap:wrap">
           <a class="btn btn-primary btn-small" href="#/catalog">Explore catalog</a>
-          <a class="btn btn-outline btn-small" href="https://github.com/mastijuction525-svg/NEXORA-Universe" target="_blank" rel="noopener">View on GitHub</a>
+          <a class="btn btn-outline btn-small" href="https://github.com/agastyatomar/NEXORA-Universe" target="_blank" rel="noopener">View on GitHub</a>
         </div>
       </div>
     </div></section>`;
