@@ -159,7 +159,8 @@ def install_concept(concept_id=None, catalog=None):
     shutil.copy2(pack_file, out) if pack_file.exists() else out.write_text(json.dumps(t, ensure_ascii=False, indent=2))
 
     cfg = load_config()
-    installed = [i for i in cfg.get("installed", []) if i in tracks and i != cid]
+    ids = {t["id"] for t in tracks}
+    installed = [i for i in cfg.get("installed", []) if i in ids and i != cid]
     cfg["installed"] = sorted(installed + [cid], key=lambda i: by_id(catalog)[i]["seq"])
     cfg["mode"] = "one-by-one"
     save_config(cfg)
