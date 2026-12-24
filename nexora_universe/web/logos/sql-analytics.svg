@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SQL for Data Analysis logo">
+  <defs>
+    <linearGradient id="bg-sql-analytics" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-sql-analytics)" stroke="#c084fc" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="none" stroke="#c084fc" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16v5" />
+  
+<path d="M16 14.639V21" />
+  
+<path d="M20 10.656V21" />
+  
+<path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+  
+<path d="M4 18.463V21" />
+  
+<path d="M8 14.656V21" />
+</g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#c084fc" opacity=".85"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Vue.js logo">
+  <defs>
+    <linearGradient id="bg-vue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4FC08D" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#4FC08D" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-vue)" stroke="#4FC08D" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="#4FC08D"><path d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z" /></g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#4FC08D" opacity=".85"/>
+</svg>

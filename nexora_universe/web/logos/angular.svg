@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Angular logo">
+  <defs>
+    <linearGradient id="bg-angular" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F0F11" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#0F0F11" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-angular)" stroke="#0F0F11" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="#0F0F11"><path d="M16.712 17.711H7.288l-1.204 2.916L12 24l5.916-3.373-1.204-2.916ZM14.692 0l7.832 16.855.814-12.856L14.692 0ZM9.308 0 .662 3.999l.814 12.856L9.308 0Zm-.405 13.93h6.198L12 6.396 8.903 13.93Z" /></g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#0F0F11" opacity=".85"/>
+</svg>

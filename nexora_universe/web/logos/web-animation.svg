@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Web Animation logo">
+  <defs>
+    <linearGradient id="bg-web-animation" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#67e8f9" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-web-animation)" stroke="#67e8f9" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="none" stroke="#67e8f9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  
+<path d="M20 2v4" />
+  
+<path d="M22 4h-4" />
+  
+<circle cx="4" cy="20" r="2" />
+</g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#67e8f9" opacity=".85"/>
+</svg>

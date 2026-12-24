@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WebSockets logo">
+  <defs>
+    <linearGradient id="bg-websockets" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-websockets)" stroke="#22d3ee" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="none" stroke="#22d3ee" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z" />
+  
+<path d="m2 22 3-3" />
+  
+<path d="M7.5 13.5 10 11" />
+  
+<path d="M10.5 16.5 13 14" />
+  
+<path d="m18 3-4 4h6l-4 4" />
+</g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#22d3ee" opacity=".85"/>
+</svg>

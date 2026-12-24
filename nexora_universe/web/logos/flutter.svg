@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Flutter logo">
+  <defs>
+    <linearGradient id="bg-flutter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#02569B" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#02569B" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-flutter)" stroke="#02569B" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="#02569B"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z" /></g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#02569B" opacity=".85"/>
+</svg>

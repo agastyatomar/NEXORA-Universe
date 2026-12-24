@@ -20,6 +20,7 @@
   }
 
   function render(id, root){
+    window.NexoraDiagrams?.stop?.();
     state.root = root;
     root.innerHTML = `<div class="container section"><div class="note-box">Loading concept…</div></div>`;
     loadConcept(id).then(pack => {
@@ -45,27 +46,36 @@
     root.innerHTML = `
     <section class="page-head"><div class="container">
       <a class="back-link" href="#/ladder">← Back to my ladder</a>
-      <div class="eyebrow" style="margin-top:14px">Concept #${p.seq} · Phase ${p.phase} · ${esc(p.category)}</div>
-      <h1>${esc(p.name)}</h1>
+      <div class="nx-hero-brand">
+        <img class="nx-logo-hero" src="./logos/${encodeURIComponent(p.id)}.svg" alt="${esc(p.name)} logo" />
+        <div>
+          <div class="eyebrow" style="margin-top:0">Concept #${p.seq} · Phase ${p.phase} · ${esc(p.category)}</div>
+          <h1>${esc(p.name)}</h1>
+          <div class="nx-logo-caption">${(app?.getState().catalog?.tracks.find(x=>x.id===p.id)?.logoType === 'brand' || app?.getState().catalog?.tracks.find(x=>x.id===p.id)?.logoType === 'custom') ? 'Official brand mark' : 'Concept emblem'} · <span>${esc(p.tagline || p.summary)}</span></div>
+        </div>
+      </div>
       <p class="lead">${esc(p.summary)}</p>
       <div class="track-hero-meta">
         <span class="meta-chip"><strong>${p.levels.length}</strong> levels</span>
         <span class="meta-chip"><strong>25s</strong> lesson video</span>
+        <span class="meta-chip"><strong>📊</strong> live diagram</span>
         <span class="meta-chip"><strong>${doneLevels.length}</strong>/${p.levels.length} levels done</span>
         <span class="meta-chip">${completed ? '✔ completed' : (installed ? '◉ installed' : 'locked')}</span>
       </div>
       <div class="lesson-tabs" id="lessonTabs">
-        ${[['video','🎬 Video lesson'],['levels',`🗂️ Levels (${p.levels.length})`],['lab','⚡ Live lab'],['research','📚 Research'],['quiz','✅ Checkpoint']]
+        ${[['video','🎬 Video lesson'],['diagram','📊 Live diagram'],['levels',`🗂️ Levels (${p.levels.length})`],['lab','⚡ Live lab'],['research','📚 Research'],['quiz','✅ Checkpoint']]
           .map(([k,label])=>`<button class="lesson-tab ${state.tab===k?'active':''}" data-tab="${k}">${label}</button>`).join('')}
       </div>
     </div></section>
     <section class="section-tight"><div class="container" id="lessonBody"></div></section>`;
     $$('.lesson-tab', root).forEach(b=>b.addEventListener('click',()=>{
+      window.NexoraDiagrams?.stop?.();
       state.tab = b.dataset.tab;
       paint(root);
     }));
     const body = $('#lessonBody', root);
     if(state.tab === 'video') renderVideo(body, p);
+    else if(state.tab === 'diagram') window.NexoraDiagrams?.render(p, body);
     else if(state.tab === 'levels') renderLevels(body, p, prog);
     else if(state.tab === 'lab') renderLab(body, p);
     else if(state.tab === 'research') renderResearch(body, p);

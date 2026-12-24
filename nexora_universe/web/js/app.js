@@ -313,6 +313,26 @@
       </div>
     </section>
 
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head row">
+          <div>
+            <div class="eyebrow">Every concept, its own identity</div>
+            <h2>120 real logos & live diagrams.</h2>
+            <p class="lead">Official brand marks for HTML5, CSS, Python, React, Docker, Kubernetes and more — plus a live animated diagram for every single concept. Click any logo to open its lesson.</p>
+          </div>
+          <a class="btn btn-outline" href="#/catalog">Explore all 120 →</a>
+        </div>
+        <div class="nx-logo-wall">
+          ${state.catalog.tracks.slice().sort((a,b)=>a.seq-b.seq).map(t=>
+            `<a class="nx-logo-cell" href="#/learn/${encodeURIComponent(t.id)}" title="#${t.seq} ${esc(t.name)}">
+               <img src="${esc(t.logo || './logos/'+t.id+'.svg')}" alt="${esc(t.name)} logo" loading="lazy" />
+               <span>${esc(t.name)}</span>
+             </a>`).join('')}
+        </div>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
         <div class="section-head row">
@@ -348,7 +368,7 @@
         </div>
         <div class="code-card">
           <div class="code-card-head"><span>Install in one command</span><span class="muted">pick any</span></div>
-          <div class="cmd-block"><div class="cmd-label">pip (all platforms)</div><pre><code>pip install nexora-universe
+          <div class="cmd-block"><div class="cmd-label">pip (all platforms)</div><pre><code>pip install git+https://github.com/agastyatomar/NEXORA-Universe.git
 nexora</code></pre></div>
           <div class="cmd-block"><div class="cmd-label">git clone</div><pre><code>git clone https://github.com/agastyatomar/NEXORA-Universe.git
 cd NEXORA-Universe
@@ -385,7 +405,8 @@ python -m nexora_universe</code></pre></div>
     const stText = {done:'✔ completed',inst:'◉ installed',next:'→ next',lock:'locked'}[st];
     return `<a class="track-card" href="#/learn/${encodeURIComponent(t.id)}">
       <div class="track-top">
-        <span class="track-cat" style="--c:${esc(t.color)}">#${t.seq} · ${esc(t.category)}</span>
+        <div class="track-id-wrap"><img class="nx-logo" src="${esc(t.logo || './logos/'+t.id+'.svg')}" alt="${esc(t.name)} logo" loading="lazy" />
+          <span class="track-cat" style="--c:${esc(t.color)}">#${t.seq} · ${esc(t.category)}</span></div>
         <span class="track-prio phase-pill p${esc(String(t.phase||1))}">Phase ${esc(String(t.phase||1))} · ${esc(phaseLabel)}</span>
       </div>
       <div class="track-name">${esc(t.name)}</div>
@@ -436,6 +457,7 @@ python -m nexora_universe</code></pre></div>
               const badge = isComp ? '<span class="l-badge done">✔ completed</span>' : (isInst ? '<span class="l-badge inst">◉ installed</span>' : (isNext ? '<span class="l-badge next">→ next</span>' : '<span class="l-badge lock">locked</span>'));
               return `<div class="ladder-row ${isInst?'is-inst':''}">
                 <span class="ladder-seq">#${t.seq}</span>
+                <img class="nx-logo-sm" src="${esc(t.logo || './logos/'+t.id+'.svg')}" alt="" loading="lazy" />
                 <a class="ladder-name" href="#/learn/${encodeURIComponent(t.id)}">${esc(t.name)}</a>
                 <span class="ladder-cat muted">${esc(t.category)}</span>
                 ${badge}

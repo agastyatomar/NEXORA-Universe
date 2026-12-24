@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Haskell Basics logo">
+  <defs>
+    <linearGradient id="bg-haskell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5D4F85" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#5D4F85" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-haskell)" stroke="#5D4F85" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="#5D4F85"><path d="M0 3.535L5.647 12 0 20.465h4.235L9.883 12 4.235 3.535zm5.647 0L11.294 12l-5.647 8.465h4.235l3.53-5.29 3.53 5.29h4.234L9.883 3.535zm8.941 4.938l1.883 2.822H24V8.473zm2.824 4.232l1.882 2.822H24v-2.822z" /></g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#5D4F85" opacity=".85"/>
+</svg>

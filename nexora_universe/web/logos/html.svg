@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HTML logo">
+  <defs>
+    <linearGradient id="bg-html" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E34F26" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#E34F26" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-html)" stroke="#E34F26" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="#E34F26"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" /></g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#E34F26" opacity=".85"/>
+</svg>

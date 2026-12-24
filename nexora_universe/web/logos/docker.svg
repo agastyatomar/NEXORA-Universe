@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Docker logo">
+  <defs>
+    <linearGradient id="bg-docker" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2496ED" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#2496ED" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-docker)" stroke="#2496ED" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="#2496ED"><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z" /></g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#2496ED" opacity=".85"/>
+</svg>

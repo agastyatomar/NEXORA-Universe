@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Package Managers (npm/pip) logo">
+  <defs>
+    <linearGradient id="bg-package-managers" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-package-managers)" stroke="#a78bfa" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="none" stroke="#a78bfa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+  
+<path d="M12 22V12" />
+  
+<polyline points="3.29 7 12 12 20.71 7" />
+  
+<path d="m7.5 4.27 9 5.15" />
+</g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#a78bfa" opacity=".85"/>
+</svg>

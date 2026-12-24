@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AWS Basics logo">
+  <defs>
+    <linearGradient id="bg-aws" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9900" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#FF9900" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-aws)" stroke="#FF9900" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><text x="12" y="11.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="800" fill="#FF9900">aws</text>
+      <path d="M4.5 15.2c4.6 3.2 10.4 3.2 15 0" fill="none" stroke="#FF9900" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M17.4 14.1l2.4 1.1-1.1 2.4" fill="none" stroke="#FF9900" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#FF9900" opacity=".85"/>
+</svg>

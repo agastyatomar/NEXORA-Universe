@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Clean Code &amp; Refactoring logo">
+  <defs>
+    <linearGradient id="bg-clean-code" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-clean-code)" stroke="#f59e0b" stroke-opacity=".38" stroke-width="1.5"/>
+  <svg x="14" y="14" width="36" height="36" viewBox="0 0 24 24" overflow="visible"><g fill="none" stroke="#f59e0b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4" />
+  
+<path d="m6 8-4 4 4 4" />
+  
+<path d="m14.5 4-5 16" />
+</g></svg>
+  <circle cx="53" cy="11" r="2.4" fill="#f59e0b" opacity=".85"/>
+</svg>
