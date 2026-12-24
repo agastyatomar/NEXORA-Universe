@@ -12,6 +12,8 @@ It works **everywhere** — Mac, Windows, Linux, Android, iOS, and any modern br
 
 Built by **Aadi · [@agastyatomar](https://github.com/agastyatomar)**.
 
+**🌐 Public web app (no install needed):** **https://agastyatomar.github.io/NEXORA-Universe/** — open in any browser, install as a PWA, and learn all 120 concepts offline. (For real local one-by-one installs and XP sync, run `nexora` on your own device.)
+
 ---
 
 ## 📄 120-concept video links + summary + what to learn (TXT)

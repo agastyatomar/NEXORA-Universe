@@ -699,7 +699,7 @@ python -m nexora_universe</code></pre></div>
       health.innerHTML = `<span class="nx-live-dot"></span> LIVE · v${esc(h.version)} · loopback`;
       health.className = 'nx-live-ok';
     } catch(e){
-      health.innerHTML = `<span class="nx-live-off"></span> Static / PWA mode`;
+      health.innerHTML = `<span class="nx-live-off"></span> Public / PWA mode`;
       health.className = 'nx-live-offline';
     }
   }
@@ -832,6 +832,7 @@ python -m nexora_universe</code></pre></div>
       </div>
 
       <div class="note-box" style="margin-top:24px">
+        <strong>Public web app (no install):</strong> <a href="https://agastyatomar.github.io/NEXORA-Universe/" target="_blank" rel="noopener">agastyatomar.github.io/NEXORA-Universe</a> — works in any browser as an offline PWA.<br />
         <strong>LAN / all devices on your network:</strong> run <code>nexora serve --host 0.0.0.0 --port 8777</code> then open <code>http://YOUR-IP:8777</code> from any phone/tablet/computer on the same Wi-Fi.
       </div>
     </div></section>`;

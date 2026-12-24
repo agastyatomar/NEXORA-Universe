@@ -33,7 +33,7 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (url.origin !== location.origin) return;
   const path = url.pathname;
-  const isMedia = /\.(mp4|png|vtt|txt)$/.test(path) || path.includes('/data/concepts/') || path.startsWith('/api/concept/');
+  const isMedia = /\.(mp4|png|vtt|txt)$/.test(path) || path.includes('/data/concepts/') || path.includes('/api/concept/');
   if (isMedia) {
     // Cache lesson videos / packs on demand so they work offline after first view.
     e.respondWith(
