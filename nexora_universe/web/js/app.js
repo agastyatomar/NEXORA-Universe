@@ -106,6 +106,9 @@
       if(!inst.includes(lp.next.id)) inst.push(lp.next.id);
     } else if(kind==='install' && id){
       if(!inst.includes(id)) inst.push(id);
+    } else if(kind==='setup-phase' && payload && payload.phase){
+      (state.catalog.tracks || []).filter(t=>Number(t.phase)===Number(payload.phase))
+        .forEach(t=>{ if(!inst.includes(t.id)) inst.push(t.id); });
     } else if(kind==='level-done' && payload && payload.num){
       const arr = ld[payload.id] || [];
       if(!arr.includes(payload.num)){ arr.push(payload.num); arr.sort((a,b)=>a-b); ld[payload.id]=arr; xp += (payload.xp || 10); }
@@ -375,28 +378,6 @@ python -m nexora_universe</code></pre></div>
     return `<div class="feature-card"><div class="feature-icon">${icon}</div><h3>${esc(title)}</h3><p>${esc(desc)}</p></div>`;
   }
 
-  function phaseCard(p){
-    const num = p.phase;
-    const names = {1:'Basic',2:'Intermediate',3:'Advanced',4:'Professional'};
-    const icons = {1:'🌱',2:'🔧',3:'🚀',4:'🏆'};
-    return `<div class="phase-card phase-${num}">
-      <div class="phase-top">
-        <span class="phase-badge">Phase ${num}</span>
-        <span class="phase-icon">${icons[num]||'•'}</span>
-      </div>
-      <div class="phase-name">${esc(p.name.replace(/^Phase \\d+ — /,''))}</div>
-      <p class="phase-desc">${esc(p.desc)}</p>
-      <div class="phase-meta">
-        <span><strong>${p.tracks}</strong> tracks</span>
-        <span class="muted">·</span>
-        <span><strong>${formatNum(p.plannedLevels)}</strong> levels</span>
-      </div>
-      <div class="phase-actions">
-        <a class="btn btn-small ${num===1?'btn-primary':'btn-outline'}" href="#/catalog" data-phase="${num}">${num===1?'Start here →':'Explore phase'}</a>
-      </div>
-    </div>`;
-  }
-
   function trackCard(t){
     const phaseLabel = {1:'Basic',2:'Intermediate',3:'Advanced',4:'Professional'}[t.phase] || 'All';
     const p = state.progress || {installed:[],completed:[],nextId:null};
@@ -633,59 +614,202 @@ python -m nexora_universe</code></pre></div>
     </div></section>`;
   }
 
+  let installTimer = null;
+  function osHint(){
+    const ua = (navigator.userAgent || '').toLowerCase();
+    if(/android/.test(ua)) return {name:'Android / Termux', id:'pip'};
+    if(/windows/.test(ua)) return {name:'Windows', id:'pip'};
+    if(/iphone|ipad|ipod/.test(ua)) return {name:'iOS / iPadOS', id:'pwa'};
+    if(/macintosh|mac os/.test(ua)) return {name:'macOS', id:'curl'};
+    return {name:'Linux', id:'curl'};
+  }
+  function cmdBlock(label, code, rec){
+    return `<div class="cmd-block ${rec?'nx-cmd-rec':''}">
+      <div class="cmd-label">${esc(label)} ${rec?'<span class="nx-rec-tag">★ best for your device</span>':''}
+        <button class="nx-copy" data-copy="${esc(code)}">Copy</button></div>
+      <pre><code>${esc(code)}</code></pre></div>`;
+  }
+  function termLine(cmd, out, ok=true){
+    const el = $('#installTerminal'); if(!el) return;
+    const div = document.createElement('div');
+    div.className = 'nx-term-line';
+    div.innerHTML = `<div class="nx-term-cmd"><span>$</span> ${esc(cmd)}</div><div class="nx-term-out ${ok?'':'err'}">${esc(out)}</div>`;
+    el.appendChild(div); el.scrollTop = el.scrollHeight;
+  }
+  async function runLiveCommand(raw){
+    const cmd = String(raw || '').trim();
+    if(!cmd) return;
+    if(cmd === 'clear'){ const el=$('#installTerminal'); if(el) el.innerHTML=''; return; }
+    const parts = cmd.split(/\s+/);
+    const sub = (parts[0] === 'nexora' || parts[0] === 'nexora-universe') ? (parts[1] || 'status') : parts[0];
+    try {
+      let out = '';
+      if(sub === 'status' || sub === 'phases'){
+        const st = state.progress;
+        out = `NEXORA Universe ${state.catalog.version} · ${st.completedCount}/${st.total} completed · ${st.installedCount} installed · ${st.xp} XP\nCurrent: ${st.current ? '#'+st.current.seq+' '+st.current.name : 'all done'}\n${st.installCommand}`;
+      } else if(sub === 'catalog'){
+        out = state.catalog.tracks.slice().sort((a,b)=>a.seq-b.seq).map(t=>`#${String(t.seq).padStart(3,'0')} ${t.name} (${t.id})`).join('\n');
+      } else if(sub === 'install'){
+        const id = parts[2] || state.progress.nextId;
+        if(!id) throw new Error('nothing left to install');
+        const ok = await progressAction('install', {id});
+        out = ok ? `Installed ${id} · now: ${state.progress.installCommand}` : 'install failed';
+      } else if(sub === 'complete'){
+        const ok = await progressAction('complete', parts[2] || state.progress.currentId);
+        out = ok ? `Completed · next: ${state.progress.installCommand}` : 'complete failed';
+      } else if(sub === 'next'){
+        const ok = await progressAction('install-next', {});
+        out = ok ? `Completed + installed #${state.progress.current.seq} ${state.progress.current.name}\nNext: ${state.progress.installCommand}` : 'next failed';
+      } else if(sub === 'setup' && parts[2] === '--phase'){
+        const ph = Number(parts[3] || 1);
+        const ok = await progressAction('setup-phase', {phase: ph});
+        out = ok ? `Phase ${ph} installed · ${state.progress.installedCount} installed · ladder head: ${state.progress.installCommand}` : 'setup failed';
+      } else if(sub === 'doctor'){
+        const h = await (await fetch('./api/health', {cache:'no-store'}).catch(()=>null))?.json?.();
+        out = h ? `OK · version ${h.version} · live local server · config ${h.config}` : 'Static / PWA mode (open via `nexora serve` for live installs)';
+      } else if(sub === 'help'){
+        out = 'Live commands: status | catalog | phases | install [id] | complete [id] | next | setup --phase N | doctor | clear';
+      } else if(/^https?:\/\//.test(cmd)){
+        out = 'Copy this install command and run it in your terminal (browser cannot install packages).';
+      } else {
+        throw new Error('unknown command — try "help"');
+      }
+      termLine(cmd, out, true);
+      if(/install|complete|next|setup/.test(sub)){
+        window.NexoraUI?.renderHUD?.();
+        refreshInstallLive();
+        if(sub === 'complete' || sub === 'next') window.NexoraUI?.celebrate?.();
+      }
+    } catch(e){
+      termLine(cmd, 'Error: ' + e.message, false);
+    }
+  }
+  async function refreshInstallLive(){
+    const progEl = $('#ilProg'); if(!progEl) return;
+    const p = state.progress;
+    progEl.textContent = `${p.completedCount}/${p.total}`;
+    $('#ilInst').textContent = String(p.installedCount);
+    $('#ilXp').textContent = String(p.xp || 0);
+    $('#ilCmd').textContent = p.installCommand;
+    $('#ilNextName').textContent = p.next ? `#${p.next.seq} ${p.next.name} · Phase ${p.next.phase}` : 'All 120 concepts complete 🎉';
+    const health = $('#installHealth');
+    try {
+      const r = await fetch('./api/health', {cache:'no-store'});
+      const h = await r.json();
+      health.innerHTML = `<span class="nx-live-dot"></span> LIVE · v${esc(h.version)} · loopback`;
+      health.className = 'nx-live-ok';
+    } catch(e){
+      health.innerHTML = `<span class="nx-live-off"></span> Static / PWA mode`;
+      health.className = 'nx-live-offline';
+    }
+  }
+  function phaseCard(p){
+    const num = p.phase;
+    const names = {1:'Basic',2:'Intermediate',3:'Advanced',4:'Professional'};
+    const icons = {1:'🌱',2:'🔧',3:'🚀',4:'🏆'};
+    const installed = state.progress.installed || [];
+    const completed = state.progress.completed || [];
+    const tids = (state.catalog.tracks || []).filter(t=>t.phase===num).map(t=>t.id);
+    const inst = tids.filter(x=>installed.includes(x)).length;
+    const done = tids.filter(x=>completed.includes(x)).length;
+    const pct = tids.length ? Math.round(done/tids.length*100) : 0;
+    return `<div class="phase-card phase-${num}">
+      <div class="phase-top">
+        <span class="phase-badge">Phase ${num}</span>
+        <span class="phase-icon">${icons[num]||'•'}</span>
+      </div>
+      <div class="phase-name">${esc((p.name||names[num]||'').replace(/^Phase \d+ — /,''))}</div>
+      <p class="phase-desc">${esc(p.desc)}</p>
+      <div class="phase-meta">
+        <span><strong>${p.tracks}</strong> tracks</span>
+        <span class="muted">·</span>
+        <span><strong>${formatNum(p.plannedLevels)}</strong> levels</span>
+        <span class="muted">·</span>
+        <span><strong>${done}</strong>/${p.tracks} done</span>
+      </div>
+      <div class="progress-track" style="margin:10px 0"><div class="progress-fill" style="width:${pct}%"></div></div>
+      <div class="phase-actions">
+        <button class="btn btn-small ${num===1?'btn-primary':'btn-outline'}" data-phase-install="${num}">▶ Install phase ${num}</button>
+        <a class="btn btn-small btn-ghost" href="#/catalog" data-phase="${num}">Explore</a>
+      </div>
+    </div>`;
+  }
+
   function renderInstall(){
     document.title = 'Install — NEXORA Universe';
     const phases = (state.catalog && state.catalog.phases) || [];
+    const os = osHint();
+    const p = state.progress;
     app.innerHTML = `
     <section class="page-head"><div class="container">
-      <div class="eyebrow">Install & run</div>
+      <div class="eyebrow">Install & run · live console</div>
       <h1>One command. Every device.</h1>
-      <p class="lead">Run NEXORA Universe locally on Mac, Windows, Linux, Android, or iOS — or install it as a PWA. Install in <strong>phases</strong> so you learn step-by-step (Basic → Professional), not all at once.</p>
+      <p class="lead">Detected <strong>${esc(os.name)}</strong> — recommended path marked <span class="nx-rec-tag">★</span>. Run real install/complete commands right here in the live console, or copy the one-liner for your terminal.</p>
     </div></section>
     <section class="section-tight"><div class="container">
 
-      <div class="install-card" style="margin-bottom:18px">
-        <div class="install-head"><span class="install-icon">🧭</span><h3>One concept at a time (default)</h3></div>
-        <p class="muted">Start with concept #1 (Computer Basics). Complete it, then it gives you the exact command to install the next concept — one by one, from Basic to Professional across 4 phases.</p>
-        <div class="phases-grid" style="margin-top:16px">
-          ${phases.map(phaseCard).join('')}
+      <div class="install-live" id="installLive">
+        <div class="install-live-head">
+          <strong>🟢 LIVE INSTALL CONSOLE</strong>
+          <span id="installHealth" class="nx-live-ok">checking…</span>
+          <button class="btn btn-ghost btn-small" id="installRefresh">↻ Refresh</button>
         </div>
-        <div class="cmd-block" style="margin-top:16px"><div class="cmd-label">One-by-one ladder commands</div><pre><code>nexora                      # start (installs concept #1)
-nexora status               # see the full 120-concept ladder
-nexora complete             # complete current concept → prints next command
-nexora install              # install the next concept in your ladder
-nexora install html         # install a specific concept (or #num / name)
-nexora next                 # complete current + install next in one step
-nexora catalog              # list all concepts + their install commands
-nexora phases               # phase overview (Basic → Professional)
-nexora setup --phase 1      # optional: bulk-install a whole phase</code></pre></div>
+        <div class="nx-gam-row" style="padding:14px 0 10px">
+          <div><span class="nx-gam-num" id="ilProg">${p.completedCount}/${p.total}</span><small>Concepts completed</small></div>
+          <div><span class="nx-gam-num" id="ilInst">${p.installedCount}</span><small>Installed packs</small></div>
+          <div><span class="nx-gam-num" id="ilXp">${p.xp||0}</span><small>XP earned</small></div>
+          <div><span class="nx-gam-num">v${esc(state.catalog.version)}</span><small>Version</small></div>
+        </div>
+        <div class="next-cmd-box">
+          <div>
+            <div class="next-cmd-label">Exact next command</div>
+            <code id="ilCmd">${esc(p.installCommand)}</code>
+            <div class="muted" style="font-size:13px;margin-top:6px" id="ilNextName">${p.next ? '#'+p.next.seq+' '+esc(p.next.name)+' · Phase '+p.next.phase : 'All 120 concepts complete 🎉'}</div>
+          </div>
+          <div class="next-cmd-actions">
+            <button class="btn btn-ghost btn-small" data-live="complete">✓ Complete current</button>
+            <button class="btn btn-outline btn-small" data-live="install-next">▶ Install next</button>
+            <button class="btn btn-primary btn-small" data-live="copy-next">Copy command</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="nx-term">
+        <div class="nx-term-head"><span>⌨️ LIVE TERMINAL — try <code>nexora status</code>, <code>nexora install html</code>, <code>nexora setup --phase 1</code></span><button class="nx-copy" data-copy="nexora status">Copy</button></div>
+        <div class="nx-term-body" id="installTerminal">
+          <div class="nx-term-line"><div class="nx-term-cmd"><span>$</span> nexora doctor</div><div class="nx-term-out">Ready. Type a command or click any Install/Complete button above.</div></div>
+        </div>
+        <div class="nx-term-input"><span>$</span><input id="nxTermCmd" autocomplete="off" spellcheck="false" placeholder="nexora status" /><button id="nxTermRun" class="btn btn-primary btn-small">Run ▶</button></div>
+      </div>
+
+      <div class="install-card" style="margin-top:18px">
+        <div class="install-head"><span class="install-icon">🧭</span><h3>One concept at a time (default)</h3></div>
+        <p class="muted">Install one concept → learn & complete it → get the exact command for the next one. Or bulk-install a whole phase below.</p>
+        <div class="phases-grid" style="margin-top:16px">${phases.map(phaseCard).join('')}</div>
+        ${cmdBlock('One-by-one ladder commands', 'nexora                      # start (installs concept #1)\nnexora status               # see the full 120-concept ladder\nnexora complete             # complete current → prints next command\nnexora install              # install the next concept in your ladder\nnexora install html         # install a specific concept (or #num / name)\nnexora next                 # complete current + install next in one step\nnexora setup --phase 1      # optional: bulk-install a whole phase')}
       </div>
 
       <div class="install-grid">
-        <div class="install-card">
+        <div class="install-card ${os.id==='pip'?'nx-card-rec':''}">
           <div class="install-head"><span class="install-icon">📦</span><h3>pip install (recommended)</h3></div>
           <p class="muted">Works on Mac, Windows, Linux, Android (Termux). Needs Python 3.9+.</p>
-          <div class="cmd-block"><div class="cmd-label">Install</div><pre><code>pip install git+https://github.com/agastyatomar/NEXORA-Universe.git</code></pre></div>
-          <div class="cmd-block"><div class="cmd-label">Run (starts Phase 1 by default)</div><pre><code>nexora
-# or: nexora serve --port 8777</code></pre></div>
+          ${cmdBlock('Install', 'pip install git+https://github.com/agastyatomar/NEXORA-Universe.git', os.id==='pip')}
+          ${cmdBlock('Run', 'nexora\n# or: nexora serve --port 8777')}
           <p class="muted" style="font-size:13px">Then open <code>http://127.0.0.1:8777</code> (opens automatically).</p>
         </div>
         <div class="install-card">
           <div class="install-head"><span class="install-icon">🧰</span><h3>Git clone (developers)</h3></div>
           <p class="muted">Clone the repo and run locally. No dependencies needed.</p>
-          <div class="cmd-block"><div class="cmd-label">Clone & run</div><pre><code>git clone https://github.com/agastyatomar/NEXORA-Universe.git
-cd NEXORA-Universe
-python -m nexora_universe setup --phase 1
-python -m nexora_universe serve</code></pre></div>
-          <div class="cmd-block"><div class="cmd-label">Or serve the web folder directly</div><pre><code>python -m http.server 8777 -d nexora_universe/web</code></pre></div>
+          ${cmdBlock('Clone & run', 'git clone https://github.com/agastyatomar/NEXORA-Universe.git\ncd NEXORA-Universe\npython -m nexora_universe setup --phase 1\npython -m nexora_universe serve')}
+          ${cmdBlock('Or serve the web folder directly', 'python -m http.server 8777 -d nexora_universe/web')}
         </div>
-        <div class="install-card">
+        <div class="install-card ${os.id==='curl'?'nx-card-rec':''}">
           <div class="install-head"><span class="install-icon">⚡</span><h3>curl / wget quick install</h3></div>
-          <p class="muted">One-liner for Mac / Linux / Termux (installs via pip and runs).</p>
-          <div class="cmd-block"><div class="cmd-label">curl</div><pre><code>curl -fsSL https://raw.githubusercontent.com/agastyatomar/NEXORA-Universe/main/scripts/install.sh | bash</code></pre></div>
-          <div class="cmd-block"><div class="cmd-label">wget</div><pre><code>wget -qO- https://raw.githubusercontent.com/agastyatomar/NEXORA-Universe/main/scripts/install.sh | bash</code></pre></div>
+          <p class="muted">One-liner for Mac / Linux / Termux (installs from GitHub and runs).</p>
+          ${cmdBlock('curl', 'curl -fsSL https://raw.githubusercontent.com/agastyatomar/NEXORA-Universe/main/scripts/install.sh | bash', os.id==='curl')}
+          ${cmdBlock('wget', 'wget -qO- https://raw.githubusercontent.com/agastyatomar/NEXORA-Universe/main/scripts/install.sh | bash')}
         </div>
-        <div class="install-card">
+        <div class="install-card ${os.id==='pwa'?'nx-card-rec':''}">
           <div class="install-head"><span class="install-icon">📱</span><h3>Install as App (PWA)</h3></div>
           <p class="muted">Install NEXORA Universe like a native app — on desktop or phone.</p>
           <ul class="checklist" style="margin-top:10px">
@@ -711,10 +835,35 @@ python -m nexora_universe serve</code></pre></div>
         <strong>LAN / all devices on your network:</strong> run <code>nexora serve --host 0.0.0.0 --port 8777</code> then open <code>http://YOUR-IP:8777</code> from any phone/tablet/computer on the same Wi-Fi.
       </div>
     </div></section>`;
+
+    clearInterval(installTimer);
+    installTimer = setInterval(() => { if(state.route.startsWith('#/install')) refreshInstallLive(); else clearInterval(installTimer); }, 4000);
+    refreshInstallLive();
+
     $$('[data-phase]').forEach(a => a.addEventListener('click', () => {
       state.filter.phase = a.getAttribute('data-phase');
       state.filter.cat='All'; state.filter.q=''; state.filter.prio='All';
     }));
+    $$('[data-copy]').forEach(b => b.addEventListener('click', () => {
+      const t = b.dataset.copy;
+      navigator.clipboard?.writeText(t).then(()=>toast('Copied to clipboard ✓')).catch(()=>toast('Select & copy manually'));
+    }));
+    $$('[data-phase-install]').forEach(b => b.addEventListener('click', () => {
+      const ph = b.dataset.phaseInstall;
+      runLiveCommand(`nexora setup --phase ${ph}`);
+    }));
+    $$('[data-live]').forEach(b => b.addEventListener('click', () => {
+      const k = b.dataset.live;
+      if(k === 'copy-next'){ const cmd = $('#ilCmd').textContent; navigator.clipboard?.writeText(cmd).then(()=>toast('Copied: '+cmd)); }
+      else runLiveCommand('nexora ' + k);
+    }));
+    $('#installRefresh')?.addEventListener('click', () => { refreshInstallLive(); toast('Live state refreshed'); });
+    $('#nxTermRun')?.addEventListener('click', () => {
+      const inp = $('#nxTermCmd'); runLiveCommand(inp.value); inp.value='';
+    });
+    $('#nxTermCmd')?.addEventListener('keydown', e => {
+      if(e.key === 'Enter'){ e.preventDefault(); $('#nxTermRun').click(); }
+    });
     const btn = $('#installBtn2');
     btn.addEventListener('click', async () => {
       if (window._deferredPrompt) {

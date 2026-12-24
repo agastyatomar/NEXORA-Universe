@@ -32,6 +32,19 @@ It verifies the YouTube video, fetches its real summary, and rebuilds the TXT + 
 
 ---
 
+## 🟢 Live install console (Install page)
+
+Open **Install** inside the app (`http://127.0.0.1:8777/#/install`) when running via `nexora serve` — it connects to the local server (`/api/health`, `/api/install`, `/api/complete`, `/api/install-next`, `/api/setup-phase`, `/api/level-done`) and shows:
+
+- Live progress counters (completed / installed / XP) and the exact next command, refreshing automatically
+- One-click **Complete current**, **Install next**, and **Install phase 1–4** buttons
+- An interactive terminal: type `nexora status`, `nexora catalog`, `nexora install html`, `nexora setup --phase 1`, `nexora doctor`, `nexora help` and run real local installs from the browser
+- OS-aware recommended install commands (pip / curl / PWA), each with a Copy button
+
+Mutating APIs are loopback-only (`127.0.0.1` / `::1`); opening the files statically or via PWA falls back to local browser progress.
+
+---
+
 ## 🧭 The core idea: one concept at a time
 
 No dumping 120 courses on you at once. NEXORA Universe installs and teaches **one concept at a time**:

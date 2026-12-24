@@ -8,7 +8,7 @@ import webbrowser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from . import state
+from . import __version__, state
 
 CORE_DIR = Path(__file__).resolve().parent
 WEB_DIR = CORE_DIR / "web"
@@ -58,6 +58,8 @@ class AppHandler(SimpleHTTPRequestHandler):
         path = self.path.split("?", 1)[0]
         if path == "/data/state.json":
             return self._json(state.get_state())
+        if path == "/api/health":
+            return self._json({"ok": True, "version": __version__, "mode": "live", "config": str(state.CONFIG_FILE)})
         if path.startswith("/api/concept/"):
             cid = path.rsplit("/", 1)[-1]
             pack = state.installed_pack(cid)
@@ -68,7 +70,7 @@ class AppHandler(SimpleHTTPRequestHandler):
 
     def do_POST(self):
         path = self.path.split("?", 1)[0]
-        if path not in ("/api/complete", "/api/install", "/api/install-next", "/api/level-done"):
+        if path not in ("/api/complete", "/api/install", "/api/install-next", "/api/level-done", "/api/setup-phase"):
             return self._json({"error": "Not found"}, 404)
         if not self._local_only():
             return self._json({"error": "Use the CLI on this device to change installs (nexora install <id>)."}, 403)
@@ -84,6 +86,8 @@ class AppHandler(SimpleHTTPRequestHandler):
                 st = state.next_step()
             elif path == "/api/level-done":
                 st = state.level_done(payload.get("id"), payload.get("num"), payload.get("xp", 10))
+            elif path == "/api/setup-phase":
+                st = state.install_phase(int(payload.get("phase", 1)))
             else:
                 st = state.install_concept(payload.get("id"))
             return self._json({"ok": True, "state": st})

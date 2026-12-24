@@ -1,7 +1,7 @@
 /* NEXORA Universe service worker - offline-ready PWA shell + on-demand lesson cache */
-const VERSION = 'nexora-universe-v0.3.0';
+const VERSION = 'nexora-universe-v0.3.1';
 const CACHE = VERSION;
-const MEDIA_CACHE = 'nexora-universe-media-v0.3.0';
+const MEDIA_CACHE = 'nexora-universe-media-v0.3.1';
 const CORE = [
   './',
   './index.html',
