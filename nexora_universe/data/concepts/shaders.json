@@ -380,5 +380,64 @@
       "answer": 1,
       "why": "GPU pipeline intuition: Small GPU programs that decide pixel color and effects"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "GLSL shaders tutorial for beginners",
+    "primary": {
+      "id": "3mfvZ-mdtZQ",
+      "title": "Introduction to shaders: Learn the basics!",
+      "channel": "Barney Codes",
+      "durationSec": 2090,
+      "durationLabel": "34m 50s",
+      "scope": "Beginner to Intermediate",
+      "url": "https://www.youtube.com/watch?v=3mfvZ-mdtZQ",
+      "embed": "https://www.youtube-nocookie.com/embed/3mfvZ-mdtZQ",
+      "thumbnail": "https://i.ytimg.com/vi/3mfvZ-mdtZQ/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Barney Codes delivers an intuitive, visually driven introduction to GPU shaders and GLSL programming for graphics and creative coding. It starts by explaining why shaders run in parallel on the GPU and contrasts vertex shaders with fragment shaders. Hands-on examples build gradients, position-based coloring, texture/image processing, and 2D signed distance field (SDF) shapes using uniforms and built-in math functions like mix. Although demonstrated in p5.js, the underlying GLSL and pipeline logic transfers directly to WebGL, Three.js, Unity, and OpenGL. It provides an ideal foundation for GPU pipeline concepts.",
+      "topics": [
+        "What is a shader",
+        "GPU pipeline concepts",
+        "vertex and fragment shaders",
+        "GLSL data types",
+        "uniforms and attributes",
+        "gl_FragCoord",
+        "mix function",
+        "2D SDFs",
+        "image filters"
+      ]
+    },
+    "alternate": {
+      "id": "u5HAYVHsasc",
+      "title": "Shadertoy for absolute beginners",
+      "channel": "The Art of Code",
+      "durationSec": 1288,
+      "url": "https://www.youtube.com/watch?v=u5HAYVHsasc",
+      "embed": "https://www.youtube-nocookie.com/embed/u5HAYVHsasc",
+      "thumbnail": "https://i.ytimg.com/vi/u5HAYVHsasc/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "21m 28s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Barney Codes delivers an intuitive, visually driven introduction to GPU shaders and GLSL programming for graphics and creative coding. It starts by explaining why shaders run in parallel on the GPU and contrasts vertex shaders with fragment shaders. Hands-on examples build gradients, position-based coloring, texture/image processing, and 2D signed distance field (SDF) shapes using uniforms and built-in math functions like mix. Although demonstrated in p5.js, the underlying GLSL and pipeline logic transfers directly to WebGL, Three.js, Unity, and OpenGL. It provides an ideal foundation for GPU pipeline concepts.",
+    "roadmapDescription": "GPU pipeline concepts.",
+    "keyTopics": [
+      "What is a shader",
+      "GPU pipeline concepts",
+      "vertex and fragment shaders",
+      "GLSL data types",
+      "uniforms and attributes",
+      "gl_FragCoord",
+      "mix function",
+      "2D SDFs",
+      "image filters"
+    ],
+    "videoScope": "Beginner to Intermediate",
+    "colour": "#fb923c",
+    "phase": "Phase 5 — Specializations"
+  }
 }

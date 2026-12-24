@@ -2027,5 +2027,62 @@
       "answer": 1,
       "why": "Headings and text: The structure of every web page: elements, attributes, and semantic meaning"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "HTML full course tutorial for beginners",
+    "primary": {
+      "id": "pQN-pnXPaVg",
+      "title": "HTML Full Course - Build a Website Tutorial",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "4h 07m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=pQN-pnXPaVg",
+      "embed": "https://www.youtube-nocookie.com/embed/pQN-pnXPaVg",
+      "thumbnail": "https://i.ytimg.com/vi/pQN-pnXPaVg/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Taught by Mike Dane on freeCodeCamp.org, this flagship HTML5 course introduces complete beginners to building structured web pages from scratch. It begins with setting up a basic HTML document and systematically covers tags, attributes, headings, paragraphs, links, images, and formatting. As the tutorial advances, learners organize content with semantic elements, lists, tables, and interactive forms while practicing by building a real website layout. This hands-on progression establishes the core structural markup foundation required for styling with CSS, scripting with JavaScript, and implementing accessible, SEO-friendly pages.",
+      "topics": [
+        "HTML5 basics",
+        "document structure",
+        "tags and attributes",
+        "semantic elements",
+        "links and images",
+        "lists and tables",
+        "forms and inputs",
+        "media embedding"
+      ]
+    },
+    "alternate": {
+      "id": "k2DSi1zGEc8",
+      "title": "HTML Tutorial for Beginners (2027) | Complete HTML Full Course with Notes & Code",
+      "channel": "CodeWithHarry",
+      "durationSec": 9570,
+      "url": "https://www.youtube.com/watch?v=k2DSi1zGEc8",
+      "embed": "https://www.youtube-nocookie.com/embed/k2DSi1zGEc8",
+      "thumbnail": "https://i.ytimg.com/vi/k2DSi1zGEc8/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "2h 39m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Taught by Mike Dane on freeCodeCamp.org, this flagship HTML5 course introduces complete beginners to building structured web pages from scratch. It begins with setting up a basic HTML document and systematically covers tags, attributes, headings, paragraphs, links, images, and formatting. As the tutorial advances, learners organize content with semantic elements, lists, tables, and interactive forms while practicing by building a real website layout. This hands-on progression establishes the core structural markup foundation required for styling with CSS, scripting with JavaScript, and implementing accessible, SEO-friendly pages.",
+    "roadmapDescription": "Tags, semantic HTML, forms, tables, media, accessibility, SEO, SVG and Canvas basics.",
+    "keyTopics": [
+      "HTML5 basics",
+      "document structure",
+      "tags and attributes",
+      "semantic elements",
+      "links and images",
+      "lists and tables",
+      "forms and inputs",
+      "media embedding"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#7c6cff",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

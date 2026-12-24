@@ -755,5 +755,66 @@
       "answer": 2,
       "why": "Installation: A widely deployed relational database for web applications"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "MySQL full course tutorial for beginners",
+    "primary": {
+      "id": "5OdVJbNCSso",
+      "title": "SQL Full Course for free",
+      "channel": "Bro Code",
+      "durationSec": 0,
+      "durationLabel": "3h 10m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=5OdVJbNCSso",
+      "embed": "https://www.youtube-nocookie.com/embed/5OdVJbNCSso",
+      "thumbnail": "https://i.ytimg.com/vi/5OdVJbNCSso/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Bro Code's full MySQL course uses crisp, fast-paced demonstrations to teach relational database management specifically in MySQL. Learners go from creating databases and tables to defining column data types, constraints, primary keys, and foreign-key relationships. The course thoroughly covers querying, filtering, joins, and indexing directly inside MySQL syntax. It is an ideal hands-on companion to the broader SQL curriculum, fulfilling the roadmap's MySQL schema, query, index, and relation objectives.",
+      "topics": [
+        "MySQL setup",
+        "creating databases and tables",
+        "schema design",
+        "data types",
+        "constraints",
+        "CRUD queries",
+        "JOINs",
+        "indexes",
+        "foreign keys",
+        "relational queries"
+      ]
+    },
+    "alternate": {
+      "id": "yE6tIle64tU",
+      "title": "SQL Full Course in Hindi (2027) | Complete MySQL Tutorial for Beginners in 1 Video + Free Notes",
+      "channel": "CodeWithHarry",
+      "durationSec": 14274,
+      "url": "https://www.youtube.com/watch?v=yE6tIle64tU",
+      "embed": "https://www.youtube-nocookie.com/embed/yE6tIle64tU",
+      "thumbnail": "https://i.ytimg.com/vi/yE6tIle64tU/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "3h 57m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Bro Code's full MySQL course uses crisp, fast-paced demonstrations to teach relational database management specifically in MySQL. Learners go from creating databases and tables to defining column data types, constraints, primary keys, and foreign-key relationships. The course thoroughly covers querying, filtering, joins, and indexing directly inside MySQL syntax. It is an ideal hands-on companion to the broader SQL curriculum, fulfilling the roadmap's MySQL schema, query, index, and relation objectives.",
+    "roadmapDescription": "Schema, queries, indexes, relations.",
+    "keyTopics": [
+      "MySQL setup",
+      "creating databases and tables",
+      "schema design",
+      "data types",
+      "constraints",
+      "CRUD queries",
+      "JOINs",
+      "indexes",
+      "foreign keys",
+      "relational queries"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#60a5fa",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

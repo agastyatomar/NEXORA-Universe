@@ -604,5 +604,60 @@
       "answer": 3,
       "why": "Transactions: A zero-configuration database stored in a single file inside your app"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "SQLite full course tutorial for beginners",
+    "primary": {
+      "id": "byHcYRpMgI4",
+      "title": "SQLite Databases With Python - Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 5377,
+      "durationLabel": "1h 29m",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=byHcYRpMgI4",
+      "embed": "https://www.youtube-nocookie.com/embed/byHcYRpMgI4",
+      "thumbnail": "https://i.ytimg.com/vi/byHcYRpMgI4/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This freeCodeCamp full course teaches how to use SQLite—a lightweight, zero-server embedded database engine—directly from application code using Python's built-in sqlite3 module. Learners create database files and schemas, insert rows, execute selective queries, sort and filter records, update and delete data, and build reporting helpers. Because SQLite requires no separate server process, the course illustrates why it excels for local tools, mobile apps, and prototyping. It directly satisfies the roadmap's embedded database and application-usage goals.",
+      "topics": [
+        "Embedded SQLite3 setup",
+        "creating databases and tables",
+        "inserting and updating records",
+        "sorting and querying data",
+        "WHERE filtering",
+        "deleting records",
+        "generating reports from Python"
+      ]
+    },
+    "alternate": {
+      "id": "312RhjfetP8",
+      "title": "SQLite Database for Android - Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 5302,
+      "url": "https://www.youtube.com/watch?v=312RhjfetP8",
+      "embed": "https://www.youtube-nocookie.com/embed/312RhjfetP8",
+      "thumbnail": "https://i.ytimg.com/vi/312RhjfetP8/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 28m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This freeCodeCamp full course teaches how to use SQLite—a lightweight, zero-server embedded database engine—directly from application code using Python's built-in sqlite3 module. Learners create database files and schemas, insert rows, execute selective queries, sort and filter records, update and delete data, and build reporting helpers. Because SQLite requires no separate server process, the course illustrates why it excels for local tools, mobile apps, and prototyping. It directly satisfies the roadmap's embedded database and application-usage goals.",
+    "roadmapDescription": "Embedded databases, schema, queries, application usage.",
+    "keyTopics": [
+      "Embedded SQLite3 setup",
+      "creating databases and tables",
+      "inserting and updating records",
+      "sorting and querying data",
+      "WHERE filtering",
+      "deleting records",
+      "generating reports from Python"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#60a5fa",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

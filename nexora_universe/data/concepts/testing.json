@@ -756,5 +756,68 @@
       "answer": 0,
       "why": "TDD basics: Verify code behaves correctly and keep it correct as it changes"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "software testing unit testing full course beginners",
+    "primary": {
+      "id": "jydYq7oAtD8",
+      "title": "Software Testing Course – Playwright, E2E, and AI Agents",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "1h 33m",
+      "scope": "Beginner to Advanced",
+      "url": "https://www.youtube.com/watch?v=jydYq7oAtD8",
+      "embed": "https://www.youtube-nocookie.com/embed/jydYq7oAtD8",
+      "thumbnail": "https://i.ytimg.com/vi/jydYq7oAtD8/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Taught by Beau Carnes on freeCodeCamp.org, this modern software testing course bridges foundational methodology with hands-on Playwright automation. It opens with high-stakes failure case studies (Knight Capital, Therac-25, Boeing 737 Max) to motivate the testing pyramid covering unit, integration, and end-to-end tests alongside TDD principles. Practical labs guide learners through testing search, cart, login, and checkout flows, API mocking, security edge cases, and accessibility checks. Final modules introduce AI-assisted natural-language test generation and CI/CD best practices. It covers every testing layer requested in the roadmap with up-to-date tooling.",
+      "topics": [
+        "Testing Pyramid (unit",
+        "integration",
+        "E2E)",
+        "Test-Driven Development (TDD)",
+        "Playwright setup and locators",
+        "checkout E2E flows",
+        "API testing",
+        "mocking",
+        "accessibility testing",
+        "CI/CD best practices",
+        "AI-powered auto-healing tests"
+      ]
+    },
+    "alternate": {
+      "id": "da2XSE0_-S4",
+      "title": "Types Of Testing In Software - Integration And Unit Testing",
+      "channel": "TheTestingAcademy Hindi",
+      "durationSec": 449,
+      "url": "https://www.youtube.com/watch?v=da2XSE0_-S4",
+      "embed": "https://www.youtube-nocookie.com/embed/da2XSE0_-S4",
+      "thumbnail": "https://i.ytimg.com/vi/da2XSE0_-S4/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "7m 29s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Taught by Beau Carnes on freeCodeCamp.org, this modern software testing course bridges foundational methodology with hands-on Playwright automation. It opens with high-stakes failure case studies (Knight Capital, Therac-25, Boeing 737 Max) to motivate the testing pyramid covering unit, integration, and end-to-end tests alongside TDD principles. Practical labs guide learners through testing search, cart, login, and checkout flows, API mocking, security edge cases, and accessibility checks. Final modules introduce AI-assisted natural-language test generation and CI/CD best practices. It covers every testing layer requested in the roadmap with up-to-date tooling.",
+    "roadmapDescription": "Unit, integration, end-to-end, TDD basics.",
+    "keyTopics": [
+      "Testing Pyramid (unit",
+      "integration",
+      "E2E)",
+      "Test-Driven Development (TDD)",
+      "Playwright setup and locators",
+      "checkout E2E flows",
+      "API testing",
+      "mocking",
+      "accessibility testing",
+      "CI/CD best practices",
+      "AI-powered auto-healing tests"
+    ],
+    "videoScope": "Beginner to Advanced",
+    "colour": "#f59e0b",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

@@ -753,5 +753,58 @@
       "answer": 0,
       "why": "Portfolio docs: Combine skills into real, portfolio-ready applications"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "full stack project tutorial for beginners build and deploy",
+    "primary": {
+      "id": "8vIDZO_w7lY",
+      "title": "Build 3 Complete Full-Stack Web Apps and Launch Your Developer Career",
+      "channel": "JavaScript Mastery",
+      "durationSec": 0,
+      "durationLabel": "3h 34m",
+      "scope": "Beginner to Pro (Portfolio Build)",
+      "url": "https://www.youtube.com/watch?v=8vIDZO_w7lY",
+      "embed": "https://www.youtube-nocookie.com/embed/8vIDZO_w7lY",
+      "thumbnail": "https://i.ytimg.com/vi/8vIDZO_w7lY/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "JavaScript Mastery's multi-project compilation guides learners through building three complete, deployable full-stack web applications designed for developer portfolios. Rather than isolated toy demos, each build integrates frontend components, backend logic, data persistence, and production styling into a cohesive product. Learners practice structuring real repositories, connecting APIs, handling user flows, and shipping finished software end to end. Completing multiple integrated apps bridges the gap between knowing individual concepts and demonstrating job-ready execution. It directly embodies Concept 118's mission.",
+      "topics": [
+        "End-to-end full-stack architecture",
+        "UI/UX implementation",
+        "backend APIs and databases",
+        "authentication",
+        "deployment",
+        "portfolio-ready engineering workflows"
+      ]
+    },
+    "alternate": {
+      "id": "Uf6PXnagtsg",
+      "title": "Complete Docker + AWS | Deploy Your First Project in One Shot (Beginners)",
+      "channel": "Sheryians Coding School",
+      "durationSec": 10816,
+      "url": "https://www.youtube.com/watch?v=Uf6PXnagtsg",
+      "embed": "https://www.youtube-nocookie.com/embed/Uf6PXnagtsg",
+      "thumbnail": "https://i.ytimg.com/vi/Uf6PXnagtsg/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "3h 00m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "JavaScript Mastery's multi-project compilation guides learners through building three complete, deployable full-stack web applications designed for developer portfolios. Rather than isolated toy demos, each build integrates frontend components, backend logic, data persistence, and production styling into a cohesive product. Learners practice structuring real repositories, connecting APIs, handling user flows, and shipping finished software end to end. Completing multiple integrated apps bridges the gap between knowing individual concepts and demonstrating job-ready execution. It directly embodies Concept 118's mission.",
+    "roadmapDescription": "Portfolio projects combining skills.",
+    "keyTopics": [
+      "End-to-end full-stack architecture",
+      "UI/UX implementation",
+      "backend APIs and databases",
+      "authentication",
+      "deployment",
+      "portfolio-ready engineering workflows"
+    ],
+    "videoScope": "Beginner to Pro (Portfolio Build)",
+    "colour": "#facc15",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

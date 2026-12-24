@@ -442,5 +442,60 @@
       "answer": 3,
       "why": "Migrating to vanilla JS: Legacy DOM library that standardized cross-browser selection and AJAX"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "jQuery full course tutorial for beginners",
+    "primary": {
+      "id": "QhQ4m5g2fhA",
+      "title": "jQuery Tutorial For Beginners",
+      "channel": "Simplilearn",
+      "durationSec": 4720,
+      "durationLabel": "1h 18m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=QhQ4m5g2fhA",
+      "embed": "https://www.youtube-nocookie.com/embed/QhQ4m5g2fhA",
+      "thumbnail": "https://i.ytimg.com/vi/QhQ4m5g2fhA/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Simplilearn's beginner-focused jQuery full course introduces the core mechanics of the classic JavaScript library still widely encountered in legacy web codebases. It walks learners through what jQuery is, how to include it in web pages, and how its concise selector syntax simplifies targeting HTML elements. Core modules cover DOM manipulation, event handling, UI effects, and asynchronous requests so developers can read, maintain, and incrementally refactor existing jQuery-powered sites. Its approachable pace fits the roadmap's 10-level scope for legacy web literacy.",
+      "topics": [
+        "jQuery introduction",
+        "selectors",
+        "DOM manipulation",
+        "event handling",
+        "effects and animations",
+        "AJAX basics",
+        "legacy web scripting"
+      ]
+    },
+    "alternate": {
+      "id": "Yofox_h4zGQ",
+      "title": "jQuery Tutorial for Beginners | jQuery Full Course | jQuery Full Tutorial | How use jQuery in HTML",
+      "channel": "Tech Gun",
+      "durationSec": 9292,
+      "url": "https://www.youtube.com/watch?v=Yofox_h4zGQ",
+      "embed": "https://www.youtube-nocookie.com/embed/Yofox_h4zGQ",
+      "thumbnail": "https://i.ytimg.com/vi/Yofox_h4zGQ/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "2h 34m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Simplilearn's beginner-focused jQuery full course introduces the core mechanics of the classic JavaScript library still widely encountered in legacy web codebases. It walks learners through what jQuery is, how to include it in web pages, and how its concise selector syntax simplifies targeting HTML elements. Core modules cover DOM manipulation, event handling, UI effects, and asynchronous requests so developers can read, maintain, and incrementally refactor existing jQuery-powered sites. Its approachable pace fits the roadmap's 10-level scope for legacy web literacy.",
+    "roadmapDescription": "DOM, events, AJAX basics, legacy web.",
+    "keyTopics": [
+      "jQuery introduction",
+      "selectors",
+      "DOM manipulation",
+      "event handling",
+      "effects and animations",
+      "AJAX basics",
+      "legacy web scripting"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#38e0d8",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

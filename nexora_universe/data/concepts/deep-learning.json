@@ -755,5 +755,58 @@
       "answer": 1,
       "why": "Activation: Stacked neural networks that learn layered representations"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Deep Learning full course for beginners",
+    "primary": {
+      "id": "VyWAvY2CF9c",
+      "title": "Deep Learning Crash Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "1h 23m",
+      "scope": "Complete Beginner Course",
+      "url": "https://www.youtube.com/watch?v=VyWAvY2CF9c",
+      "embed": "https://www.youtube-nocookie.com/embed/VyWAvY2CF9c",
+      "thumbnail": "https://i.ytimg.com/vi/VyWAvY2CF9c/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This conceptual crash course from freeCodeCamp.org introduces the core architecture and terminology of deep learning without overwhelming beginners in code syntax first. It explains how artificial neural networks represent data and learn through structured training pipelines. Step-by-step modules cover data gathering, preprocessing, model training, evaluation, and optimizing accuracy. Learners build intuition about overfitting, loss reduction, and hyperparameter tuning that transfers directly into frameworks like PyTorch or TensorFlow. It establishes a clear foundation for progressing into backpropagation, CNNs, and RNNs.",
+      "topics": [
+        "Neural networks",
+        "gathering and preprocessing data",
+        "training neural models",
+        "evaluating model performance",
+        "accuracy optimization",
+        "deep learning terminology"
+      ]
+    },
+    "alternate": {
+      "id": "G1P2IaBcXx8",
+      "title": "Deep Learning Full Course 2025 | Deep Learning Tutorial for Beginners [4 Hours] - 2026 Edition",
+      "channel": "WsCube Tech",
+      "durationSec": 15899,
+      "url": "https://www.youtube.com/watch?v=G1P2IaBcXx8",
+      "embed": "https://www.youtube-nocookie.com/embed/G1P2IaBcXx8",
+      "thumbnail": "https://i.ytimg.com/vi/G1P2IaBcXx8/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 24m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This conceptual crash course from freeCodeCamp.org introduces the core architecture and terminology of deep learning without overwhelming beginners in code syntax first. It explains how artificial neural networks represent data and learn through structured training pipelines. Step-by-step modules cover data gathering, preprocessing, model training, evaluation, and optimizing accuracy. Learners build intuition about overfitting, loss reduction, and hyperparameter tuning that transfers directly into frameworks like PyTorch or TensorFlow. It establishes a clear foundation for progressing into backpropagation, CNNs, and RNNs.",
+    "roadmapDescription": "Neural networks, backpropagation, CNN and RNN basics.",
+    "keyTopics": [
+      "Neural networks",
+      "gathering and preprocessing data",
+      "training neural models",
+      "evaluating model performance",
+      "accuracy optimization",
+      "deep learning terminology"
+    ],
+    "videoScope": "Complete Beginner Course",
+    "colour": "#c084fc",
+    "phase": "Phase 5 — Specializations"
+  }
 }

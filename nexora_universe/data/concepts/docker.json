@@ -910,5 +910,64 @@
       "answer": 0,
       "why": "Images and layers: Package an app with its environment into portable containers"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Docker full course tutorial for beginners",
+    "primary": {
+      "id": "3c-iBn73dDE",
+      "title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]",
+      "channel": "TechWorld with Nana",
+      "durationSec": 9975,
+      "durationLabel": "3h",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=3c-iBn73dDE",
+      "embed": "https://www.youtube-nocookie.com/embed/3c-iBn73dDE",
+      "thumbnail": "https://i.ytimg.com/vi/3c-iBn73dDE/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "TechWorld with Nana's 3-hour Docker full course is the gold-standard beginner-to-practical tutorial for containerization. It opens by clarifying what containers are technically (image layers) and contrasting Docker with virtual machines, then teaches essential CLI commands and container debugging (logs, exec). A complete Node.js, MongoDB, and Mongo Express demo project anchors later chapters covering multi-service Docker Compose files, Docker networking, writing custom Dockerfiles, deploying containerized apps, and persisting database state with Docker Volumes.",
+      "topics": [
+        "Containers vs VMs",
+        "image layers",
+        "Docker Hub",
+        "docker pull/run/ps/stop/logs/exec",
+        "port mapping",
+        "Docker Compose networking",
+        "writing Dockerfiles",
+        "building and deploying images",
+        "Docker Volumes for persistence"
+      ]
+    },
+    "alternate": {
+      "id": "exmSJpJvIPs",
+      "title": "Docker Tutorial for beginners - Complete One Shot",
+      "channel": "Apna College",
+      "durationSec": 7565,
+      "url": "https://www.youtube.com/watch?v=exmSJpJvIPs",
+      "embed": "https://www.youtube-nocookie.com/embed/exmSJpJvIPs",
+      "thumbnail": "https://i.ytimg.com/vi/exmSJpJvIPs/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "2h 06m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "TechWorld with Nana's 3-hour Docker full course is the gold-standard beginner-to-practical tutorial for containerization. It opens by clarifying what containers are technically (image layers) and contrasting Docker with virtual machines, then teaches essential CLI commands and container debugging (logs, exec). A complete Node.js, MongoDB, and Mongo Express demo project anchors later chapters covering multi-service Docker Compose files, Docker networking, writing custom Dockerfiles, deploying containerized apps, and persisting database state with Docker Volumes.",
+    "roadmapDescription": "Images, containers, Dockerfile, Docker Compose.",
+    "keyTopics": [
+      "Containers vs VMs",
+      "image layers",
+      "Docker Hub",
+      "docker pull/run/ps/stop/logs/exec",
+      "port mapping",
+      "Docker Compose networking",
+      "writing Dockerfiles",
+      "building and deploying images",
+      "Docker Volumes for persistence"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#a3e635",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

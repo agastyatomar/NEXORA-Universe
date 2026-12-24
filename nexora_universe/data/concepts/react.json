@@ -2021,5 +2021,72 @@
       "answer": 1,
       "why": "Component composition: Component-based UI library that renders state into the DOM"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "React full course tutorial for beginners",
+    "primary": {
+      "id": "TtPXvEcE11E",
+      "title": "React Tutorial Full Course - Beginner to Pro",
+      "channel": "SuperSimpleDev",
+      "durationSec": 0,
+      "durationLabel": "1h 20m",
+      "scope": "Beginner to Pro",
+      "url": "https://www.youtube.com/watch?v=TtPXvEcE11E",
+      "embed": "https://www.youtube-nocookie.com/embed/TtPXvEcE11E",
+      "thumbnail": "https://i.ytimg.com/vi/TtPXvEcE11E/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Published in September 2025, SuperSimpleDev's React full course takes learners from their first JSX snippet to deploying a tested full-featured web application. It builds progressively through two substantial projects—a Chatbot app and an Ecommerce storefront—reinforcing components, props, state, event handlers, CSS styling, and React hooks. In the second half, students migrate to proper Vite tooling, implement React Router, fetch and mutate backend data, write automated tests with Vitest, and deploy to the internet with an intro to AWS. This modern, end-to-end scope makes it an exceptional fit for all 60 planned React levels.",
+      "topics": [
+        "React basics",
+        "JSX",
+        "components",
+        "props",
+        "state",
+        "event handlers",
+        "hooks",
+        "Vite setup",
+        "React Router",
+        "backend data fetching",
+        "data mutation",
+        "Vitest automated testing",
+        "deployment"
+      ]
+    },
+    "alternate": {
+      "id": "Ke90Tje7VS0",
+      "title": "React JS - React Tutorial for Beginners",
+      "channel": "Programming with Mosh",
+      "durationSec": 8727,
+      "url": "https://www.youtube.com/watch?v=Ke90Tje7VS0",
+      "embed": "https://www.youtube-nocookie.com/embed/Ke90Tje7VS0",
+      "thumbnail": "https://i.ytimg.com/vi/Ke90Tje7VS0/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "2h 25m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Published in September 2025, SuperSimpleDev's React full course takes learners from their first JSX snippet to deploying a tested full-featured web application. It builds progressively through two substantial projects—a Chatbot app and an Ecommerce storefront—reinforcing components, props, state, event handlers, CSS styling, and React hooks. In the second half, students migrate to proper Vite tooling, implement React Router, fetch and mutate backend data, write automated tests with Vitest, and deploy to the internet with an intro to AWS. This modern, end-to-end scope makes it an exceptional fit for all 60 planned React levels.",
+    "roadmapDescription": "Components, JSX, props, state, hooks, context, routing, design patterns.",
+    "keyTopics": [
+      "React basics",
+      "JSX",
+      "components",
+      "props",
+      "state",
+      "event handlers",
+      "hooks",
+      "Vite setup",
+      "React Router",
+      "backend data fetching",
+      "data mutation",
+      "Vitest automated testing",
+      "deployment"
+    ],
+    "videoScope": "Beginner to Pro",
+    "colour": "#38e0d8",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

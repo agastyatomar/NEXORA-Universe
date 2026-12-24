@@ -914,5 +914,60 @@
       "answer": 3,
       "why": "Networking: Build native apps for iPhone and iPad with Swift and SwiftUI"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "iOS Swift full course for beginners",
+    "primary": {
+      "id": "-VC3hIEL7eQ",
+      "title": "SwiftUI Course for Beginners – Create an iOS App from Scratch",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 14214,
+      "durationLabel": "3h 56m",
+      "scope": "Beginner to Project-Ready",
+      "url": "https://www.youtube.com/watch?v=-VC3hIEL7eQ",
+      "embed": "https://www.youtube-nocookie.com/embed/-VC3hIEL7eQ",
+      "thumbnail": "https://i.ytimg.com/vi/-VC3hIEL7eQ/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by BlossomBuild and published on freeCodeCamp, this modern SwiftUI course teaches learners how to build a complete iOS application from scratch. It begins with SwiftUI essentials (0:00:00) and moves directly into real-world networking (0:40:45), API networking requests (1:52:39), and multi-screen navigation (1:56:16). Later chapters implement search functionality (2:59:48) and modern local persistence with SwiftData (3:35:14) while integrating The Movie Database and YouTube APIs. It tightly matches the roadmap's iOS concepts covering views, navigation, data, and networking.",
+      "topics": [
+        "SwiftUI essentials",
+        "networking",
+        "API networking requests",
+        "TMDB and YouTube API integration",
+        "navigation",
+        "search",
+        "SwiftData persistence"
+      ]
+    },
+    "alternate": {
+      "id": "8Xg7E9shq0U",
+      "title": "Swift Programming Tutorial – Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 25517,
+      "url": "https://www.youtube.com/watch?v=8Xg7E9shq0U",
+      "embed": "https://www.youtube-nocookie.com/embed/8Xg7E9shq0U",
+      "thumbnail": "https://i.ytimg.com/vi/8Xg7E9shq0U/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "7h 05m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by BlossomBuild and published on freeCodeCamp, this modern SwiftUI course teaches learners how to build a complete iOS application from scratch. It begins with SwiftUI essentials (0:00:00) and moves directly into real-world networking (0:40:45), API networking requests (1:52:39), and multi-screen navigation (1:56:16). Later chapters implement search functionality (2:59:48) and modern local persistence with SwiftData (3:35:14) while integrating The Movie Database and YouTube APIs. It tightly matches the roadmap's iOS concepts covering views, navigation, data, and networking.",
+    "roadmapDescription": "Views, navigation, data, networking basics.",
+    "keyTopics": [
+      "SwiftUI essentials",
+      "networking",
+      "API networking requests",
+      "TMDB and YouTube API integration",
+      "navigation",
+      "search",
+      "SwiftData persistence"
+    ],
+    "videoScope": "Beginner to Project-Ready",
+    "colour": "#3ddc84",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

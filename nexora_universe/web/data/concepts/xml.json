@@ -323,5 +323,60 @@
       "answer": 0,
       "why": "Use XPath correctly and verify the result"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "XML tutorial for beginners full",
+    "primary": {
+      "id": "knE8qfRj4A4",
+      "title": "ULTIMATE XML Full Course for beginners in 1 Hour",
+      "channel": "Learn with W3Schools",
+      "durationSec": 5147,
+      "durationLabel": "1h",
+      "scope": "Complete Beginner Course",
+      "url": "https://www.youtube.com/watch?v=knE8qfRj4A4",
+      "embed": "https://www.youtube-nocookie.com/embed/knE8qfRj4A4",
+      "thumbnail": "https://i.ytimg.com/vi/knE8qfRj4A4/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Led by Dr. Zeeshan Bhatti on Learn with W3Schools, this focused 1-hour course introduces XML as a foundational markup language for structured data storage and exchange. It walks step by step through syntax conventions, tags, elements, attributes, and strict nesting rules required for well-formed documents. Practical demonstrations show learners how to author and validate clean XML files for real-world interoperability scenarios. Though compact, it covers the essential structural concepts needed before querying XML with XPath or transforming it with XSLT. It fits the compact 6-level roadmap allocation cleanly.",
+      "topics": [
+        "XML basics and significance",
+        "XML syntax",
+        "elements",
+        "attributes",
+        "nesting rules",
+        "well-structured XML documents",
+        "practical data exchange examples"
+      ]
+    },
+    "alternate": {
+      "id": "ovjWBAOe1_Q",
+      "title": "Learn XML in One Shot 🔥 | XML Tutorial for Beginners in Hindi",
+      "channel": "MySirG",
+      "durationSec": 1007,
+      "url": "https://www.youtube.com/watch?v=ovjWBAOe1_Q",
+      "embed": "https://www.youtube-nocookie.com/embed/ovjWBAOe1_Q",
+      "thumbnail": "https://i.ytimg.com/vi/ovjWBAOe1_Q/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "16m 47s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Led by Dr. Zeeshan Bhatti on Learn with W3Schools, this focused 1-hour course introduces XML as a foundational markup language for structured data storage and exchange. It walks step by step through syntax conventions, tags, elements, attributes, and strict nesting rules required for well-formed documents. Practical demonstrations show learners how to author and validate clean XML files for real-world interoperability scenarios. Though compact, it covers the essential structural concepts needed before querying XML with XPath or transforming it with XSLT. It fits the compact 6-level roadmap allocation cleanly.",
+    "roadmapDescription": "Structure, XPath basics, usage.",
+    "keyTopics": [
+      "XML basics and significance",
+      "XML syntax",
+      "elements",
+      "attributes",
+      "nesting rules",
+      "well-structured XML documents",
+      "practical data exchange examples"
+    ],
+    "videoScope": "Complete Beginner Course",
+    "colour": "#2dd4bf",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

@@ -598,5 +598,66 @@
       "answer": 2,
       "why": "Scaling: Orchestrate containers: scheduling, scaling, self-healing, and rollouts"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Kubernetes full course for beginners",
+    "primary": {
+      "id": "X48VuDVv0do",
+      "title": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]",
+      "channel": "TechWorld with Nana",
+      "durationSec": 13015,
+      "durationLabel": "4h",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=X48VuDVv0do",
+      "embed": "https://www.youtube-nocookie.com/embed/X48VuDVv0do",
+      "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "TechWorld with Nana's 4-hour Kubernetes course gives engineers a visual, hands-on path into container orchestration without glossing over architecture. Learners spin up a local Kubernetes cluster and progressively deploy and manage core primitives including Pods, Services, and Deployments. With clear diagrams and realistic YAML configurations, it demystifies how Kubernetes schedules workloads, exposes services, manages configuration, and keeps applications healthy in production—directly fulfilling the roadmap's Kubernetes Basics module.",
+      "topics": [
+        "Kubernetes architecture",
+        "Minikube local cluster",
+        "kubectl basics",
+        "Pods",
+        "Services",
+        "Deployments",
+        "ConfigMaps",
+        "Secrets",
+        "Ingress",
+        "persistent storage"
+      ]
+    },
+    "alternate": {
+      "id": "W04brGNgxN4",
+      "title": "Kubernetes In One Shot | 3 Live DevOps Projects | Beginners to Advanced",
+      "channel": "TrainWithShubham",
+      "durationSec": 42172,
+      "url": "https://www.youtube.com/watch?v=W04brGNgxN4",
+      "embed": "https://www.youtube-nocookie.com/embed/W04brGNgxN4",
+      "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "11h 42m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "TechWorld with Nana's 4-hour Kubernetes course gives engineers a visual, hands-on path into container orchestration without glossing over architecture. Learners spin up a local Kubernetes cluster and progressively deploy and manage core primitives including Pods, Services, and Deployments. With clear diagrams and realistic YAML configurations, it demystifies how Kubernetes schedules workloads, exposes services, manages configuration, and keeps applications healthy in production—directly fulfilling the roadmap's Kubernetes Basics module.",
+    "roadmapDescription": "Pods, services, deployments concepts.",
+    "keyTopics": [
+      "Kubernetes architecture",
+      "Minikube local cluster",
+      "kubectl basics",
+      "Pods",
+      "Services",
+      "Deployments",
+      "ConfigMaps",
+      "Secrets",
+      "Ingress",
+      "persistent storage"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#a3e635",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

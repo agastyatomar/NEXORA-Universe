@@ -442,5 +442,60 @@
       "answer": 0,
       "why": "Config: Fast web server and reverse proxy handling traffic and TLS"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Nginx full course for beginners",
+    "primary": {
+      "id": "9t9Mp0BGnyI",
+      "title": "NGINX Tutorial for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 3063,
+      "durationLabel": "51m 03s",
+      "scope": "Beginner Full Course",
+      "url": "https://www.youtube.com/watch?v=9t9Mp0BGnyI",
+      "embed": "https://www.youtube-nocookie.com/embed/9t9Mp0BGnyI",
+      "thumbnail": "https://i.ytimg.com/vi/9t9Mp0BGnyI/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by Laiture Academy and published on freeCodeCamp, this NGINX beginner course teaches backend and DevOps engineers how NGINX functions in real production architectures. It explains static file serving, reverse proxying traffic to upstream application servers, distributing load across instances, and HTTP caching fundamentals. Pairing NGINX configuration theory with Dockerized examples, the tutorial builds practical intuition for deploying and routing traffic in front of web services.",
+      "topics": [
+        "NGINX installation",
+        "web server basics",
+        "static file serving",
+        "reverse proxy setup",
+        "load balancing",
+        "caching",
+        "backend configuration fundamentals"
+      ]
+    },
+    "alternate": {
+      "id": "q8OleYuqntY",
+      "title": "Full NGINX Tutorial - Demo Project with Node.js, Docker",
+      "channel": "TechWorld with Nana",
+      "durationSec": 4300,
+      "url": "https://www.youtube.com/watch?v=q8OleYuqntY",
+      "embed": "https://www.youtube-nocookie.com/embed/q8OleYuqntY",
+      "thumbnail": "https://i.ytimg.com/vi/q8OleYuqntY/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 11m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by Laiture Academy and published on freeCodeCamp, this NGINX beginner course teaches backend and DevOps engineers how NGINX functions in real production architectures. It explains static file serving, reverse proxying traffic to upstream application servers, distributing load across instances, and HTTP caching fundamentals. Pairing NGINX configuration theory with Dockerized examples, the tutorial builds practical intuition for deploying and routing traffic in front of web services.",
+    "roadmapDescription": "Reverse proxy, static serving, configuration basics.",
+    "keyTopics": [
+      "NGINX installation",
+      "web server basics",
+      "static file serving",
+      "reverse proxy setup",
+      "load balancing",
+      "caching",
+      "backend configuration fundamentals"
+    ],
+    "videoScope": "Beginner Full Course",
+    "colour": "#a3e635",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

@@ -1236,5 +1236,62 @@
       "answer": 0,
       "why": "Lifecycle: Build native apps for Android using Kotlin/Java and Jetpack"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Android development Kotlin full course for beginners",
+    "primary": {
+      "id": "fis26HvvDII",
+      "title": "Android Development for Beginners - Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "4h 46m",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=fis26HvvDII",
+      "embed": "https://www.youtube-nocookie.com/embed/fis26HvvDII",
+      "thumbnail": "https://i.ytimg.com/vi/fis26HvvDII/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This flagship freeCodeCamp Android course takes learners with zero prior programming experience from installing Android Studio through building a real-world Android application in Java. Early modules cover environment setup and creating initial applications, followed by core programming concepts including variables, arithmetic, relational, and logical operators, and conditionals integrated directly into Android code. Learners practice working with activities, UI layouts, and Android Studio tooling. The course provides thorough foundational Android experience aligned with the roadmap's Java/Kotlin mobile track.",
+      "topics": [
+        "Android Studio environment setup",
+        "creating first Android apps",
+        "Empty Views Activity",
+        "Java basics in Android",
+        "variables and operators",
+        "conditionals",
+        "layouts",
+        "real-world app project"
+      ]
+    },
+    "alternate": {
+      "id": "dzUc9vrsldM",
+      "title": "Full 2025 Kotlin Crash Course For Beginners",
+      "channel": "Philipp Lackner",
+      "durationSec": 11510,
+      "url": "https://www.youtube.com/watch?v=dzUc9vrsldM",
+      "embed": "https://www.youtube-nocookie.com/embed/dzUc9vrsldM",
+      "thumbnail": "https://i.ytimg.com/vi/dzUc9vrsldM/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "3h 11m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This flagship freeCodeCamp Android course takes learners with zero prior programming experience from installing Android Studio through building a real-world Android application in Java. Early modules cover environment setup and creating initial applications, followed by core programming concepts including variables, arithmetic, relational, and logical operators, and conditionals integrated directly into Android code. Learners practice working with activities, UI layouts, and Android Studio tooling. The course provides thorough foundational Android experience aligned with the roadmap's Java/Kotlin mobile track.",
+    "roadmapDescription": "Activities, layouts, intents, storage, networking.",
+    "keyTopics": [
+      "Android Studio environment setup",
+      "creating first Android apps",
+      "Empty Views Activity",
+      "Java basics in Android",
+      "variables and operators",
+      "conditionals",
+      "layouts",
+      "real-world app project"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#3ddc84",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

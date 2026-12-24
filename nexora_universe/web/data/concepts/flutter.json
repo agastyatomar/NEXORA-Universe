@@ -1075,5 +1075,68 @@
       "answer": 3,
       "why": "Compilation: Single codebase compiling to native Android, iOS, web, and desktop"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Flutter full course for beginners",
+    "primary": {
+      "id": "3kaGC_DrUnw",
+      "title": "The Ultimate Flutter Tutorial for Beginners - 2025 Full Course",
+      "channel": "FlutterMapp",
+      "durationSec": 0,
+      "durationLabel": "2h 34m",
+      "scope": "Zero to Proficient",
+      "url": "https://www.youtube.com/watch?v=3kaGC_DrUnw",
+      "embed": "https://www.youtube-nocookie.com/embed/3kaGC_DrUnw",
+      "thumbnail": "https://i.ytimg.com/vi/3kaGC_DrUnw/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "FlutterMapp's 2025 full course is a structured 12-chapter roadmap from creating a first Flutter project to shipping responsive, networked mobile interfaces. It starts with core widget composition (Container, Column, Row, Center, Stack, Padding, SizedBox, Icon, Images) and layout mastery before covering debugging and state management. Subsequent chapters guide learners through user inputs, screen navigation, clean UI architecture, third-party packages, responsive layouts, and API networking. The chapter-by-chapter progression directly hits every topic in the roadmap's 30-level Flutter section.",
+      "topics": [
+        "Key concepts",
+        "widget tree",
+        "Container/Column/Row/Stack/Padding/SizedBox",
+        "debugging",
+        "state management",
+        "user inputs",
+        "navigation",
+        "clean UI",
+        "packages",
+        "responsive UI",
+        "networking"
+      ]
+    },
+    "alternate": {
+      "id": "VPvVD8t02U8",
+      "title": "Flutter Course for Beginners – 37-hour Cross Platform App Development Tutorial",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 131962,
+      "url": "https://www.youtube.com/watch?v=VPvVD8t02U8",
+      "embed": "https://www.youtube-nocookie.com/embed/VPvVD8t02U8",
+      "thumbnail": "https://i.ytimg.com/vi/VPvVD8t02U8/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "36h 39m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "FlutterMapp's 2025 full course is a structured 12-chapter roadmap from creating a first Flutter project to shipping responsive, networked mobile interfaces. It starts with core widget composition (Container, Column, Row, Center, Stack, Padding, SizedBox, Icon, Images) and layout mastery before covering debugging and state management. Subsequent chapters guide learners through user inputs, screen navigation, clean UI architecture, third-party packages, responsive layouts, and API networking. The chapter-by-chapter progression directly hits every topic in the roadmap's 30-level Flutter section.",
+    "roadmapDescription": "Widgets, state, layouts, navigation.",
+    "keyTopics": [
+      "Key concepts",
+      "widget tree",
+      "Container/Column/Row/Stack/Padding/SizedBox",
+      "debugging",
+      "state management",
+      "user inputs",
+      "navigation",
+      "clean UI",
+      "packages",
+      "responsive UI",
+      "networking"
+    ],
+    "videoScope": "Zero to Proficient",
+    "colour": "#3ddc84",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

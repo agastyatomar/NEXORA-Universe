@@ -1073,5 +1073,66 @@
       "answer": 1,
       "why": "RxJS: Full-featured TypeScript framework with DI and RxJS"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Angular full course tutorial for beginners",
+    "primary": {
+      "id": "3qBXWUpoPHo",
+      "title": "Angular for Beginners Course [Full Front End Tutorial with TypeScript]",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 63233,
+      "durationLabel": "17h 33m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=3qBXWUpoPHo",
+      "embed": "https://www.youtube-nocookie.com/embed/3qBXWUpoPHo",
+      "thumbnail": "https://i.ytimg.com/vi/3qBXWUpoPHo/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by Santosh Yadav for freeCodeCamp.org, this full-length Angular course starts with the essential TypeScript prerequisites before diving into Angular's framework architecture. Learners build hands-on familiarity with components, template syntax, data binding, directives, and structuring features inside modules. It then progresses to enterprise-grade patterns including services, dependency injection, reactive and template-driven forms, and client-side routing. By pairing TypeScript foundations with Angular's core abstractions, it covers the key competencies outlined for Phase 1 Angular.",
+      "topics": [
+        "TypeScript basics",
+        "Angular CLI",
+        "components",
+        "modules",
+        "templates",
+        "data binding",
+        "services",
+        "dependency injection",
+        "forms",
+        "routing"
+      ]
+    },
+    "alternate": {
+      "id": "t7oFCUmBJO0",
+      "title": "Angular 22 Full Course | Angular 22 Tutorial for Beginners in Hindi",
+      "channel": "Code Step By Step",
+      "durationSec": 38947,
+      "url": "https://www.youtube.com/watch?v=t7oFCUmBJO0",
+      "embed": "https://www.youtube-nocookie.com/embed/t7oFCUmBJO0",
+      "thumbnail": "https://i.ytimg.com/vi/t7oFCUmBJO0/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "10h 49m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by Santosh Yadav for freeCodeCamp.org, this full-length Angular course starts with the essential TypeScript prerequisites before diving into Angular's framework architecture. Learners build hands-on familiarity with components, template syntax, data binding, directives, and structuring features inside modules. It then progresses to enterprise-grade patterns including services, dependency injection, reactive and template-driven forms, and client-side routing. By pairing TypeScript foundations with Angular's core abstractions, it covers the key competencies outlined for Phase 1 Angular.",
+    "roadmapDescription": "Components, modules, services, dependency injection, RxJS basics, templates.",
+    "keyTopics": [
+      "TypeScript basics",
+      "Angular CLI",
+      "components",
+      "modules",
+      "templates",
+      "data binding",
+      "services",
+      "dependency injection",
+      "forms",
+      "routing"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#38e0d8",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

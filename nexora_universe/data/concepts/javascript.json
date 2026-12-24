@@ -2927,5 +2927,66 @@
       "answer": 3,
       "why": "Arrays and objects: The language that makes web pages interactive and runs on servers too"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "JavaScript full course tutorial for beginners",
+    "primary": {
+      "id": "EerdGm-ehJQ",
+      "title": "JavaScript Tutorial Full Course - Beginner to Pro",
+      "channel": "SuperSimpleDev",
+      "durationSec": 0,
+      "durationLabel": "3h 26m",
+      "scope": "Beginner to Pro",
+      "url": "https://www.youtube.com/watch?v=EerdGm-ehJQ",
+      "embed": "https://www.youtube-nocookie.com/embed/EerdGm-ehJQ",
+      "thumbnail": "https://i.ytimg.com/vi/EerdGm-ehJQ/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "SuperSimpleDev's Beginner to Pro JavaScript course is designed to teach learners how to build complex, interactive websites using JavaScript alongside HTML and CSS. It progresses smoothly from core language syntax, variables, control flow, and functions into DOM manipulation, event handling, and browser APIs. Later lessons integrate real-world software engineering workflows including modular code organization, asynchronous data handling, and exercise-driven practice with full GitHub solutions. Because it bridges fundamentals directly into production-style frontend applications, it is an ideal anchor for the roadmap's largest frontend block.",
+      "topics": [
+        "JavaScript fundamentals",
+        "variables and functions",
+        "DOM manipulation",
+        "events",
+        "ES6+ features",
+        "modules",
+        "asynchronous JavaScript",
+        "APIs",
+        "browser storage",
+        "project building"
+      ]
+    },
+    "alternate": {
+      "id": "4SUJ2CQmXZ4",
+      "title": "JavaScript Full Course 2027 | Beginner to Advanced in One Video",
+      "channel": "Sheryians Coding School",
+      "durationSec": 15841,
+      "url": "https://www.youtube.com/watch?v=4SUJ2CQmXZ4",
+      "embed": "https://www.youtube-nocookie.com/embed/4SUJ2CQmXZ4",
+      "thumbnail": "https://i.ytimg.com/vi/4SUJ2CQmXZ4/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 24m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "SuperSimpleDev's Beginner to Pro JavaScript course is designed to teach learners how to build complex, interactive websites using JavaScript alongside HTML and CSS. It progresses smoothly from core language syntax, variables, control flow, and functions into DOM manipulation, event handling, and browser APIs. Later lessons integrate real-world software engineering workflows including modular code organization, asynchronous data handling, and exercise-driven practice with full GitHub solutions. Because it bridges fundamentals directly into production-style frontend applications, it is an ideal anchor for the roadmap's largest frontend block.",
+    "roadmapDescription": "Fundamentals, DOM, events, async, ES6+, modules, APIs, browser storage.",
+    "keyTopics": [
+      "JavaScript fundamentals",
+      "variables and functions",
+      "DOM manipulation",
+      "events",
+      "ES6+ features",
+      "modules",
+      "asynchronous JavaScript",
+      "APIs",
+      "browser storage",
+      "project building"
+    ],
+    "videoScope": "Beginner to Pro",
+    "colour": "#7c6cff",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

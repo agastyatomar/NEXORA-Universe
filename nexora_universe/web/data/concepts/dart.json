@@ -754,5 +754,62 @@
       "answer": 3,
       "why": "Streams: Optimized client language powering Flutter apps"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Dart programming full course for beginners",
+    "primary": {
+      "id": "Fqcsow_7go4",
+      "title": "Dart Programming Tutorial For Absolute Beginners | Master Dart In 8 Hours | Flutter Tutorial Pt 1",
+      "channel": "Rivaan Ranawat",
+      "durationSec": 0,
+      "durationLabel": "8h",
+      "scope": "Absolute Beginner to Mastery",
+      "url": "https://www.youtube.com/watch?v=Fqcsow_7go4",
+      "embed": "https://www.youtube-nocookie.com/embed/Fqcsow_7go4",
+      "thumbnail": "https://i.ytimg.com/vi/Fqcsow_7go4/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Designed explicitly as Part 1 of a complete Flutter & Dart curriculum, this 8-hour Dart 3 tutorial builds a rock-solid foundation in the language before touching UI widgets. It starts with what Dart is and core syntax, loops, conditionals, and functions, then advances through object-oriented programming, collections, and Dart 3 updates. Practical explanations distinguish synchronous vs asynchronous execution using Futures and async/await. Completing this course equips learners with every Dart skill required to build non-trivial Flutter apps.",
+      "topics": [
+        "Dart 3 fundamentals",
+        "variables and types",
+        "loops and control flow",
+        "functions",
+        "OOP",
+        "null safety",
+        "Futures and async/await programming",
+        "Flutter preparation"
+      ]
+    },
+    "alternate": {
+      "id": "71xacArT_70",
+      "title": "DART Tutorial for Beginners (2026) | Learn Flutter Dart Programming in 4 Hours with Practical",
+      "channel": "WsCube Tech",
+      "durationSec": 17493,
+      "url": "https://www.youtube.com/watch?v=71xacArT_70",
+      "embed": "https://www.youtube-nocookie.com/embed/71xacArT_70",
+      "thumbnail": "https://i.ytimg.com/vi/71xacArT_70/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 51m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Designed explicitly as Part 1 of a complete Flutter & Dart curriculum, this 8-hour Dart 3 tutorial builds a rock-solid foundation in the language before touching UI widgets. It starts with what Dart is and core syntax, loops, conditionals, and functions, then advances through object-oriented programming, collections, and Dart 3 updates. Practical explanations distinguish synchronous vs asynchronous execution using Futures and async/await. Completing this course equips learners with every Dart skill required to build non-trivial Flutter apps.",
+    "roadmapDescription": "Syntax, async programming, Flutter basics.",
+    "keyTopics": [
+      "Dart 3 fundamentals",
+      "variables and types",
+      "loops and control flow",
+      "functions",
+      "OOP",
+      "null safety",
+      "Futures and async/await programming",
+      "Flutter preparation"
+    ],
+    "videoScope": "Absolute Beginner to Mastery",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

@@ -605,5 +605,58 @@
       "answer": 3,
       "why": "Linear time: How to describe runtime and memory growth as input grows"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Big O notation time complexity explained full tutorial",
+    "primary": {
+      "id": "kS_gr2_-ws8",
+      "title": "Complete Beginner's Guide to Big O Notation",
+      "channel": "Colt Steele",
+      "durationSec": 0,
+      "durationLabel": "41m 19s",
+      "scope": "Beginner to Intermediate Crash Course",
+      "url": "https://www.youtube.com/watch?v=kS_gr2_-ws8",
+      "embed": "https://www.youtube-nocookie.com/embed/kS_gr2_-ws8",
+      "thumbnail": "https://i.ytimg.com/vi/kS_gr2_-ws8/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Colt Steele's focused guide demystifies Big O Notation so developers can objectively measure and discuss how code scales as input size grows. It motivates why raw execution timing is unreliable across machines and introduces asymptotic analysis as a shared language for software engineers. By comparing multiple solutions to the same problem, learners practice identifying bottlenecks and reasoning about performance trade-offs. Its clarity and interview-oriented framing fit cleanly into the roadmap's 15-level complexity block.",
+      "topics": [
+        "Big O notation",
+        "time complexity",
+        "growth rates",
+        "comparing algorithm performance",
+        "evaluating competing solutions",
+        "space complexity fundamentals"
+      ]
+    },
+    "alternate": {
+      "id": "XMUe3zFhM5c",
+      "title": "Learn Big O notation in 6 minutes 📈",
+      "channel": "Bro Code",
+      "durationSec": 385,
+      "url": "https://www.youtube.com/watch?v=XMUe3zFhM5c",
+      "embed": "https://www.youtube-nocookie.com/embed/XMUe3zFhM5c",
+      "thumbnail": "https://i.ytimg.com/vi/XMUe3zFhM5c/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "6m 25s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Colt Steele's focused guide demystifies Big O Notation so developers can objectively measure and discuss how code scales as input size grows. It motivates why raw execution timing is unreliable across machines and introduces asymptotic analysis as a shared language for software engineers. By comparing multiple solutions to the same problem, learners practice identifying bottlenecks and reasoning about performance trade-offs. Its clarity and interview-oriented framing fit cleanly into the roadmap's 15-level complexity block.",
+    "roadmapDescription": "Time complexity, space complexity, trade-offs, analysis.",
+    "keyTopics": [
+      "Big O notation",
+      "time complexity",
+      "growth rates",
+      "comparing algorithm performance",
+      "evaluating competing solutions",
+      "space complexity fundamentals"
+    ],
+    "videoScope": "Beginner to Intermediate Crash Course",
+    "colour": "#f472b6",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

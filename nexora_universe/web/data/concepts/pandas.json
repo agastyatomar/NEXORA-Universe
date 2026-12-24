@@ -750,5 +750,60 @@
       "answer": 0,
       "why": "Series and DataFrame: DataFrame tools for tabular data cleaning and analysis"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Pandas full course for beginners",
+    "primary": {
+      "id": "2uvysYbKdjM",
+      "title": "Complete Python Pandas Data Science Tutorial! (2025 Updated Edition)",
+      "channel": "Keith Galli",
+      "durationSec": 0,
+      "durationLabel": "4h 57m",
+      "scope": "Beginner to Advanced",
+      "url": "https://www.youtube.com/watch?v=2uvysYbKdjM",
+      "embed": "https://www.youtube-nocookie.com/embed/2uvysYbKdjM",
+      "thumbnail": "https://i.ytimg.com/vi/2uvysYbKdjM/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This updated 2025 edition by Keith Galli delivers a modern, comprehensive guide to tabular data manipulation in Pandas. After environment setup, it introduces DataFrames and reading data across CSV, Excel, Parquet, and other formats. Core modules cover indexing, filtering, adding/removing columns, and cleaning missing values across real datasets. Advanced lessons dive into GroupBy aggregations, pivot tables, shift/rank/rolling calculations, and new Pandas 2.0 capabilities alongside AI-assisted workflows. It mirrors the roadmap's DataFrames, filtering, grouping, and data cleaning objectives.",
+      "topics": [
+        "DataFrames",
+        "loading CSV/Excel/Parquet files",
+        "accessing and filtering data",
+        "handling missing values",
+        "GroupBy and Pivot Tables",
+        "shift/rank/rolling window functions",
+        "Pandas 2.0 features"
+      ]
+    },
+    "alternate": {
+      "id": "E9WGC0SLPVs",
+      "title": "Python Pandas Full Course in Hindi (2027) | Pandas Tutorial for Beginners",
+      "channel": "CodeWithHarry",
+      "durationSec": 2217,
+      "url": "https://www.youtube.com/watch?v=E9WGC0SLPVs",
+      "embed": "https://www.youtube-nocookie.com/embed/E9WGC0SLPVs",
+      "thumbnail": "https://i.ytimg.com/vi/E9WGC0SLPVs/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "36m 57s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This updated 2025 edition by Keith Galli delivers a modern, comprehensive guide to tabular data manipulation in Pandas. After environment setup, it introduces DataFrames and reading data across CSV, Excel, Parquet, and other formats. Core modules cover indexing, filtering, adding/removing columns, and cleaning missing values across real datasets. Advanced lessons dive into GroupBy aggregations, pivot tables, shift/rank/rolling calculations, and new Pandas 2.0 capabilities alongside AI-assisted workflows. It mirrors the roadmap's DataFrames, filtering, grouping, and data cleaning objectives.",
+    "roadmapDescription": "DataFrames, filtering, grouping, data cleaning.",
+    "keyTopics": [
+      "DataFrames",
+      "loading CSV/Excel/Parquet files",
+      "accessing and filtering data",
+      "handling missing values",
+      "GroupBy and Pivot Tables",
+      "shift/rank/rolling window functions",
+      "Pandas 2.0 features"
+    ],
+    "videoScope": "Beginner to Advanced",
+    "colour": "#c084fc",
+    "phase": "Phase 5 — Specializations"
+  }
 }

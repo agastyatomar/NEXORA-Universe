@@ -743,5 +743,66 @@
       "answer": 0,
       "why": "transitions: Compiler-based UI framework that ships tiny, direct DOM updates"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Svelte full course tutorial for beginners",
+    "primary": {
+      "id": "B2MhkPtBWs4",
+      "title": "The Complete Svelte 5 Course For The Most Loved JavaScript Framework",
+      "channel": "Joy of Code",
+      "durationSec": 0,
+      "durationLabel": "1h 33m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=B2MhkPtBWs4",
+      "embed": "https://www.youtube-nocookie.com/embed/B2MhkPtBWs4",
+      "thumbnail": "https://i.ytimg.com/vi/B2MhkPtBWs4/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Joy of Code's Complete Svelte 5 course offers an up-to-date, deeply practical walkthrough of Svelte's modern compiler-driven model. Beginning with project setup and single-file components, it moves carefully through dynamic attributes, scoped and global CSS, style directives, and conditional class binding. It then dives into Svelte 5's fine-grained reactivity system using runes—exploring reactive state, deeply reactive state, $state.raw, $state.snapshot, destructuring, and derived computations. Published in September 2025, it prepares learners with current Svelte 5 idioms rather than outdated legacy syntax.",
+      "topics": [
+        "Svelte 5 setup",
+        "single file components",
+        "dynamic attributes",
+        "scoped and global styles",
+        "style directive",
+        "dynamic classes",
+        "reactive state",
+        "$state.raw",
+        "$state.snapshot",
+        "derived state"
+      ]
+    },
+    "alternate": {
+      "id": "UGBJHYpHPvA",
+      "title": "Learn Svelte – Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 83374,
+      "url": "https://www.youtube.com/watch?v=UGBJHYpHPvA",
+      "embed": "https://www.youtube-nocookie.com/embed/UGBJHYpHPvA",
+      "thumbnail": "https://i.ytimg.com/vi/UGBJHYpHPvA/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "23h 09m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Joy of Code's Complete Svelte 5 course offers an up-to-date, deeply practical walkthrough of Svelte's modern compiler-driven model. Beginning with project setup and single-file components, it moves carefully through dynamic attributes, scoped and global CSS, style directives, and conditional class binding. It then dives into Svelte 5's fine-grained reactivity system using runes—exploring reactive state, deeply reactive state, $state.raw, $state.snapshot, destructuring, and derived computations. Published in September 2025, it prepares learners with current Svelte 5 idioms rather than outdated legacy syntax.",
+    "roadmapDescription": "Reactivity, components, stores, transitions.",
+    "keyTopics": [
+      "Svelte 5 setup",
+      "single file components",
+      "dynamic attributes",
+      "scoped and global styles",
+      "style directive",
+      "dynamic classes",
+      "reactive state",
+      "$state.raw",
+      "$state.snapshot",
+      "derived state"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#38e0d8",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

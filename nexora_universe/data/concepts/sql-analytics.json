@@ -503,5 +503,45 @@
       "answer": 2,
       "why": "Pivot: Use SQL to answer business questions with aggregations and windows"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "SQL for data analysis full tutorial",
+    "primary": {
+      "id": "7mz73uXD9DA",
+      "title": "SQL for Data Analytics - Learn SQL in 4 Hours",
+      "channel": "Luke Barousse",
+      "durationSec": 0,
+      "durationLabel": "4h",
+      "scope": "Beginner to Intermediate",
+      "url": "https://www.youtube.com/watch?v=7mz73uXD9DA",
+      "embed": "https://www.youtube-nocookie.com/embed/7mz73uXD9DA",
+      "thumbnail": "https://i.ytimg.com/vi/7mz73uXD9DA/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Designed specifically for data analysts, Luke Barousse's 4-hour SQL course teaches querying real relational databases using PostgreSQL and SQLite. It progresses from database setup and basic SELECT statements to multi-table JOINs, conditional filtering, and grouped aggregations. Throughout, learners work on realistic analytical datasets and practice translating business questions into readable, accurate SQL. The pacing makes core clauses and execution order intuitive while preparing learners to tackle advanced topics like window functions and CTEs. It fits directly into the roadmap's SQL for Data Analysis specialization.",
+      "topics": [
+        "PostgreSQL/SQLite analytics setup",
+        "SELECT/FROM/JOIN/WHERE/GROUP BY/HAVING/ORDER BY",
+        "filtering",
+        "aggregations",
+        "analytical SQL queries"
+      ]
+    },
+    "alternate": null
+  },
+  "videoTheory": {
+    "summary": "Designed specifically for data analysts, Luke Barousse's 4-hour SQL course teaches querying real relational databases using PostgreSQL and SQLite. It progresses from database setup and basic SELECT statements to multi-table JOINs, conditional filtering, and grouped aggregations. Throughout, learners work on realistic analytical datasets and practice translating business questions into readable, accurate SQL. The pacing makes core clauses and execution order intuitive while preparing learners to tackle advanced topics like window functions and CTEs. It fits directly into the roadmap's SQL for Data Analysis specialization.",
+    "roadmapDescription": "Analytics queries, window functions basics.",
+    "keyTopics": [
+      "PostgreSQL/SQLite analytics setup",
+      "SELECT/FROM/JOIN/WHERE/GROUP BY/HAVING/ORDER BY",
+      "filtering",
+      "aggregations",
+      "analytical SQL queries"
+    ],
+    "videoScope": "Beginner to Intermediate",
+    "colour": "#c084fc",
+    "phase": "Phase 5 — Specializations"
+  }
 }

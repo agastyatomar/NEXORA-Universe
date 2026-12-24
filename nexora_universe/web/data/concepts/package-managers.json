@@ -383,5 +383,58 @@
       "answer": 3,
       "why": "Registries: Tools that install, version, and share libraries reproducibly"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "npm and pip package managers tutorial for beginners",
+    "primary": {
+      "id": "jHDhaSSKmB0",
+      "title": "NPM Crash Course",
+      "channel": "Traversy Media",
+      "durationSec": 0,
+      "durationLabel": "18m 04s",
+      "scope": "Complete Crash Course",
+      "url": "https://www.youtube.com/watch?v=jHDhaSSKmB0",
+      "embed": "https://www.youtube-nocookie.com/embed/jHDhaSSKmB0",
+      "thumbnail": "https://i.ytimg.com/vi/jHDhaSSKmB0/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Brad Traversy's concise NPM Crash Course explains how package management works in the Node.js and JavaScript ecosystem. It starts by initializing a project with package.json and installing both local and global dependencies. Learners explore semantic versioning ranges, separating runtime dependencies from devDependencies, and automating common tasks with npm scripts. Those core dependency resolution, versioning, and lockfile concepts map directly onto Python's pip and modern package managers across languages. It gives developers the exact operational fluency needed for Concept 112.",
+      "topics": [
+        "Initializing package.json",
+        "installing local vs global packages",
+        "dependency vs devDependency",
+        "semantic versioning",
+        "npm scripts",
+        "managing lockfiles and node_modules"
+      ]
+    },
+    "alternate": {
+      "id": "_Fgel8rrbIY",
+      "title": "What is Package Manager? | How can use them? | NPM | Yarn | Composer | pip",
+      "channel": "The AI Shift with Ravinder",
+      "durationSec": 1304,
+      "url": "https://www.youtube.com/watch?v=_Fgel8rrbIY",
+      "embed": "https://www.youtube-nocookie.com/embed/_Fgel8rrbIY",
+      "thumbnail": "https://i.ytimg.com/vi/_Fgel8rrbIY/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "21m 44s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Brad Traversy's concise NPM Crash Course explains how package management works in the Node.js and JavaScript ecosystem. It starts by initializing a project with package.json and installing both local and global dependencies. Learners explore semantic versioning ranges, separating runtime dependencies from devDependencies, and automating common tasks with npm scripts. Those core dependency resolution, versioning, and lockfile concepts map directly onto Python's pip and modern package managers across languages. It gives developers the exact operational fluency needed for Concept 112.",
+    "roadmapDescription": "Installation, versions, scripts, lockfiles.",
+    "keyTopics": [
+      "Initializing package.json",
+      "installing local vs global packages",
+      "dependency vs devDependency",
+      "semantic versioning",
+      "npm scripts",
+      "managing lockfiles and node_modules"
+    ],
+    "videoScope": "Complete Crash Course",
+    "colour": "#a78bfa",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

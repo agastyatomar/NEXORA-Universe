@@ -600,5 +600,60 @@
       "answer": 2,
       "why": "Key-value: In-memory key-value store for caching, queues, and rate limits"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Redis full course tutorial for beginners",
+    "primary": {
+      "id": "OqCK95AS-YE",
+      "title": "Redis Crash Course - the What, Why and How to use Redis as your primary database",
+      "channel": "TechWorld with Nana",
+      "durationSec": 0,
+      "durationLabel": "1h 23m",
+      "scope": "Crash Course",
+      "url": "https://www.youtube.com/watch?v=OqCK95AS-YE",
+      "embed": "https://www.youtube-nocookie.com/embed/OqCK95AS-YE",
+      "thumbnail": "https://i.ytimg.com/vi/OqCK95AS-YE/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "TechWorld with Nana's Redis crash course explains not just what Redis is, but why engineering teams rely on it for sub-millisecond caching and modern primary-database workloads. It moves from fundamental key-value concepts and practical use cases into architectural strengths including high availability across multiple regions and active-active geo-distribution. Later segments demonstrate how Redis fits into containerized infrastructure by running it in Kubernetes. The course balances developer intuition with production deployment awareness aligned to the roadmap's Redis unit.",
+      "topics": [
+        "Redis architecture",
+        "in-memory key-value storage",
+        "caching use cases",
+        "data structures",
+        "high availability across regions",
+        "active-active geo-distribution",
+        "running Redis in Kubernetes"
+      ]
+    },
+    "alternate": {
+      "id": "ltm33Rvuvvs",
+      "title": "Redis From Zero to Pro: Complete Redis Masterclass + Hands-On Implementation",
+      "channel": "SYS TITANS",
+      "durationSec": 1239,
+      "url": "https://www.youtube.com/watch?v=ltm33Rvuvvs",
+      "embed": "https://www.youtube-nocookie.com/embed/ltm33Rvuvvs",
+      "thumbnail": "https://i.ytimg.com/vi/ltm33Rvuvvs/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "20m 39s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "TechWorld with Nana's Redis crash course explains not just what Redis is, but why engineering teams rely on it for sub-millisecond caching and modern primary-database workloads. It moves from fundamental key-value concepts and practical use cases into architectural strengths including high availability across multiple regions and active-active geo-distribution. Later segments demonstrate how Redis fits into containerized infrastructure by running it in Kubernetes. The course balances developer intuition with production deployment awareness aligned to the roadmap's Redis unit.",
+    "roadmapDescription": "Keys, caching, TTL, Pub/Sub basics.",
+    "keyTopics": [
+      "Redis architecture",
+      "in-memory key-value storage",
+      "caching use cases",
+      "data structures",
+      "high availability across regions",
+      "active-active geo-distribution",
+      "running Redis in Kubernetes"
+    ],
+    "videoScope": "Crash Course",
+    "colour": "#60a5fa",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

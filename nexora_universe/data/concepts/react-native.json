@@ -914,5 +914,62 @@
       "answer": 1,
       "why": "Performance: Build native mobile apps using React and JavaScript"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "React Native full course for beginners",
+    "primary": {
+      "id": "4nVoLX2taFg",
+      "title": "React Native Full Course 2026 | Build, Publish and Monetize a Full Stack Mobile App to App Store",
+      "channel": "JavaScript Mastery",
+      "durationSec": 0,
+      "durationLabel": "4h 23m",
+      "scope": "Beginner to Production",
+      "url": "https://www.youtube.com/watch?v=4nVoLX2taFg",
+      "embed": "https://www.youtube-nocookie.com/embed/4nVoLX2taFg",
+      "thumbnail": "https://i.ytimg.com/vi/4nVoLX2taFg/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "JavaScript Mastery's 2026 React Native full course guides developers from fundamentals and project setup to building, publishing, and monetizing a cross-platform mobile application. Early chapters teach React Native basics, Expo setup, styling with Nativewind, routing, and tab navigation. The course then integrates real-world full-stack features using modern tooling including Clerk, PostHog, and Expo EAS. Notably, it finishes with end-to-end deployment to the Apple App Store and Google Play Store, closing the gap most beginner tutorials skip.",
+      "topics": [
+        "React Native fundamentals",
+        "Expo and Expo EAS",
+        "project setup",
+        "Nativewind styling",
+        "routing and navigation",
+        "tab navigation",
+        "full-stack features",
+        "App Store and Play Store publishing"
+      ]
+    },
+    "alternate": {
+      "id": "JKccS9k56_I",
+      "title": "React Native Full Course for Beginners | Build Your First Mobile App in 4 Hours!",
+      "channel": "Sheryians Coding School",
+      "durationSec": 15674,
+      "url": "https://www.youtube.com/watch?v=JKccS9k56_I",
+      "embed": "https://www.youtube-nocookie.com/embed/JKccS9k56_I",
+      "thumbnail": "https://i.ytimg.com/vi/JKccS9k56_I/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 21m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "JavaScript Mastery's 2026 React Native full course guides developers from fundamentals and project setup to building, publishing, and monetizing a cross-platform mobile application. Early chapters teach React Native basics, Expo setup, styling with Nativewind, routing, and tab navigation. The course then integrates real-world full-stack features using modern tooling including Clerk, PostHog, and Expo EAS. Notably, it finishes with end-to-end deployment to the Apple App Store and Google Play Store, closing the gap most beginner tutorials skip.",
+    "roadmapDescription": "Components, navigation, native basics.",
+    "keyTopics": [
+      "React Native fundamentals",
+      "Expo and Expo EAS",
+      "project setup",
+      "Nativewind styling",
+      "routing and navigation",
+      "tab navigation",
+      "full-stack features",
+      "App Store and Play Store publishing"
+    ],
+    "videoScope": "Beginner to Production",
+    "colour": "#3ddc84",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

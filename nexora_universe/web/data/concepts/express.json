@@ -1072,5 +1072,62 @@
       "answer": 3,
       "why": "Routing: Minimal Node"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Express.js full course tutorial for beginners",
+    "primary": {
+      "id": "Oe421EPjeBE",
+      "title": "Node.js and Express.js - Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "36m 03s",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=Oe421EPjeBE",
+      "embed": "https://www.youtube-nocookie.com/embed/Oe421EPjeBE",
+      "thumbnail": "https://i.ytimg.com/vi/Oe421EPjeBE/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by John Smilga (Coding Addict) for freeCodeCamp.org, this widely acclaimed course covers both Node.js fundamentals and building production-style backends with Express.js. After grounding learners in Express server setup, routing, and custom middleware pipelines, it guides them through architecting a complex RESTful API. The final modules pull everything together inside complete MERN-stack and Node/Express projects with realistic application structure. Its clear progression from single-route basics to multi-project REST API architecture makes it ideal for Concept 35.",
+      "topics": [
+        "Node.js fundamentals",
+        "Express.js setup",
+        "routing",
+        "middleware",
+        "complex REST APIs",
+        "HTTP methods",
+        "error handling",
+        "MERN stack projects"
+      ]
+    },
+    "alternate": {
+      "id": "R11tvGM3nDY",
+      "title": "Introduction to Express Js | Sigma Web Development Course - Tutorial #88",
+      "channel": "CodeWithHarry",
+      "durationSec": 1239,
+      "url": "https://www.youtube.com/watch?v=R11tvGM3nDY",
+      "embed": "https://www.youtube-nocookie.com/embed/R11tvGM3nDY",
+      "thumbnail": "https://i.ytimg.com/vi/R11tvGM3nDY/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "20m 39s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by John Smilga (Coding Addict) for freeCodeCamp.org, this widely acclaimed course covers both Node.js fundamentals and building production-style backends with Express.js. After grounding learners in Express server setup, routing, and custom middleware pipelines, it guides them through architecting a complex RESTful API. The final modules pull everything together inside complete MERN-stack and Node/Express projects with realistic application structure. Its clear progression from single-route basics to multi-project REST API architecture makes it ideal for Concept 35.",
+    "roadmapDescription": "Routing, middleware, REST APIs, authentication basics, error handling.",
+    "keyTopics": [
+      "Node.js fundamentals",
+      "Express.js setup",
+      "routing",
+      "middleware",
+      "complex REST APIs",
+      "HTTP methods",
+      "error handling",
+      "MERN stack projects"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

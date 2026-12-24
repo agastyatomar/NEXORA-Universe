@@ -1077,5 +1077,86 @@
       "answer": 1,
       "why": "Patterns: Practice algorithmic patterns and clear communication for interviews"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "coding interview preparation full course neetcode",
+    "primary": {
+      "id": "xwI5OBEnsZU",
+      "title": "Data Structures and Algorithms Mega Course – Master Technical Interviews in 49 Hours",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "49h",
+      "scope": "Zero to Advanced",
+      "url": "https://www.youtube.com/watch?v=xwI5OBEnsZU",
+      "embed": "https://www.youtube-nocookie.com/embed/xwI5OBEnsZU",
+      "thumbnail": "https://i.ytimg.com/vi/xwI5OBEnsZU/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Developed by Destination Engineer and hosted on freeCodeCamp.org, this monumental 49-hour mega course covers virtually every data structure, algorithm, and interview pattern tested in software engineering interviews. It begins with interview strategy, Big O time/space complexity, and how to approach problem solving methodically. Dedicated multi-hour modules then drill arrays, sliding window, two pointers, trees, graphs, dynamic programming, greedy algorithms, intervals, backtracking, and bit manipulation. All solutions are backed by a companion GitHub repository for hands-on practice. It is an unmatched flagship anchor for the roadmap's 30-level coding interview prep block.",
+      "topics": [
+        "Big O time/space complexity",
+        "arrays",
+        "sliding window",
+        "two pointers",
+        "strings",
+        "sorting & searching",
+        "linked lists",
+        "stacks",
+        "queues",
+        "priority queues",
+        "trees",
+        "graphs",
+        "dynamic programming",
+        "greedy",
+        "intervals",
+        "backtracking",
+        "math/geometry",
+        "matrices",
+        "design",
+        "bit manipulation"
+      ]
+    },
+    "alternate": {
+      "id": "eTY2Lwnd2fI",
+      "title": "Coding Interviews in 2026",
+      "channel": "NeetCode",
+      "durationSec": 1339,
+      "url": "https://www.youtube.com/watch?v=eTY2Lwnd2fI",
+      "embed": "https://www.youtube-nocookie.com/embed/eTY2Lwnd2fI",
+      "thumbnail": "https://i.ytimg.com/vi/eTY2Lwnd2fI/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "22m 19s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Developed by Destination Engineer and hosted on freeCodeCamp.org, this monumental 49-hour mega course covers virtually every data structure, algorithm, and interview pattern tested in software engineering interviews. It begins with interview strategy, Big O time/space complexity, and how to approach problem solving methodically. Dedicated multi-hour modules then drill arrays, sliding window, two pointers, trees, graphs, dynamic programming, greedy algorithms, intervals, backtracking, and bit manipulation. All solutions are backed by a companion GitHub repository for hands-on practice. It is an unmatched flagship anchor for the roadmap's 30-level coding interview prep block.",
+    "roadmapDescription": "Patterns, DSA drills, explanations.",
+    "keyTopics": [
+      "Big O time/space complexity",
+      "arrays",
+      "sliding window",
+      "two pointers",
+      "strings",
+      "sorting & searching",
+      "linked lists",
+      "stacks",
+      "queues",
+      "priority queues",
+      "trees",
+      "graphs",
+      "dynamic programming",
+      "greedy",
+      "intervals",
+      "backtracking",
+      "math/geometry",
+      "matrices",
+      "design",
+      "bit manipulation"
+    ],
+    "videoScope": "Zero to Advanced",
+    "colour": "#facc15",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

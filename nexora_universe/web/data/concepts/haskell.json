@@ -437,5 +437,49 @@
       "answer": 0,
       "why": "types: Pure functional language with strong static types and laziness"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Haskell full course for beginners",
+    "primary": {
+      "id": "TklkNLihQ_A",
+      "title": "Haskell Programming Full Course 2024",
+      "channel": "BekBrace",
+      "durationSec": 0,
+      "durationLabel": "2h 38m",
+      "scope": "Beginner to Pro",
+      "url": "https://www.youtube.com/watch?v=TklkNLihQ_A",
+      "embed": "https://www.youtube-nocookie.com/embed/TklkNLihQ_A",
+      "thumbnail": "https://i.ytimg.com/vi/TklkNLihQ_A/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This 2-hour 38-minute course by BekBrace takes complete beginners into purely functional programming with Haskell. It builds a solid foundation in immutability, pure functions, and expressive static typing. Learners practice writing recursive functions, composing higher-order abstractions, and organizing code with Haskell modules. Later sections demystify how a pure language handles side effects cleanly through its IO system. It serves as an ideal, self-contained introduction to pure functions, types, and recursion.",
+      "topics": [
+        "Pure functional programming",
+        "static type system",
+        "recursion",
+        "lists and functions",
+        "Haskell modules",
+        "IO tutorial",
+        "functional problem solving"
+      ]
+    },
+    "alternate": null
+  },
+  "videoTheory": {
+    "summary": "This 2-hour 38-minute course by BekBrace takes complete beginners into purely functional programming with Haskell. It builds a solid foundation in immutability, pure functions, and expressive static typing. Learners practice writing recursive functions, composing higher-order abstractions, and organizing code with Haskell modules. Later sections demystify how a pure language handles side effects cleanly through its IO system. It serves as an ideal, self-contained introduction to pure functions, types, and recursion.",
+    "roadmapDescription": "Pure functions, types, recursion.",
+    "keyTopics": [
+      "Pure functional programming",
+      "static type system",
+      "recursion",
+      "lists and functions",
+      "Haskell modules",
+      "IO tutorial",
+      "functional problem solving"
+    ],
+    "videoScope": "Beginner to Pro",
+    "colour": "#94a3b8",
+    "phase": "Phase 5 — Specializations"
+  }
 }

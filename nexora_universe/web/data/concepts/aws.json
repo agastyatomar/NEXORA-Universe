@@ -914,5 +914,62 @@
       "answer": 0,
       "why": "RDS: Amazon's cloud platform: compute, storage, databases, and IAM"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "AWS full course for beginners",
+    "primary": {
+      "id": "7HKot-brXFE",
+      "title": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02) - Pass the Exam!",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "5h 20m",
+      "scope": "Zero to Certification-Ready",
+      "url": "https://www.youtube.com/watch?v=7HKot-brXFE",
+      "embed": "https://www.youtube-nocookie.com/embed/7HKot-brXFE",
+      "thumbnail": "https://i.ytimg.com/vi/7HKot-brXFE/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Developed by Andrew Brown of ExamPro and published on freeCodeCamp in May 2026, this updated CLF-C02 course is the flagship beginner-to-certified AWS training resource on YouTube. It covers AWS global infrastructure, core compute (EC2, serverless Lambda), storage (S3), networking, security, and Identity and Access Management (IAM), along with practical architectural trade-offs and cloud economics. Companion cheatsheets and structured exam alignment make it an ideal capstone for Phase 4's AWS Basics module.",
+      "topics": [
+        "AWS global infrastructure",
+        "regions and availability zones",
+        "EC2 compute",
+        "S3 object storage",
+        "AWS Lambda serverless",
+        "IAM security and permissions",
+        "VPC networking",
+        "billing and pricing fundamentals"
+      ]
+    },
+    "alternate": {
+      "id": "k1RI5locZE4",
+      "title": "AWS Tutorial For Beginners | AWS Full Course - Learn AWS In 10 Hours | AWS Training | Edureka",
+      "channel": "edureka!",
+      "durationSec": 34120,
+      "url": "https://www.youtube.com/watch?v=k1RI5locZE4",
+      "embed": "https://www.youtube-nocookie.com/embed/k1RI5locZE4",
+      "thumbnail": "https://i.ytimg.com/vi/k1RI5locZE4/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "9h 28m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Developed by Andrew Brown of ExamPro and published on freeCodeCamp in May 2026, this updated CLF-C02 course is the flagship beginner-to-certified AWS training resource on YouTube. It covers AWS global infrastructure, core compute (EC2, serverless Lambda), storage (S3), networking, security, and Identity and Access Management (IAM), along with practical architectural trade-offs and cloud economics. Companion cheatsheets and structured exam alignment make it an ideal capstone for Phase 4's AWS Basics module.",
+    "roadmapDescription": "EC2, S3, Lambda, IAM concepts.",
+    "keyTopics": [
+      "AWS global infrastructure",
+      "regions and availability zones",
+      "EC2 compute",
+      "S3 object storage",
+      "AWS Lambda serverless",
+      "IAM security and permissions",
+      "VPC networking",
+      "billing and pricing fundamentals"
+    ],
+    "videoScope": "Zero to Certification-Ready",
+    "colour": "#93c5fd",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

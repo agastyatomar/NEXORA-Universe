@@ -917,5 +917,56 @@
       "answer": 1,
       "why": "CPU: How CPU, memory, cache, and instructions execute a program"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "computer architecture full course beginners",
+    "primary": {
+      "id": "Ol8D69VKX2k",
+      "title": "Introduction to Computer Organization and Architecture (COA)",
+      "channel": "Neso Academy",
+      "durationSec": 0,
+      "durationLabel": "5h 54m",
+      "scope": "University Lecture Series Entry",
+      "url": "https://www.youtube.com/watch?v=Ol8D69VKX2k",
+      "embed": "https://www.youtube-nocookie.com/embed/Ol8D69VKX2k",
+      "thumbnail": "https://i.ytimg.com/vi/Ol8D69VKX2k/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Neso Academy's Computer Organization and Architecture (COA) lecture lays out the conceptual framework for understanding how digital hardware executes software instructions. Using clear analogies, it distinguishes high-level computer architecture (what programmers see) from internal computer organization (how hardware realizes those features). It sketches the typical structural components of a computing system and outlines the full academic progression from instruction sets and buses to memory and pipelines. Note that this video is the introductory lecture of Neso Academy's full COA playlist rather than a single monolithic video.",
+      "topics": [
+        "computer architecture vs organization",
+        "typical computer structure",
+        "CPU and control unit overview",
+        "memory hierarchy roadmap",
+        "instruction execution concepts"
+      ]
+    },
+    "alternate": {
+      "id": "HiojKY6xqx8",
+      "title": "Computer Organization and Architecture ( COA ) 01 | Basics of COA (Part 01) | CS & IT | GATE 2025",
+      "channel": "GATE Wallah CSE & DA",
+      "durationSec": 3394,
+      "url": "https://www.youtube.com/watch?v=HiojKY6xqx8",
+      "embed": "https://www.youtube-nocookie.com/embed/HiojKY6xqx8",
+      "thumbnail": "https://i.ytimg.com/vi/HiojKY6xqx8/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "56m 34s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Neso Academy's Computer Organization and Architecture (COA) lecture lays out the conceptual framework for understanding how digital hardware executes software instructions. Using clear analogies, it distinguishes high-level computer architecture (what programmers see) from internal computer organization (how hardware realizes those features). It sketches the typical structural components of a computing system and outlines the full academic progression from instruction sets and buses to memory and pipelines. Note that this video is the introductory lecture of Neso Academy's full COA playlist rather than a single monolithic video.",
+    "roadmapDescription": "CPU, memory, binary, logic, instruction cycle.",
+    "keyTopics": [
+      "computer architecture vs organization",
+      "typical computer structure",
+      "CPU and control unit overview",
+      "memory hierarchy roadmap",
+      "instruction execution concepts"
+    ],
+    "videoScope": "University Lecture Series Entry",
+    "colour": "#f472b6",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

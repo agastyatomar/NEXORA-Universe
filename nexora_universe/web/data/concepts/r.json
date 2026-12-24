@@ -754,5 +754,62 @@
       "answer": 2,
       "why": " Packages: Language and environment built for statistics and data analysis"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "R programming full course for beginners",
+    "primary": {
+      "id": "VRRPvzFxaDU",
+      "title": "Learn R Programming for Data Analysis | Full Beginner's Course | A to Z",
+      "channel": "The GRAPH Courses",
+      "durationSec": 0,
+      "durationLabel": "9h+",
+      "scope": "A to Z Full Course",
+      "url": "https://www.youtube.com/watch?v=VRRPvzFxaDU",
+      "embed": "https://www.youtube-nocookie.com/embed/VRRPvzFxaDU",
+      "thumbnail": "https://i.ytimg.com/vi/VRRPvzFxaDU/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Spanning over 9 hours, this A-to-Z beginner's course compiles three structured modules—R Foundations, Data Untangled, and Data on Display—into a single end-to-end R data analysis curriculum. Learners begin with R coding basics and importing, cleaning, transforming, and summarizing tabular datasets. The final third dives deeply into data visualization using ggplot2 and the Grammar of Graphics, covering aesthetic mappings, layers, scatterplots, and smoothing curves. It culminates in publishing reproducible reports and presentations, fitting the roadmap's R data analysis scope.",
+      "topics": [
+        "R foundations",
+        "importing data",
+        "cleaning and transforming data",
+        "summarizing data",
+        "vectors and data frames",
+        "ggplot2 Grammar of Graphics",
+        "scatterplots and smoothing",
+        "reporting"
+      ]
+    },
+    "alternate": {
+      "id": "ZoGISHaZpjo",
+      "title": "R Programming For Beginners-Full Course | Learn R in 3 Hours| R Language Tutorial | Great Learning",
+      "channel": "Great Learning",
+      "durationSec": 12559,
+      "url": "https://www.youtube.com/watch?v=ZoGISHaZpjo",
+      "embed": "https://www.youtube-nocookie.com/embed/ZoGISHaZpjo",
+      "thumbnail": "https://i.ytimg.com/vi/ZoGISHaZpjo/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "3h 29m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Spanning over 9 hours, this A-to-Z beginner's course compiles three structured modules—R Foundations, Data Untangled, and Data on Display—into a single end-to-end R data analysis curriculum. Learners begin with R coding basics and importing, cleaning, transforming, and summarizing tabular datasets. The final third dives deeply into data visualization using ggplot2 and the Grammar of Graphics, covering aesthetic mappings, layers, scatterplots, and smoothing curves. It culminates in publishing reproducible reports and presentations, fitting the roadmap's R data analysis scope.",
+    "roadmapDescription": "Data analysis, vectors, data frames, plots.",
+    "keyTopics": [
+      "R foundations",
+      "importing data",
+      "cleaning and transforming data",
+      "summarizing data",
+      "vectors and data frames",
+      "ggplot2 Grammar of Graphics",
+      "scatterplots and smoothing",
+      "reporting"
+    ],
+    "videoScope": "A to Z Full Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

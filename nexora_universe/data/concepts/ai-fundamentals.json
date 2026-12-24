@@ -604,5 +604,62 @@
       "answer": 3,
       "why": "Training data: What AI, machine learning, and deep learning are — and their limits"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Artificial Intelligence full course for beginners",
+    "primary": {
+      "id": "5NgNicANyqM",
+      "title": "Harvard CS50's Artificial Intelligence with Python – Full University Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "1h 06m",
+      "scope": "Zero to Advanced (Full University Course)",
+      "url": "https://www.youtube.com/watch?v=5NgNicANyqM",
+      "embed": "https://www.youtube-nocookie.com/embed/5NgNicANyqM",
+      "thumbnail": "https://i.ytimg.com/vi/5NgNicANyqM/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Taught by Harvard CS50 and distributed in full by freeCodeCamp.org, this university-level course explores the foundational concepts and algorithms behind modern artificial intelligence. It progresses systematically from classical search and logical reasoning to probabilistic inference and optimization under uncertainty. Mid-to-late lectures bridge into supervised/unsupervised learning, neural networks, and natural language processing using Python. Throughout, it examines real-world use cases, algorithmic trade-offs, and practical limitations of AI systems. It gives learners a rigorous mental model linking AI, ML, and deep learning before specializing further.",
+      "topics": [
+        "Search algorithms",
+        "knowledge representation",
+        "uncertainty and probability",
+        "optimization",
+        "machine learning",
+        "neural networks",
+        "natural language processing",
+        "AI ethics and limitations"
+      ]
+    },
+    "alternate": {
+      "id": "bZxAKA69xqg",
+      "title": "AI Complete OneShot Course | Learn AI & Deep Learning from Scratch",
+      "channel": "Apna College",
+      "durationSec": 5015,
+      "url": "https://www.youtube.com/watch?v=bZxAKA69xqg",
+      "embed": "https://www.youtube-nocookie.com/embed/bZxAKA69xqg",
+      "thumbnail": "https://i.ytimg.com/vi/bZxAKA69xqg/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 23m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Taught by Harvard CS50 and distributed in full by freeCodeCamp.org, this university-level course explores the foundational concepts and algorithms behind modern artificial intelligence. It progresses systematically from classical search and logical reasoning to probabilistic inference and optimization under uncertainty. Mid-to-late lectures bridge into supervised/unsupervised learning, neural networks, and natural language processing using Python. Throughout, it examines real-world use cases, algorithmic trade-offs, and practical limitations of AI systems. It gives learners a rigorous mental model linking AI, ML, and deep learning before specializing further.",
+    "roadmapDescription": "AI, ML, DL, use cases, limitations, ethics.",
+    "keyTopics": [
+      "Search algorithms",
+      "knowledge representation",
+      "uncertainty and probability",
+      "optimization",
+      "machine learning",
+      "neural networks",
+      "natural language processing",
+      "AI ethics and limitations"
+    ],
+    "videoScope": "Zero to Advanced (Full University Course)",
+    "colour": "#c084fc",
+    "phase": "Phase 5 — Specializations"
+  }
 }

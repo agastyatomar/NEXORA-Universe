@@ -1389,5 +1389,70 @@
       "answer": 0,
       "why": ".NET basics: Microsoft's modern object-oriented language for"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "C# full course for beginners",
+    "primary": {
+      "id": "GhQdlIFylQ8",
+      "title": "C# Tutorial - Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 16269,
+      "durationLabel": "4h 31m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=GhQdlIFylQ8",
+      "embed": "https://www.youtube-nocookie.com/embed/GhQdlIFylQ8",
+      "thumbnail": "https://i.ytimg.com/vi/GhQdlIFylQ8/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This freeCodeCamp.org full course introduces C# (C Sharp) syntax and object-oriented programming fundamentals in an accessible, beginner-friendly format. It covers environment setup, primitive data types, string handling, arrays, methods, loops, and exception handling with practical mini-exercises throughout. In the later modules, learners transition into classes, objects, constructors, static methods, and inheritance to model structured software systems. It lays the essential language foundation needed to advance into LINQ, async/await patterns, and the broader .NET ecosystem.",
+      "topics": [
+        "C# setup",
+        "variables and data types",
+        "numeric precision",
+        "strings",
+        "arrays",
+        "methods",
+        "control flow",
+        "exception handling",
+        "classes",
+        "constructors",
+        "inheritance",
+        "object-oriented programming"
+      ]
+    },
+    "alternate": {
+      "id": "YrtFtdTTfv0",
+      "title": "Learn C# Programming – Full Course with Mini-Projects",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 29831,
+      "url": "https://www.youtube.com/watch?v=YrtFtdTTfv0",
+      "embed": "https://www.youtube-nocookie.com/embed/YrtFtdTTfv0",
+      "thumbnail": "https://i.ytimg.com/vi/YrtFtdTTfv0/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "8h 17m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This freeCodeCamp.org full course introduces C# (C Sharp) syntax and object-oriented programming fundamentals in an accessible, beginner-friendly format. It covers environment setup, primitive data types, string handling, arrays, methods, loops, and exception handling with practical mini-exercises throughout. In the later modules, learners transition into classes, objects, constructors, static methods, and inheritance to model structured software systems. It lays the essential language foundation needed to advance into LINQ, async/await patterns, and the broader .NET ecosystem.",
+    "roadmapDescription": "Syntax, OOP, LINQ, async, .NET basics.",
+    "keyTopics": [
+      "C# setup",
+      "variables and data types",
+      "numeric precision",
+      "strings",
+      "arrays",
+      "methods",
+      "control flow",
+      "exception handling",
+      "classes",
+      "constructors",
+      "inheritance",
+      "object-oriented programming"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

@@ -605,5 +605,60 @@
       "answer": 2,
       "why": "Triggers: Automate build, test, and deploy whenever code changes"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "CI CD pipeline full course beginners",
+    "primary": {
+      "id": "R8_veQiYBjI",
+      "title": "GitHub Actions Tutorial - Basic Concepts and CI/CD Pipeline with Docker",
+      "channel": "TechWorld with Nana",
+      "durationSec": 0,
+      "durationLabel": "2h 37m",
+      "scope": "Beginner to Practical",
+      "url": "https://www.youtube.com/watch?v=R8_veQiYBjI",
+      "embed": "https://www.youtube-nocookie.com/embed/R8_veQiYBjI",
+      "thumbnail": "https://i.ytimg.com/vi/R8_veQiYBjI/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Combining CI/CD fundamentals with containerization, TechWorld with Nana's GitHub Actions tutorial teaches learners how to construct a real automated pipeline from code push to deployed Docker image. It explains core GitHub Actions concepts clearly before demonstrating how teams wire together linting/testing, Docker image builds, and deployment steps. The video bridges earlier Git and Docker skills into modern DevOps continuous integration and continuous delivery.",
+      "topics": [
+        "CI/CD pipeline concepts",
+        "GitHub Actions workflows",
+        "events/jobs/steps",
+        "automated testing",
+        "building Docker images in CI",
+        "pushing to registries",
+        "automated deployment"
+      ]
+    },
+    "alternate": {
+      "id": "B7GM6F3BP6A",
+      "title": "CI/CD Made Simple: Build a Real Pipeline",
+      "channel": "Traversy Media",
+      "durationSec": 2113,
+      "url": "https://www.youtube.com/watch?v=B7GM6F3BP6A",
+      "embed": "https://www.youtube-nocookie.com/embed/B7GM6F3BP6A",
+      "thumbnail": "https://i.ytimg.com/vi/B7GM6F3BP6A/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "35m 13s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Combining CI/CD fundamentals with containerization, TechWorld with Nana's GitHub Actions tutorial teaches learners how to construct a real automated pipeline from code push to deployed Docker image. It explains core GitHub Actions concepts clearly before demonstrating how teams wire together linting/testing, Docker image builds, and deployment steps. The video bridges earlier Git and Docker skills into modern DevOps continuous integration and continuous delivery.",
+    "roadmapDescription": "Pipelines, testing, builds, deployment.",
+    "keyTopics": [
+      "CI/CD pipeline concepts",
+      "GitHub Actions workflows",
+      "events/jobs/steps",
+      "automated testing",
+      "building Docker images in CI",
+      "pushing to registries",
+      "automated deployment"
+    ],
+    "videoScope": "Beginner to Practical",
+    "colour": "#a3e635",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

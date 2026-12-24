@@ -601,5 +601,60 @@
       "answer": 2,
       "why": "Firestore: Google's app platform for auth, Firestore, hosting, and realtime sync"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Firebase full course for beginners",
+    "primary": {
+      "id": "fgdpvwEWJ9M",
+      "title": "Firebase – Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 13491,
+      "durationLabel": "3h 44m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=fgdpvwEWJ9M",
+      "embed": "https://www.youtube-nocookie.com/embed/fgdpvwEWJ9M",
+      "thumbnail": "https://i.ytimg.com/vi/fgdpvwEWJ9M/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This comprehensive beginner-to-practical course from freeCodeCamp.org introduces Google Firebase as a Backend-as-a-Service platform for modern web and mobile apps. It walks learners through configuring Firebase projects, integrating the client SDK, and setting up user authentication workflows. Core database modules cover storing, querying, and syncing data with Cloud Firestore and realtime fundamentals. It concludes with deployment workflows using Firebase Hosting so learners can ship live apps without managing backend servers. This directly covers every planned roadmap skill across authentication, Firestore, hosting, and realtime basics.",
+      "topics": [
+        "Firebase project setup",
+        "Authentication",
+        "Cloud Firestore",
+        "Realtime Database basics",
+        "Firebase Hosting",
+        "security rules",
+        "client SDK integration"
+      ]
+    },
+    "alternate": {
+      "id": "SOoGd4Ult1o",
+      "title": "Firebase Full Course for Beginners (2024) | Build Mobile App with Flutter & Earn ₹ 5 Lakh/Yr",
+      "channel": "WsCube Tech",
+      "durationSec": 9226,
+      "url": "https://www.youtube.com/watch?v=SOoGd4Ult1o",
+      "embed": "https://www.youtube-nocookie.com/embed/SOoGd4Ult1o",
+      "thumbnail": "https://i.ytimg.com/vi/SOoGd4Ult1o/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "2h 33m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This comprehensive beginner-to-practical course from freeCodeCamp.org introduces Google Firebase as a Backend-as-a-Service platform for modern web and mobile apps. It walks learners through configuring Firebase projects, integrating the client SDK, and setting up user authentication workflows. Core database modules cover storing, querying, and syncing data with Cloud Firestore and realtime fundamentals. It concludes with deployment workflows using Firebase Hosting so learners can ship live apps without managing backend servers. This directly covers every planned roadmap skill across authentication, Firestore, hosting, and realtime basics.",
+    "roadmapDescription": "Authentication, Firestore, hosting, realtime basics.",
+    "keyTopics": [
+      "Firebase project setup",
+      "Authentication",
+      "Cloud Firestore",
+      "Realtime Database basics",
+      "Firebase Hosting",
+      "security rules",
+      "client SDK integration"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#93c5fd",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

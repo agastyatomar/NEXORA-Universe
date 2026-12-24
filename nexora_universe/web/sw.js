@@ -1,16 +1,19 @@
 /* NEXORA Universe service worker - offline-ready PWA shell + on-demand lesson cache */
-const VERSION = 'nexora-universe-v0.2.0';
+const VERSION = 'nexora-universe-v0.3.0';
 const CACHE = VERSION;
-const MEDIA_CACHE = 'nexora-universe-media-v0.2.0';
+const MEDIA_CACHE = 'nexora-universe-media-v0.3.0';
 const CORE = [
   './',
   './index.html',
   './css/style.css',
+  './js/nexora-ui.js',
   './js/app.js',
   './js/learn.js',
   './manifest.webmanifest',
   './icons/icon.svg',
-  './data/catalog.json'
+  './data/catalog.json',
+  './data/youtube.json',
+  './NEXORA-120-concepts-video-list.txt'
 ];
 
 self.addEventListener('install', (e) => {

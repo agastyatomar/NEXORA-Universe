@@ -605,5 +605,56 @@
       "answer": 1,
       "why": "Reproducing: A systematic method for finding and fixing the real cause of bugs"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "debugging techniques programmer tutorial",
+    "primary": {
+      "id": "7qZBwhSlfOo",
+      "title": "How to Use a Debugger - Debugger Tutorial",
+      "channel": "Tech With Tim",
+      "durationSec": 0,
+      "durationLabel": "10m 27s",
+      "scope": "Complete Tutorial",
+      "url": "https://www.youtube.com/watch?v=7qZBwhSlfOo",
+      "embed": "https://www.youtube-nocookie.com/embed/7qZBwhSlfOo",
+      "thumbnail": "https://i.ytimg.com/vi/7qZBwhSlfOo/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Tech With Tim's debugger tutorial teaches developers how to move beyond guesswork and scattered print statements to systematic root-cause analysis. It introduces core debugger features including setting breakpoints, pausing execution, stepping over/into functions, and inspecting runtime variable state. By demonstrating how code actually executes line by line, learners gain a repeatable workflow for testing hypotheses against real program behavior. Those skills transfer across VS Code, PyCharm, browser DevTools, and virtually every modern IDE. It directly reinforces the tracing and debugging-tools portion of Concept 104.",
+      "topics": [
+        "Debugger fundamentals",
+        "breakpoints",
+        "stepping through code",
+        "inspecting variables and call stacks",
+        "replacing print-statement debugging"
+      ]
+    },
+    "alternate": {
+      "id": "k5goUFU_Kgc",
+      "title": "Level Up Your Debugging Skills | Frontend Tips & Tricks",
+      "channel": "Coder's Gyan",
+      "durationSec": 1760,
+      "url": "https://www.youtube.com/watch?v=k5goUFU_Kgc",
+      "embed": "https://www.youtube-nocookie.com/embed/k5goUFU_Kgc",
+      "thumbnail": "https://i.ytimg.com/vi/k5goUFU_Kgc/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "29m 20s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Tech With Tim's debugger tutorial teaches developers how to move beyond guesswork and scattered print statements to systematic root-cause analysis. It introduces core debugger features including setting breakpoints, pausing execution, stepping over/into functions, and inspecting runtime variable state. By demonstrating how code actually executes line by line, learners gain a repeatable workflow for testing hypotheses against real program behavior. Those skills transfer across VS Code, PyCharm, browser DevTools, and virtually every modern IDE. It directly reinforces the tracing and debugging-tools portion of Concept 104.",
+    "roadmapDescription": "Reading errors, tracing, hypotheses, debugging tools.",
+    "keyTopics": [
+      "Debugger fundamentals",
+      "breakpoints",
+      "stepping through code",
+      "inspecting variables and call stacks",
+      "replacing print-statement debugging"
+    ],
+    "videoScope": "Complete Tutorial",
+    "colour": "#f59e0b",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

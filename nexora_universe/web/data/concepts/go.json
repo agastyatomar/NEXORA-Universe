@@ -1232,5 +1232,70 @@
       "answer": 2,
       "why": "channels: Simple, fast, statically typed language built for concurrency and services"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Golang full course for beginners",
+    "primary": {
+      "id": "yyUHQIec83I",
+      "title": "Golang Tutorial for Beginners | Full Go Course",
+      "channel": "TechWorld with Nana",
+      "durationSec": 12299,
+      "durationLabel": "3h 24m",
+      "scope": "Zero to Advanced Beginner Course",
+      "url": "https://www.youtube.com/watch?v=yyUHQIec83I",
+      "embed": "https://www.youtube-nocookie.com/embed/yyUHQIec83I",
+      "thumbnail": "https://i.ytimg.com/vi/yyUHQIec83I/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "TechWorld with Nana's widely praised Go full course introduces why Go was created and how it differs from other backend languages before walking through its syntax and tooling step by step. Using an evolving booking application as a running example, it teaches variables, data types, slices, loops, conditionals, functions, package organization, maps, and structs. As the application scales up, learners apply Go's lightweight concurrency model using goroutines to handle background tasks cleanly. Its engineering clarity and practical pacing make it an ideal entry point for backend Go services and cloud-native tooling.",
+      "topics": [
+        "Go overview",
+        "syntax and variables",
+        "data types",
+        "user input",
+        "arrays and slices",
+        "loops",
+        "conditionals",
+        "functions",
+        "packages",
+        "maps",
+        "structs",
+        "goroutines and concurrency basics"
+      ]
+    },
+    "alternate": {
+      "id": "85xEdlKojL4",
+      "title": "Go (Golang) Crash Course: The Complete Language Tour",
+      "channel": "Coding with Patrik",
+      "durationSec": 1195,
+      "url": "https://www.youtube.com/watch?v=85xEdlKojL4",
+      "embed": "https://www.youtube-nocookie.com/embed/85xEdlKojL4",
+      "thumbnail": "https://i.ytimg.com/vi/85xEdlKojL4/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "19m 55s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "TechWorld with Nana's widely praised Go full course introduces why Go was created and how it differs from other backend languages before walking through its syntax and tooling step by step. Using an evolving booking application as a running example, it teaches variables, data types, slices, loops, conditionals, functions, package organization, maps, and structs. As the application scales up, learners apply Go's lightweight concurrency model using goroutines to handle background tasks cleanly. Its engineering clarity and practical pacing make it an ideal entry point for backend Go services and cloud-native tooling.",
+    "roadmapDescription": "Syntax, goroutines, channels, HTTP, tooling.",
+    "keyTopics": [
+      "Go overview",
+      "syntax and variables",
+      "data types",
+      "user input",
+      "arrays and slices",
+      "loops",
+      "conditionals",
+      "functions",
+      "packages",
+      "maps",
+      "structs",
+      "goroutines and concurrency basics"
+    ],
+    "videoScope": "Zero to Advanced Beginner Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

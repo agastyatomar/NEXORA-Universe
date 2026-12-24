@@ -2018,5 +2018,70 @@
       "answer": 2,
       "why": "OOP: C plus objects, RAII, and the STL for high-performance software"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "C++ full course for beginners",
+    "primary": {
+      "id": "vLnPwxZdW4Y",
+      "title": "C++ Tutorial for Beginners - Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "1h 16m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=vLnPwxZdW4Y",
+      "embed": "https://www.youtube-nocookie.com/embed/vLnPwxZdW4Y",
+      "thumbnail": "https://i.ytimg.com/vi/vLnPwxZdW4Y/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Mike Dane's C++ full course on freeCodeCamp.org delivers a thorough introduction to C++ fundamentals and object-oriented design. Learners progress smoothly from basic syntax, variables, user input, arrays, and functions into branching logic, loops, and nested data structures. The course then demystifies pointers alongside C++'s object-oriented toolkit, covering classes, objects, constructors, getters, setters, and inheritance. This gives students a strong launchpad before tackling advanced STL containers, manual memory optimization, and competitive programming.",
+      "topics": [
+        "C++ setup",
+        "data types",
+        "strings and math",
+        "arrays",
+        "functions",
+        "control flow",
+        "loops",
+        "pointers",
+        "classes and objects",
+        "constructors",
+        "getters and setters",
+        "inheritance"
+      ]
+    },
+    "alternate": {
+      "id": "mlIUKyZIUUU",
+      "title": "OOPs Tutorial in One Shot | Object Oriented Programming | in C++ Language | for Placement Interviews",
+      "channel": "Apna College",
+      "durationSec": 7463,
+      "url": "https://www.youtube.com/watch?v=mlIUKyZIUUU",
+      "embed": "https://www.youtube-nocookie.com/embed/mlIUKyZIUUU",
+      "thumbnail": "https://i.ytimg.com/vi/mlIUKyZIUUU/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "2h 04m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Mike Dane's C++ full course on freeCodeCamp.org delivers a thorough introduction to C++ fundamentals and object-oriented design. Learners progress smoothly from basic syntax, variables, user input, arrays, and functions into branching logic, loops, and nested data structures. The course then demystifies pointers alongside C++'s object-oriented toolkit, covering classes, objects, constructors, getters, setters, and inheritance. This gives students a strong launchpad before tackling advanced STL containers, manual memory optimization, and competitive programming.",
+    "roadmapDescription": "OOP, STL, memory, patterns, performance.",
+    "keyTopics": [
+      "C++ setup",
+      "data types",
+      "strings and math",
+      "arrays",
+      "functions",
+      "control flow",
+      "loops",
+      "pointers",
+      "classes and objects",
+      "constructors",
+      "getters and setters",
+      "inheritance"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

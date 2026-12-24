@@ -443,5 +443,66 @@
       "answer": 0,
       "why": "Rate limits: Secure API calls with keys, tokens, scopes, and rotation"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "API authentication OAuth2 JWT tutorial",
+    "primary": {
+      "id": "WSsOXo07LeE",
+      "title": "OAuth 2.0 Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "41m 52s",
+      "scope": "Beginner to Implementation",
+      "url": "https://www.youtube.com/watch?v=WSsOXo07LeE",
+      "embed": "https://www.youtube-nocookie.com/embed/WSsOXo07LeE",
+      "thumbnail": "https://i.ytimg.com/vi/WSsOXo07LeE/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by CodingCleverly and published on freeCodeCamp, this hands-on OAuth 2.0 course takes learners from conceptual intuition to running a full three-server OAuth system locally. Early segments explain the four OAuth roles and why PKCE (Proof Key for Code Exchange) is essential for modern API security. The practical build constructs an Authorization Server (0:07:44), a protected Resource Server API (0:30:23), and a Client App using Authorization Code + PKCE (0:42:03), even walking through debugging real JWKS and Axios 400 errors. It delivers production-relevant API auth mastery well beyond slide-deck diagrams.",
+      "topics": [
+        "OAuth 2.0 valet-key analogy",
+        "four OAuth roles (Resource Owner",
+        "Client",
+        "Auth Server",
+        "Resource Server)",
+        "PKCE",
+        "building Authorization Server",
+        "building Resource Server API",
+        "Authorization Code + PKCE client",
+        "JWKS debugging"
+      ]
+    },
+    "alternate": {
+      "id": "V8utm_77TEs",
+      "title": "Authentication Explained: Sessions, JWT & OAuth",
+      "channel": "Anton Putra",
+      "durationSec": 1833,
+      "url": "https://www.youtube.com/watch?v=V8utm_77TEs",
+      "embed": "https://www.youtube-nocookie.com/embed/V8utm_77TEs",
+      "thumbnail": "https://i.ytimg.com/vi/V8utm_77TEs/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "30m 33s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by CodingCleverly and published on freeCodeCamp, this hands-on OAuth 2.0 course takes learners from conceptual intuition to running a full three-server OAuth system locally. Early segments explain the four OAuth roles and why PKCE (Proof Key for Code Exchange) is essential for modern API security. The practical build constructs an Authorization Server (0:07:44), a protected Resource Server API (0:30:23), and a Client App using Authorization Code + PKCE (0:42:03), even walking through debugging real JWKS and Axios 400 errors. It delivers production-relevant API auth mastery well beyond slide-deck diagrams.",
+    "roadmapDescription": "API keys, OAuth, JWT flows.",
+    "keyTopics": [
+      "OAuth 2.0 valet-key analogy",
+      "four OAuth roles (Resource Owner",
+      "Client",
+      "Auth Server",
+      "Resource Server)",
+      "PKCE",
+      "building Authorization Server",
+      "building Resource Server API",
+      "Authorization Code + PKCE client",
+      "JWKS debugging"
+    ],
+    "videoScope": "Beginner to Implementation",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

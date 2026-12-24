@@ -1237,5 +1237,68 @@
       "answer": 1,
       "why": "sessions: Server-side scripting language that powers a large share of the web"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "PHP full course for beginners",
+    "primary": {
+      "id": "BUCiSSyIGGU",
+      "title": "PHP For Beginners | 3+ Hour Crash Course",
+      "channel": "Traversy Media",
+      "durationSec": 0,
+      "durationLabel": "3h+",
+      "scope": "Complete Crash Course",
+      "url": "https://www.youtube.com/watch?v=BUCiSSyIGGU",
+      "embed": "https://www.youtube-nocookie.com/embed/BUCiSSyIGGU",
+      "thumbnail": "https://i.ytimg.com/vi/BUCiSSyIGGU/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Brad Traversy's 3+ hour PHP crash course takes beginners from installing a local PHP stack (XAMPP) and configuring VS Code to building a working PHP and MySQL project. It systematically covers core syntax, data types, functions, control structures, arrays, and handling server-side web concepts like form processing and state. Completing the small database-backed project ties together server rendering and backend persistence in a tangible way. It serves as an efficient, practical primer before progressing into PHP OOP and Laravel.",
+      "topics": [
+        "PHP environment setup (XAMPP)",
+        "VS Code tooling",
+        "output constructs",
+        "data types",
+        "variables",
+        "arrays",
+        "functions",
+        "forms",
+        "superglobals",
+        "sessions",
+        "PHP/MySQL mini-project"
+      ]
+    },
+    "alternate": {
+      "id": "V821daR3UcM",
+      "title": "PHP Tutorial For Beginners | FREE PHP Full Course 🔥",
+      "channel": "DataFlair",
+      "durationSec": 16641,
+      "url": "https://www.youtube.com/watch?v=V821daR3UcM",
+      "embed": "https://www.youtube-nocookie.com/embed/V821daR3UcM",
+      "thumbnail": "https://i.ytimg.com/vi/V821daR3UcM/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 37m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Brad Traversy's 3+ hour PHP crash course takes beginners from installing a local PHP stack (XAMPP) and configuring VS Code to building a working PHP and MySQL project. It systematically covers core syntax, data types, functions, control structures, arrays, and handling server-side web concepts like form processing and state. Completing the small database-backed project ties together server rendering and backend persistence in a tangible way. It serves as an efficient, practical primer before progressing into PHP OOP and Laravel.",
+    "roadmapDescription": "Syntax, forms, sessions, OOP, Laravel basics.",
+    "keyTopics": [
+      "PHP environment setup (XAMPP)",
+      "VS Code tooling",
+      "output constructs",
+      "data types",
+      "variables",
+      "arrays",
+      "functions",
+      "forms",
+      "superglobals",
+      "sessions",
+      "PHP/MySQL mini-project"
+    ],
+    "videoScope": "Complete Crash Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

@@ -755,5 +755,62 @@
       "answer": 0,
       "why": "lighthouse mindset: Make pages load fast and feel instant on real devices"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "website performance Core Web Vitals optimization tutorial",
+    "primary": {
+      "id": "xsVTqzratPs",
+      "title": "Complete SEO Course for Beginners: Learn to Rank #1 in Google",
+      "channel": "Ahrefs",
+      "durationSec": 0,
+      "durationLabel": "28m 16s",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=xsVTqzratPs",
+      "embed": "https://www.youtube-nocookie.com/embed/xsVTqzratPs",
+      "thumbnail": "https://i.ytimg.com/vi/xsVTqzratPs/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Ahrefs' complete SEO training course provides a structured foundation in how search engines discover, crawl, index, and rank websites. Starting from zero prior knowledge, it explains search intent and keyword research before advancing into on-page optimization tactics such as metadata, clean headings, and internal linking. Learners also explore off-page authority building and foundational technical SEO checks that affect crawlability and organic visibility. While oriented primarily toward search optimization rather than deep browser rendering profiling, it serves as a strong, widely trusted baseline for the SEO half of Concept 08.",
+      "topics": [
+        "search engine optimization fundamentals",
+        "how search engines work",
+        "keyword research",
+        "on-page SEO",
+        "meta tags",
+        "content structure",
+        "link building",
+        "technical SEO foundations"
+      ]
+    },
+    "alternate": {
+      "id": "_ZCpE0AaXjM",
+      "title": "Master Core Web Vitals in One Hour: The Ultimate Website Optimization Guide",
+      "channel": "DebugBear",
+      "durationSec": 2865,
+      "url": "https://www.youtube.com/watch?v=_ZCpE0AaXjM",
+      "embed": "https://www.youtube-nocookie.com/embed/_ZCpE0AaXjM",
+      "thumbnail": "https://i.ytimg.com/vi/_ZCpE0AaXjM/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "47m 45s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Ahrefs' complete SEO training course provides a structured foundation in how search engines discover, crawl, index, and rank websites. Starting from zero prior knowledge, it explains search intent and keyword research before advancing into on-page optimization tactics such as metadata, clean headings, and internal linking. Learners also explore off-page authority building and foundational technical SEO checks that affect crawlability and organic visibility. While oriented primarily toward search optimization rather than deep browser rendering profiling, it serves as a strong, widely trusted baseline for the SEO half of Concept 08.",
+    "roadmapDescription": "Meta tags, Core Web Vitals, lazy loading, caching, Lighthouse.",
+    "keyTopics": [
+      "search engine optimization fundamentals",
+      "how search engines work",
+      "keyword research",
+      "on-page SEO",
+      "meta tags",
+      "content structure",
+      "link building",
+      "technical SEO foundations"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#7c6cff",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

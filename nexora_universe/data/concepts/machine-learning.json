@@ -1238,5 +1238,64 @@
       "answer": 1,
       "why": "Metrics: Train models to find patterns and make predictions from data"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Machine Learning full course for beginners",
+    "primary": {
+      "id": "hDKCxebp88A",
+      "title": "Machine Learning with Python and Scikit-Learn – Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "16h 45m+",
+      "scope": "Zero to Advanced",
+      "url": "https://www.youtube.com/watch?v=hDKCxebp88A",
+      "embed": "https://www.youtube-nocookie.com/embed/hDKCxebp88A",
+      "thumbnail": "https://i.ytimg.com/vi/hDKCxebp88A/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This extensive hands-on course (chapters spanning beyond 16 hours 45 minutes) guides learners through the full machine learning lifecycle in Python using Scikit-Learn. It begins with foundational supervised algorithms and moves into practical project methodology, feature preprocessing, and evaluation metrics. Intermediate and advanced modules cover gradient boosting with XGBoost and unsupervised learning techniques. The course wraps up by building a machine learning project from scratch and deploying it to the web with Flask. It matches the roadmap's 35 planned levels with deep, project-driven coverage of training and evaluation.",
+      "topics": [
+        "Linear regression",
+        "logistic regression",
+        "decision trees",
+        "random forests",
+        "XGBoost gradient boosting",
+        "unsupervised learning with Scikit-Learn",
+        "feature engineering",
+        "model evaluation",
+        "Flask deployment"
+      ]
+    },
+    "alternate": {
+      "id": "ie4oGI85SAE",
+      "title": "Machine Learning Full Course with Scikit‑Learn | Math + Python + AI | Sagar Chouksey",
+      "channel": "Coding With Sagar",
+      "durationSec": 15249,
+      "url": "https://www.youtube.com/watch?v=ie4oGI85SAE",
+      "embed": "https://www.youtube-nocookie.com/embed/ie4oGI85SAE",
+      "thumbnail": "https://i.ytimg.com/vi/ie4oGI85SAE/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 14m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This extensive hands-on course (chapters spanning beyond 16 hours 45 minutes) guides learners through the full machine learning lifecycle in Python using Scikit-Learn. It begins with foundational supervised algorithms and moves into practical project methodology, feature preprocessing, and evaluation metrics. Intermediate and advanced modules cover gradient boosting with XGBoost and unsupervised learning techniques. The course wraps up by building a machine learning project from scratch and deploying it to the web with Flask. It matches the roadmap's 35 planned levels with deep, project-driven coverage of training and evaluation.",
+    "roadmapDescription": "Supervised learning, unsupervised learning, features, training, evaluation.",
+    "keyTopics": [
+      "Linear regression",
+      "logistic regression",
+      "decision trees",
+      "random forests",
+      "XGBoost gradient boosting",
+      "unsupervised learning with Scikit-Learn",
+      "feature engineering",
+      "model evaluation",
+      "Flask deployment"
+    ],
+    "videoScope": "Zero to Advanced",
+    "colour": "#c084fc",
+    "phase": "Phase 5 — Specializations"
+  }
 }

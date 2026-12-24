@@ -1709,5 +1709,68 @@
       "answer": 3,
       "why": "SELECT: The language for asking questions of relational databases"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "SQL full course tutorial for beginners",
+    "primary": {
+      "id": "SSKVgrwhzus",
+      "title": "SQL Full Course for Beginners (30 Hours) – From Zero to Hero",
+      "channel": "Data with Baraa",
+      "durationSec": 0,
+      "durationLabel": "30h",
+      "scope": "Zero to Hero",
+      "url": "https://www.youtube.com/watch?v=SSKVgrwhzus",
+      "embed": "https://www.youtube-nocookie.com/embed/SSKVgrwhzus",
+      "thumbnail": "https://i.ytimg.com/vi/SSKVgrwhzus/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Data with Baraa's 30-hour SQL Ultimate Course is one of the most exhaustive free SQL courses on YouTube, spanning Beginner, Intermediate, and Advanced levels for data analysis and data engineering. It opens with database fundamentals, environment setup, SELECT querying, DDL, and DML commands. The intermediate section builds fluency in filtering data, basic and advanced JOIN patterns, and set operations before advancing into subqueries, indexing, and production-style analytical queries. With visual explanations and structured progression, it fully matches the roadmap's massive 50-level SQL centerpiece.",
+      "topics": [
+        "Introduction to SQL",
+        "environment setup",
+        "SELECT queries",
+        "DDL and DML commands",
+        "filtering data",
+        "basic and advanced SQL JOINs",
+        "set operators",
+        "subqueries",
+        "aggregations",
+        "indexes",
+        "analytics"
+      ]
+    },
+    "alternate": {
+      "id": "yE6tIle64tU",
+      "title": "SQL Full Course in Hindi (2027) | Complete MySQL Tutorial for Beginners in 1 Video + Free Notes",
+      "channel": "CodeWithHarry",
+      "durationSec": 14274,
+      "url": "https://www.youtube.com/watch?v=yE6tIle64tU",
+      "embed": "https://www.youtube-nocookie.com/embed/yE6tIle64tU",
+      "thumbnail": "https://i.ytimg.com/vi/yE6tIle64tU/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "3h 57m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Data with Baraa's 30-hour SQL Ultimate Course is one of the most exhaustive free SQL courses on YouTube, spanning Beginner, Intermediate, and Advanced levels for data analysis and data engineering. It opens with database fundamentals, environment setup, SELECT querying, DDL, and DML commands. The intermediate section builds fluency in filtering data, basic and advanced JOIN patterns, and set operations before advancing into subqueries, indexing, and production-style analytical queries. With visual explanations and structured progression, it fully matches the roadmap's massive 50-level SQL centerpiece.",
+    "roadmapDescription": "SELECT, WHERE, JOIN, GROUP BY, indexes, subqueries.",
+    "keyTopics": [
+      "Introduction to SQL",
+      "environment setup",
+      "SELECT queries",
+      "DDL and DML commands",
+      "filtering data",
+      "basic and advanced SQL JOINs",
+      "set operators",
+      "subqueries",
+      "aggregations",
+      "indexes",
+      "analytics"
+    ],
+    "videoScope": "Zero to Hero",
+    "colour": "#60a5fa",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

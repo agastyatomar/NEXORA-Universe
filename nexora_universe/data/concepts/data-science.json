@@ -753,5 +753,62 @@
       "answer": 2,
       "why": "Statistics: Turn raw data into clean analysis, charts, and decisions"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Data Science full course for beginners",
+    "primary": {
+      "id": "r-uOLxNrNk8",
+      "title": "Data Analysis with Python - Full Course for Beginners (Numpy, Pandas, Matplotlib, Seaborn)",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "5h 52m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=r-uOLxNrNk8",
+      "embed": "https://www.youtube-nocookie.com/embed/r-uOLxNrNk8",
+      "thumbnail": "https://i.ytimg.com/vi/r-uOLxNrNk8/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This full-length Python data course walks learners through the end-to-end data analysis and science workflow using industry-standard libraries. It starts by distinguishing data analysis from data science and outlining the typical project lifecycle. Practical modules teach loading real-world datasets, cleaning messy values, and manipulating tabular data with NumPy and Pandas. The course then transitions into exploratory visualization using Matplotlib and Seaborn to communicate insights clearly. It aligns tightly with the roadmap's emphasis on data cleaning, analysis, visualization, and storytelling.",
+      "topics": [
+        "Data analysis project lifecycle",
+        "Data Analysis vs Data Science",
+        "NumPy",
+        "Pandas",
+        "reading external data sources",
+        "data cleaning",
+        "Matplotlib",
+        "Seaborn visualization"
+      ]
+    },
+    "alternate": {
+      "id": "xPh5ihBWang",
+      "title": "Data Science & AI Full Course - Learn Data Science in 12 Hour | Data Science For Beginners | Edureka",
+      "channel": "edureka!",
+      "durationSec": 42656,
+      "url": "https://www.youtube.com/watch?v=xPh5ihBWang",
+      "embed": "https://www.youtube-nocookie.com/embed/xPh5ihBWang",
+      "thumbnail": "https://i.ytimg.com/vi/xPh5ihBWang/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "11h 50m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This full-length Python data course walks learners through the end-to-end data analysis and science workflow using industry-standard libraries. It starts by distinguishing data analysis from data science and outlining the typical project lifecycle. Practical modules teach loading real-world datasets, cleaning messy values, and manipulating tabular data with NumPy and Pandas. The course then transitions into exploratory visualization using Matplotlib and Seaborn to communicate insights clearly. It aligns tightly with the roadmap's emphasis on data cleaning, analysis, visualization, and storytelling.",
+    "roadmapDescription": "Data cleaning, analysis, visualization, storytelling.",
+    "keyTopics": [
+      "Data analysis project lifecycle",
+      "Data Analysis vs Data Science",
+      "NumPy",
+      "Pandas",
+      "reading external data sources",
+      "data cleaning",
+      "Matplotlib",
+      "Seaborn visualization"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#c084fc",
+    "phase": "Phase 5 — Specializations"
+  }
 }

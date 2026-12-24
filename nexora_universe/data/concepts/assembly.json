@@ -440,5 +440,58 @@
       "answer": 2,
       "why": "Registers: Human-readable instructions closest to machine code"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "assembly language full course beginners",
+    "primary": {
+      "id": "gfmRrPjnEw4",
+      "title": "Assembly Language Programming with ARM – Full Tutorial for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 8972,
+      "durationLabel": "2h 29m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=gfmRrPjnEw4",
+      "embed": "https://www.youtube-nocookie.com/embed/gfmRrPjnEw4",
+      "thumbnail": "https://i.ytimg.com/vi/gfmRrPjnEw4/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This full tutorial on freeCodeCamp.org introduces low-level assembly programming using ARMv7, an architecture powering hundreds of billions of devices. It explains how CPUs execute instructions directly and walks through registers, immediate values, and memory addressing modes. Learners practice writing arithmetic, comparison, conditional branching, and loop constructs step by step. The course also builds intuition for how registers and the stack support function calls and program flow. It cleanly fulfills the roadmap's focus on registers, instructions, and stack concepts.",
+      "topics": [
+        "ARMv7 architecture",
+        "general-purpose registers (r0-r15)",
+        "assembly instructions",
+        "memory addressing",
+        "branching and loops",
+        "stack concepts"
+      ]
+    },
+    "alternate": {
+      "id": "6S5KRJv-7RU",
+      "title": "you can learn assembly in 10 minutes (try it RIGHT NOW)",
+      "channel": "Low Level",
+      "durationSec": 588,
+      "url": "https://www.youtube.com/watch?v=6S5KRJv-7RU",
+      "embed": "https://www.youtube-nocookie.com/embed/6S5KRJv-7RU",
+      "thumbnail": "https://i.ytimg.com/vi/6S5KRJv-7RU/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "9m 48s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This full tutorial on freeCodeCamp.org introduces low-level assembly programming using ARMv7, an architecture powering hundreds of billions of devices. It explains how CPUs execute instructions directly and walks through registers, immediate values, and memory addressing modes. Learners practice writing arithmetic, comparison, conditional branching, and loop constructs step by step. The course also builds intuition for how registers and the stack support function calls and program flow. It cleanly fulfills the roadmap's focus on registers, instructions, and stack concepts.",
+    "roadmapDescription": "Registers, instructions, stack concepts.",
+    "keyTopics": [
+      "ARMv7 architecture",
+      "general-purpose registers (r0-r15)",
+      "assembly instructions",
+      "memory addressing",
+      "branching and loops",
+      "stack concepts"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#94a3b8",
+    "phase": "Phase 5 — Specializations"
+  }
 }

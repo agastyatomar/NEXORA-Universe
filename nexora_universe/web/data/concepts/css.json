@@ -2325,5 +2325,66 @@
       "answer": 2,
       "why": "grid: How pages look: selectors, layout, colors, spacing, and responsive design"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "CSS full course tutorial for beginners",
+    "primary": {
+      "id": "OXGznpKZ_sA",
+      "title": "CSS Tutorial – Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 40090,
+      "durationLabel": "11h 08m",
+      "scope": "Zero to Advanced",
+      "url": "https://www.youtube.com/watch?v=OXGznpKZ_sA",
+      "embed": "https://www.youtube-nocookie.com/embed/OXGznpKZ_sA",
+      "thumbnail": "https://i.ytimg.com/vi/OXGznpKZ_sA/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by Dave Gray for freeCodeCamp.org, this comprehensive CSS course takes learners from basic styling rules to modern layout and responsive design techniques. Early chapters clarify how selectors, the cascade, inheritance, and the box model govern visual rendering and stacking behavior. The course then builds through positioning, Flexbox, CSS Grid, and responsive media queries so students can construct adaptable page layouts with confidence. By emphasizing modern CSS practices alongside clean project exercises, it provides the depth needed for all 70 planned CSS levels in the roadmap.",
+      "topics": [
+        "selectors",
+        "cascade and specificity",
+        "box model",
+        "typography",
+        "positioning",
+        "Flexbox",
+        "CSS Grid",
+        "responsive design",
+        "CSS variables",
+        "animations"
+      ]
+    },
+    "alternate": {
+      "id": "2rDXik56cxo",
+      "title": "CSS Full Course 2026 - Beginner to Pro | WEB DEVELOPMENT | #css",
+      "channel": "Learn Coding",
+      "durationSec": 14151,
+      "url": "https://www.youtube.com/watch?v=2rDXik56cxo",
+      "embed": "https://www.youtube-nocookie.com/embed/2rDXik56cxo",
+      "thumbnail": "https://i.ytimg.com/vi/2rDXik56cxo/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "3h 55m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by Dave Gray for freeCodeCamp.org, this comprehensive CSS course takes learners from basic styling rules to modern layout and responsive design techniques. Early chapters clarify how selectors, the cascade, inheritance, and the box model govern visual rendering and stacking behavior. The course then builds through positioning, Flexbox, CSS Grid, and responsive media queries so students can construct adaptable page layouts with confidence. By emphasizing modern CSS practices alongside clean project exercises, it provides the depth needed for all 70 planned CSS levels in the roadmap.",
+    "roadmapDescription": "Selectors, box model, Flexbox, Grid, responsive design, animations, variables, modern CSS.",
+    "keyTopics": [
+      "selectors",
+      "cascade and specificity",
+      "box model",
+      "typography",
+      "positioning",
+      "Flexbox",
+      "CSS Grid",
+      "responsive design",
+      "CSS variables",
+      "animations"
+    ],
+    "videoScope": "Zero to Advanced",
+    "colour": "#7c6cff",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

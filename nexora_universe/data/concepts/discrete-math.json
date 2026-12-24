@@ -598,5 +598,61 @@
       "answer": 1,
       "why": "Proofs: Math of discrete structures: logic, sets, graphs, and counting"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "discrete mathematics full course computer science",
+    "primary": {
+      "id": "G9JxuWk7BDA",
+      "title": "Discrete Mathematics Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "7h 22m+",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=G9JxuWk7BDA",
+      "embed": "https://www.youtube-nocookie.com/embed/G9JxuWk7BDA",
+      "thumbnail": "https://i.ytimg.com/vi/G9JxuWk7BDA/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Taught by former math teacher and senior Python developer Karol Kurek on freeCodeCamp.org, this 7+ hour course connects discrete mathematics directly to programming with Python implementations. Early sections teach permutations, counting rules, inclusion-exclusion, and mathematical notation before moving into countable sets, prime number generation via the Sieve of Eratosthenes, and modular arithmetic. Later modules cover binomial coefficients, combinations, Stirling and Bell numbers, and the Chinese Remainder Theorem—all reinforced with exercises and Python code (itertools and custom algorithms). Its breadth and computational framing make it a standout resource for CS math foundations.",
+      "topics": [
+        "permutations",
+        "Heap's algorithm",
+        "rule of product and sum",
+        "inclusion-exclusion",
+        "sigma/pi notation",
+        "countable sets",
+        "prime numbers and Sieve of Eratosthenes",
+        "GCD/LCM",
+        "modular arithmetic",
+        "binomial coefficients",
+        "combinations",
+        "Stirling and Bell numbers",
+        "Chinese Remainder Theorem"
+      ]
+    },
+    "alternate": null
+  },
+  "videoTheory": {
+    "summary": "Taught by former math teacher and senior Python developer Karol Kurek on freeCodeCamp.org, this 7+ hour course connects discrete mathematics directly to programming with Python implementations. Early sections teach permutations, counting rules, inclusion-exclusion, and mathematical notation before moving into countable sets, prime number generation via the Sieve of Eratosthenes, and modular arithmetic. Later modules cover binomial coefficients, combinations, Stirling and Bell numbers, and the Chinese Remainder Theorem—all reinforced with exercises and Python code (itertools and custom algorithms). Its breadth and computational framing make it a standout resource for CS math foundations.",
+    "roadmapDescription": "Logic, sets, combinatorics.",
+    "keyTopics": [
+      "permutations",
+      "Heap's algorithm",
+      "rule of product and sum",
+      "inclusion-exclusion",
+      "sigma/pi notation",
+      "countable sets",
+      "prime numbers and Sieve of Eratosthenes",
+      "GCD/LCM",
+      "modular arithmetic",
+      "binomial coefficients",
+      "combinations",
+      "Stirling and Bell numbers",
+      "Chinese Remainder Theorem"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#34d399",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

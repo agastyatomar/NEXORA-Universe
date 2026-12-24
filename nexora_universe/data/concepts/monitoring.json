@@ -382,5 +382,58 @@
       "answer": 0,
       "why": "SLOs: Observe systems with logs, metrics, and alerts before users notice"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "monitoring and logging Prometheus Grafana full course",
+    "primary": {
+      "id": "zZcxdWJ_tRc",
+      "title": "Prometheus FULL Course: Docker/K8s, PromQL, Grafana & MORE!",
+      "channel": "Rayan Slim",
+      "durationSec": 0,
+      "durationLabel": "4h 57m",
+      "scope": "Zero to Advanced",
+      "url": "https://www.youtube.com/watch?v=zZcxdWJ_tRc",
+      "embed": "https://www.youtube-nocookie.com/embed/zZcxdWJ_tRc",
+      "thumbnail": "https://i.ytimg.com/vi/zZcxdWJ_tRc/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This full observability course teaches end-to-end infrastructure and application monitoring using Prometheus and Grafana in containerized environments. Starting from metric collection concepts, it progresses through deploying exporters and scraping metrics across Docker and Kubernetes clusters. Learners then master PromQL for filtering, aggregating, and analyzing time-series telemetry data in real time. Finally, the course connects Prometheus to Grafana to build production dashboards and configure alert thresholds. It provides strong hands-on grounding in metrics, dashboards, and alerting for Phase 4 cloud systems.",
+      "topics": [
+        "Prometheus architecture",
+        "Docker and Kubernetes monitoring",
+        "PromQL queries",
+        "Grafana dashboards",
+        "metrics scraping",
+        "alerting basics"
+      ]
+    },
+    "alternate": {
+      "id": "hePmCMmekmo",
+      "title": "Master Grafana & Prometheus Fast! Ultimate Crash Course for Real-Time Monitoring & Visualizations",
+      "channel": "Vikas Jha",
+      "durationSec": 5995,
+      "url": "https://www.youtube.com/watch?v=hePmCMmekmo",
+      "embed": "https://www.youtube-nocookie.com/embed/hePmCMmekmo",
+      "thumbnail": "https://i.ytimg.com/vi/hePmCMmekmo/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 39m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This full observability course teaches end-to-end infrastructure and application monitoring using Prometheus and Grafana in containerized environments. Starting from metric collection concepts, it progresses through deploying exporters and scraping metrics across Docker and Kubernetes clusters. Learners then master PromQL for filtering, aggregating, and analyzing time-series telemetry data in real time. Finally, the course connects Prometheus to Grafana to build production dashboards and configure alert thresholds. It provides strong hands-on grounding in metrics, dashboards, and alerting for Phase 4 cloud systems.",
+    "roadmapDescription": "Logs, metrics, alerts basics.",
+    "keyTopics": [
+      "Prometheus architecture",
+      "Docker and Kubernetes monitoring",
+      "PromQL queries",
+      "Grafana dashboards",
+      "metrics scraping",
+      "alerting basics"
+    ],
+    "videoScope": "Zero to Advanced",
+    "colour": "#a3e635",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

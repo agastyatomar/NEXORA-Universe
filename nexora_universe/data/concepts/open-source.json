@@ -444,5 +444,60 @@
       "answer": 1,
       "why": "Code review: Contribute to and collaborate on software built in the open"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "open source contribution tutorial for beginners",
+    "primary": {
+      "id": "mklEhT_RLos",
+      "title": "Contributing To Open Source – Beginner's Guide",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "33m 25s",
+      "scope": "Complete Beginner Course",
+      "url": "https://www.youtube.com/watch?v=mklEhT_RLos",
+      "embed": "https://www.youtube-nocookie.com/embed/mklEhT_RLos",
+      "thumbnail": "https://i.ytimg.com/vi/mklEhT_RLos/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Taught by James Pearce and published on freeCodeCamp.org, this practical guide teaches everything needed to contribute meaningfully to existing open-source software projects. It walks learners through discovering active repositories, reading contribution guidelines, navigating issues, and communicating with maintainers. Step-by-step instructions explain the Git collaboration workflow—forking, branching, making focused commits, submitting clean pull requests, and iterating constructively on code review feedback. It also highlights high-impact non-code contributions such as improving documentation and triage. This directly caps Phase 6 with real-world team collaboration skills.",
+      "topics": [
+        "Open source ecosystems",
+        "finding beginner-friendly repositories",
+        "issues and discussions",
+        "forking and branching",
+        "submitting pull requests",
+        "code reviews",
+        "documentation contributions"
+      ]
+    },
+    "alternate": {
+      "id": "2do4WZ0e8UU",
+      "title": "Open Source for Beginners | How to Contribute to Open Source",
+      "channel": "Saumya Singh",
+      "durationSec": 3312,
+      "url": "https://www.youtube.com/watch?v=2do4WZ0e8UU",
+      "embed": "https://www.youtube-nocookie.com/embed/2do4WZ0e8UU",
+      "thumbnail": "https://i.ytimg.com/vi/2do4WZ0e8UU/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "55m 12s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Taught by James Pearce and published on freeCodeCamp.org, this practical guide teaches everything needed to contribute meaningfully to existing open-source software projects. It walks learners through discovering active repositories, reading contribution guidelines, navigating issues, and communicating with maintainers. Step-by-step instructions explain the Git collaboration workflow—forking, branching, making focused commits, submitting clean pull requests, and iterating constructively on code review feedback. It also highlights high-impact non-code contributions such as improving documentation and triage. This directly caps Phase 6 with real-world team collaboration skills.",
+    "roadmapDescription": "Issues, pull requests, reviews, documentation.",
+    "keyTopics": [
+      "Open source ecosystems",
+      "finding beginner-friendly repositories",
+      "issues and discussions",
+      "forking and branching",
+      "submitting pull requests",
+      "code reviews",
+      "documentation contributions"
+    ],
+    "videoScope": "Complete Beginner Course",
+    "colour": "#facc15",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

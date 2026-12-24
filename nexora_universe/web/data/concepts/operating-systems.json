@@ -1237,5 +1237,62 @@
       "answer": 0,
       "why": "memory: How the OS manages processes, threads, memory, and files"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "operating systems full course beginners",
+    "primary": {
+      "id": "yK1uBHPdp30",
+      "title": "Operating Systems Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 89516,
+      "durationLabel": "24h 51m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=yK1uBHPdp30",
+      "embed": "https://www.youtube-nocookie.com/embed/yK1uBHPdp30",
+      "thumbnail": "https://i.ytimg.com/vi/yK1uBHPdp30/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Published in August 2024 on freeCodeCamp.org, this modern Operating Systems course provides an end-to-end overview of how operating systems bridge hardware and application software. Learners explore core abstractions including processes, threads, context switching, and how CPU schedulers allocate compute time across competing tasks. It also explains memory management, resource allocation, and how file systems organize persistent storage reliably. For Phase 2 CS learners, this course connects theoretical hardware concepts directly to everyday runtime behavior in software development.",
+      "topics": [
+        "OS fundamentals",
+        "kernel architecture",
+        "processes and threads",
+        "CPU scheduling",
+        "synchronization",
+        "memory management",
+        "virtual memory",
+        "file systems"
+      ]
+    },
+    "alternate": {
+      "id": "mXw9ruZaxzQ",
+      "title": "Operating System Full Course | Operating System Tutorials for Beginners",
+      "channel": "Academic Lesson",
+      "durationSec": 12903,
+      "url": "https://www.youtube.com/watch?v=mXw9ruZaxzQ",
+      "embed": "https://www.youtube-nocookie.com/embed/mXw9ruZaxzQ",
+      "thumbnail": "https://i.ytimg.com/vi/mXw9ruZaxzQ/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "3h 35m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Published in August 2024 on freeCodeCamp.org, this modern Operating Systems course provides an end-to-end overview of how operating systems bridge hardware and application software. Learners explore core abstractions including processes, threads, context switching, and how CPU schedulers allocate compute time across competing tasks. It also explains memory management, resource allocation, and how file systems organize persistent storage reliably. For Phase 2 CS learners, this course connects theoretical hardware concepts directly to everyday runtime behavior in software development.",
+    "roadmapDescription": "Processes, threads, memory, scheduling, file systems.",
+    "keyTopics": [
+      "OS fundamentals",
+      "kernel architecture",
+      "processes and threads",
+      "CPU scheduling",
+      "synchronization",
+      "memory management",
+      "virtual memory",
+      "file systems"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#f472b6",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

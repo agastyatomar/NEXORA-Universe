@@ -443,5 +443,53 @@
       "answer": 0,
       "why": "Logic gates: True/false logic that drives every condition, search filter, and circuit"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "boolean logic and gates tutorial computer science",
+    "primary": {
+      "id": "JQBRzsPhw2w",
+      "title": "Logic Gates, Truth Tables, Boolean Algebra AND, OR, NOT, NAND & NOR",
+      "channel": "The Organic Chemistry Tutor",
+      "durationSec": 0,
+      "durationLabel": "10m 07s",
+      "scope": "Complete Course / Logic Design Intro",
+      "url": "https://www.youtube.com/watch?v=JQBRzsPhw2w",
+      "embed": "https://www.youtube-nocookie.com/embed/JQBRzsPhw2w",
+      "thumbnail": "https://i.ytimg.com/vi/JQBRzsPhw2w/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Designed for introductory college logic design students, this tutorial covers the building blocks of digital computation from first principles. It introduces fundamental logic gates—AND, OR, NOT, NAND, and NOR—pairing each gate symbol with its corresponding truth table and algebraic representation. Learners then practice constructing combined truth tables and simplifying Boolean expressions algebraically. That rigor directly reinforces both conditional logic in programming languages and hardware circuits in computer architecture.",
+      "topics": [
+        "AND",
+        "OR",
+        "NOT",
+        "NAND",
+        "and NOR logic gates",
+        "truth tables",
+        "Boolean algebra expressions",
+        "expression simplification",
+        "digital logic design foundations"
+      ]
+    },
+    "alternate": null
+  },
+  "videoTheory": {
+    "summary": "Designed for introductory college logic design students, this tutorial covers the building blocks of digital computation from first principles. It introduces fundamental logic gates—AND, OR, NOT, NAND, and NOR—pairing each gate symbol with its corresponding truth table and algebraic representation. Learners then practice constructing combined truth tables and simplifying Boolean expressions algebraically. That rigor directly reinforces both conditional logic in programming languages and hardware circuits in computer architecture.",
+    "roadmapDescription": "AND, OR, NOT, truth tables, logic gates.",
+    "keyTopics": [
+      "AND",
+      "OR",
+      "NOT",
+      "NAND",
+      "and NOR logic gates",
+      "truth tables",
+      "Boolean algebra expressions",
+      "expression simplification",
+      "digital logic design foundations"
+    ],
+    "videoScope": "Complete Course / Logic Design Intro",
+    "colour": "#34d399",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

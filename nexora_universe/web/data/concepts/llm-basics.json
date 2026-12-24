@@ -604,5 +604,62 @@
       "answer": 1,
       "why": "Prompt design: How large language models use tokens, prompts, and retrieval safely"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "prompt engineering and LLM fundamentals full course",
+    "primary": {
+      "id": "2BpCk4d2Cc0",
+      "title": "Prompt Engineering Full Course",
+      "channel": "Tech With Tim",
+      "durationSec": 0,
+      "durationLabel": "41m 36s",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=2BpCk4d2Cc0",
+      "embed": "https://www.youtube-nocookie.com/embed/2BpCk4d2Cc0",
+      "thumbnail": "https://i.ytimg.com/vi/2BpCk4d2Cc0/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This structured full course by Tech With Tim teaches systematic prompt engineering rooted in how large language models process and generate tokens. It begins by demystifying LLM behavior and contrasting vague commands with high-signal steering. Learners then progress through practical prompting patterns including few-shot examples, chain-of-thought reasoning, and enforcing structured outputs. Final modules address negative constraints, failure modes, and iterative evaluation loops for reliable results. It provides a practical, developer-focused foundation for building LLM-powered workflows and RAG-adjacent prompts.",
+      "topics": [
+        "How LLMs work",
+        "steering vs commanding",
+        "specificity and context setting",
+        "few-shot prompting",
+        "chain-of-thought reasoning",
+        "structured outputs",
+        "constraints and negative prompting",
+        "iterative refinement"
+      ]
+    },
+    "alternate": {
+      "id": "YhRfgYH_AoU",
+      "title": "Prompt Engineering Full Course | From Beginner to Pro",
+      "channel": "The iScale",
+      "durationSec": 3556,
+      "url": "https://www.youtube.com/watch?v=YhRfgYH_AoU",
+      "embed": "https://www.youtube-nocookie.com/embed/YhRfgYH_AoU",
+      "thumbnail": "https://i.ytimg.com/vi/YhRfgYH_AoU/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "59m 16s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This structured full course by Tech With Tim teaches systematic prompt engineering rooted in how large language models process and generate tokens. It begins by demystifying LLM behavior and contrasting vague commands with high-signal steering. Learners then progress through practical prompting patterns including few-shot examples, chain-of-thought reasoning, and enforcing structured outputs. Final modules address negative constraints, failure modes, and iterative evaluation loops for reliable results. It provides a practical, developer-focused foundation for building LLM-powered workflows and RAG-adjacent prompts.",
+    "roadmapDescription": "Prompts, tokens, evaluations, safety, RAG concepts.",
+    "keyTopics": [
+      "How LLMs work",
+      "steering vs commanding",
+      "specificity and context setting",
+      "few-shot prompting",
+      "chain-of-thought reasoning",
+      "structured outputs",
+      "constraints and negative prompting",
+      "iterative refinement"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#c084fc",
+    "phase": "Phase 5 — Specializations"
+  }
 }

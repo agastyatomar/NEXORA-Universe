@@ -751,5 +751,66 @@
       "answer": 0,
       "why": "regions: Rent compute, storage, and networking on demand instead of owning servers"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "cloud computing full course for beginners",
+    "primary": {
+      "id": "6b7m-gpwgsQ",
+      "title": "Cloud Computing Full Course In 9 Hours 2026 | Cloud Computing Tutorial For Beginners | Edureka",
+      "channel": "Edureka",
+      "durationSec": 0,
+      "durationLabel": "9h",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=6b7m-gpwgsQ",
+      "embed": "https://www.youtube-nocookie.com/embed/6b7m-gpwgsQ",
+      "thumbnail": "https://i.ytimg.com/vi/6b7m-gpwgsQ/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Edureka's 9-hour Cloud Computing full course (2026 edition) provides a comprehensive conceptual and practical overview of modern cloud infrastructure for beginners. It walks through core service models (IaaS, PaaS, SaaS), public/private/hybrid deployment patterns, storage fundamentals, scaling strategies, and global cloud architecture. By covering cloud principles broadly before specializing in a single vendor, it establishes the exact vendor-neutral foundation targeted in the roadmap's Cloud Fundamentals module.",
+      "topics": [
+        "Cloud computing fundamentals",
+        "service models (IaaS",
+        "PaaS",
+        "SaaS)",
+        "deployment models",
+        "virtualization",
+        "cloud storage",
+        "scaling",
+        "regions and availability",
+        "major cloud platform overviews"
+      ]
+    },
+    "alternate": {
+      "id": "P1iJbMEetA8",
+      "title": "Cloud Computing Roadmap 2026 | How to become Cloud Engineer | Zero to 35 LPA",
+      "channel": "Backseat Engineer",
+      "durationSec": 782,
+      "url": "https://www.youtube.com/watch?v=P1iJbMEetA8",
+      "embed": "https://www.youtube-nocookie.com/embed/P1iJbMEetA8",
+      "thumbnail": "https://i.ytimg.com/vi/P1iJbMEetA8/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "13m 02s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Edureka's 9-hour Cloud Computing full course (2026 edition) provides a comprehensive conceptual and practical overview of modern cloud infrastructure for beginners. It walks through core service models (IaaS, PaaS, SaaS), public/private/hybrid deployment patterns, storage fundamentals, scaling strategies, and global cloud architecture. By covering cloud principles broadly before specializing in a single vendor, it establishes the exact vendor-neutral foundation targeted in the roadmap's Cloud Fundamentals module.",
+    "roadmapDescription": "IaaS, PaaS, SaaS, regions, scaling, storage.",
+    "keyTopics": [
+      "Cloud computing fundamentals",
+      "service models (IaaS",
+      "PaaS",
+      "SaaS)",
+      "deployment models",
+      "virtualization",
+      "cloud storage",
+      "scaling",
+      "regions and availability",
+      "major cloud platform overviews"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#93c5fd",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

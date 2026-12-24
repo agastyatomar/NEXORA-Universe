@@ -1075,5 +1075,64 @@
       "answer": 1,
       "why": "Extension functions: Modern, null-safe language for Android, backend, and multiplatform"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Kotlin full course tutorial for beginners",
+    "primary": {
+      "id": "dzUc9vrsldM",
+      "title": "Full 2025 Kotlin Crash Course For Beginners",
+      "channel": "Philipp Lackner",
+      "durationSec": 0,
+      "durationLabel": "2h 38m",
+      "scope": "Beginner to Intermediate",
+      "url": "https://www.youtube.com/watch?v=dzUc9vrsldM",
+      "embed": "https://www.youtube-nocookie.com/embed/dzUc9vrsldM",
+      "thumbnail": "https://i.ytimg.com/vi/dzUc9vrsldM/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Philipp Lackner's modern 2025 Kotlin crash course teaches the language cleanly inside IntelliJ IDEA with real software development practices in mind. Starting from creating a project and writing Hello World, it progresses through immutable vs mutable declarations (val and var), operators, console input, and Kotlin's signature null safety and null-safe operators. It continues into control flow with if conditions, when expressions, and exception handling, preparing learners for idiomatic Kotlin development. The tutorial serves as a strong foundation for both Android and backend Kotlin work within the roadmap's 30-level target.",
+      "topics": [
+        "IntelliJ installation",
+        "val vs var",
+        "arithmetic and comparison operators",
+        "logical operators",
+        "console input",
+        "nullability and null-safe operators",
+        "if and when expressions",
+        "exceptions",
+        "OOP"
+      ]
+    },
+    "alternate": {
+      "id": "EExSSotojVI",
+      "title": "Learn Kotlin Programming – Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 47936,
+      "url": "https://www.youtube.com/watch?v=EExSSotojVI",
+      "embed": "https://www.youtube-nocookie.com/embed/EExSSotojVI",
+      "thumbnail": "https://i.ytimg.com/vi/EExSSotojVI/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "13h 18m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Philipp Lackner's modern 2025 Kotlin crash course teaches the language cleanly inside IntelliJ IDEA with real software development practices in mind. Starting from creating a project and writing Hello World, it progresses through immutable vs mutable declarations (val and var), operators, console input, and Kotlin's signature null safety and null-safe operators. It continues into control flow with if conditions, when expressions, and exception handling, preparing learners for idiomatic Kotlin development. The tutorial serves as a strong foundation for both Android and backend Kotlin work within the roadmap's 30-level target.",
+    "roadmapDescription": "Syntax, null safety, OOP, Android basics.",
+    "keyTopics": [
+      "IntelliJ installation",
+      "val vs var",
+      "arithmetic and comparison operators",
+      "logical operators",
+      "console input",
+      "nullability and null-safe operators",
+      "if and when expressions",
+      "exceptions",
+      "OOP"
+    ],
+    "videoScope": "Beginner to Intermediate",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

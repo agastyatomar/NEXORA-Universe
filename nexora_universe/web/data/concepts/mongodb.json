@@ -907,5 +907,51 @@
       "answer": 0,
       "why": "aggregation: Document-oriented NoSQL storage for flexible schemas"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "MongoDB full course tutorial for beginners",
+    "primary": {
+      "id": "c2M-rlkkT5o",
+      "title": "Learn MongoDB in 1 hour",
+      "channel": "Bro Code",
+      "durationSec": 0,
+      "durationLabel": "1h",
+      "scope": "Crash Course",
+      "url": "https://www.youtube.com/watch?v=c2M-rlkkT5o",
+      "embed": "https://www.youtube-nocookie.com/embed/c2M-rlkkT5o",
+      "thumbnail": "https://i.ytimg.com/vi/c2M-rlkkT5o/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Bro Code's 1-hour MongoDB course offers a concise, hands-on introduction to document-oriented NoSQL databases using MongoDB and mongosh. It covers installation, creating databases and collections, inserting JSON-like documents, and performing full CRUD operations with query filters, sorting, and limits. Learners also see how comparison/logical operators and basic indexing work in MongoDB compared to relational tables. The video explicitly points learners to aggregation, replication, and sharding as natural next steps after mastering core document workflows.",
+      "topics": [
+        "MongoDB installation",
+        "mongosh shell",
+        "collections and documents",
+        "CRUD operations",
+        "sorting and limiting",
+        "comparison and logical operators",
+        "indexes",
+        "basic schema modeling"
+      ]
+    },
+    "alternate": null
+  },
+  "videoTheory": {
+    "summary": "Bro Code's 1-hour MongoDB course offers a concise, hands-on introduction to document-oriented NoSQL databases using MongoDB and mongosh. It covers installation, creating databases and collections, inserting JSON-like documents, and performing full CRUD operations with query filters, sorting, and limits. Learners also see how comparison/logical operators and basic indexing work in MongoDB compared to relational tables. The video explicitly points learners to aggregation, replication, and sharding as natural next steps after mastering core document workflows.",
+    "roadmapDescription": "Documents, CRUD, aggregation, schema design.",
+    "keyTopics": [
+      "MongoDB installation",
+      "mongosh shell",
+      "collections and documents",
+      "CRUD operations",
+      "sorting and limiting",
+      "comparison and logical operators",
+      "indexes",
+      "basic schema modeling"
+    ],
+    "videoScope": "Crash Course",
+    "colour": "#60a5fa",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

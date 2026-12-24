@@ -1385,5 +1385,55 @@
       "answer": 1,
       "why": "modules: JavaScript runtime built on Chrome's V8, designed for network apps"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Node.js full course tutorial for beginners",
+    "primary": {
+      "id": "f2EqECiTBL8",
+      "title": "Node.js Full Course for Beginners | Complete All-in-One Tutorial",
+      "channel": "Dave Gray",
+      "durationSec": 0,
+      "durationLabel": "2h 48m",
+      "scope": "Zero to Advanced All-in-One",
+      "url": "https://www.youtube.com/watch?v=f2EqECiTBL8",
+      "embed": "https://www.youtube-nocookie.com/embed/f2EqECiTBL8",
+      "thumbnail": "https://i.ytimg.com/vi/f2EqECiTBL8/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Dave Gray's all-in-one Node.js full course takes JavaScript developers from frontend scripting into building server-side applications with Node.js. It starts with Node runtime basics, module imports, npm package management, and reading/writing files asynchronously via the filesystem API. As the course progresses, learners handle event emitters, build a raw HTTP web server, and transition smoothly into structured backend routing and API patterns. Its comprehensive, step-by-step format provides an authoritative launchpad for Phase 3 JavaScript backend engineering.",
+      "topics": [
+        "Node.js runtime",
+        "CommonJS and modules",
+        "npm",
+        "file system (fs)",
+        "events",
+        "HTTP web server",
+        "routing",
+        "middleware",
+        "REST APIs",
+        "backend web development"
+      ]
+    },
+    "alternate": null
+  },
+  "videoTheory": {
+    "summary": "Dave Gray's all-in-one Node.js full course takes JavaScript developers from frontend scripting into building server-side applications with Node.js. It starts with Node runtime basics, module imports, npm package management, and reading/writing files asynchronously via the filesystem API. As the course progresses, learners handle event emitters, build a raw HTTP web server, and transition smoothly into structured backend routing and API patterns. Its comprehensive, step-by-step format provides an authoritative launchpad for Phase 3 JavaScript backend engineering.",
+    "roadmapDescription": "Runtime, modules, npm, filesystem, HTTP, streams, events.",
+    "keyTopics": [
+      "Node.js runtime",
+      "CommonJS and modules",
+      "npm",
+      "file system (fs)",
+      "events",
+      "HTTP web server",
+      "routing",
+      "middleware",
+      "REST APIs",
+      "backend web development"
+    ],
+    "videoScope": "Zero to Advanced All-in-One",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

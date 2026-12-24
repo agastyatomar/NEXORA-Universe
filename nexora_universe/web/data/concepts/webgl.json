@@ -604,5 +604,62 @@
       "answer": 3,
       "why": "Materials: GPU-accelerated 3D rendering in the browser via WebGL/Three"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "WebGL Three.js full course for beginners",
+    "primary": {
+      "id": "tPkJLnDqAKk",
+      "title": "JavaScript Tutorial with Three.js – 5 Projects for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "1h 49m",
+      "scope": "Beginner to Intermediate",
+      "url": "https://www.youtube.com/watch?v=tPkJLnDqAKk",
+      "embed": "https://www.youtube-nocookie.com/embed/tPkJLnDqAKk",
+      "thumbnail": "https://i.ytimg.com/vi/tPkJLnDqAKk/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Developed by Robot Bobby and published on freeCodeCamp.org, this project-based course introduces 3D web graphics using Three.js on top of WebGL. It opens with a clear roadmap covering scenes, cameras, renderers, geometries, materials, meshes, and lighting. Five standalone projects then teach texture mapping, a starry 3D globe, particle effects (fire, smoke, sparkles), DOM scroll-linked animations, and rigid-body physics with Rapier. The final chapters even show custom colliders and GLTF model integration. It offers a comprehensive, modern path from 3D basics to interactive WebGL scenes.",
+      "topics": [
+        "Scene/Camera/Renderer setup",
+        "geometries/materials/meshes",
+        "normal and roughness textures",
+        "3D globe",
+        "particle effects",
+        "scroll-triggered animation",
+        "Rapier physics",
+        "GLTF model loading"
+      ]
+    },
+    "alternate": {
+      "id": "KM64t3pA4fs",
+      "title": "Three.js 101 Crash Course: Beginner’s Guide to 3D Web Design (7 HOURS!)",
+      "channel": "Zero To Mastery",
+      "durationSec": 23517,
+      "url": "https://www.youtube.com/watch?v=KM64t3pA4fs",
+      "embed": "https://www.youtube-nocookie.com/embed/KM64t3pA4fs",
+      "thumbnail": "https://i.ytimg.com/vi/KM64t3pA4fs/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "6h 31m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Developed by Robot Bobby and published on freeCodeCamp.org, this project-based course introduces 3D web graphics using Three.js on top of WebGL. It opens with a clear roadmap covering scenes, cameras, renderers, geometries, materials, meshes, and lighting. Five standalone projects then teach texture mapping, a starry 3D globe, particle effects (fire, smoke, sparkles), DOM scroll-linked animations, and rigid-body physics with Rapier. The final chapters even show custom colliders and GLTF model integration. It offers a comprehensive, modern path from 3D basics to interactive WebGL scenes.",
+    "roadmapDescription": "3D concepts, scenes, meshes.",
+    "keyTopics": [
+      "Scene/Camera/Renderer setup",
+      "geometries/materials/meshes",
+      "normal and roughness textures",
+      "3D globe",
+      "particle effects",
+      "scroll-triggered animation",
+      "Rapier physics",
+      "GLTF model loading"
+    ],
+    "videoScope": "Beginner to Intermediate",
+    "colour": "#fb923c",
+    "phase": "Phase 5 — Specializations"
+  }
 }

@@ -603,5 +603,60 @@
       "answer": 3,
       "why": "Code generation: Translate source code into executable instructions through parsing and codegen"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "compilers and interpreters full course computer science",
+    "primary": {
+      "id": "HOe2YFnzO2I",
+      "title": "How to Build a Compiler from Scratch | Full Guide",
+      "channel": "AlexTheRealDev",
+      "durationSec": 0,
+      "durationLabel": "5m 46s",
+      "scope": "Complete Practical Guide",
+      "url": "https://www.youtube.com/watch?v=HOe2YFnzO2I",
+      "embed": "https://www.youtube-nocookie.com/embed/HOe2YFnzO2I",
+      "thumbnail": "https://i.ytimg.com/vi/HOe2YFnzO2I/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "AlexTheRealDev's full guide demystifies compilers by building a working compiler pipeline completely from scratch instead of staying purely theoretical. Starting with a concrete example of the target source language, it walks line by line through implementing a lexer that tokenizes symbols, labels, numeric literals, keywords, and variables. From there, it designs parser data structures to organize tokens into meaningful syntactic representations and finishes with generating assembler output. Seeing tokenization, parsing, and code generation connected in live code makes it a compelling complement to Phase 2 CS fundamentals.",
+      "topics": [
+        "language design example",
+        "lexer implementation",
+        "tokens for symbols/labels/numbers/keywords",
+        "printing tokens",
+        "parser data structures",
+        "AST concepts",
+        "assembler code generation"
+      ]
+    },
+    "alternate": {
+      "id": "eywgKM5Jsoo",
+      "title": "Translators: Assemblers, Interpreters, & Compilers",
+      "channel": "MrBrownCS",
+      "durationSec": 568,
+      "url": "https://www.youtube.com/watch?v=eywgKM5Jsoo",
+      "embed": "https://www.youtube-nocookie.com/embed/eywgKM5Jsoo",
+      "thumbnail": "https://i.ytimg.com/vi/eywgKM5Jsoo/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "9m 28s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "AlexTheRealDev's full guide demystifies compilers by building a working compiler pipeline completely from scratch instead of staying purely theoretical. Starting with a concrete example of the target source language, it walks line by line through implementing a lexer that tokenizes symbols, labels, numeric literals, keywords, and variables. From there, it designs parser data structures to organize tokens into meaningful syntactic representations and finishes with generating assembler output. Seeing tokenization, parsing, and code generation connected in live code makes it a compelling complement to Phase 2 CS fundamentals.",
+    "roadmapDescription": "Parsing, AST, tokens, compilation, interpretation.",
+    "keyTopics": [
+      "language design example",
+      "lexer implementation",
+      "tokens for symbols/labels/numbers/keywords",
+      "printing tokens",
+      "parser data structures",
+      "AST concepts",
+      "assembler code generation"
+    ],
+    "videoScope": "Complete Practical Guide",
+    "colour": "#f472b6",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

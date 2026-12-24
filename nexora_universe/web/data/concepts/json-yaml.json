@@ -384,5 +384,58 @@
       "answer": 1,
       "why": "YAML indentation: Lightweight data formats for configs, APIs, and automation files"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "JSON and YAML tutorial for beginners",
+    "primary": {
+      "id": "IA90BTozdow",
+      "title": "Complete YAML Course - Beginner to Advanced for DevOps and more!",
+      "channel": "Kunal Kushwaha",
+      "durationSec": 0,
+      "durationLabel": "18m 05s",
+      "scope": "Beginner to Advanced",
+      "url": "https://www.youtube.com/watch?v=IA90BTozdow",
+      "embed": "https://www.youtube-nocookie.com/embed/IA90BTozdow",
+      "thumbnail": "https://i.ytimg.com/vi/IA90BTozdow/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Kunal Kushwaha's DevOps Bootcamp module delivers a complete beginner-to-advanced walkthrough of YAML for configuration and data serialization. It begins with syntax rules, whitespace sensitivity, scalars, lists, and mappings before moving into complex nested configurations. Practical examples show how YAML powers modern CI/CD pipelines, Docker, Kubernetes, and cloud tooling, contrasting its human-readable structure with formats like JSON. Learners build confidence authoring, reading, and debugging structured config files without syntax pitfalls. It anchors the YAML half of Concept 108 thoroughly.",
+      "topics": [
+        "YAML syntax and indentation",
+        "key-value pairs",
+        "lists and nested structures",
+        "data types",
+        "real-world DevOps configuration files",
+        "comparison with JSON/XML"
+      ]
+    },
+    "alternate": {
+      "id": "whNFPBEI-wM",
+      "title": "JSON Tutorial in Hindi 🔥🔥",
+      "channel": "CodeWithHarry",
+      "durationSec": 1068,
+      "url": "https://www.youtube.com/watch?v=whNFPBEI-wM",
+      "embed": "https://www.youtube-nocookie.com/embed/whNFPBEI-wM",
+      "thumbnail": "https://i.ytimg.com/vi/whNFPBEI-wM/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "17m 48s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Kunal Kushwaha's DevOps Bootcamp module delivers a complete beginner-to-advanced walkthrough of YAML for configuration and data serialization. It begins with syntax rules, whitespace sensitivity, scalars, lists, and mappings before moving into complex nested configurations. Practical examples show how YAML powers modern CI/CD pipelines, Docker, Kubernetes, and cloud tooling, contrasting its human-readable structure with formats like JSON. Learners build confidence authoring, reading, and debugging structured config files without syntax pitfalls. It anchors the YAML half of Concept 108 thoroughly.",
+    "roadmapDescription": "Structure, parsing, schemas, use cases.",
+    "keyTopics": [
+      "YAML syntax and indentation",
+      "key-value pairs",
+      "lists and nested structures",
+      "data types",
+      "real-world DevOps configuration files",
+      "comparison with JSON/XML"
+    ],
+    "videoScope": "Beginner to Advanced",
+    "colour": "#2dd4bf",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

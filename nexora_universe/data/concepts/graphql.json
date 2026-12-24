@@ -601,5 +601,64 @@
       "answer": 2,
       "why": "mutations: Query language where clients request exactly the fields they need"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "GraphQL full course for beginners",
+    "primary": {
+      "id": "yqWzCV0kU_c",
+      "title": "Learn GraphQL in 4 Hours - From Beginner to Expert",
+      "channel": "PedroTech",
+      "durationSec": 0,
+      "durationLabel": "4h",
+      "scope": "Beginner to Expert",
+      "url": "https://www.youtube.com/watch?v=yqWzCV0kU_c",
+      "embed": "https://www.youtube-nocookie.com/embed/yqWzCV0kU_c",
+      "thumbnail": "https://i.ytimg.com/vi/yqWzCV0kU_c/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This 4-hour consolidated course by PedroTech takes developers from GraphQL fundamentals to full-stack integration. It begins by explaining what GraphQL solves compared to traditional REST APIs before introducing schemas, types, and queries. Backend modules guide learners through building a complete Node.js GraphQL server with resolvers and mutations. Frontend chapters then connect React using useQuery and useMutation hooks, followed by advanced features like context, fragments, and unions. It provides comprehensive coverage of every GraphQL topic in the roadmap.",
+      "topics": [
+        "What is GraphQL",
+        "basic types and queries",
+        "building a GraphQL API with Node.js",
+        "resolvers",
+        "mutations",
+        "React integration (useQuery/useMutation)",
+        "context",
+        "fragments",
+        "unions"
+      ]
+    },
+    "alternate": {
+      "id": "03Nwq7Ke0nQ",
+      "title": "GraphQL Full Course 2027 | GraphQL Tutorial for Beginners: Queries, Mutations & API | Simplilearn",
+      "channel": "Simplilearn",
+      "durationSec": 2963,
+      "url": "https://www.youtube.com/watch?v=03Nwq7Ke0nQ",
+      "embed": "https://www.youtube-nocookie.com/embed/03Nwq7Ke0nQ",
+      "thumbnail": "https://i.ytimg.com/vi/03Nwq7Ke0nQ/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "49m 23s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This 4-hour consolidated course by PedroTech takes developers from GraphQL fundamentals to full-stack integration. It begins by explaining what GraphQL solves compared to traditional REST APIs before introducing schemas, types, and queries. Backend modules guide learners through building a complete Node.js GraphQL server with resolvers and mutations. Frontend chapters then connect React using useQuery and useMutation hooks, followed by advanced features like context, fragments, and unions. It provides comprehensive coverage of every GraphQL topic in the roadmap.",
+    "roadmapDescription": "Queries, mutations, schema, comparison with REST.",
+    "keyTopics": [
+      "What is GraphQL",
+      "basic types and queries",
+      "building a GraphQL API with Node.js",
+      "resolvers",
+      "mutations",
+      "React integration (useQuery/useMutation)",
+      "context",
+      "fragments",
+      "unions"
+    ],
+    "videoScope": "Beginner to Expert",
+    "colour": "#67e8f9",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

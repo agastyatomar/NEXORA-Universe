@@ -2020,5 +2020,68 @@
       "answer": 3,
       "why": "hash tables: Organized ways to store data for fast access and manipulation"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Data Structures full course tutorial for beginners",
+    "primary": {
+      "id": "RBSGKlAvoiM",
+      "title": "Data Structures Easy to Advanced Course - Full Tutorial from a Google Engineer",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "5h 22m",
+      "scope": "Easy to Advanced",
+      "url": "https://www.youtube.com/watch?v=RBSGKlAvoiM",
+      "embed": "https://www.youtube-nocookie.com/embed/RBSGKlAvoiM",
+      "thumbnail": "https://i.ytimg.com/vi/RBSGKlAvoiM/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by former Google engineer William Fiset for freeCodeCamp.org, this acclaimed course teaches core and advanced data structures using clear visual explanations. Every structure is paired with step-by-step walkthroughs and working Java source code available on GitHub so learners connect theory directly to implementation. The progression spans foundational linear structures like arrays, linked lists, stacks, and queues through trees, heaps, hash tables, and specialized structures. It is a definitive match for the roadmap's 60-level Data Structures module.",
+      "topics": [
+        "static and dynamic arrays",
+        "linked lists",
+        "stacks",
+        "queues",
+        "priority queues and heaps",
+        "union find",
+        "binary search trees",
+        "hash tables",
+        "Fenwick trees",
+        "suffix arrays",
+        "working Java implementations"
+      ]
+    },
+    "alternate": {
+      "id": "J2fol8eWo64",
+      "title": "Data Structures  - Full Course for Beginners",
+      "channel": "Tech With Tim",
+      "durationSec": 11468,
+      "url": "https://www.youtube.com/watch?v=J2fol8eWo64",
+      "embed": "https://www.youtube-nocookie.com/embed/J2fol8eWo64",
+      "thumbnail": "https://i.ytimg.com/vi/J2fol8eWo64/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "3h 11m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by former Google engineer William Fiset for freeCodeCamp.org, this acclaimed course teaches core and advanced data structures using clear visual explanations. Every structure is paired with step-by-step walkthroughs and working Java source code available on GitHub so learners connect theory directly to implementation. The progression spans foundational linear structures like arrays, linked lists, stacks, and queues through trees, heaps, hash tables, and specialized structures. It is a definitive match for the roadmap's 60-level Data Structures module.",
+    "roadmapDescription": "Arrays, linked lists, stacks, queues, trees, graphs, heaps, hash tables.",
+    "keyTopics": [
+      "static and dynamic arrays",
+      "linked lists",
+      "stacks",
+      "queues",
+      "priority queues and heaps",
+      "union find",
+      "binary search trees",
+      "hash tables",
+      "Fenwick trees",
+      "suffix arrays",
+      "working Java implementations"
+    ],
+    "videoScope": "Easy to Advanced",
+    "colour": "#f472b6",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

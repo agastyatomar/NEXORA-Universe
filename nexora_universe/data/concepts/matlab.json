@@ -442,5 +442,58 @@
       "answer": 3,
       "why": "Octave: Matrix-focused environment for engineering and numerical computing"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "MATLAB full course for beginners",
+    "primary": {
+      "id": "T_ekAD7U-wU",
+      "title": "The Complete MATLAB Course: Beginner to Advanced!",
+      "channel": "Joseph Delgadillo",
+      "durationSec": 0,
+      "durationLabel": "1h 57m",
+      "scope": "Beginner to Advanced",
+      "url": "https://www.youtube.com/watch?v=T_ekAD7U-wU",
+      "embed": "https://www.youtube-nocookie.com/embed/T_ekAD7U-wU",
+      "thumbnail": "https://i.ytimg.com/vi/T_ekAD7U-wU/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "With millions of views, Joseph Delgadillo's complete MATLAB course guides engineers, students, and developers from basic setup to advanced numerical computation. It introduces matrix creation, indexing, element-wise versus matrix math, and workspace management—concepts that translate almost identically to GNU Octave. Mid-course modules teach scripting, control flow, user-defined functions, and data visualization with 2D/3D plots. Advanced segments apply these skills to solving mathematical equations and real computational tasks. It matches the roadmap's matrices, plots, and computation requirements thoroughly.",
+      "topics": [
+        "MATLAB interface and syntax",
+        "matrices and vector operations",
+        "plotting and visualization",
+        "scripts and functions",
+        "numerical computation",
+        "solving equations"
+      ]
+    },
+    "alternate": {
+      "id": "dD0NMXxxzgU",
+      "title": "MATLAB crash course for beginner | Complete matlab course | Best matlab course in 2024 | Mruduraj",
+      "channel": "Learning Vibes",
+      "durationSec": 15314,
+      "url": "https://www.youtube.com/watch?v=dD0NMXxxzgU",
+      "embed": "https://www.youtube-nocookie.com/embed/dD0NMXxxzgU",
+      "thumbnail": "https://i.ytimg.com/vi/dD0NMXxxzgU/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 15m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "With millions of views, Joseph Delgadillo's complete MATLAB course guides engineers, students, and developers from basic setup to advanced numerical computation. It introduces matrix creation, indexing, element-wise versus matrix math, and workspace management—concepts that translate almost identically to GNU Octave. Mid-course modules teach scripting, control flow, user-defined functions, and data visualization with 2D/3D plots. Advanced segments apply these skills to solving mathematical equations and real computational tasks. It matches the roadmap's matrices, plots, and computation requirements thoroughly.",
+    "roadmapDescription": "Matrices, plots, computation.",
+    "keyTopics": [
+      "MATLAB interface and syntax",
+      "matrices and vector operations",
+      "plotting and visualization",
+      "scripts and functions",
+      "numerical computation",
+      "solving equations"
+    ],
+    "videoScope": "Beginner to Advanced",
+    "colour": "#94a3b8",
+    "phase": "Phase 5 — Specializations"
+  }
 }

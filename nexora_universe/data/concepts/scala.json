@@ -601,5 +601,62 @@
       "answer": 1,
       "why": "Immutability: Combines object-oriented and functional programming on the JVM"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Scala full course for beginners",
+    "primary": {
+      "id": "DGr9hhIuw_0",
+      "title": "Scala Full Course!",
+      "channel": "codebind_com",
+      "durationSec": 0,
+      "durationLabel": "4h 47m",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=DGr9hhIuw_0",
+      "embed": "https://www.youtube-nocookie.com/embed/DGr9hhIuw_0",
+      "thumbnail": "https://i.ytimg.com/vi/DGr9hhIuw_0/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This comprehensive Scala full course introduces Scala as a scalable, hybrid object-oriented and functional programming language running on the JVM. It walks beginners through core syntax, expressions, types, and program structure before introducing functional and OOP paradigms together. The curriculum highlights how Scala's concise design and strong static typing support maintainable, concurrent, and data-intensive backend applications. It maps cleanly to the roadmap's 15-level Scala overview covering functional programming and JVM fundamentals.",
+      "topics": [
+        "Scala syntax",
+        "JVM integration",
+        "variables",
+        "control structures",
+        "functions",
+        "functional programming basics",
+        "object-oriented programming",
+        "scalability concepts"
+      ]
+    },
+    "alternate": {
+      "id": "i9o70PMqMGY",
+      "title": "Scala Tutorial Full Course",
+      "channel": "Telusko",
+      "durationSec": 5049,
+      "url": "https://www.youtube.com/watch?v=i9o70PMqMGY",
+      "embed": "https://www.youtube-nocookie.com/embed/i9o70PMqMGY",
+      "thumbnail": "https://i.ytimg.com/vi/i9o70PMqMGY/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 24m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This comprehensive Scala full course introduces Scala as a scalable, hybrid object-oriented and functional programming language running on the JVM. It walks beginners through core syntax, expressions, types, and program structure before introducing functional and OOP paradigms together. The curriculum highlights how Scala's concise design and strong static typing support maintainable, concurrent, and data-intensive backend applications. It maps cleanly to the roadmap's 15-level Scala overview covering functional programming and JVM fundamentals.",
+    "roadmapDescription": "Functional programming, JVM basics.",
+    "keyTopics": [
+      "Scala syntax",
+      "JVM integration",
+      "variables",
+      "control structures",
+      "functions",
+      "functional programming basics",
+      "object-oriented programming",
+      "scalability concepts"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

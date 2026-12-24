@@ -755,5 +755,64 @@
       "answer": 0,
       "why": "Utility classes: Utility-first CSS for building consistent designs fast"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Tailwind CSS full course tutorial for beginners",
+    "primary": {
+      "id": "dFgzHOX84xQ",
+      "title": "Tailwind Crash Course | Project From Scratch",
+      "channel": "Traversy Media",
+      "durationSec": 0,
+      "durationLabel": "49m 11s",
+      "scope": "Crash Course / Project from Scratch",
+      "url": "https://www.youtube.com/watch?v=dFgzHOX84xQ",
+      "embed": "https://www.youtube-nocookie.com/embed/dFgzHOX84xQ",
+      "thumbnail": "https://i.ytimg.com/vi/dFgzHOX84xQ/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Brad Traversy's project-based Tailwind CSS crash course demonstrates how to build and ship a responsive landing page from scratch using utility-first styling. It starts with installing and configuring the Tailwind CLI and npm build scripts before exploring theme customization inside the config file. Learners then construct navigation menus, spacing systems, Flexbox layouts, and mobile-first responsive sections directly in HTML. Wrapping up with Git-based deployment, the video gives learners a realistic end-to-end workflow for adopting Tailwind CSS.",
+      "topics": [
+        "Tailwind CLI setup",
+        "npm scripts",
+        "utility-first classes",
+        "customization and configuration",
+        "navigation layout",
+        "spacing",
+        "Flexbox",
+        "responsive design",
+        "deployment"
+      ]
+    },
+    "alternate": {
+      "id": "9I3JQ1q4IMk",
+      "title": "Tailwind CSS v4 for Beginners | Full Course 2026",
+      "channel": "Coder Coder",
+      "durationSec": 8168,
+      "url": "https://www.youtube.com/watch?v=9I3JQ1q4IMk",
+      "embed": "https://www.youtube-nocookie.com/embed/9I3JQ1q4IMk",
+      "thumbnail": "https://i.ytimg.com/vi/9I3JQ1q4IMk/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "2h 16m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Brad Traversy's project-based Tailwind CSS crash course demonstrates how to build and ship a responsive landing page from scratch using utility-first styling. It starts with installing and configuring the Tailwind CLI and npm build scripts before exploring theme customization inside the config file. Learners then construct navigation menus, spacing systems, Flexbox layouts, and mobile-first responsive sections directly in HTML. Wrapping up with Git-based deployment, the video gives learners a realistic end-to-end workflow for adopting Tailwind CSS.",
+    "roadmapDescription": "Utility-first styling, responsive design, components, theming.",
+    "keyTopics": [
+      "Tailwind CLI setup",
+      "npm scripts",
+      "utility-first classes",
+      "customization and configuration",
+      "navigation layout",
+      "spacing",
+      "Flexbox",
+      "responsive design",
+      "deployment"
+    ],
+    "videoScope": "Crash Course / Project from Scratch",
+    "colour": "#38e0d8",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

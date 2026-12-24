@@ -444,5 +444,56 @@
       "answer": 1,
       "why": "Install prompt: Web apps that install like native apps and work offline"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Progressive Web Apps PWA full course",
+    "primary": {
+      "id": "ksXwaWHCW6k",
+      "title": "Intro To Service Workers & Caching",
+      "channel": "Traversy Media",
+      "durationSec": 0,
+      "durationLabel": "8m 10s",
+      "scope": "Complete Crash Course",
+      "url": "https://www.youtube.com/watch?v=ksXwaWHCW6k",
+      "embed": "https://www.youtube-nocookie.com/embed/ksXwaWHCW6k",
+      "thumbnail": "https://i.ytimg.com/vi/ksXwaWHCW6k/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This focused Traversy Media tutorial teaches the technical heart of Progressive Web Apps: service workers and client-side caching. It walks through registering a service worker, understanding its lifecycle events (install, activate, fetch), and intercepting network requests. Practical code demonstrates caching assets and pages with the Cache API so web applications remain functional while offline. Understanding these mechanics forms the foundation for adding web app manifests, install prompts, and background sync. It hits the core offline-app mechanics required by Concept 115.",
+      "topics": [
+        "Progressive Web App architecture",
+        "service worker registration and lifecycle",
+        "Cache API",
+        "offline page caching strategies",
+        "network fallbacks"
+      ]
+    },
+    "alternate": {
+      "id": "IaJqMcOMuDM",
+      "title": "Build and Deploy a React PWA - Why Progressive Web Apps are the Future of the Web",
+      "channel": "JavaScript Mastery",
+      "durationSec": 3117,
+      "url": "https://www.youtube.com/watch?v=IaJqMcOMuDM",
+      "embed": "https://www.youtube-nocookie.com/embed/IaJqMcOMuDM",
+      "thumbnail": "https://i.ytimg.com/vi/IaJqMcOMuDM/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "51m 57s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This focused Traversy Media tutorial teaches the technical heart of Progressive Web Apps: service workers and client-side caching. It walks through registering a service worker, understanding its lifecycle events (install, activate, fetch), and intercepting network requests. Practical code demonstrates caching assets and pages with the Cache API so web applications remain functional while offline. Understanding these mechanics forms the foundation for adding web app manifests, install prompts, and background sync. It hits the core offline-app mechanics required by Concept 115.",
+    "roadmapDescription": "Manifest, service workers, caching.",
+    "keyTopics": [
+      "Progressive Web App architecture",
+      "service worker registration and lifecycle",
+      "Cache API",
+      "offline page caching strategies",
+      "network fallbacks"
+    ],
+    "videoScope": "Complete Crash Course",
+    "colour": "#67e8f9",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

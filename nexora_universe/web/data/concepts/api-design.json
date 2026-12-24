@@ -442,5 +442,56 @@
       "answer": 1,
       "why": "Idempotency: Design clear, stable, well-documented interfaces for other developers"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "REST API design best practices full tutorial",
+    "primary": {
+      "id": "WXsD0ZgxjRw",
+      "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "2h 03m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=WXsD0ZgxjRw",
+      "embed": "https://www.youtube-nocookie.com/embed/WXsD0ZgxjRw",
+      "thumbnail": "https://i.ytimg.com/vi/WXsD0ZgxjRw/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This hugely popular freeCodeCamp.org course demystifies Application Programming Interfaces from the ground up for developers. It begins with clear mental models explaining how clients and servers communicate over HTTP using structured API contracts. Learners then explore real-world web APIs hands-on, working through endpoints, parameters, status codes, responses, and authentication flows. Understanding how consumers experience APIs also equips learners to design cleaner, better-documented REST APIs themselves. It pairs cleanly with Phase 6 backend engineering and system design.",
+      "topics": [
+        "What APIs are and why they exist",
+        "HTTP requests and responses",
+        "RESTful web API fundamentals",
+        "authentication tokens",
+        "hands-on API integration with real services"
+      ]
+    },
+    "alternate": {
+      "id": "7iHl71nt49o",
+      "title": "How to Design APIs Like a Senior Engineer (REST, GraphQL, Auth, Security)",
+      "channel": "Hayk Simonyan",
+      "durationSec": 5001,
+      "url": "https://www.youtube.com/watch?v=7iHl71nt49o",
+      "embed": "https://www.youtube-nocookie.com/embed/7iHl71nt49o",
+      "thumbnail": "https://i.ytimg.com/vi/7iHl71nt49o/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 23m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This hugely popular freeCodeCamp.org course demystifies Application Programming Interfaces from the ground up for developers. It begins with clear mental models explaining how clients and servers communicate over HTTP using structured API contracts. Learners then explore real-world web APIs hands-on, working through endpoints, parameters, status codes, responses, and authentication flows. Understanding how consumers experience APIs also equips learners to design cleaner, better-documented REST APIs themselves. It pairs cleanly with Phase 6 backend engineering and system design.",
+    "roadmapDescription": "REST principles, versioning, errors, documentation.",
+    "keyTopics": [
+      "What APIs are and why they exist",
+      "HTTP requests and responses",
+      "RESTful web API fundamentals",
+      "authentication tokens",
+      "hands-on API integration with real services"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#f59e0b",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

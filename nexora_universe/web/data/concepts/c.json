@@ -1704,5 +1704,68 @@
       "answer": 2,
       "why": "Syntax: Low-level procedural programming with direct memory access via pointers"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "C programming full course for beginners",
+    "primary": {
+      "id": "KJgsSFOSQv0",
+      "title": "C Programming Tutorial for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "42m 29s",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=KJgsSFOSQv0",
+      "embed": "https://www.youtube-nocookie.com/embed/KJgsSFOSQv0",
+      "thumbnail": "https://i.ytimg.com/vi/KJgsSFOSQv0/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Taught by Giraffe Academy (Mike Dane) on freeCodeCamp.org, this classic C programming course gives learners a direct, hands-on grounding in systems-level programming. It opens with setting up a C compiler and progresses through variables, input/output, arrays, functions, conditionals, and loops. Crucial lower-level modules then introduce structs, raw memory addresses, pointers, pointer dereferencing, and reading or writing files. Understanding these core C mechanics builds intuition for how high-level languages manage memory, compilation, and performance under the hood.",
+      "topics": [
+        "C syntax",
+        "compilation basics",
+        "variables and data types",
+        "printf/scanf",
+        "arrays and functions",
+        "structs",
+        "loops",
+        "memory addresses",
+        "pointers",
+        "dereferencing",
+        "file I/O"
+      ]
+    },
+    "alternate": {
+      "id": "aZb0iu4uGwA",
+      "title": "C Programming Full Course in Hindi (2027) | C Language Tutorial for Beginners + Free Handbook",
+      "channel": "CodeWithHarry",
+      "durationSec": 36199,
+      "url": "https://www.youtube.com/watch?v=aZb0iu4uGwA",
+      "embed": "https://www.youtube-nocookie.com/embed/aZb0iu4uGwA",
+      "thumbnail": "https://i.ytimg.com/vi/aZb0iu4uGwA/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "10h 03m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Taught by Giraffe Academy (Mike Dane) on freeCodeCamp.org, this classic C programming course gives learners a direct, hands-on grounding in systems-level programming. It opens with setting up a C compiler and progresses through variables, input/output, arrays, functions, conditionals, and loops. Crucial lower-level modules then introduce structs, raw memory addresses, pointers, pointer dereferencing, and reading or writing files. Understanding these core C mechanics builds intuition for how high-level languages manage memory, compilation, and performance under the hood.",
+    "roadmapDescription": "Syntax, memory, pointers, structures, compilation.",
+    "keyTopics": [
+      "C syntax",
+      "compilation basics",
+      "variables and data types",
+      "printf/scanf",
+      "arrays and functions",
+      "structs",
+      "loops",
+      "memory addresses",
+      "pointers",
+      "dereferencing",
+      "file I/O"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

@@ -1075,5 +1075,66 @@
       "answer": 3,
       "why": "Views and URLs: Batteries-included Python web framework with ORM and admin"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Django full course tutorial for beginners",
+    "primary": {
+      "id": "F5mRW0jo-U4",
+      "title": "Python Django Web Framework - Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "3h 09m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=F5mRW0jo-U4",
+      "embed": "https://www.youtube-nocookie.com/embed/F5mRW0jo-U4",
+      "thumbnail": "https://i.ytimg.com/vi/F5mRW0jo-U4/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Taught by Coding For Entrepreneurs on freeCodeCamp.org, this foundational Django course guides Python developers through building server-side web applications quickly with Django's batteries-included framework. Learners begin with environment setup and project structure before modeling database tables with Django's ORM and managing schema changes via migrations. Subsequent lessons connect URL routing, views, HTML templates, user forms, and the built-in admin panel into a cohesive web app. With full companion source code on GitHub, it covers every core requirement of Phase 3 Django.",
+      "topics": [
+        "Django setup",
+        "project structure",
+        "apps",
+        "models and ORM",
+        "migrations",
+        "views",
+        "templates",
+        "URL routing",
+        "forms",
+        "Django admin interface"
+      ]
+    },
+    "alternate": {
+      "id": "3gpo9piG12E",
+      "title": "Django for Beginners | Django Tutorial | Python Django | Learn Django Framework",
+      "channel": "Tech With Rathan",
+      "durationSec": 15778,
+      "url": "https://www.youtube.com/watch?v=3gpo9piG12E",
+      "embed": "https://www.youtube-nocookie.com/embed/3gpo9piG12E",
+      "thumbnail": "https://i.ytimg.com/vi/3gpo9piG12E/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 22m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Taught by Coding For Entrepreneurs on freeCodeCamp.org, this foundational Django course guides Python developers through building server-side web applications quickly with Django's batteries-included framework. Learners begin with environment setup and project structure before modeling database tables with Django's ORM and managing schema changes via migrations. Subsequent lessons connect URL routing, views, HTML templates, user forms, and the built-in admin panel into a cohesive web app. With full companion source code on GitHub, it covers every core requirement of Phase 3 Django.",
+    "roadmapDescription": "Models, views, templates, ORM, authentication, admin.",
+    "keyTopics": [
+      "Django setup",
+      "project structure",
+      "apps",
+      "models and ORM",
+      "migrations",
+      "views",
+      "templates",
+      "URL routing",
+      "forms",
+      "Django admin interface"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

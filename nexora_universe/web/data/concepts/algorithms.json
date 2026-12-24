@@ -2322,5 +2322,66 @@
       "answer": 0,
       "why": "graph algos: Step-by-step procedures to solve problems efficiently"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Algorithms full course tutorial for beginners",
+    "primary": {
+      "id": "8hly31xKli0",
+      "title": "Algorithms and Data Structures Tutorial - Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 19329,
+      "durationLabel": "5h 22m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=8hly31xKli0",
+      "embed": "https://www.youtube-nocookie.com/embed/8hly31xKli0",
+      "thumbnail": "https://i.ytimg.com/vi/8hly31xKli0/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Produced by Team Treehouse and published on freeCodeCamp.org, this full algorithms course focuses on building strong intuition for problem solving and algorithmic efficiency. Starting with foundational definitions of algorithms and data structures, it walks step by step through linear and binary search implementations and compares how data layout affects operations. Learners then implement and trace classic sorting algorithms—including selection sort, merge sort, and quicksort—across both arrays and linked lists. It establishes the conceptual rigor needed before moving on to greedy methods, dynamic programming, and graph algorithms.",
+      "topics": [
+        "algorithmic thinking",
+        "linear search",
+        "binary search",
+        "arrays",
+        "singly and doubly linked lists",
+        "merge sort",
+        "selection sort",
+        "quicksort",
+        "sorting on linked lists",
+        "complexity analysis"
+      ]
+    },
+    "alternate": {
+      "id": "CBYHwZcbD-s",
+      "title": "Data Structures and Algorithms Full Course 📈",
+      "channel": "Bro Code",
+      "durationSec": 14415,
+      "url": "https://www.youtube.com/watch?v=CBYHwZcbD-s",
+      "embed": "https://www.youtube-nocookie.com/embed/CBYHwZcbD-s",
+      "thumbnail": "https://i.ytimg.com/vi/CBYHwZcbD-s/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 00m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Produced by Team Treehouse and published on freeCodeCamp.org, this full algorithms course focuses on building strong intuition for problem solving and algorithmic efficiency. Starting with foundational definitions of algorithms and data structures, it walks step by step through linear and binary search implementations and compares how data layout affects operations. Learners then implement and trace classic sorting algorithms—including selection sort, merge sort, and quicksort—across both arrays and linked lists. It establishes the conceptual rigor needed before moving on to greedy methods, dynamic programming, and graph algorithms.",
+    "roadmapDescription": "Sorting, searching, recursion, greedy, dynamic programming, graph algorithms.",
+    "keyTopics": [
+      "algorithmic thinking",
+      "linear search",
+      "binary search",
+      "arrays",
+      "singly and doubly linked lists",
+      "merge sort",
+      "selection sort",
+      "quicksort",
+      "sorting on linked lists",
+      "complexity analysis"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#f472b6",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

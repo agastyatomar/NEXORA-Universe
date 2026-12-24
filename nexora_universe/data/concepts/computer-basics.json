@@ -604,5 +604,60 @@
       "answer": 1,
       "why": "how computers work: How a computer stores data, runs programs, and connects input/output"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "computer basics full course beginners hardware software",
+    "primary": {
+      "id": "y2kg3MOk1sY",
+      "title": "Computer & Technology Basics Course for Absolute Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 3304,
+      "durationLabel": "55m 04s",
+      "scope": "Absolute Beginners to Foundations",
+      "url": "https://www.youtube.com/watch?v=y2kg3MOk1sY",
+      "embed": "https://www.youtube-nocookie.com/embed/y2kg3MOk1sY",
+      "thumbnail": "https://i.ytimg.com/vi/y2kg3MOk1sY/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Developed by GCF Global and published on freeCodeCamp.org, this foundational course walks complete beginners through core computer literacy and essential technology skills. It starts with what a computer is and distinguishes hardware components from software systems before moving into practical desktop navigation, file management, and everyday applications. Learners also gain confidence working with web browsers and understanding common digital workflows needed before starting software development. Its broad, gap-filling structure makes it a strong starting point for Phase 0 so students without a technical background build solid fluency with their machines.",
+      "topics": [
+        "computer fundamentals",
+        "hardware vs software",
+        "operating systems",
+        "files and folders",
+        "internet browsers",
+        "typing and navigation basics",
+        "everyday technology skills"
+      ]
+    },
+    "alternate": {
+      "id": "agaLaSafbwc",
+      "title": "Computer Fundamental Full Course for Beginners in Just 1 Hour | Basics of Computer in One Shot",
+      "channel": "Computer Tech Academy",
+      "durationSec": 4506,
+      "url": "https://www.youtube.com/watch?v=agaLaSafbwc",
+      "embed": "https://www.youtube-nocookie.com/embed/agaLaSafbwc",
+      "thumbnail": "https://i.ytimg.com/vi/agaLaSafbwc/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 15m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Developed by GCF Global and published on freeCodeCamp.org, this foundational course walks complete beginners through core computer literacy and essential technology skills. It starts with what a computer is and distinguishes hardware components from software systems before moving into practical desktop navigation, file management, and everyday applications. Learners also gain confidence working with web browsers and understanding common digital workflows needed before starting software development. Its broad, gap-filling structure makes it a strong starting point for Phase 0 so students without a technical background build solid fluency with their machines.",
+    "roadmapDescription": "Files, browsers, typing, computer fundamentals.",
+    "keyTopics": [
+      "computer fundamentals",
+      "hardware vs software",
+      "operating systems",
+      "files and folders",
+      "internet browsers",
+      "typing and navigation basics",
+      "everyday technology skills"
+    ],
+    "videoScope": "Absolute Beginners to Foundations",
+    "colour": "#facc15",
+    "phase": "Phase 0 — Digital Foundations"
+  }
 }

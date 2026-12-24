@@ -383,5 +383,62 @@
       "answer": 3,
       "why": "Feedback: Design touch-friendly, accessible, calm mobile interfaces"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "mobile UI UX design full course beginners",
+    "primary": {
+      "id": "ThmHV38Ecqk",
+      "title": "FULL UI Design Mobile Apps Course",
+      "channel": "Malewicz",
+      "durationSec": 0,
+      "durationLabel": "2h 13m+",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=ThmHV38Ecqk",
+      "embed": "https://www.youtube-nocookie.com/embed/ThmHV38Ecqk",
+      "thumbnail": "https://i.ytimg.com/vi/ThmHV38Ecqk/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Originally a paid mobile design course now released free on YouTube by Malewicz, this multi-hour program (chapters extending past 2 hours 13 minutes) teaches practical mobile UI/UX design from first principles. It starts by diagnosing common mobile layout mistakes before introducing blockframing, grid systems, and constraint-driven design. Practical walkthroughs cover real app flows including login and registration screens, list and card views, and bottom tab navigation. Learners develop an eye for touch-friendly hierarchy, spacing, and visual clarity. It directly satisfies the mobile layouts and UX fundamentals of Concept 116.",
+      "topics": [
+        "Common mobile UI issues",
+        "blockframing",
+        "grid systems",
+        "Red Square Method",
+        "designing with constraints",
+        "login/registration flows",
+        "list and card views",
+        "tab navigation"
+      ]
+    },
+    "alternate": {
+      "id": "WqWldGvZdNw",
+      "title": "Learn Complete Figma in 3 Hours | Full Course for Beginners 2026 | UI UX Design",
+      "channel": "Saurabh Saini",
+      "durationSec": 11347,
+      "url": "https://www.youtube.com/watch?v=WqWldGvZdNw",
+      "embed": "https://www.youtube-nocookie.com/embed/WqWldGvZdNw",
+      "thumbnail": "https://i.ytimg.com/vi/WqWldGvZdNw/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "3h 09m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Originally a paid mobile design course now released free on YouTube by Malewicz, this multi-hour program (chapters extending past 2 hours 13 minutes) teaches practical mobile UI/UX design from first principles. It starts by diagnosing common mobile layout mistakes before introducing blockframing, grid systems, and constraint-driven design. Practical walkthroughs cover real app flows including login and registration screens, list and card views, and bottom tab navigation. Learners develop an eye for touch-friendly hierarchy, spacing, and visual clarity. It directly satisfies the mobile layouts and UX fundamentals of Concept 116.",
+    "roadmapDescription": "Layouts, touch, accessibility.",
+    "keyTopics": [
+      "Common mobile UI issues",
+      "blockframing",
+      "grid systems",
+      "Red Square Method",
+      "designing with constraints",
+      "login/registration flows",
+      "list and card views",
+      "tab navigation"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#3ddc84",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

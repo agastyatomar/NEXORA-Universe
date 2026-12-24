@@ -753,5 +753,56 @@
       "answer": 0,
       "why": "Choosing a paradigm: Different ways to structure programs: OOP, functional, procedural, event-driven"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "programming paradigms OOP functional procedural explained",
+    "primary": {
+      "id": "aoE-92Ac4zE",
+      "title": "Functional, Procedural & Object-oriented Programming - An Overview",
+      "channel": "Academind",
+      "durationSec": 0,
+      "durationLabel": "18m 13s",
+      "scope": "Comprehensive Comparative Overview",
+      "url": "https://www.youtube.com/watch?v=aoE-92Ac4zE",
+      "embed": "https://www.youtube-nocookie.com/embed/aoE-92Ac4zE",
+      "thumbnail": "https://i.ytimg.com/vi/aoE-92Ac4zE/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Academind compares the three dominant programming paradigms—procedural, object-oriented, and functional—not just abstractly, but by building the exact same demo application in all three styles. This side-by-side implementation makes the trade-offs in state management, modularity, readability, and data flow immediately concrete. Learners see when procedural scripts suffice, how OOP encapsulates state and behavior inside objects, and how functional code emphasizes pure transformations. With GitHub repositories provided for comparison, it sharpens architectural judgment across every language in Phase 2.",
+      "topics": [
+        "procedural programming",
+        "object-oriented programming (OOP)",
+        "functional programming",
+        "comparing paradigms",
+        "building the same demo app three ways"
+      ]
+    },
+    "alternate": {
+      "id": "ySBTM-FKEtg",
+      "title": "Programming Paradigms | Functional Programming | Object Oriented Programming | Logic | java world",
+      "channel": "Java World",
+      "durationSec": 424,
+      "url": "https://www.youtube.com/watch?v=ySBTM-FKEtg",
+      "embed": "https://www.youtube-nocookie.com/embed/ySBTM-FKEtg",
+      "thumbnail": "https://i.ytimg.com/vi/ySBTM-FKEtg/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "7m 04s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Academind compares the three dominant programming paradigms—procedural, object-oriented, and functional—not just abstractly, but by building the exact same demo application in all three styles. This side-by-side implementation makes the trade-offs in state management, modularity, readability, and data flow immediately concrete. Learners see when procedural scripts suffice, how OOP encapsulates state and behavior inside objects, and how functional code emphasizes pure transformations. With GitHub repositories provided for comparison, it sharpens architectural judgment across every language in Phase 2.",
+    "roadmapDescription": "OOP, functional, procedural, event-driven programming.",
+    "keyTopics": [
+      "procedural programming",
+      "object-oriented programming (OOP)",
+      "functional programming",
+      "comparing paradigms",
+      "building the same demo app three ways"
+    ],
+    "videoScope": "Comprehensive Comparative Overview",
+    "colour": "#f472b6",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

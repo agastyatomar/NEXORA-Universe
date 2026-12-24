@@ -601,5 +601,60 @@
       "answer": 1,
       "why": "components: Classic component kit for responsive grids and UI widgets"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Bootstrap full course tutorial for beginners",
+    "primary": {
+      "id": "iJKCj8uAHz8",
+      "title": "Learn Bootstrap 5 and SASS by Building a Portfolio Website",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "2h 46m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=iJKCj8uAHz8",
+      "embed": "https://www.youtube-nocookie.com/embed/iJKCj8uAHz8",
+      "thumbnail": "https://i.ytimg.com/vi/iJKCj8uAHz8/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This full-length freeCodeCamp.org project course teaches Bootstrap 5 alongside Sass by guiding learners through the creation of a responsive portfolio website. Instead of simply listing class names, it demonstrates how to organize layouts with Bootstrap's grid system, integrate interactive components, and apply utility classes efficiently. Adding Sass customization shows developers how to override default variables and theme Bootstrap to achieve a distinctive brand identity. That practical combination makes it directly relevant for rapid responsive UI prototyping and theming.",
+      "topics": [
+        "Bootstrap 5",
+        "responsive grid system",
+        "prebuilt UI components",
+        "utility classes",
+        "Sass customization",
+        "theming",
+        "portfolio website project"
+      ]
+    },
+    "alternate": {
+      "id": "fB00t4At0rk",
+      "title": "Bootstrap 5 Full Course for Beginners: Website Project Included | Learn Bootstrap in 5 Hours [2026]",
+      "channel": "WsCube Tech",
+      "durationSec": 15903,
+      "url": "https://www.youtube.com/watch?v=fB00t4At0rk",
+      "embed": "https://www.youtube-nocookie.com/embed/fB00t4At0rk",
+      "thumbnail": "https://i.ytimg.com/vi/fB00t4At0rk/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 25m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This full-length freeCodeCamp.org project course teaches Bootstrap 5 alongside Sass by guiding learners through the creation of a responsive portfolio website. Instead of simply listing class names, it demonstrates how to organize layouts with Bootstrap's grid system, integrate interactive components, and apply utility classes efficiently. Adding Sass customization shows developers how to override default variables and theme Bootstrap to achieve a distinctive brand identity. That practical combination makes it directly relevant for rapid responsive UI prototyping and theming.",
+    "roadmapDescription": "Grid, components, utilities, responsive UI.",
+    "keyTopics": [
+      "Bootstrap 5",
+      "responsive grid system",
+      "prebuilt UI components",
+      "utility classes",
+      "Sass customization",
+      "theming",
+      "portfolio website project"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#38e0d8",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

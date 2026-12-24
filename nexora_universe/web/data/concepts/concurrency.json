@@ -603,5 +603,62 @@
       "answer": 0,
       "why": "Atomic operations: Running multiple tasks safely without races or corruption"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "concurrency parallelism threads tutorial",
+    "primary": {
+      "id": "WldMTtUWqTg",
+      "title": "Java Concurrency & Multithreading Complete Course in 2 Hours",
+      "channel": "Coding Jesus (getcracked.io)",
+      "durationSec": 0,
+      "durationLabel": "2h",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=WldMTtUWqTg",
+      "embed": "https://www.youtube-nocookie.com/embed/WldMTtUWqTg",
+      "thumbnail": "https://i.ytimg.com/vi/WldMTtUWqTg/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This 2-hour complete course introduces core concurrency and multithreading mechanics using concrete Java examples. It begins by explaining how threads execute alongside the main thread and walks through creating and managing concurrent execution paths. The tutorial then addresses coordination challenges—introducing locks, synchronized blocks, static method synchronization, and the rules that prevent race conditions and inconsistent shared state. Practicing these primitives gives roadmap learners a concrete mental model for concurrent and parallel execution across modern backend runtimes.",
+      "topics": [
+        "threads",
+        "main thread",
+        "thread creation",
+        "synchronization",
+        "locks",
+        "static method synchronization",
+        "concurrency rules",
+        "multithreading fundamentals"
+      ]
+    },
+    "alternate": {
+      "id": "_lvKmkspl1w",
+      "title": "Rust Concurrency and Parallelism - Threads in Rust -  Full Crash Rust Tutorial for Beginners",
+      "channel": "Francesco Ciulla",
+      "durationSec": 429,
+      "url": "https://www.youtube.com/watch?v=_lvKmkspl1w",
+      "embed": "https://www.youtube-nocookie.com/embed/_lvKmkspl1w",
+      "thumbnail": "https://i.ytimg.com/vi/_lvKmkspl1w/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "7m 09s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This 2-hour complete course introduces core concurrency and multithreading mechanics using concrete Java examples. It begins by explaining how threads execute alongside the main thread and walks through creating and managing concurrent execution paths. The tutorial then addresses coordination challenges—introducing locks, synchronized blocks, static method synchronization, and the rules that prevent race conditions and inconsistent shared state. Practicing these primitives gives roadmap learners a concrete mental model for concurrent and parallel execution across modern backend runtimes.",
+    "roadmapDescription": "Threads, async, race conditions, locks.",
+    "keyTopics": [
+      "threads",
+      "main thread",
+      "thread creation",
+      "synchronization",
+      "locks",
+      "static method synchronization",
+      "concurrency rules",
+      "multithreading fundamentals"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#f472b6",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

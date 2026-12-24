@@ -2016,5 +2016,68 @@
       "answer": 3,
       "why": "OOP: A statically typed, JVM-based language used across enterprise and Android"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Java full course for beginners",
+    "primary": {
+      "id": "xTtL8E4LzTQ",
+      "title": "Java Full Course for free ☕",
+      "channel": "Bro Code",
+      "durationSec": 0,
+      "durationLabel": "2h 04m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ",
+      "embed": "https://www.youtube-nocookie.com/embed/xTtL8E4LzTQ",
+      "thumbnail": "https://i.ytimg.com/vi/xTtL8E4LzTQ/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Bro Code's updated 2025 Java full course provides a fast-paced, example-rich introduction to modern Java programming from scratch. It builds logically from core syntax, data types, user input, and control flow into methods, arrays, and reusable program structures. As the course progresses, learners dive into object-oriented programming concepts, standard Java collections, exception handling, and working with files. With clear code demonstrations throughout, it prepares students solidly for both Data Structures in Java and enterprise Spring Boot backend development.",
+      "topics": [
+        "Java fundamentals",
+        "variables",
+        "user input",
+        "control flow",
+        "loops",
+        "methods",
+        "arrays",
+        "object-oriented programming",
+        "collections",
+        "exception handling",
+        "file I/O"
+      ]
+    },
+    "alternate": {
+      "id": "LBqE4YOvhyc",
+      "title": "JAVA Full Course | Introduction to JAVA | Java Full Course for Beginners in 2026",
+      "channel": "Coder Army",
+      "durationSec": 3547,
+      "url": "https://www.youtube.com/watch?v=LBqE4YOvhyc",
+      "embed": "https://www.youtube-nocookie.com/embed/LBqE4YOvhyc",
+      "thumbnail": "https://i.ytimg.com/vi/LBqE4YOvhyc/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "59m 07s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Bro Code's updated 2025 Java full course provides a fast-paced, example-rich introduction to modern Java programming from scratch. It builds logically from core syntax, data types, user input, and control flow into methods, arrays, and reusable program structures. As the course progresses, learners dive into object-oriented programming concepts, standard Java collections, exception handling, and working with files. With clear code demonstrations throughout, it prepares students solidly for both Data Structures in Java and enterprise Spring Boot backend development.",
+    "roadmapDescription": "Core Java, OOP, collections, JVM, concurrency introduction.",
+    "keyTopics": [
+      "Java fundamentals",
+      "variables",
+      "user input",
+      "control flow",
+      "loops",
+      "methods",
+      "arrays",
+      "object-oriented programming",
+      "collections",
+      "exception handling",
+      "file I/O"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

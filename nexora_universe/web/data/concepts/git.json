@@ -1078,5 +1078,70 @@
       "answer": 1,
       "why": "Add and commit: Track every change to your code and collaborate without losing work"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Git full course for beginners tutorial",
+    "primary": {
+      "id": "mAFoROnOfHs",
+      "title": "Git & GitHub Crash Course for Beginners [2026]",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "3h 43m",
+      "scope": "Beginner to Workflow-Ready",
+      "url": "https://www.youtube.com/watch?v=mAFoROnOfHs",
+      "embed": "https://www.youtube-nocookie.com/embed/mAFoROnOfHs",
+      "thumbnail": "https://i.ytimg.com/vi/mAFoROnOfHs/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Produced by logicBaseLabs and published on freeCodeCamp, this up-to-date 2026 Git & GitHub course systematically covers everyday and advanced version-control workflows. It begins with Git architecture (local vs remote), installation, repository initialization, staging, committing, and inspecting history with log and diff. Intermediate and advanced chapters tackle branching, merging, resolving real merge conflicts, time-traveling to earlier commits, stashing unfinished work, safely reverting vs resetting, and rewriting history cleanly with git rebase before wrapping up with pull requests.",
+      "topics": [
+        "Git architecture",
+        "git init/clone/status/add/commit",
+        "git reset/rm/restore/revert",
+        "git log and diff",
+        "branching",
+        "checkout",
+        "merging",
+        "resolving merge conflicts",
+        "fetch vs pull",
+        "stash",
+        "git rebase",
+        "pull requests"
+      ]
+    },
+    "alternate": {
+      "id": "8JJ101D3knE",
+      "title": "Git Tutorial for Beginners: Learn Git in 1 Hour",
+      "channel": "Programming with Mosh",
+      "durationSec": 4153,
+      "url": "https://www.youtube.com/watch?v=8JJ101D3knE",
+      "embed": "https://www.youtube-nocookie.com/embed/8JJ101D3knE",
+      "thumbnail": "https://i.ytimg.com/vi/8JJ101D3knE/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 09m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Produced by logicBaseLabs and published on freeCodeCamp, this up-to-date 2026 Git & GitHub course systematically covers everyday and advanced version-control workflows. It begins with Git architecture (local vs remote), installation, repository initialization, staging, committing, and inspecting history with log and diff. Intermediate and advanced chapters tackle branching, merging, resolving real merge conflicts, time-traveling to earlier commits, stashing unfinished work, safely reverting vs resetting, and rewriting history cleanly with git rebase before wrapping up with pull requests.",
+    "roadmapDescription": "Commits, branches, merge, rebase, conflicts, workflows.",
+    "keyTopics": [
+      "Git architecture",
+      "git init/clone/status/add/commit",
+      "git reset/rm/restore/revert",
+      "git log and diff",
+      "branching",
+      "checkout",
+      "merging",
+      "resolving merge conflicts",
+      "fetch vs pull",
+      "stash",
+      "git rebase",
+      "pull requests"
+    ],
+    "videoScope": "Beginner to Workflow-Ready",
+    "colour": "#a3e635",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

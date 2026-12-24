@@ -503,5 +503,58 @@
       "answer": 3,
       "why": "GPU-friendly properties: Smooth, performant motion using CSS and the Web Animations API"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "web animations CSS and JavaScript full tutorial",
+    "primary": {
+      "id": "AW1yfBKRMKc",
+      "title": "Master Web Animations in 2 Hours | Build an Awwwards-Level Website",
+      "channel": "JavaScript Mastery",
+      "durationSec": 0,
+      "durationLabel": "2h",
+      "scope": "Beginner to Advanced",
+      "url": "https://www.youtube.com/watch?v=AW1yfBKRMKc",
+      "embed": "https://www.youtube-nocookie.com/embed/AW1yfBKRMKc",
+      "thumbnail": "https://i.ytimg.com/vi/AW1yfBKRMKc/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This 2-hour project-based course by JavaScript Mastery teaches developers how to craft fluid, production-quality web animations using GSAP alongside React and Tailwind CSS. It opens with a dedicated GSAP workshop covering core animation concepts, easing, and sequencing before diving into a full showcase build. Learners implement navbar transitions, hero layouts, hero video animations, and rich scroll choreography across multiple sections. The course highlights balancing visual polish with smooth frame rates and layout stability. It delivers strong hands-on training in modern web motion.",
+      "topics": [
+        "GSAP workshop",
+        "timeline choreography",
+        "hero video animation",
+        "React and Tailwind CSS integration",
+        "scroll-driven web motion",
+        "production UI polish"
+      ]
+    },
+    "alternate": {
+      "id": "cDLVIoXW-OQ",
+      "title": "CSS Animations | Sigma Web Development Course - Tutorial #46",
+      "channel": "CodeWithHarry",
+      "durationSec": 1077,
+      "url": "https://www.youtube.com/watch?v=cDLVIoXW-OQ",
+      "embed": "https://www.youtube-nocookie.com/embed/cDLVIoXW-OQ",
+      "thumbnail": "https://i.ytimg.com/vi/cDLVIoXW-OQ/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "17m 57s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This 2-hour project-based course by JavaScript Mastery teaches developers how to craft fluid, production-quality web animations using GSAP alongside React and Tailwind CSS. It opens with a dedicated GSAP workshop covering core animation concepts, easing, and sequencing before diving into a full showcase build. Learners implement navbar transitions, hero layouts, hero video animations, and rich scroll choreography across multiple sections. The course highlights balancing visual polish with smooth frame rates and layout stability. It delivers strong hands-on training in modern web motion.",
+    "roadmapDescription": "CSS/JS animations, performance.",
+    "keyTopics": [
+      "GSAP workshop",
+      "timeline choreography",
+      "hero video animation",
+      "React and Tailwind CSS integration",
+      "scroll-driven web motion",
+      "production UI polish"
+    ],
+    "videoScope": "Beginner to Advanced",
+    "colour": "#67e8f9",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

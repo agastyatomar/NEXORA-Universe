@@ -755,5 +755,64 @@
       "answer": 0,
       "why": "Loops and conditions: Automating repetitive terminal tasks with shell scripts"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Bash scripting full course for beginners",
+    "primary": {
+      "id": "tK9Oc6AEnR4",
+      "title": "Bash Scripting Tutorial for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 2877,
+      "durationLabel": "47m 57s",
+      "scope": "Beginner Crash Course",
+      "url": "https://www.youtube.com/watch?v=tK9Oc6AEnR4",
+      "embed": "https://www.youtube-nocookie.com/embed/tK9Oc6AEnR4",
+      "thumbnail": "https://i.ytimg.com/vi/tK9Oc6AEnR4/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by Herbertech and published on freeCodeCamp, this clear Bash scripting course shows learners how to automate repetitive tasks and streamline workflows in the Unix/Linux shell. It builds logically from writing basic scripts and using variables to control flow, loops, and practical automation helpers. Companion code on GitHub lets learners follow along step by step, building the shell-scripting confidence needed for server administration, cron jobs, and CI/CD scripts.",
+      "topics": [
+        "Bash script structure",
+        "variables",
+        "user input",
+        "conditionals",
+        "loops",
+        "exit codes",
+        "task automation",
+        "process streamlining",
+        "Linux shell scripting"
+      ]
+    },
+    "alternate": {
+      "id": "PNhq_4d-5ek",
+      "title": "Bash Scripting Tutorial for Beginners",
+      "channel": "TechWorld with Nana",
+      "durationSec": 3933,
+      "url": "https://www.youtube.com/watch?v=PNhq_4d-5ek",
+      "embed": "https://www.youtube-nocookie.com/embed/PNhq_4d-5ek",
+      "thumbnail": "https://i.ytimg.com/vi/PNhq_4d-5ek/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 05m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by Herbertech and published on freeCodeCamp, this clear Bash scripting course shows learners how to automate repetitive tasks and streamline workflows in the Unix/Linux shell. It builds logically from writing basic scripts and using variables to control flow, loops, and practical automation helpers. Companion code on GitHub lets learners follow along step by step, building the shell-scripting confidence needed for server administration, cron jobs, and CI/CD scripts.",
+    "roadmapDescription": "Scripts, variables, loops, cron basics.",
+    "keyTopics": [
+      "Bash script structure",
+      "variables",
+      "user input",
+      "conditionals",
+      "loops",
+      "exit codes",
+      "task automation",
+      "process streamlining",
+      "Linux shell scripting"
+    ],
+    "videoScope": "Beginner Crash Course",
+    "colour": "#a3e635",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

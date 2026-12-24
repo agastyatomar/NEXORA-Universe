@@ -915,5 +915,56 @@
       "answer": 3,
       "why": "auth: Defend web apps against XSS, CSRF, SQL injection, and broken auth"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "web security full course for beginners",
+    "primary": {
+      "id": "-GfSbk_VqSk",
+      "title": "Mastering Web Security",
+      "channel": "Dmitriy Zhiganov",
+      "durationSec": 0,
+      "durationLabel": "1h 36m",
+      "scope": "Intermediate to Production",
+      "url": "https://www.youtube.com/watch?v=-GfSbk_VqSk",
+      "embed": "https://www.youtube-nocookie.com/embed/-GfSbk_VqSk",
+      "thumbnail": "https://i.ytimg.com/vi/-GfSbk_VqSk/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Senior frontend engineer Dmitriy Zhiganov presents a sharp, production-oriented guide to web security mental models and decision frameworks. The tutorial begins with why security matters and how to perform threat modeling before diving deeply into Cross-Site Scripting (XSS), including stored XSS attack vectors. It carefully distinguishes input validation, output sanitization, and context-aware escaping—one of the most frequently confused areas in web defense. The structured breakdown prepares engineers to reason rigorously about real-world browser and application vulnerabilities.",
+      "topics": [
+        "Threat modeling",
+        "frontend and web security",
+        "Cross-Site Scripting (XSS) types and stored XSS",
+        "input validation vs sanitization vs escaping",
+        "production defense mental models"
+      ]
+    },
+    "alternate": {
+      "id": "v3iUx2SNspY",
+      "title": "Cyber Security Full Course for Beginners in 11 Hours - 2025 Edition",
+      "channel": "WsCube Cyber Security",
+      "durationSec": 42300,
+      "url": "https://www.youtube.com/watch?v=v3iUx2SNspY",
+      "embed": "https://www.youtube-nocookie.com/embed/v3iUx2SNspY",
+      "thumbnail": "https://i.ytimg.com/vi/v3iUx2SNspY/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "11h 45m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Senior frontend engineer Dmitriy Zhiganov presents a sharp, production-oriented guide to web security mental models and decision frameworks. The tutorial begins with why security matters and how to perform threat modeling before diving deeply into Cross-Site Scripting (XSS), including stored XSS attack vectors. It carefully distinguishes input validation, output sanitization, and context-aware escaping—one of the most frequently confused areas in web defense. The structured breakdown prepares engineers to reason rigorously about real-world browser and application vulnerabilities.",
+    "roadmapDescription": "XSS, CSRF, SQL injection, CORS, authentication, OWASP Top 10.",
+    "keyTopics": [
+      "Threat modeling",
+      "frontend and web security",
+      "Cross-Site Scripting (XSS) types and stored XSS",
+      "input validation vs sanitization vs escaping",
+      "production defense mental models"
+    ],
+    "videoScope": "Intermediate to Production",
+    "colour": "#fb7185",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

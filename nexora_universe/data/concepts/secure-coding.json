@@ -442,5 +442,58 @@
       "answer": 1,
       "why": "Error handling: Build safety into every line: validate input, protect secrets, fail safely"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "secure coding practices OWASP tutorial",
+    "primary": {
+      "id": "F5KJVuii0Yw",
+      "title": "Web App Vulnerabilities - DevSecOps Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "53m 00s",
+      "scope": "Beginner Full Course",
+      "url": "https://www.youtube.com/watch?v=F5KJVuii0Yw",
+      "embed": "https://www.youtube-nocookie.com/embed/F5KJVuii0Yw",
+      "thumbnail": "https://i.ytimg.com/vi/F5KJVuii0Yw/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This freeCodeCamp DevSecOps course focuses on how common web application vulnerabilities arise in everyday code and how developers prevent them early in the software lifecycle. By examining concrete vulnerability patterns from an engineering perspective, learners internalize why strict validation, careful secret handling, and least-privilege defaults matter during development rather than only during audits. It equips Phase 3 learners with practical defensive coding habits before shipping APIs and backend services.",
+      "topics": [
+        "Common web app vulnerabilities",
+        "DevSecOps mindset",
+        "secure coding practices",
+        "input validation",
+        "avoiding injection flaws",
+        "defense-in-depth principles"
+      ]
+    },
+    "alternate": {
+      "id": "8m1N2t-WANc",
+      "title": "Secure Coding Best Practices | OWASP Top 10 Proactive Control",
+      "channel": "Telusko",
+      "durationSec": 981,
+      "url": "https://www.youtube.com/watch?v=8m1N2t-WANc",
+      "embed": "https://www.youtube-nocookie.com/embed/8m1N2t-WANc",
+      "thumbnail": "https://i.ytimg.com/vi/8m1N2t-WANc/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "16m 21s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This freeCodeCamp DevSecOps course focuses on how common web application vulnerabilities arise in everyday code and how developers prevent them early in the software lifecycle. By examining concrete vulnerability patterns from an engineering perspective, learners internalize why strict validation, careful secret handling, and least-privilege defaults matter during development rather than only during audits. It equips Phase 3 learners with practical defensive coding habits before shipping APIs and backend services.",
+    "roadmapDescription": "Validation, secrets, least privilege.",
+    "keyTopics": [
+      "Common web app vulnerabilities",
+      "DevSecOps mindset",
+      "secure coding practices",
+      "input validation",
+      "avoiding injection flaws",
+      "defense-in-depth principles"
+    ],
+    "videoScope": "Beginner Full Course",
+    "colour": "#fb7185",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

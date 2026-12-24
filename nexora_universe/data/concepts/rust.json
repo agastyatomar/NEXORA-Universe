@@ -1542,5 +1542,74 @@
       "answer": 2,
       "why": "Pattern matching: Memory-safe systems language with ownership instead of a garbage collector"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Rust full course tutorial for beginners",
+    "primary": {
+      "id": "BpPEoZW5IiY",
+      "title": "Learn Rust Programming - Complete Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 50350,
+      "durationLabel": "13h 59m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=BpPEoZW5IiY",
+      "embed": "https://www.youtube-nocookie.com/embed/BpPEoZW5IiY",
+      "thumbnail": "https://i.ytimg.com/vi/BpPEoZW5IiY/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This flagship freeCodeCamp course introduces Rust from first principles and builds systematically toward writing safe, high-performance systems code. It covers core syntax, data types, and control flow before dedicating deep focus to Rust's defining guarantees: ownership, borrowing, references, and lifetimes enforced by the borrow checker at compile time. Learners progress through structs, enums, pattern matching, collections, generics, traits, and idiomatic error handling using Cargo as the build and package manager. The course bridges conceptual memory safety with practical coding exercises so learners understand why Rust eliminates null pointers and data races without a garbage collector, matching the 45-level roadmap scope.",
+      "topics": [
+        "Rust syntax",
+        "variables and mutability",
+        "ownership",
+        "borrowing",
+        "references",
+        "lifetimes",
+        "structs",
+        "enums",
+        "pattern matching",
+        "error handling",
+        "collections",
+        "generics",
+        "traits",
+        "Cargo"
+      ]
+    },
+    "alternate": {
+      "id": "qP7LzZqGh30",
+      "title": "Rust Tutorial for Beginners - Full Course (With Notes and Project Ideas)",
+      "channel": "Harkirat Singh",
+      "durationSec": 14500,
+      "url": "https://www.youtube.com/watch?v=qP7LzZqGh30",
+      "embed": "https://www.youtube-nocookie.com/embed/qP7LzZqGh30",
+      "thumbnail": "https://i.ytimg.com/vi/qP7LzZqGh30/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 01m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This flagship freeCodeCamp course introduces Rust from first principles and builds systematically toward writing safe, high-performance systems code. It covers core syntax, data types, and control flow before dedicating deep focus to Rust's defining guarantees: ownership, borrowing, references, and lifetimes enforced by the borrow checker at compile time. Learners progress through structs, enums, pattern matching, collections, generics, traits, and idiomatic error handling using Cargo as the build and package manager. The course bridges conceptual memory safety with practical coding exercises so learners understand why Rust eliminates null pointers and data races without a garbage collector, matching the 45-level roadmap scope.",
+    "roadmapDescription": "Ownership, borrowing, lifetimes, memory safety, Cargo.",
+    "keyTopics": [
+      "Rust syntax",
+      "variables and mutability",
+      "ownership",
+      "borrowing",
+      "references",
+      "lifetimes",
+      "structs",
+      "enums",
+      "pattern matching",
+      "error handling",
+      "collections",
+      "generics",
+      "traits",
+      "Cargo"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

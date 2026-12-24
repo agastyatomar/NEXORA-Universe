@@ -147,7 +147,7 @@
         <div>
           <div class="eyebrow">The learning universe for builders</div>
           <h1>Learn every computer concept.<br><span class="serif">From first line to pro.</span></h1>
-          <p class="lead">NEXORA Universe is a 1000+ level coding platform with short video lessons, live examples, and real simulations — so you don't just read concepts, you <em>see</em> them work. Built for everyone: absolute beginners, students, and professional developers.</p>
+          <p class="lead">NEXORA Universe is a 1000+ level coding platform with <strong>real full-concept YouTube video courses</strong>, offline quick lessons, live examples, and real simulations — so you don't just read concepts, you <em>see</em> them work. Built for everyone: absolute beginners, students, and professional developers.</p>
           <div class="btn-row">
             <a class="btn btn-primary" href="#/catalog">Explore the catalog →</a>
             <a class="btn btn-outline" href="#/playground">Try live playground</a>
@@ -196,6 +196,11 @@
             </div>
             <div class="ladder-count"><strong>${p.completedCount}</strong><span>/ ${p.total} completed</span></div>
           </div>
+          <div class="nx-gam-row" style="padding:14px 0 10px">
+            <div><span class="nx-gam-num">⚡ ${window.NexoraUI?.gamification().xp ?? p.xp}</span><small>Total XP</small></div>
+            <div><span class="nx-gam-num">🔥 ${window.NexoraUI?.gamification().streak ?? 0}</span><small>Day streak</small></div>
+            <div><span class="nx-gam-num">Lv ${window.NexoraUI?.gamification().level ?? 1}</span><small>${window.NexoraUI?.gamification().pct ?? 0}% to next</small></div>
+          </div>
           <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
           ${cur ? `
           <div class="active-concept">
@@ -218,6 +223,7 @@
             </div>
             <div class="next-cmd-actions">
               <button class="btn btn-ghost btn-small" id="copyCmdBtn">Copy command</button>
+              <button class="btn btn-outline btn-small" id="shareLadderBtn">📤 Share card</button>
               <button class="btn btn-primary btn-small" id="installNextBtn">${p.next ? 'Install next now →' : 'View status'}</button>
             </div>
           </div>
@@ -232,7 +238,8 @@
     const cb = $('#completeCurBtn');
     if(cb) cb.addEventListener('click', async () => {
       await progressAction('complete', p.currentId);
-      toast(`Concept complete! Next command: ${state.progress.installCommand}`);
+      window.NexoraUI?.celebrate?.();
+      toast(`Concept complete! Next command: ${state.progress.installCommand} · click Share card to post 🎉`);
       route();
     });
     const ib = $('#installNextBtn');
@@ -247,6 +254,8 @@
       const cmd = $('#nextCmd').textContent;
       navigator.clipboard?.writeText(cmd).then(()=>toast('Command copied: '+cmd)).catch(()=>toast('Copy manually: '+cmd));
     });
+    const sp = $('#shareLadderBtn');
+    if(sp) sp.addEventListener('click', () => window.NexoraUI?.shareProgress?.());
   }
 
   let toastTimer = null;
@@ -656,7 +665,7 @@ nexora setup --phase 1      # optional: bulk-install a whole phase</code></pre><
         <div class="install-card">
           <div class="install-head"><span class="install-icon">📦</span><h3>pip install (recommended)</h3></div>
           <p class="muted">Works on Mac, Windows, Linux, Android (Termux). Needs Python 3.9+.</p>
-          <div class="cmd-block"><div class="cmd-label">Install</div><pre><code>pip install nexora-universe</code></pre></div>
+          <div class="cmd-block"><div class="cmd-label">Install</div><pre><code>pip install git+https://github.com/agastyatomar/NEXORA-Universe.git</code></pre></div>
           <div class="cmd-block"><div class="cmd-label">Run (starts Phase 1 by default)</div><pre><code>nexora
 # or: nexora serve --port 8777</code></pre></div>
           <p class="muted" style="font-size:13px">Then open <code>http://127.0.0.1:8777</code> (opens automatically).</p>
@@ -686,6 +695,15 @@ python -m nexora_universe serve</code></pre></div>
             <li><span class="check">✓</span><span><strong>Mac (Safari/Chrome):</strong> Add to Dock / Install</span></li>
           </ul>
           <div class="btn-row"><button id="installBtn2" class="btn btn-primary btn-small">Install App</button> <span id="installMsg" class="muted" style="font-size:13px"></span></div>
+        </div>
+      </div>
+
+      <div class="install-card" style="margin-top:18px">
+        <div class="install-head"><span class="install-icon">📄</span><h3>120 concepts — video links + summary + what to learn (TXT)</h3></div>
+        <p class="muted">One master text file with every concept's verified full-course YouTube link, real video summary, all topics and objectives to learn, hands-on levels, key example, and next CLI command. Send a new YouTube link for any concept number and it gets updated in this same file.</p>
+        <div class="btn-row" style="margin-top:12px">
+          <a class="btn btn-primary btn-small" href="./NEXORA-120-concepts-video-list.txt" download>⬇ Download 120-concept TXT</a>
+          <a class="btn btn-outline btn-small" href="./NEXORA-120-concepts-video-list.txt" target="_blank" rel="noopener">Open in browser ↗</a>
         </div>
       </div>
 
@@ -940,6 +958,7 @@ python -m nexora_universe serve</code></pre></div>
       return;
     }
     route();
+    window.NexoraUI?.renderHUD?.();
     registerSW();
   }
 

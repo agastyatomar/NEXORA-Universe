@@ -753,5 +753,66 @@
       "answer": 2,
       "why": "Jobs: Full-stack Ruby framework following convention over configuration"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Ruby on Rails full course for beginners",
+    "primary": {
+      "id": "fmyvWz5TUWg",
+      "title": "Learn Ruby on Rails - Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 14629,
+      "durationLabel": "4h 03m",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=fmyvWz5TUWg",
+      "embed": "https://www.youtube-nocookie.com/embed/fmyvWz5TUWg",
+      "thumbnail": "https://i.ytimg.com/vi/fmyvWz5TUWg/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by Codemy.com and published on freeCodeCamp, this full Ruby on Rails course teaches learners how to build server-side, full-stack web applications using Rails conventions. It starts with environment setup and project structure, then breaks down the Model-View-Controller (MVC) pattern, URL routing, controllers, and ERB views. Learners use ActiveRecord and migrations to model relational data and implement full Create, Read, Update, and Delete (CRUD) workflows. By walking through a complete working application from scratch, the course aligns directly with the roadmap's 20-level backend Rails module.",
+      "topics": [
+        "Rails installation",
+        "MVC architecture",
+        "routes",
+        "controllers",
+        "views",
+        "ActiveRecord",
+        "database migrations",
+        "CRUD operations",
+        "scaffolding",
+        "server-side web app development"
+      ]
+    },
+    "alternate": {
+      "id": "n7vFPzmfTrg",
+      "title": "🔴 Ruby on Rails Crash Course in Hindi: With Link Tree Clone Project | From Beginner to Pro",
+      "channel": "Dev. Shivansh Vasu",
+      "durationSec": 9685,
+      "url": "https://www.youtube.com/watch?v=n7vFPzmfTrg",
+      "embed": "https://www.youtube-nocookie.com/embed/n7vFPzmfTrg",
+      "thumbnail": "https://i.ytimg.com/vi/n7vFPzmfTrg/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "2h 41m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by Codemy.com and published on freeCodeCamp, this full Ruby on Rails course teaches learners how to build server-side, full-stack web applications using Rails conventions. It starts with environment setup and project structure, then breaks down the Model-View-Controller (MVC) pattern, URL routing, controllers, and ERB views. Learners use ActiveRecord and migrations to model relational data and implement full Create, Read, Update, and Delete (CRUD) workflows. By walking through a complete working application from scratch, the course aligns directly with the roadmap's 20-level backend Rails module.",
+    "roadmapDescription": "MVC, ActiveRecord, routes, CRUD.",
+    "keyTopics": [
+      "Rails installation",
+      "MVC architecture",
+      "routes",
+      "controllers",
+      "views",
+      "ActiveRecord",
+      "database migrations",
+      "CRUD operations",
+      "scaffolding",
+      "server-side web app development"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

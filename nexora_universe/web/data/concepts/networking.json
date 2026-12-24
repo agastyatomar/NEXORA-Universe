@@ -1239,5 +1239,59 @@
       "answer": 3,
       "why": "ports: Layers, IP, routing, TCP, UDP, DNS, and how packets move"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "computer networking full course beginners",
+    "primary": {
+      "id": "IPvYjXCsTg8",
+      "title": "Computer Networking Full Course - OSI Model Deep Dive with Real Life Examples",
+      "channel": "Kunal Kushwaha",
+      "durationSec": 0,
+      "durationLabel": "4h 27m",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=IPvYjXCsTg8",
+      "embed": "https://www.youtube-nocookie.com/embed/IPvYjXCsTg8",
+      "thumbnail": "https://i.ytimg.com/vi/IPvYjXCsTg8/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Kunal Kushwaha's widely acclaimed DevOps Bootcamp networking course explains how the internet works from physical signals to application protocols using clear, real-world analogies. It dives thoroughly into the OSI and TCP/IP models, covering DNS (2:19:00), transport-layer checksums and timers, UDP vs TCP trade-offs, and the TCP 3-way handshake (3:09:10). Lower-layer lessons unpack the control plane, Internet Protocol (IP), packets, and IPv4 addressing. Its depth and clarity make it an ideal anchor for the roadmap's 35-level networking fundamentals module.",
+      "topics": [
+        "How the internet works",
+        "OSI model layers",
+        "DNS",
+        "TCP/IP model",
+        "Transport Layer",
+        "checksums",
+        "timers",
+        "UDP vs TCP",
+        "3-way handshake",
+        "Network Layer",
+        "IPv4/packets",
+        "networking devices and tools"
+      ]
+    },
+    "alternate": null
+  },
+  "videoTheory": {
+    "summary": "Kunal Kushwaha's widely acclaimed DevOps Bootcamp networking course explains how the internet works from physical signals to application protocols using clear, real-world analogies. It dives thoroughly into the OSI and TCP/IP models, covering DNS (2:19:00), transport-layer checksums and timers, UDP vs TCP trade-offs, and the TCP 3-way handshake (3:09:10). Lower-layer lessons unpack the control plane, Internet Protocol (IP), packets, and IPv4 addressing. Its depth and clarity make it an ideal anchor for the roadmap's 35-level networking fundamentals module.",
+    "roadmapDescription": "OSI, TCP/IP, IP, DNS, HTTP/HTTPS, ports, packets.",
+    "keyTopics": [
+      "How the internet works",
+      "OSI model layers",
+      "DNS",
+      "TCP/IP model",
+      "Transport Layer",
+      "checksums",
+      "timers",
+      "UDP vs TCP",
+      "3-way handshake",
+      "Network Layer",
+      "IPv4/packets",
+      "networking devices and tools"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#22d3ee",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

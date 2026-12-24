@@ -442,5 +442,49 @@
       "answer": 3,
       "why": "Embedding: Lightweight scripting language embedded in games and apps"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Lua programming full course for beginners",
+    "primary": {
+      "id": "1srFmjt1Ib0",
+      "title": "Full Lua Programming Crash Course - Beginner to Advanced",
+      "channel": "Steve's teacher",
+      "durationSec": 0,
+      "durationLabel": "11h 11m",
+      "scope": "Beginner to Advanced",
+      "url": "https://www.youtube.com/watch?v=1srFmjt1Ib0",
+      "embed": "https://www.youtube-nocookie.com/embed/1srFmjt1Ib0",
+      "thumbnail": "https://i.ytimg.com/vi/1srFmjt1Ib0/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This comprehensive crash course by Steve's teacher takes learners from their first line of Lua through advanced language features. It covers core syntax, data types, operators, loops, conditionals, and first-class functions in a clear, practical progression. Significant attention is given to Lua's signature data structure—tables—and how they model arrays, dictionaries, and lightweight objects. Because Lua is widely embedded in game engines and tools, the video prepares learners naturally for LÖVE 2D, Roblox, and game scripting. It hits every topic outlined in the roadmap.",
+      "topics": [
+        "Lua syntax",
+        "variables and data types",
+        "control flow",
+        "functions",
+        "tables",
+        "scripting fundamentals",
+        "game-oriented Lua patterns"
+      ]
+    },
+    "alternate": null
+  },
+  "videoTheory": {
+    "summary": "This comprehensive crash course by Steve's teacher takes learners from their first line of Lua through advanced language features. It covers core syntax, data types, operators, loops, conditionals, and first-class functions in a clear, practical progression. Significant attention is given to Lua's signature data structure—tables—and how they model arrays, dictionaries, and lightweight objects. Because Lua is widely embedded in game engines and tools, the video prepares learners naturally for LÖVE 2D, Roblox, and game scripting. It hits every topic outlined in the roadmap.",
+    "roadmapDescription": "Syntax, tables, game scripting.",
+    "keyTopics": [
+      "Lua syntax",
+      "variables and data types",
+      "control flow",
+      "functions",
+      "tables",
+      "scripting fundamentals",
+      "game-oriented Lua patterns"
+    ],
+    "videoScope": "Beginner to Advanced",
+    "colour": "#94a3b8",
+    "phase": "Phase 5 — Specializations"
+  }
 }

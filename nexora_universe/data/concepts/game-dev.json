@@ -755,5 +755,68 @@
       "answer": 2,
       "why": "Game loop: Core loop, sprites, collision, and state for interactive games"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "game development full course for beginners",
+    "primary": {
+      "id": "KJgsSFOSQv0",
+      "title": "C Programming Tutorial for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "9m 48s",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=KJgsSFOSQv0",
+      "embed": "https://www.youtube-nocookie.com/embed/KJgsSFOSQv0",
+      "thumbnail": "https://i.ytimg.com/vi/KJgsSFOSQv0/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Taught by Giraffe Academy (Mike Dane) on freeCodeCamp.org, this classic C programming course gives learners a direct, hands-on grounding in systems-level programming. It opens with setting up a C compiler and progresses through variables, input/output, arrays, functions, conditionals, and loops. Crucial lower-level modules then introduce structs, raw memory addresses, pointers, pointer dereferencing, and reading or writing files. Understanding these core C mechanics builds intuition for how high-level languages manage memory, compilation, and performance under the hood.",
+      "topics": [
+        "C syntax",
+        "compilation basics",
+        "variables and data types",
+        "printf/scanf",
+        "arrays and functions",
+        "structs",
+        "loops",
+        "memory addresses",
+        "pointers",
+        "dereferencing",
+        "file I/O"
+      ]
+    },
+    "alternate": {
+      "id": "rJ1iA-33fss",
+      "title": "All about Game development | What to study, jobs, packages? Simply Explained",
+      "channel": "Apna College",
+      "durationSec": 638,
+      "url": "https://www.youtube.com/watch?v=rJ1iA-33fss",
+      "embed": "https://www.youtube-nocookie.com/embed/rJ1iA-33fss",
+      "thumbnail": "https://i.ytimg.com/vi/rJ1iA-33fss/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "10m 38s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Taught by Giraffe Academy (Mike Dane) on freeCodeCamp.org, this classic C programming course gives learners a direct, hands-on grounding in systems-level programming. It opens with setting up a C compiler and progresses through variables, input/output, arrays, functions, conditionals, and loops. Crucial lower-level modules then introduce structs, raw memory addresses, pointers, pointer dereferencing, and reading or writing files. Understanding these core C mechanics builds intuition for how high-level languages manage memory, compilation, and performance under the hood.",
+    "roadmapDescription": "Syntax, memory, pointers, structures, compilation.",
+    "keyTopics": [
+      "C syntax",
+      "compilation basics",
+      "variables and data types",
+      "printf/scanf",
+      "arrays and functions",
+      "structs",
+      "loops",
+      "memory addresses",
+      "pointers",
+      "dereferencing",
+      "file I/O"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#fb923c",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

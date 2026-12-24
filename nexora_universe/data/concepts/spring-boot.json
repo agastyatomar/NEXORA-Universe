@@ -917,5 +917,72 @@
       "answer": 3,
       "why": "REST: Production-ready Java framework for REST services and microservices"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Spring Boot full course for beginners",
+    "primary": {
+      "id": "ABEEqNEGc7w",
+      "title": "Spring Boot 4 Crash Course",
+      "channel": "Dan Vega",
+      "durationSec": 0,
+      "durationLabel": "1h 11m",
+      "scope": "Complete Project Course",
+      "url": "https://www.youtube.com/watch?v=ABEEqNEGc7w",
+      "embed": "https://www.youtube-nocookie.com/embed/ABEEqNEGc7w",
+      "thumbnail": "https://i.ytimg.com/vi/ABEEqNEGc7w/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Published in December 2026 by Spring developer advocate Dan Vega, this 18-module course teaches modern Spring Boot 4 by building VegaCon—a complete conference platform with schedules, speakers, submissions, and an organizer dashboard. Every module includes start and end Git branches so learners can focus on high-signal concepts like modular starters, Postgres with Docker Compose and Flyway, Spring Data JDBC, and Spring Security 7. Advanced sections cover Testcontainers, HTTP interfaces with @Retryable, virtual threads for dramatically faster refreshes, built-in API versioning, OpenTelemetry observability, and AOT startup optimization. It delivers rare, cutting-edge production depth for Java backend engineering.",
+      "topics": [
+        "Spring Boot 4 modular starters",
+        "Postgres with Docker Compose",
+        "Flyway",
+        "Spring Data JDBC",
+        "Jackson 3",
+        "JTE templates",
+        "Spring Security 7",
+        "Testcontainers",
+        "HTTP interfaces",
+        "virtual threads",
+        "API versioning",
+        "OpenTelemetry observability",
+        "AOT cache"
+      ]
+    },
+    "alternate": {
+      "id": "Q04sTEwC7Kg",
+      "title": "Spring Boot & Spring Framework Full Course | Spring Boot Full Course #1",
+      "channel": "Coder Army",
+      "durationSec": 2621,
+      "url": "https://www.youtube.com/watch?v=Q04sTEwC7Kg",
+      "embed": "https://www.youtube-nocookie.com/embed/Q04sTEwC7Kg",
+      "thumbnail": "https://i.ytimg.com/vi/Q04sTEwC7Kg/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "43m 41s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Published in December 2026 by Spring developer advocate Dan Vega, this 18-module course teaches modern Spring Boot 4 by building VegaCon—a complete conference platform with schedules, speakers, submissions, and an organizer dashboard. Every module includes start and end Git branches so learners can focus on high-signal concepts like modular starters, Postgres with Docker Compose and Flyway, Spring Data JDBC, and Spring Security 7. Advanced sections cover Testcontainers, HTTP interfaces with @Retryable, virtual threads for dramatically faster refreshes, built-in API versioning, OpenTelemetry observability, and AOT startup optimization. It delivers rare, cutting-edge production depth for Java backend engineering.",
+    "roadmapDescription": "REST, dependency injection, JPA, services.",
+    "keyTopics": [
+      "Spring Boot 4 modular starters",
+      "Postgres with Docker Compose",
+      "Flyway",
+      "Spring Data JDBC",
+      "Jackson 3",
+      "JTE templates",
+      "Spring Security 7",
+      "Testcontainers",
+      "HTTP interfaces",
+      "virtual threads",
+      "API versioning",
+      "OpenTelemetry observability",
+      "AOT cache"
+    ],
+    "videoScope": "Complete Project Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

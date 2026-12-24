@@ -754,5 +754,62 @@
       "answer": 2,
       "why": "Blueprints: Minimal Python web framework for small services and APIs"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Flask full course tutorial for beginners",
+    "primary": {
+      "id": "Z1RJmh_OqeA",
+      "title": "Learn Flask for Python - Full Tutorial",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 2819,
+      "durationLabel": "46m 59s",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=Z1RJmh_OqeA",
+      "embed": "https://www.youtube-nocookie.com/embed/Z1RJmh_OqeA",
+      "thumbnail": "https://i.ytimg.com/vi/Z1RJmh_OqeA/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by Jake Rieger for freeCodeCamp.org, this full tutorial introduces Flask as a lightweight Python microframework ideal for small web apps and APIs. It walks through creating a Flask app instance, defining routes, rendering HTML via templates, handling form submissions, and integrating a SQL database via SQLAlchemy. Note that newer versions of Flask-SQLAlchemy require wrapping db.create_all() inside with app.app_context():, as highlighted by learners in the course comments. Despite that minor version update, it remains a clear, practical guide to Flask fundamentals.",
+      "topics": [
+        "Flask microframework basics",
+        "routing",
+        "dynamic URLs",
+        "Jinja2 templates",
+        "static files",
+        "HTTP methods",
+        "SQLAlchemy database integration",
+        "CRUD web app"
+      ]
+    },
+    "alternate": {
+      "id": "oA8brF3w5XQ",
+      "title": "Python Flask Web Development Tutorial in Hindi",
+      "channel": "CodeWithHarry",
+      "durationSec": 6434,
+      "url": "https://www.youtube.com/watch?v=oA8brF3w5XQ",
+      "embed": "https://www.youtube-nocookie.com/embed/oA8brF3w5XQ",
+      "thumbnail": "https://i.ytimg.com/vi/oA8brF3w5XQ/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "1h 47m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by Jake Rieger for freeCodeCamp.org, this full tutorial introduces Flask as a lightweight Python microframework ideal for small web apps and APIs. It walks through creating a Flask app instance, defining routes, rendering HTML via templates, handling form submissions, and integrating a SQL database via SQLAlchemy. Note that newer versions of Flask-SQLAlchemy require wrapping db.create_all() inside with app.app_context():, as highlighted by learners in the course comments. Despite that minor version update, it remains a clear, practical guide to Flask fundamentals.",
+    "roadmapDescription": "Routes, templates, APIs, small apps.",
+    "keyTopics": [
+      "Flask microframework basics",
+      "routing",
+      "dynamic URLs",
+      "Jinja2 templates",
+      "static files",
+      "HTTP methods",
+      "SQLAlchemy database integration",
+      "CRUD web app"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

@@ -604,5 +604,60 @@
       "answer": 1,
       "why": "Quantifiers: Pattern matching for validating, searching, and transforming text"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Regular expressions full tutorial for beginners",
+    "primary": {
+      "id": "ZfQFUJhPqMM",
+      "title": "Learn Regular Expressions (Regex) - Crash Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "20m 52s",
+      "scope": "Complete Crash Course",
+      "url": "https://www.youtube.com/watch?v=ZfQFUJhPqMM",
+      "embed": "https://www.youtube-nocookie.com/embed/ZfQFUJhPqMM",
+      "thumbnail": "https://i.ytimg.com/vi/ZfQFUJhPqMM/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Presented by Beau Carnes on freeCodeCamp.org, this crash course demystifies regular expressions using JavaScript examples that apply across virtually all programming languages. It introduces pattern syntax progressively—from literal matching and character classes to quantifiers, anchors, and capture groups. Practical examples demonstrate validating emails, extracting tokens, and performing targeted text search-and-replace operations. Learners leave with transferable mental models for reading and composing complex regex safely. It covers the roadmap's patterns, groups, and real-world use cases cleanly.",
+      "topics": [
+        "Regex patterns and flags",
+        "character classes",
+        "quantifiers",
+        "anchors",
+        "capture groups",
+        "matching and validation use cases",
+        "cross-language application"
+      ]
+    },
+    "alternate": {
+      "id": "ZDmGxBuknCA",
+      "title": "RegEx Core Concepts: The Ultimate Guide | RegEx in One Video",
+      "channel": "Anurag Singh ProCodrr",
+      "durationSec": 6029,
+      "url": "https://www.youtube.com/watch?v=ZDmGxBuknCA",
+      "embed": "https://www.youtube-nocookie.com/embed/ZDmGxBuknCA",
+      "thumbnail": "https://i.ytimg.com/vi/ZDmGxBuknCA/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 40m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Presented by Beau Carnes on freeCodeCamp.org, this crash course demystifies regular expressions using JavaScript examples that apply across virtually all programming languages. It introduces pattern syntax progressively—from literal matching and character classes to quantifiers, anchors, and capture groups. Practical examples demonstrate validating emails, extracting tokens, and performing targeted text search-and-replace operations. Learners leave with transferable mental models for reading and composing complex regex safely. It covers the roadmap's patterns, groups, and real-world use cases cleanly.",
+    "roadmapDescription": "Patterns, groups, common use cases.",
+    "keyTopics": [
+      "Regex patterns and flags",
+      "character classes",
+      "quantifiers",
+      "anchors",
+      "capture groups",
+      "matching and validation use cases",
+      "cross-language application"
+    ],
+    "videoScope": "Complete Crash Course",
+    "colour": "#2dd4bf",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

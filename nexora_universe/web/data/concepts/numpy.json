@@ -598,5 +598,60 @@
       "answer": 3,
       "why": "Linear algebra: Fast numeric arrays and vectorized math for Python"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "NumPy full tutorial for beginners",
+    "primary": {
+      "id": "QUT1VHiLmmI",
+      "title": "Python NumPy Tutorial for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "56m 18s",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=QUT1VHiLmmI",
+      "embed": "https://www.youtube-nocookie.com/embed/QUT1VHiLmmI",
+      "thumbnail": "https://i.ytimg.com/vi/QUT1VHiLmmI/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by Keith Galli and published on freeCodeCamp.org, this tutorial provides a thorough walkthrough of numerical computing with NumPy. It starts by explaining how NumPy arrays differ in memory layout and speed from native Python lists. Learners progress through array initialization, multi-dimensional indexing, slicing, and copying semantics. Later sections cover vectorized arithmetic, broadcasting-compatible math, statistical aggregations, reshaping, and introductory linear algebra. It equips learners with the exact array fluency required for Pandas, machine learning, and scientific Python.",
+      "topics": [
+        "NumPy vs Python lists",
+        "creating ndarray objects",
+        "indexing and slicing",
+        "array math and operations",
+        "statistics",
+        "reshaping",
+        "linear algebra basics"
+      ]
+    },
+    "alternate": {
+      "id": "VXU4LSAQDSc",
+      "title": "Learn NumPy in 1 hour! 🔢",
+      "channel": "Bro Code",
+      "durationSec": 3600,
+      "url": "https://www.youtube.com/watch?v=VXU4LSAQDSc",
+      "embed": "https://www.youtube-nocookie.com/embed/VXU4LSAQDSc",
+      "thumbnail": "https://i.ytimg.com/vi/VXU4LSAQDSc/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 00m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by Keith Galli and published on freeCodeCamp.org, this tutorial provides a thorough walkthrough of numerical computing with NumPy. It starts by explaining how NumPy arrays differ in memory layout and speed from native Python lists. Learners progress through array initialization, multi-dimensional indexing, slicing, and copying semantics. Later sections cover vectorized arithmetic, broadcasting-compatible math, statistical aggregations, reshaping, and introductory linear algebra. It equips learners with the exact array fluency required for Pandas, machine learning, and scientific Python.",
+    "roadmapDescription": "Arrays, operations, broadcasting.",
+    "keyTopics": [
+      "NumPy vs Python lists",
+      "creating ndarray objects",
+      "indexing and slicing",
+      "array math and operations",
+      "statistics",
+      "reshaping",
+      "linear algebra basics"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#c084fc",
+    "phase": "Phase 5 — Specializations"
+  }
 }

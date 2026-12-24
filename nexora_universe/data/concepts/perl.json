@@ -382,5 +382,60 @@
       "answer": 2,
       "why": "One-liners: Text-processing scripting language with powerful regular expressions"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Perl programming full course for beginners",
+    "primary": {
+      "id": "WEghIXs8F6c",
+      "title": "Perl Tutorial",
+      "channel": "Derek Banas",
+      "durationSec": 0,
+      "durationLabel": "5h 07m",
+      "scope": "Complete Crash Course",
+      "url": "https://www.youtube.com/watch?v=WEghIXs8F6c",
+      "embed": "https://www.youtube-nocookie.com/embed/WEghIXs8F6c",
+      "thumbnail": "https://i.ytimg.com/vi/WEghIXs8F6c/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Derek Banas's classic single-video Perl tutorial condenses the essential language syntax and idioms into a fast-paced reference walkthrough. It covers Perl's core data types (scalars, arrays, and hashes), loops, conditionals, and subroutines. Practical examples highlight Perl's historical strengths in string manipulation, regex-driven text processing, and file I/O scripting. Learners walk away able to read, maintain, and write practical automation scripts in Perl. It satisfies the roadmap's text processing and scripting scope efficiently.",
+      "topics": [
+        "Perl syntax",
+        "scalars/arrays/hashes",
+        "control flow",
+        "subroutines",
+        "file I/O",
+        "regular expressions",
+        "text processing and scripting"
+      ]
+    },
+    "alternate": {
+      "id": "rvIYMc0qZMM",
+      "title": "Perl Programming Full Course 2026 | Learn Perl from Beginner to Advanced",
+      "channel": "Full Course",
+      "durationSec": 6494,
+      "url": "https://www.youtube.com/watch?v=rvIYMc0qZMM",
+      "embed": "https://www.youtube-nocookie.com/embed/rvIYMc0qZMM",
+      "thumbnail": "https://i.ytimg.com/vi/rvIYMc0qZMM/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 48m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Derek Banas's classic single-video Perl tutorial condenses the essential language syntax and idioms into a fast-paced reference walkthrough. It covers Perl's core data types (scalars, arrays, and hashes), loops, conditionals, and subroutines. Practical examples highlight Perl's historical strengths in string manipulation, regex-driven text processing, and file I/O scripting. Learners walk away able to read, maintain, and write practical automation scripts in Perl. It satisfies the roadmap's text processing and scripting scope efficiently.",
+    "roadmapDescription": "Text processing, scripting.",
+    "keyTopics": [
+      "Perl syntax",
+      "scalars/arrays/hashes",
+      "control flow",
+      "subroutines",
+      "file I/O",
+      "regular expressions",
+      "text processing and scripting"
+    ],
+    "videoScope": "Complete Crash Course",
+    "colour": "#94a3b8",
+    "phase": "Phase 5 — Specializations"
+  }
 }

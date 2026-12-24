@@ -14,6 +14,24 @@ Built by **Aadi · [@agastyatomar](https://github.com/agastyatomar)**.
 
 ---
 
+## 📄 120-concept video links + summary + what to learn (TXT)
+
+One single plain-text master list with **all 120 concepts**, a verified **full-concept YouTube primary + alternate video link** for each, the **real video summary**, concept summary, **all topics / objectives to learn**, hands-on levels, key example, prerequisite, and the exact next CLI command:
+
+- Local app link (after `nexora`): **http://127.0.0.1:8777/NEXORA-120-concepts-video-list.txt**
+- Download from repo: [`NEXORA-120-concepts-video-list.txt`](NEXORA-120-concepts-video-list.txt)
+
+To replace any video with your own link, run:
+
+```bash
+python scripts/update_video_link.py <concept-number-or-id> <youtube-link>
+# example: python scripts/update_video_link.py 3 https://www.youtube.com/watch?v=kUMe1FH4CHE
+```
+
+It verifies the YouTube video, fetches its real summary, and rebuilds the TXT + app data automatically.
+
+---
+
 ## 🧭 The core idea: one concept at a time
 
 No dumping 120 courses on you at once. NEXORA Universe installs and teaches **one concept at a time**:

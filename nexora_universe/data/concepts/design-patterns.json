@@ -753,5 +753,56 @@
       "answer": 2,
       "why": "Repository: Reusable solutions to recurring software design problems"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "software design patterns full course",
+    "primary": {
+      "id": "NU_1StN5Tkk",
+      "title": "Design Patterns in Plain English | Mosh Hamedani",
+      "channel": "Programming with Mosh",
+      "durationSec": 4801,
+      "durationLabel": "1h 20m",
+      "scope": "Complete Overview Course",
+      "url": "https://www.youtube.com/watch?v=NU_1StN5Tkk",
+      "embed": "https://www.youtube-nocookie.com/embed/NU_1StN5Tkk",
+      "thumbnail": "https://i.ytimg.com/vi/NU_1StN5Tkk/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Mosh Hamedani's widely acclaimed course explains classic Gang of Four software design patterns in clear, approachable language. It starts by grounding patterns in core object-oriented principles like encapsulation, abstraction, and polymorphism rather than rote memorization. Through relatable analogies and concrete code examples, learners see how reusable patterns solve recurring coupling and extensibility problems. The lesson emphasizes knowing when to apply a pattern—and just as importantly, when simpler code is better. It forms an excellent backbone for mastering Singleton, Factory, Observer, Strategy, and more.",
+      "topics": [
+        "Object-oriented design principles",
+        "creational/structural/behavioral patterns",
+        "real-world pattern trade-offs",
+        "UML thinking",
+        "avoiding over-engineering"
+      ]
+    },
+    "alternate": {
+      "id": "rylaiB2uH2A",
+      "title": "Master Design Patterns & SOLID Principles in C# - Full OOP Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 42414,
+      "url": "https://www.youtube.com/watch?v=rylaiB2uH2A",
+      "embed": "https://www.youtube-nocookie.com/embed/rylaiB2uH2A",
+      "thumbnail": "https://i.ytimg.com/vi/rylaiB2uH2A/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "11h 46m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Mosh Hamedani's widely acclaimed course explains classic Gang of Four software design patterns in clear, approachable language. It starts by grounding patterns in core object-oriented principles like encapsulation, abstraction, and polymorphism rather than rote memorization. Through relatable analogies and concrete code examples, learners see how reusable patterns solve recurring coupling and extensibility problems. The lesson emphasizes knowing when to apply a pattern—and just as importantly, when simpler code is better. It forms an excellent backbone for mastering Singleton, Factory, Observer, Strategy, and more.",
+    "roadmapDescription": "Singleton, Factory, Observer, Strategy and more.",
+    "keyTopics": [
+      "Object-oriented design principles",
+      "creational/structural/behavioral patterns",
+      "real-world pattern trade-offs",
+      "UML thinking",
+      "avoiding over-engineering"
+    ],
+    "videoScope": "Complete Overview Course",
+    "colour": "#f59e0b",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

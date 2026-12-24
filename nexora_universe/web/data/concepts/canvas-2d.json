@@ -604,5 +604,56 @@
       "answer": 1,
       "why": "Colors: Draw graphics, charts, and animations directly in the browser"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "HTML5 Canvas 2D full course tutorial",
+    "primary": {
+      "id": "Yvz_axxWG4Y",
+      "title": "HTML5 Canvas CRASH COURSE for Beginners",
+      "channel": "Franks laboratory",
+      "durationSec": 3086,
+      "durationLabel": "51m 26s",
+      "scope": "Beginner to Intermediate",
+      "url": "https://www.youtube.com/watch?v=Yvz_axxWG4Y",
+      "embed": "https://www.youtube-nocookie.com/embed/Yvz_axxWG4Y",
+      "thumbnail": "https://i.ytimg.com/vi/Yvz_axxWG4Y/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Franks laboratory's HTML5 Canvas crash course guides developers from a blank canvas element to smooth, interactive visual effects. It begins with setting up the 2D rendering context, responsive sizing, and drawing fundamental geometric primitives. Learners then implement animation loops, velocity/movement updates, and mouse-driven interaction handlers. The tutorial culminates in building dynamic, reusable particle systems entirely in vanilla JavaScript. It delivers the exact drawing, animation, and interaction foundation specified for Canvas 2D.",
+      "topics": [
+        "HTML5 Canvas 2D context",
+        "drawing shapes and paths",
+        "animation loops",
+        "mouse/pointer interaction",
+        "particle systems"
+      ]
+    },
+    "alternate": {
+      "id": "nof3rg5U_4A",
+      "title": "HTML Canvas Full Tutorial 2026: Drawing, Animation & Game Development",
+      "channel": "Codynn",
+      "durationSec": 11341,
+      "url": "https://www.youtube.com/watch?v=nof3rg5U_4A",
+      "embed": "https://www.youtube-nocookie.com/embed/nof3rg5U_4A",
+      "thumbnail": "https://i.ytimg.com/vi/nof3rg5U_4A/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "3h 09m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Franks laboratory's HTML5 Canvas crash course guides developers from a blank canvas element to smooth, interactive visual effects. It begins with setting up the 2D rendering context, responsive sizing, and drawing fundamental geometric primitives. Learners then implement animation loops, velocity/movement updates, and mouse-driven interaction handlers. The tutorial culminates in building dynamic, reusable particle systems entirely in vanilla JavaScript. It delivers the exact drawing, animation, and interaction foundation specified for Canvas 2D.",
+    "roadmapDescription": "Drawing, animation, interaction.",
+    "keyTopics": [
+      "HTML5 Canvas 2D context",
+      "drawing shapes and paths",
+      "animation loops",
+      "mouse/pointer interaction",
+      "particle systems"
+    ],
+    "videoScope": "Beginner to Intermediate",
+    "colour": "#fb923c",
+    "phase": "Phase 5 — Specializations"
+  }
 }

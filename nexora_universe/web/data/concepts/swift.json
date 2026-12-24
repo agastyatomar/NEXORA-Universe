@@ -1077,5 +1077,70 @@
       "answer": 2,
       "why": "Syntax: Safe, fast language for iOS, macOS, and server-side Swift"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Swift full course tutorial for beginners",
+    "primary": {
+      "id": "CwA1VWP0Ldw",
+      "title": "Swift Programming Tutorial | FULL COURSE | Absolute Beginner",
+      "channel": "Sean Allen",
+      "durationSec": 0,
+      "durationLabel": "3h 09m",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=CwA1VWP0Ldw",
+      "embed": "https://www.youtube-nocookie.com/embed/CwA1VWP0Ldw",
+      "thumbnail": "https://i.ytimg.com/vi/CwA1VWP0Ldw/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Sean Allen's flagship Swift full course is structured specifically for absolute beginners entering the Apple developer ecosystem. It teaches Swift fundamentals systematically—types, variables, arrays, dictionaries, sets, functions, control flow, and loops—before covering core language features such as optionals, structs, classes, and enums. Explanations emphasize practical Swift idioms and memory/value-type thinking commonly used in real iOS codebases. It builds the exact language foundation required before transitioning into SwiftUI and full iOS app development.",
+      "topics": [
+        "Swift syntax",
+        "types",
+        "collections",
+        "functions",
+        "conditionals",
+        "loops",
+        "optionals",
+        "structs",
+        "classes",
+        "enums",
+        "protocols",
+        "iOS development foundations"
+      ]
+    },
+    "alternate": {
+      "id": "8Xg7E9shq0U",
+      "title": "Swift Programming Tutorial – Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 25517,
+      "url": "https://www.youtube.com/watch?v=8Xg7E9shq0U",
+      "embed": "https://www.youtube-nocookie.com/embed/8Xg7E9shq0U",
+      "thumbnail": "https://i.ytimg.com/vi/8Xg7E9shq0U/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "7h 05m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Sean Allen's flagship Swift full course is structured specifically for absolute beginners entering the Apple developer ecosystem. It teaches Swift fundamentals systematically—types, variables, arrays, dictionaries, sets, functions, control flow, and loops—before covering core language features such as optionals, structs, classes, and enums. Explanations emphasize practical Swift idioms and memory/value-type thinking commonly used in real iOS codebases. It builds the exact language foundation required before transitioning into SwiftUI and full iOS app development.",
+    "roadmapDescription": "Syntax, optionals, structs, iOS basics.",
+    "keyTopics": [
+      "Swift syntax",
+      "types",
+      "collections",
+      "functions",
+      "conditionals",
+      "loops",
+      "optionals",
+      "structs",
+      "classes",
+      "enums",
+      "protocols",
+      "iOS development foundations"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

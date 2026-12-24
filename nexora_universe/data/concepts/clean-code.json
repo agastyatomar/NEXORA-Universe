@@ -605,5 +605,60 @@
       "answer": 3,
       "why": "Small functions: Write code humans can read, change, and trust"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "clean code refactoring tutorial for developers",
+    "primary": {
+      "id": "7EmboKQH8lM",
+      "title": "Clean Code - Uncle Bob / Lesson 1",
+      "channel": "UnityCoin",
+      "durationSec": 0,
+      "durationLabel": "34m 18s",
+      "scope": "Intermediate to Advanced Lecture",
+      "url": "https://www.youtube.com/watch?v=7EmboKQH8lM",
+      "embed": "https://www.youtube-nocookie.com/embed/7EmboKQH8lM",
+      "thumbnail": "https://i.ytimg.com/vi/7EmboKQH8lM/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This classic recorded lecture by Robert C. Martin ('Uncle Bob') explores the craftsmanship principles behind maintainable, readable software. It argues that developers spend far more time reading code than writing it and outlines practical rules for function size, argument counts, and expressive naming. Later segments examine refactoring away large switch statements, eliminating hidden side effects, and applying Command-Query Separation. Learners also hear nuanced lessons about code rot and long-term engineering productivity. It delivers the exact foundational mindset for Clean Code & Refactoring.",
+      "topics": [
+        "Clean code philosophy",
+        "naming and readability",
+        "small focused functions",
+        "arguments and prose code",
+        "avoiding switch statements",
+        "side effects",
+        "Command-Query Separation"
+      ]
+    },
+    "alternate": {
+      "id": "626BcUO84og",
+      "title": "JavaScript Clean Code Course – Fix Code Smells & Refactor",
+      "channel": "freeCodeCamp.org and tapaScript by Tapas Adhikary",
+      "durationSec": 3805,
+      "url": "https://www.youtube.com/watch?v=626BcUO84og",
+      "embed": "https://www.youtube-nocookie.com/embed/626BcUO84og",
+      "thumbnail": "https://i.ytimg.com/vi/626BcUO84og/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 03m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This classic recorded lecture by Robert C. Martin ('Uncle Bob') explores the craftsmanship principles behind maintainable, readable software. It argues that developers spend far more time reading code than writing it and outlines practical rules for function size, argument counts, and expressive naming. Later segments examine refactoring away large switch statements, eliminating hidden side effects, and applying Command-Query Separation. Learners also hear nuanced lessons about code rot and long-term engineering productivity. It delivers the exact foundational mindset for Clean Code & Refactoring.",
+    "roadmapDescription": "Naming, functions, code smells, refactoring.",
+    "keyTopics": [
+      "Clean code philosophy",
+      "naming and readability",
+      "small focused functions",
+      "arguments and prose code",
+      "avoiding switch statements",
+      "side effects",
+      "Command-Query Separation"
+    ],
+    "videoScope": "Intermediate to Advanced Lecture",
+    "colour": "#f59e0b",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

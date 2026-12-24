@@ -445,5 +445,60 @@
       "answer": 3,
       "why": "TCP handshake: How browsers, DNS, servers, packets and IP addresses deliver a web page"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "how the internet works full course DNS HTTP TCP explained",
+    "primary": {
+      "id": "fQbBPa0ADvs",
+      "title": "Computer Networking Fundamentals Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "1h 42m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=fQbBPa0ADvs",
+      "embed": "https://www.youtube-nocookie.com/embed/fQbBPa0ADvs",
+      "thumbnail": "https://i.ytimg.com/vi/fQbBPa0ADvs/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This freeCodeCamp.org fundamentals course breaks down the core mechanics of computer networking and how data moves reliably across the internet. It progresses from foundational networking concepts into essential application-layer protocols such as HTTP and DNS, explaining how browsers communicate with remote servers and resolve domain names. Technical mechanisms including error detection are covered so learners understand not just what happens on the surface, but how networks maintain integrity during transmission. It directly prepares students for Phase 1 web development by demystifying requests, responses, and server infrastructure.",
+      "topics": [
+        "HTTP",
+        "DNS",
+        "networking fundamentals",
+        "error detection",
+        "client-server communication",
+        "network protocols",
+        "data transmission"
+      ]
+    },
+    "alternate": {
+      "id": "hGG66fIQsOc",
+      "title": "How the Internet Works: IP, DNS, TCP, TLS, HTTP and CDNs Full Course",
+      "channel": "Web Zone",
+      "durationSec": 3984,
+      "url": "https://www.youtube.com/watch?v=hGG66fIQsOc",
+      "embed": "https://www.youtube-nocookie.com/embed/hGG66fIQsOc",
+      "thumbnail": "https://i.ytimg.com/vi/hGG66fIQsOc/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 06m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This freeCodeCamp.org fundamentals course breaks down the core mechanics of computer networking and how data moves reliably across the internet. It progresses from foundational networking concepts into essential application-layer protocols such as HTTP and DNS, explaining how browsers communicate with remote servers and resolve domain names. Technical mechanisms including error detection are covered so learners understand not just what happens on the surface, but how networks maintain integrity during transmission. It directly prepares students for Phase 1 web development by demystifying requests, responses, and server infrastructure.",
+    "roadmapDescription": "Browsers, servers, DNS, HTTP requests, networking.",
+    "keyTopics": [
+      "HTTP",
+      "DNS",
+      "networking fundamentals",
+      "error detection",
+      "client-server communication",
+      "network protocols",
+      "data transmission"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#facc15",
+    "phase": "Phase 0 — Digital Foundations"
+  }
 }

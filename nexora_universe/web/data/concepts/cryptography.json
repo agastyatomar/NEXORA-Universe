@@ -605,5 +605,62 @@
       "answer": 1,
       "why": "Symmetric encryption: Use hashing, encryption, and signatures to protect data"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "cryptography full course beginners explained",
+    "primary": {
+      "id": "kb_scuDUHls",
+      "title": "Cryptography for Beginners - Full Python Course (SHA-256, AES, RSA, Passwords)",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 2993,
+      "durationLabel": "49m 53s",
+      "scope": "Beginner Full Course",
+      "url": "https://www.youtube.com/watch?v=kb_scuDUHls",
+      "embed": "https://www.youtube-nocookie.com/embed/kb_scuDUHls",
+      "thumbnail": "https://i.ytimg.com/vi/kb_scuDUHls/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Developed by Hack Club contributor Thanishkka and published on freeCodeCamp, this hands-on 49m 53s course demystifies applied cryptography by building a working Python command-line toolkit. Conceptual modules explain the three pillars of cryptography: hashing (SHA-256 for file integrity), symmetric encryption (AES with keys, IVs, and modes), and asymmetric encryption (RSA public/private keys). Learners then implement every piece in code—file hashing, integrity verification, AES and RSA encryption/decryption, password strength checks (zxcvbn), and salted password hashing (bcrypt). It turns abstract cryptographic primitives into practical security engineering skills.",
+      "topics": [
+        "SHA-256 hashing and file integrity",
+        "AES symmetric encryption (keys",
+        "IVs",
+        "modes)",
+        "RSA asymmetric encryption (public/private keys)",
+        "password strength checking with zxcvbn",
+        "bcrypt password hashing",
+        "Python CLI toolkit"
+      ]
+    },
+    "alternate": {
+      "id": "t8WlHvrDMm4",
+      "title": "🔐 CRYPTOGRAPHY FULL COURSE — Encryption, Hashing, PKI & Cryptographic Attacks",
+      "channel": "Cyber Mind Space",
+      "durationSec": 11021,
+      "url": "https://www.youtube.com/watch?v=t8WlHvrDMm4",
+      "embed": "https://www.youtube-nocookie.com/embed/t8WlHvrDMm4",
+      "thumbnail": "https://i.ytimg.com/vi/t8WlHvrDMm4/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "3h 03m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Developed by Hack Club contributor Thanishkka and published on freeCodeCamp, this hands-on 49m 53s course demystifies applied cryptography by building a working Python command-line toolkit. Conceptual modules explain the three pillars of cryptography: hashing (SHA-256 for file integrity), symmetric encryption (AES with keys, IVs, and modes), and asymmetric encryption (RSA public/private keys). Learners then implement every piece in code—file hashing, integrity verification, AES and RSA encryption/decryption, password strength checks (zxcvbn), and salted password hashing (bcrypt). It turns abstract cryptographic primitives into practical security engineering skills.",
+    "roadmapDescription": "Hashing, encryption, HTTPS, digital signatures.",
+    "keyTopics": [
+      "SHA-256 hashing and file integrity",
+      "AES symmetric encryption (keys",
+      "IVs",
+      "modes)",
+      "RSA asymmetric encryption (public/private keys)",
+      "password strength checking with zxcvbn",
+      "bcrypt password hashing",
+      "Python CLI toolkit"
+    ],
+    "videoScope": "Beginner Full Course",
+    "colour": "#fb7185",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

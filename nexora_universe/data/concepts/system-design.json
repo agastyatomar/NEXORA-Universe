@@ -907,5 +907,70 @@
       "answer": 2,
       "why": "caching: Architect systems that stay fast, reliable, and cheap at scale"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "system design full course for beginners",
+    "primary": {
+      "id": "C842vFY5kRo",
+      "title": "System Design Course – APIs, Databases, Caching, CDNs, Load Balancing & Production Infra",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "2h 45m",
+      "scope": "Zero to Advanced",
+      "url": "https://www.youtube.com/watch?v=C842vFY5kRo",
+      "embed": "https://www.youtube-nocookie.com/embed/C842vFY5kRo",
+      "thumbnail": "https://i.ytimg.com/vi/C842vFY5kRo/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Developed by Hayk Simonyan and published on freeCodeCamp.org, this modern production-grade course walks learners from a single-server architecture up to resilient, scalable distributed systems. Early sections compare SQL, NoSQL, and graph databases before tackling vertical versus horizontal scaling, load balancers, health checks, and eliminating single points of failure. Middle chapters dive deeply into API protocols, TCP/UDP transport fundamentals, RESTful and GraphQL design, authentication, and authorization. It completes the picture with caching, CDNs, and production infrastructure trade-offs. This aligns tightly with the roadmap's 25-level System Design Basics block.",
+      "topics": [
+        "Single server setup",
+        "SQL/NoSQL/Graph databases",
+        "vertical vs horizontal scaling",
+        "load balancing",
+        "health checks",
+        "SPOF",
+        "API design",
+        "REST/GraphQL protocols",
+        "TCP/UDP",
+        "authentication/authorization",
+        "caching",
+        "CDNs"
+      ]
+    },
+    "alternate": {
+      "id": "5ozClNjO44A",
+      "title": "System Design Complete Course | All Important Concepts Explained",
+      "channel": "Gate Smashers",
+      "durationSec": 13938,
+      "url": "https://www.youtube.com/watch?v=5ozClNjO44A",
+      "embed": "https://www.youtube-nocookie.com/embed/5ozClNjO44A",
+      "thumbnail": "https://i.ytimg.com/vi/5ozClNjO44A/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "3h 52m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Developed by Hayk Simonyan and published on freeCodeCamp.org, this modern production-grade course walks learners from a single-server architecture up to resilient, scalable distributed systems. Early sections compare SQL, NoSQL, and graph databases before tackling vertical versus horizontal scaling, load balancers, health checks, and eliminating single points of failure. Middle chapters dive deeply into API protocols, TCP/UDP transport fundamentals, RESTful and GraphQL design, authentication, and authorization. It completes the picture with caching, CDNs, and production infrastructure trade-offs. This aligns tightly with the roadmap's 25-level System Design Basics block.",
+    "roadmapDescription": "Scalability, load balancing, caching, queues.",
+    "keyTopics": [
+      "Single server setup",
+      "SQL/NoSQL/Graph databases",
+      "vertical vs horizontal scaling",
+      "load balancing",
+      "health checks",
+      "SPOF",
+      "API design",
+      "REST/GraphQL protocols",
+      "TCP/UDP",
+      "authentication/authorization",
+      "caching",
+      "CDNs"
+    ],
+    "videoScope": "Zero to Advanced",
+    "colour": "#f59e0b",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

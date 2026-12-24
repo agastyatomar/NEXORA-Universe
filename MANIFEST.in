@@ -1,3 +1,3 @@
 recursive-include nexora_universe/web *
 recursive-include nexora_universe/data *
-include README.md LICENSE pyproject.toml
+include README.md LICENSE pyproject.toml NEXORA-120-concepts-video-list.txt

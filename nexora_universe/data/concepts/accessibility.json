@@ -755,5 +755,60 @@
       "answer": 3,
       "why": "semantic patterns: Make software usable by everyone, including keyboard and screen-reader users"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "web accessibility a11y full tutorial",
+    "primary": {
+      "id": "e2nkq3h1P68",
+      "title": "Learn Accessibility - Full a11y Tutorial",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 5586,
+      "durationLabel": "1h 33m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=e2nkq3h1P68",
+      "embed": "https://www.youtube-nocookie.com/embed/e2nkq3h1P68",
+      "thumbnail": "https://i.ytimg.com/vi/e2nkq3h1P68/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Developed in partnership with Scrimba and published on freeCodeCamp.org, this interactive tutorial teaches developers how to build inclusive, accessible web interfaces. Rather than covering accessibility purely in theory, it guides learners through coding challenges focused on writing semantic HTML and fixing common accessibility barriers. Key topics include structuring content for screen readers, maintaining keyboard navigability, ensuring proper contrast, and applying ARIA attributes responsibly. It fits seamlessly into Phase 1 by turning accessibility into a practical coding habit alongside HTML, CSS, and JavaScript.",
+      "topics": [
+        "accessible HTML",
+        "semantic markup",
+        "ARIA roles and attributes",
+        "keyboard navigation",
+        "color contrast",
+        "screen reader support",
+        "interactive accessibility challenges"
+      ]
+    },
+    "alternate": {
+      "id": "2oiBKSjOOFE",
+      "title": "The Only Accessibility Video You Will Ever Need",
+      "channel": "Web Dev Simplified",
+      "durationSec": 2253,
+      "url": "https://www.youtube.com/watch?v=2oiBKSjOOFE",
+      "embed": "https://www.youtube-nocookie.com/embed/2oiBKSjOOFE",
+      "thumbnail": "https://i.ytimg.com/vi/2oiBKSjOOFE/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "37m 33s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Developed in partnership with Scrimba and published on freeCodeCamp.org, this interactive tutorial teaches developers how to build inclusive, accessible web interfaces. Rather than covering accessibility purely in theory, it guides learners through coding challenges focused on writing semantic HTML and fixing common accessibility barriers. Key topics include structuring content for screen readers, maintaining keyboard navigability, ensuring proper contrast, and applying ARIA attributes responsibly. It fits seamlessly into Phase 1 by turning accessibility into a practical coding habit alongside HTML, CSS, and JavaScript.",
+    "roadmapDescription": "ARIA, keyboard navigation, contrast, screen readers, semantic patterns.",
+    "keyTopics": [
+      "accessible HTML",
+      "semantic markup",
+      "ARIA roles and attributes",
+      "keyboard navigation",
+      "color contrast",
+      "screen reader support",
+      "interactive accessibility challenges"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#7c6cff",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

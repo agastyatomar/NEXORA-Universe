@@ -756,5 +756,58 @@
       "answer": 1,
       "why": "relationships: Structuring tables, keys, and relationships so data stays consistent"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "database design normalization ERD full course",
+    "primary": {
+      "id": "26ls5lNiijk",
+      "title": "Relational Database Design – Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 21284,
+      "durationLabel": "5h 54m",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=26ls5lNiijk",
+      "embed": "https://www.youtube-nocookie.com/embed/26ls5lNiijk",
+      "thumbnail": "https://i.ytimg.com/vi/26ls5lNiijk/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Based on the book Grokking Relational Database Design by Dr. Qiang Hao and Dr. Michael Tsikerdekis (Manning, 2025), this recent freeCodeCamp full course teaches principled database modeling from start to finish. It accompanies learners through designing a cohesive, complex relational schema rather than isolated toy tables. Topics span identifying entities and relationships, constructing ERDs, choosing keys, resolving many-to-many junction tables (such as orders, order items, and products), and applying normalization systematically. Optional companion materials, quizzes, and assignments reinforce each design step.",
+      "topics": [
+        "Entity-Relationship Diagrams (ERD)",
+        "entities and attributes",
+        "cardinality and relationships",
+        "primary and foreign keys",
+        "normalization forms",
+        "relational schema planning"
+      ]
+    },
+    "alternate": {
+      "id": "GFQaEYEc8_8",
+      "title": "Learn Database Normalization - 1NF, 2NF, 3NF, 4NF, 5NF",
+      "channel": "Decomplexify",
+      "durationSec": 1714,
+      "url": "https://www.youtube.com/watch?v=GFQaEYEc8_8",
+      "embed": "https://www.youtube-nocookie.com/embed/GFQaEYEc8_8",
+      "thumbnail": "https://i.ytimg.com/vi/GFQaEYEc8_8/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "28m 34s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Based on the book Grokking Relational Database Design by Dr. Qiang Hao and Dr. Michael Tsikerdekis (Manning, 2025), this recent freeCodeCamp full course teaches principled database modeling from start to finish. It accompanies learners through designing a cohesive, complex relational schema rather than isolated toy tables. Topics span identifying entities and relationships, constructing ERDs, choosing keys, resolving many-to-many junction tables (such as orders, order items, and products), and applying normalization systematically. Optional companion materials, quizzes, and assignments reinforce each design step.",
+    "roadmapDescription": "ERD, normalization, keys, relationships.",
+    "keyTopics": [
+      "Entity-Relationship Diagrams (ERD)",
+      "entities and attributes",
+      "cardinality and relationships",
+      "primary and foreign keys",
+      "normalization forms",
+      "relational schema planning"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#60a5fa",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

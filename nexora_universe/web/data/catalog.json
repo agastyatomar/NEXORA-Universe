@@ -34,7 +34,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 1,
-      "nextId": "how-internet-works"
+      "nextId": "how-internet-works",
+      "youtubeId": "y2kg3MOk1sY",
+      "youtubeTitle": "Computer & Technology Basics Course for Absolute Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "55m 04s"
     },
     {
       "id": "how-internet-works",
@@ -57,7 +61,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 2,
-      "nextId": "html"
+      "nextId": "html",
+      "youtubeId": "fQbBPa0ADvs",
+      "youtubeTitle": "Computer Networking Fundamentals Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 42m"
     },
     {
       "id": "html",
@@ -80,7 +88,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 3,
-      "nextId": "css"
+      "nextId": "css",
+      "youtubeId": "pQN-pnXPaVg",
+      "youtubeTitle": "HTML Full Course - Build a Website Tutorial",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "4h 07m"
     },
     {
       "id": "css",
@@ -103,7 +115,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 4,
-      "nextId": "javascript"
+      "nextId": "javascript",
+      "youtubeId": "OXGznpKZ_sA",
+      "youtubeTitle": "CSS Tutorial – Full Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "11h 08m"
     },
     {
       "id": "javascript",
@@ -126,7 +142,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 5,
-      "nextId": "devtools"
+      "nextId": "devtools",
+      "youtubeId": "EerdGm-ehJQ",
+      "youtubeTitle": "JavaScript Tutorial Full Course - Beginner to Pro",
+      "youtubeChannel": "SuperSimpleDev",
+      "youtubeDuration": "3h 26m"
     },
     {
       "id": "devtools",
@@ -149,7 +169,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 6,
-      "nextId": "git"
+      "nextId": "git",
+      "youtubeId": "WPqXP_kLzpo",
+      "youtubeTitle": "Visual Studio Code Crash Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "15m 28s"
     },
     {
       "id": "git",
@@ -172,7 +196,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 7,
-      "nextId": "github"
+      "nextId": "github",
+      "youtubeId": "mAFoROnOfHs",
+      "youtubeTitle": "Git & GitHub Crash Course for Beginners [2026]",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "3h 43m"
     },
     {
       "id": "github",
@@ -195,7 +223,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 8,
-      "nextId": "linux"
+      "nextId": "linux",
+      "youtubeId": "0PbxpIao_EU",
+      "youtubeTitle": "GitHub Actions Tutorial for Beginners – CI/CD Pipeline from Scratch (2026)",
+      "youtubeChannel": "Thetips4you",
+      "youtubeDuration": "2h 31m"
     },
     {
       "id": "linux",
@@ -218,7 +250,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 9,
-      "nextId": "binary"
+      "nextId": "binary",
+      "youtubeId": "SjQmo5tJB4c",
+      "youtubeTitle": "Linux Command Line Full Course | Beginners To Experts",
+      "youtubeChannel": "CodeWithHarry",
+      "youtubeDuration": "2h 27m"
     },
     {
       "id": "binary",
@@ -241,7 +277,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 10,
-      "nextId": "boolean-logic"
+      "nextId": "boolean-logic",
+      "youtubeId": "FFDMzbrEXaE",
+      "youtubeTitle": "Number Systems Introduction - Decimal, Binary, Octal & Hexadecimal",
+      "youtubeChannel": "The Organic Chemistry Tutor",
+      "youtubeDuration": "22m 15s"
     },
     {
       "id": "boolean-logic",
@@ -264,7 +304,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 11,
-      "nextId": "json-yaml"
+      "nextId": "json-yaml",
+      "youtubeId": "JQBRzsPhw2w",
+      "youtubeTitle": "Logic Gates, Truth Tables, Boolean Algebra AND, OR, NOT, NAND & NOR",
+      "youtubeChannel": "The Organic Chemistry Tutor",
+      "youtubeDuration": "10m 07s"
     },
     {
       "id": "json-yaml",
@@ -287,7 +331,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 12,
-      "nextId": "regex"
+      "nextId": "regex",
+      "youtubeId": "IA90BTozdow",
+      "youtubeTitle": "Complete YAML Course - Beginner to Advanced for DevOps and more!",
+      "youtubeChannel": "Kunal Kushwaha",
+      "youtubeDuration": "18m 05s"
     },
     {
       "id": "regex",
@@ -310,7 +358,11 @@
       "phaseName": "Phase 1 — Basic (Beginner)",
       "level": "Beginner",
       "seq": 13,
-      "nextId": "python"
+      "nextId": "python",
+      "youtubeId": "ZfQFUJhPqMM",
+      "youtubeTitle": "Learn Regular Expressions (Regex) - Crash Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "20m 52s"
     },
     {
       "id": "python",
@@ -333,7 +385,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 14,
-      "nextId": "typescript"
+      "nextId": "typescript",
+      "youtubeId": "rfscVS0vtbw",
+      "youtubeTitle": "Learn Python - Full Course for Beginners [Tutorial]",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "2h 02m"
     },
     {
       "id": "typescript",
@@ -356,7 +412,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 15,
-      "nextId": "sql"
+      "nextId": "sql",
+      "youtubeId": "SpwzRDUQ1GI",
+      "youtubeTitle": "Learn TypeScript - Full Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 04m"
     },
     {
       "id": "sql",
@@ -379,7 +439,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 16,
-      "nextId": "db-design"
+      "nextId": "db-design",
+      "youtubeId": "SSKVgrwhzus",
+      "youtubeTitle": "SQL Full Course for Beginners (30 Hours) – From Zero to Hero",
+      "youtubeChannel": "Data with Baraa",
+      "youtubeDuration": "30h"
     },
     {
       "id": "db-design",
@@ -402,7 +466,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 17,
-      "nextId": "mysql"
+      "nextId": "mysql",
+      "youtubeId": "26ls5lNiijk",
+      "youtubeTitle": "Relational Database Design – Full Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "5h 54m"
     },
     {
       "id": "mysql",
@@ -425,7 +493,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 18,
-      "nextId": "sqlite"
+      "nextId": "sqlite",
+      "youtubeId": "5OdVJbNCSso",
+      "youtubeTitle": "SQL Full Course for free",
+      "youtubeChannel": "Bro Code",
+      "youtubeDuration": "3h 10m"
     },
     {
       "id": "sqlite",
@@ -448,7 +520,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 19,
-      "nextId": "nodejs"
+      "nextId": "nodejs",
+      "youtubeId": "byHcYRpMgI4",
+      "youtubeTitle": "SQLite Databases With Python - Full Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 29m"
     },
     {
       "id": "nodejs",
@@ -471,7 +547,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 20,
-      "nextId": "express"
+      "nextId": "express",
+      "youtubeId": "f2EqECiTBL8",
+      "youtubeTitle": "Node.js Full Course for Beginners | Complete All-in-One Tutorial",
+      "youtubeChannel": "Dave Gray",
+      "youtubeDuration": "2h 48m"
     },
     {
       "id": "express",
@@ -494,7 +574,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 21,
-      "nextId": "http-apis"
+      "nextId": "http-apis",
+      "youtubeId": "Oe421EPjeBE",
+      "youtubeTitle": "Node.js and Express.js - Full Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "36m 03s"
     },
     {
       "id": "http-apis",
@@ -517,7 +601,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 22,
-      "nextId": "react"
+      "nextId": "react",
+      "youtubeId": "2JYT5f2isg4",
+      "youtubeTitle": "Full HTTP Networking Course – Fetch and REST APIs in JavaScript",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "5h 08m"
     },
     {
       "id": "react",
@@ -540,7 +628,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 23,
-      "nextId": "tailwind"
+      "nextId": "tailwind",
+      "youtubeId": "TtPXvEcE11E",
+      "youtubeTitle": "React Tutorial Full Course - Beginner to Pro",
+      "youtubeChannel": "SuperSimpleDev",
+      "youtubeDuration": "1h 20m"
     },
     {
       "id": "tailwind",
@@ -563,7 +655,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 24,
-      "nextId": "data-structures"
+      "nextId": "data-structures",
+      "youtubeId": "dFgzHOX84xQ",
+      "youtubeTitle": "Tailwind Crash Course | Project From Scratch",
+      "youtubeChannel": "Traversy Media",
+      "youtubeDuration": "49m 11s"
     },
     {
       "id": "data-structures",
@@ -586,7 +682,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 25,
-      "nextId": "algorithms"
+      "nextId": "algorithms",
+      "youtubeId": "RBSGKlAvoiM",
+      "youtubeTitle": "Data Structures Easy to Advanced Course - Full Tutorial from a Google Engineer",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "5h 22m"
     },
     {
       "id": "algorithms",
@@ -609,7 +709,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 26,
-      "nextId": "big-o"
+      "nextId": "big-o",
+      "youtubeId": "8hly31xKli0",
+      "youtubeTitle": "Algorithms and Data Structures Tutorial - Full Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "5h 22m"
     },
     {
       "id": "big-o",
@@ -632,7 +736,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 27,
-      "nextId": "testing"
+      "nextId": "testing",
+      "youtubeId": "kS_gr2_-ws8",
+      "youtubeTitle": "Complete Beginner's Guide to Big O Notation",
+      "youtubeChannel": "Colt Steele",
+      "youtubeDuration": "41m 19s"
     },
     {
       "id": "testing",
@@ -655,7 +763,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 28,
-      "nextId": "debugging"
+      "nextId": "debugging",
+      "youtubeId": "jydYq7oAtD8",
+      "youtubeTitle": "Software Testing Course – Playwright, E2E, and AI Agents",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 33m"
     },
     {
       "id": "debugging",
@@ -678,7 +790,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 29,
-      "nextId": "package-managers"
+      "nextId": "package-managers",
+      "youtubeId": "7qZBwhSlfOo",
+      "youtubeTitle": "How to Use a Debugger - Debugger Tutorial",
+      "youtubeChannel": "Tech With Tim",
+      "youtubeDuration": "10m 27s"
     },
     {
       "id": "package-managers",
@@ -701,7 +817,11 @@
       "phaseName": "Phase 2 — Intermediate",
       "level": "Intermediate",
       "seq": 30,
-      "nextId": "c"
+      "nextId": "c",
+      "youtubeId": "jHDhaSSKmB0",
+      "youtubeTitle": "NPM Crash Course",
+      "youtubeChannel": "Traversy Media",
+      "youtubeDuration": "18m 04s"
     },
     {
       "id": "c",
@@ -724,7 +844,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 31,
-      "nextId": "cpp"
+      "nextId": "cpp",
+      "youtubeId": "KJgsSFOSQv0",
+      "youtubeTitle": "C Programming Tutorial for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "42m 29s"
     },
     {
       "id": "cpp",
@@ -747,7 +871,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 32,
-      "nextId": "java"
+      "nextId": "java",
+      "youtubeId": "vLnPwxZdW4Y",
+      "youtubeTitle": "C++ Tutorial for Beginners - Full Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 16m"
     },
     {
       "id": "java",
@@ -770,7 +898,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 33,
-      "nextId": "computer-architecture"
+      "nextId": "computer-architecture",
+      "youtubeId": "xTtL8E4LzTQ",
+      "youtubeTitle": "Java Full Course for free ☕",
+      "youtubeChannel": "Bro Code",
+      "youtubeDuration": "2h 04m"
     },
     {
       "id": "computer-architecture",
@@ -793,7 +925,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 34,
-      "nextId": "operating-systems"
+      "nextId": "operating-systems",
+      "youtubeId": "Ol8D69VKX2k",
+      "youtubeTitle": "Introduction to Computer Organization and Architecture (COA)",
+      "youtubeChannel": "Neso Academy",
+      "youtubeDuration": "5h 54m"
     },
     {
       "id": "operating-systems",
@@ -816,7 +952,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 35,
-      "nextId": "concurrency"
+      "nextId": "concurrency",
+      "youtubeId": "yK1uBHPdp30",
+      "youtubeTitle": "Operating Systems Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "24h 51m"
     },
     {
       "id": "concurrency",
@@ -839,7 +979,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 36,
-      "nextId": "memory-management"
+      "nextId": "memory-management",
+      "youtubeId": "WldMTtUWqTg",
+      "youtubeTitle": "Java Concurrency & Multithreading Complete Course in 2 Hours",
+      "youtubeChannel": "Coding Jesus (getcracked.io)",
+      "youtubeDuration": "2h"
     },
     {
       "id": "memory-management",
@@ -862,7 +1006,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 37,
-      "nextId": "networking"
+      "nextId": "networking",
+      "youtubeId": "zuegQmMdy8M",
+      "youtubeTitle": "Pointers in C / C++ [Full Course]",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 22m"
     },
     {
       "id": "networking",
@@ -885,7 +1033,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 38,
-      "nextId": "websockets"
+      "nextId": "websockets",
+      "youtubeId": "IPvYjXCsTg8",
+      "youtubeTitle": "Computer Networking Full Course - OSI Model Deep Dive with Real Life Examples",
+      "youtubeChannel": "Kunal Kushwaha",
+      "youtubeDuration": "4h 27m"
     },
     {
       "id": "websockets",
@@ -908,7 +1060,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 39,
-      "nextId": "bash"
+      "nextId": "bash",
+      "youtubeId": "CzcfeL7ymbU",
+      "youtubeTitle": "WebSockets Beginners Tutorial with Socket.IO",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 20m"
     },
     {
       "id": "bash",
@@ -931,7 +1087,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 40,
-      "nextId": "docker"
+      "nextId": "docker",
+      "youtubeId": "tK9Oc6AEnR4",
+      "youtubeTitle": "Bash Scripting Tutorial for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "47m 57s"
     },
     {
       "id": "docker",
@@ -954,7 +1114,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 41,
-      "nextId": "cicd"
+      "nextId": "cicd",
+      "youtubeId": "3c-iBn73dDE",
+      "youtubeTitle": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]",
+      "youtubeChannel": "TechWorld with Nana",
+      "youtubeDuration": "3h"
     },
     {
       "id": "cicd",
@@ -977,7 +1141,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 42,
-      "nextId": "cybersecurity"
+      "nextId": "cybersecurity",
+      "youtubeId": "R8_veQiYBjI",
+      "youtubeTitle": "GitHub Actions Tutorial - Basic Concepts and CI/CD Pipeline with Docker",
+      "youtubeChannel": "TechWorld with Nana",
+      "youtubeDuration": "2h 37m"
     },
     {
       "id": "cybersecurity",
@@ -1000,7 +1168,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 43,
-      "nextId": "web-security"
+      "nextId": "web-security",
+      "youtubeId": "ug8W0sFiVJo",
+      "youtubeTitle": "Hands-On Cybersecurity and Ethical Hacking – Full Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "15m 41s"
     },
     {
       "id": "web-security",
@@ -1023,7 +1195,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 44,
-      "nextId": "cryptography"
+      "nextId": "cryptography",
+      "youtubeId": "-GfSbk_VqSk",
+      "youtubeTitle": "Mastering Web Security",
+      "youtubeChannel": "Dmitriy Zhiganov",
+      "youtubeDuration": "1h 36m"
     },
     {
       "id": "cryptography",
@@ -1046,7 +1222,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 45,
-      "nextId": "auth"
+      "nextId": "auth",
+      "youtubeId": "kb_scuDUHls",
+      "youtubeTitle": "Cryptography for Beginners - Full Python Course (SHA-256, AES, RSA, Passwords)",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "49m 53s"
     },
     {
       "id": "auth",
@@ -1069,7 +1249,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 46,
-      "nextId": "api-auth"
+      "nextId": "api-auth",
+      "youtubeId": "iX8g4LqF8p8",
+      "youtubeTitle": "7 Authentication Concepts Every Developer Should Know",
+      "youtubeChannel": "Hayk Simonyan",
+      "youtubeDuration": "4h 35m"
     },
     {
       "id": "api-auth",
@@ -1092,7 +1276,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 47,
-      "nextId": "postgresql"
+      "nextId": "postgresql",
+      "youtubeId": "WSsOXo07LeE",
+      "youtubeTitle": "OAuth 2.0 Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "41m 52s"
     },
     {
       "id": "postgresql",
@@ -1115,7 +1303,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 48,
-      "nextId": "mongodb"
+      "nextId": "mongodb",
+      "youtubeId": "qw--VYLpxG4",
+      "youtubeTitle": "Learn PostgreSQL Tutorial - Full Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "4h 19m"
     },
     {
       "id": "mongodb",
@@ -1138,7 +1330,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 49,
-      "nextId": "redis"
+      "nextId": "redis",
+      "youtubeId": "c2M-rlkkT5o",
+      "youtubeTitle": "Learn MongoDB in 1 hour",
+      "youtubeChannel": "Bro Code",
+      "youtubeDuration": "1h"
     },
     {
       "id": "redis",
@@ -1161,7 +1357,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 50,
-      "nextId": "accessibility"
+      "nextId": "accessibility",
+      "youtubeId": "OqCK95AS-YE",
+      "youtubeTitle": "Redis Crash Course - the What, Why and How to use Redis as your primary database",
+      "youtubeChannel": "TechWorld with Nana",
+      "youtubeDuration": "1h 23m"
     },
     {
       "id": "accessibility",
@@ -1184,7 +1384,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 51,
-      "nextId": "web-performance"
+      "nextId": "web-performance",
+      "youtubeId": "e2nkq3h1P68",
+      "youtubeTitle": "Learn Accessibility - Full a11y Tutorial",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 33m"
     },
     {
       "id": "web-performance",
@@ -1207,7 +1411,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 52,
-      "nextId": "nextjs"
+      "nextId": "nextjs",
+      "youtubeId": "xsVTqzratPs",
+      "youtubeTitle": "Complete SEO Course for Beginners: Learn to Rank #1 in Google",
+      "youtubeChannel": "Ahrefs",
+      "youtubeDuration": "28m 16s"
     },
     {
       "id": "nextjs",
@@ -1230,7 +1438,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 53,
-      "nextId": "vue"
+      "nextId": "vue",
+      "youtubeId": "I1V9YWqRIeI",
+      "youtubeTitle": "Next.js 16 Full Course | Build and Deploy a Production-Ready Full Stack App",
+      "youtubeChannel": "JavaScript Mastery",
+      "youtubeDuration": "1h 27m"
     },
     {
       "id": "vue",
@@ -1253,7 +1465,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 54,
-      "nextId": "state-management"
+      "nextId": "state-management",
+      "youtubeId": "1GNsWa_EZdw",
+      "youtubeTitle": "Vue.js Tutorial: Beginner to Front-End Developer",
+      "youtubeChannel": "Envato",
+      "youtubeDuration": "1h 38m"
     },
     {
       "id": "state-management",
@@ -1276,7 +1492,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 55,
-      "nextId": "pwa"
+      "nextId": "pwa",
+      "youtubeId": "5yEG6GhoJBs",
+      "youtubeTitle": "Redux - Complete Tutorial (with Redux Toolkit)",
+      "youtubeChannel": "Cosden Solutions",
+      "youtubeDuration": "1h 10m"
     },
     {
       "id": "pwa",
@@ -1299,7 +1519,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 56,
-      "nextId": "canvas-2d"
+      "nextId": "canvas-2d",
+      "youtubeId": "ksXwaWHCW6k",
+      "youtubeTitle": "Intro To Service Workers & Caching",
+      "youtubeChannel": "Traversy Media",
+      "youtubeDuration": "8m 10s"
     },
     {
       "id": "canvas-2d",
@@ -1322,7 +1546,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 57,
-      "nextId": "web-animation"
+      "nextId": "web-animation",
+      "youtubeId": "Yvz_axxWG4Y",
+      "youtubeTitle": "HTML5 Canvas CRASH COURSE for Beginners",
+      "youtubeChannel": "Franks laboratory",
+      "youtubeDuration": "51m 26s"
     },
     {
       "id": "web-animation",
@@ -1345,7 +1573,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 58,
-      "nextId": "clean-code"
+      "nextId": "clean-code",
+      "youtubeId": "AW1yfBKRMKc",
+      "youtubeTitle": "Master Web Animations in 2 Hours | Build an Awwwards-Level Website",
+      "youtubeChannel": "JavaScript Mastery",
+      "youtubeDuration": "2h"
     },
     {
       "id": "clean-code",
@@ -1368,7 +1600,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 59,
-      "nextId": "build-projects"
+      "nextId": "build-projects",
+      "youtubeId": "7EmboKQH8lM",
+      "youtubeTitle": "Clean Code - Uncle Bob / Lesson 1",
+      "youtubeChannel": "UnityCoin",
+      "youtubeDuration": "34m 18s"
     },
     {
       "id": "build-projects",
@@ -1391,7 +1627,11 @@
       "phaseName": "Phase 3 — Advanced",
       "level": "Advanced",
       "seq": 60,
-      "nextId": "go"
+      "nextId": "go",
+      "youtubeId": "8vIDZO_w7lY",
+      "youtubeTitle": "Build 3 Complete Full-Stack Web Apps and Launch Your Developer Career",
+      "youtubeChannel": "JavaScript Mastery",
+      "youtubeDuration": "3h 34m"
     },
     {
       "id": "go",
@@ -1414,7 +1654,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 61,
-      "nextId": "rust"
+      "nextId": "rust",
+      "youtubeId": "yyUHQIec83I",
+      "youtubeTitle": "Golang Tutorial for Beginners | Full Go Course",
+      "youtubeChannel": "TechWorld with Nana",
+      "youtubeDuration": "3h 24m"
     },
     {
       "id": "rust",
@@ -1437,7 +1681,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 62,
-      "nextId": "csharp"
+      "nextId": "csharp",
+      "youtubeId": "BpPEoZW5IiY",
+      "youtubeTitle": "Learn Rust Programming - Complete Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "13h 59m"
     },
     {
       "id": "csharp",
@@ -1460,7 +1708,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 63,
-      "nextId": "php"
+      "nextId": "php",
+      "youtubeId": "GhQdlIFylQ8",
+      "youtubeTitle": "C# Tutorial - Full Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "4h 31m"
     },
     {
       "id": "php",
@@ -1483,7 +1735,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 64,
-      "nextId": "ruby"
+      "nextId": "ruby",
+      "youtubeId": "BUCiSSyIGGU",
+      "youtubeTitle": "PHP For Beginners | 3+ Hour Crash Course",
+      "youtubeChannel": "Traversy Media",
+      "youtubeDuration": "3h+"
     },
     {
       "id": "ruby",
@@ -1506,7 +1762,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 65,
-      "nextId": "rails"
+      "nextId": "rails",
+      "youtubeId": "t_ispmWmdjY",
+      "youtubeTitle": "Ruby Programming Language - Full Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "4h 02m"
     },
     {
       "id": "rails",
@@ -1529,7 +1789,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 66,
-      "nextId": "kotlin"
+      "nextId": "kotlin",
+      "youtubeId": "fmyvWz5TUWg",
+      "youtubeTitle": "Learn Ruby on Rails - Full Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "4h 03m"
     },
     {
       "id": "kotlin",
@@ -1552,7 +1816,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 67,
-      "nextId": "swift"
+      "nextId": "swift",
+      "youtubeId": "dzUc9vrsldM",
+      "youtubeTitle": "Full 2025 Kotlin Crash Course For Beginners",
+      "youtubeChannel": "Philipp Lackner",
+      "youtubeDuration": "2h 38m"
     },
     {
       "id": "swift",
@@ -1575,7 +1843,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 68,
-      "nextId": "scala"
+      "nextId": "scala",
+      "youtubeId": "CwA1VWP0Ldw",
+      "youtubeTitle": "Swift Programming Tutorial | FULL COURSE | Absolute Beginner",
+      "youtubeChannel": "Sean Allen",
+      "youtubeDuration": "3h 09m"
     },
     {
       "id": "scala",
@@ -1598,7 +1870,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 69,
-      "nextId": "r"
+      "nextId": "r",
+      "youtubeId": "DGr9hhIuw_0",
+      "youtubeTitle": "Scala Full Course!",
+      "youtubeChannel": "codebind_com",
+      "youtubeDuration": "4h 47m"
     },
     {
       "id": "r",
@@ -1621,7 +1897,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 70,
-      "nextId": "dart"
+      "nextId": "dart",
+      "youtubeId": "VRRPvzFxaDU",
+      "youtubeTitle": "Learn R Programming for Data Analysis | Full Beginner's Course | A to Z",
+      "youtubeChannel": "The GRAPH Courses",
+      "youtubeDuration": "9h+"
     },
     {
       "id": "dart",
@@ -1644,7 +1924,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 71,
-      "nextId": "spring-boot"
+      "nextId": "spring-boot",
+      "youtubeId": "Fqcsow_7go4",
+      "youtubeTitle": "Dart Programming Tutorial For Absolute Beginners | Master Dart In 8 Hours | Flutter Tutorial Pt 1",
+      "youtubeChannel": "Rivaan Ranawat",
+      "youtubeDuration": "8h"
     },
     {
       "id": "spring-boot",
@@ -1667,7 +1951,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 72,
-      "nextId": "django"
+      "nextId": "django",
+      "youtubeId": "ABEEqNEGc7w",
+      "youtubeTitle": "Spring Boot 4 Crash Course",
+      "youtubeChannel": "Dan Vega",
+      "youtubeDuration": "1h 11m"
     },
     {
       "id": "django",
@@ -1690,7 +1978,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 73,
-      "nextId": "flask"
+      "nextId": "flask",
+      "youtubeId": "F5mRW0jo-U4",
+      "youtubeTitle": "Python Django Web Framework - Full Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "3h 09m"
     },
     {
       "id": "flask",
@@ -1713,7 +2005,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 74,
-      "nextId": "angular"
+      "nextId": "angular",
+      "youtubeId": "Z1RJmh_OqeA",
+      "youtubeTitle": "Learn Flask for Python - Full Tutorial",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "46m 59s"
     },
     {
       "id": "angular",
@@ -1736,7 +2032,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 75,
-      "nextId": "svelte"
+      "nextId": "svelte",
+      "youtubeId": "3qBXWUpoPHo",
+      "youtubeTitle": "Angular for Beginners Course [Full Front End Tutorial with TypeScript]",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "17h 33m"
     },
     {
       "id": "svelte",
@@ -1759,7 +2059,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 76,
-      "nextId": "bootstrap"
+      "nextId": "bootstrap",
+      "youtubeId": "B2MhkPtBWs4",
+      "youtubeTitle": "The Complete Svelte 5 Course For The Most Loved JavaScript Framework",
+      "youtubeChannel": "Joy of Code",
+      "youtubeDuration": "1h 33m"
     },
     {
       "id": "bootstrap",
@@ -1782,7 +2086,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 77,
-      "nextId": "jquery"
+      "nextId": "jquery",
+      "youtubeId": "iJKCj8uAHz8",
+      "youtubeTitle": "Learn Bootstrap 5 and SASS by Building a Portfolio Website",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "2h 46m"
     },
     {
       "id": "jquery",
@@ -1805,7 +2113,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 78,
-      "nextId": "android"
+      "nextId": "android",
+      "youtubeId": "QhQ4m5g2fhA",
+      "youtubeTitle": "jQuery Tutorial For Beginners",
+      "youtubeChannel": "Simplilearn",
+      "youtubeDuration": "1h 18m"
     },
     {
       "id": "android",
@@ -1828,7 +2140,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 79,
-      "nextId": "ios"
+      "nextId": "ios",
+      "youtubeId": "fis26HvvDII",
+      "youtubeTitle": "Android Development for Beginners - Full Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "4h 46m"
     },
     {
       "id": "ios",
@@ -1851,7 +2167,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 80,
-      "nextId": "flutter"
+      "nextId": "flutter",
+      "youtubeId": "-VC3hIEL7eQ",
+      "youtubeTitle": "SwiftUI Course for Beginners – Create an iOS App from Scratch",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "3h 56m"
     },
     {
       "id": "flutter",
@@ -1874,7 +2194,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 81,
-      "nextId": "react-native"
+      "nextId": "react-native",
+      "youtubeId": "3kaGC_DrUnw",
+      "youtubeTitle": "The Ultimate Flutter Tutorial for Beginners - 2025 Full Course",
+      "youtubeChannel": "FlutterMapp",
+      "youtubeDuration": "2h 34m"
     },
     {
       "id": "react-native",
@@ -1897,7 +2221,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 82,
-      "nextId": "compilers"
+      "nextId": "compilers",
+      "youtubeId": "4nVoLX2taFg",
+      "youtubeTitle": "React Native Full Course 2026 | Build, Publish and Monetize a Full Stack Mobile App to App Store",
+      "youtubeChannel": "JavaScript Mastery",
+      "youtubeDuration": "4h 23m"
     },
     {
       "id": "compilers",
@@ -1920,7 +2248,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 83,
-      "nextId": "programming-paradigms"
+      "nextId": "programming-paradigms",
+      "youtubeId": "HOe2YFnzO2I",
+      "youtubeTitle": "How to Build a Compiler from Scratch | Full Guide",
+      "youtubeChannel": "AlexTheRealDev",
+      "youtubeDuration": "5m 46s"
     },
     {
       "id": "programming-paradigms",
@@ -1943,7 +2275,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 84,
-      "nextId": "grpc"
+      "nextId": "grpc",
+      "youtubeId": "aoE-92Ac4zE",
+      "youtubeTitle": "Functional, Procedural & Object-oriented Programming - An Overview",
+      "youtubeChannel": "Academind",
+      "youtubeDuration": "18m 13s"
     },
     {
       "id": "grpc",
@@ -1966,7 +2302,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 85,
-      "nextId": "kubernetes"
+      "nextId": "kubernetes",
+      "youtubeId": "Yw4rkaTc0f8",
+      "youtubeTitle": "gRPC Crash Course - Modes, Examples, Pros & Cons and more",
+      "youtubeChannel": "Hussein Nasser",
+      "youtubeDuration": "2h 39m"
     },
     {
       "id": "kubernetes",
@@ -1989,7 +2329,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 86,
-      "nextId": "nginx"
+      "nextId": "nginx",
+      "youtubeId": "X48VuDVv0do",
+      "youtubeTitle": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]",
+      "youtubeChannel": "TechWorld with Nana",
+      "youtubeDuration": "4h"
     },
     {
       "id": "nginx",
@@ -2012,7 +2356,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 87,
-      "nextId": "cloud"
+      "nextId": "cloud",
+      "youtubeId": "9t9Mp0BGnyI",
+      "youtubeTitle": "NGINX Tutorial for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "51m 03s"
     },
     {
       "id": "cloud",
@@ -2035,7 +2383,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 88,
-      "nextId": "aws"
+      "nextId": "aws",
+      "youtubeId": "6b7m-gpwgsQ",
+      "youtubeTitle": "Cloud Computing Full Course In 9 Hours 2026 | Cloud Computing Tutorial For Beginners | Edureka",
+      "youtubeChannel": "Edureka",
+      "youtubeDuration": "9h"
     },
     {
       "id": "aws",
@@ -2058,7 +2410,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 89,
-      "nextId": "firebase"
+      "nextId": "firebase",
+      "youtubeId": "7HKot-brXFE",
+      "youtubeTitle": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02) - Pass the Exam!",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "5h 20m"
     },
     {
       "id": "firebase",
@@ -2081,7 +2437,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 90,
-      "nextId": "ai-fundamentals"
+      "nextId": "ai-fundamentals",
+      "youtubeId": "fgdpvwEWJ9M",
+      "youtubeTitle": "Firebase – Full Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "3h 44m"
     },
     {
       "id": "ai-fundamentals",
@@ -2104,7 +2464,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 91,
-      "nextId": "machine-learning"
+      "nextId": "machine-learning",
+      "youtubeId": "5NgNicANyqM",
+      "youtubeTitle": "Harvard CS50's Artificial Intelligence with Python – Full University Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 06m"
     },
     {
       "id": "machine-learning",
@@ -2127,7 +2491,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 92,
-      "nextId": "deep-learning"
+      "nextId": "deep-learning",
+      "youtubeId": "hDKCxebp88A",
+      "youtubeTitle": "Machine Learning with Python and Scikit-Learn – Full Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "16h 45m+"
     },
     {
       "id": "deep-learning",
@@ -2150,7 +2518,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 93,
-      "nextId": "data-science"
+      "nextId": "data-science",
+      "youtubeId": "VyWAvY2CF9c",
+      "youtubeTitle": "Deep Learning Crash Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 23m"
     },
     {
       "id": "data-science",
@@ -2173,7 +2545,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 94,
-      "nextId": "numpy"
+      "nextId": "numpy",
+      "youtubeId": "r-uOLxNrNk8",
+      "youtubeTitle": "Data Analysis with Python - Full Course for Beginners (Numpy, Pandas, Matplotlib, Seaborn)",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "5h 52m"
     },
     {
       "id": "numpy",
@@ -2196,7 +2572,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 95,
-      "nextId": "pandas"
+      "nextId": "pandas",
+      "youtubeId": "QUT1VHiLmmI",
+      "youtubeTitle": "Python NumPy Tutorial for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "56m 18s"
     },
     {
       "id": "pandas",
@@ -2219,7 +2599,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 96,
-      "nextId": "llm-basics"
+      "nextId": "llm-basics",
+      "youtubeId": "2uvysYbKdjM",
+      "youtubeTitle": "Complete Python Pandas Data Science Tutorial! (2025 Updated Edition)",
+      "youtubeChannel": "Keith Galli",
+      "youtubeDuration": "4h 57m"
     },
     {
       "id": "llm-basics",
@@ -2242,7 +2626,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 97,
-      "nextId": "design-patterns"
+      "nextId": "design-patterns",
+      "youtubeId": "2BpCk4d2Cc0",
+      "youtubeTitle": "Prompt Engineering Full Course",
+      "youtubeChannel": "Tech With Tim",
+      "youtubeDuration": "41m 36s"
     },
     {
       "id": "design-patterns",
@@ -2265,7 +2653,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 98,
-      "nextId": "system-design"
+      "nextId": "system-design",
+      "youtubeId": "NU_1StN5Tkk",
+      "youtubeTitle": "Design Patterns in Plain English | Mosh Hamedani",
+      "youtubeChannel": "Programming with Mosh",
+      "youtubeDuration": "1h 20m"
     },
     {
       "id": "system-design",
@@ -2288,7 +2680,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 99,
-      "nextId": "api-design"
+      "nextId": "api-design",
+      "youtubeId": "C842vFY5kRo",
+      "youtubeTitle": "System Design Course – APIs, Databases, Caching, CDNs, Load Balancing & Production Infra",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "2h 45m"
     },
     {
       "id": "api-design",
@@ -2311,7 +2707,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 100,
-      "nextId": "discrete-math"
+      "nextId": "discrete-math",
+      "youtubeId": "WXsD0ZgxjRw",
+      "youtubeTitle": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "2h 03m"
     },
     {
       "id": "discrete-math",
@@ -2334,7 +2734,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 101,
-      "nextId": "game-dev"
+      "nextId": "game-dev",
+      "youtubeId": "G9JxuWk7BDA",
+      "youtubeTitle": "Discrete Mathematics Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "7h 22m+"
     },
     {
       "id": "game-dev",
@@ -2357,7 +2761,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 102,
-      "nextId": "webgl"
+      "nextId": "webgl",
+      "youtubeId": "KJgsSFOSQv0",
+      "youtubeTitle": "C Programming Tutorial for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "9m 48s"
     },
     {
       "id": "webgl",
@@ -2380,7 +2788,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 103,
-      "nextId": "shaders"
+      "nextId": "shaders",
+      "youtubeId": "tPkJLnDqAKk",
+      "youtubeTitle": "JavaScript Tutorial with Three.js – 5 Projects for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 49m"
     },
     {
       "id": "shaders",
@@ -2403,7 +2815,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 104,
-      "nextId": "assembly"
+      "nextId": "assembly",
+      "youtubeId": "3mfvZ-mdtZQ",
+      "youtubeTitle": "Introduction to shaders: Learn the basics!",
+      "youtubeChannel": "Barney Codes",
+      "youtubeDuration": "34m 50s"
     },
     {
       "id": "assembly",
@@ -2426,7 +2842,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 105,
-      "nextId": "lua"
+      "nextId": "lua",
+      "youtubeId": "gfmRrPjnEw4",
+      "youtubeTitle": "Assembly Language Programming with ARM – Full Tutorial for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "2h 29m"
     },
     {
       "id": "lua",
@@ -2449,7 +2869,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 106,
-      "nextId": "haskell"
+      "nextId": "haskell",
+      "youtubeId": "1srFmjt1Ib0",
+      "youtubeTitle": "Full Lua Programming Crash Course - Beginner to Advanced",
+      "youtubeChannel": "Steve's teacher",
+      "youtubeDuration": "11h 11m"
     },
     {
       "id": "haskell",
@@ -2472,7 +2896,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 107,
-      "nextId": "elixir"
+      "nextId": "elixir",
+      "youtubeId": "TklkNLihQ_A",
+      "youtubeTitle": "Haskell Programming Full Course 2024",
+      "youtubeChannel": "BekBrace",
+      "youtubeDuration": "2h 38m"
     },
     {
       "id": "elixir",
@@ -2495,7 +2923,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 108,
-      "nextId": "perl"
+      "nextId": "perl",
+      "youtubeId": "IiIgm_yaoOA",
+      "youtubeTitle": "Functional Programming with Elixir – Full Course",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "5h 18m"
     },
     {
       "id": "perl",
@@ -2518,7 +2950,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 109,
-      "nextId": "matlab"
+      "nextId": "matlab",
+      "youtubeId": "WEghIXs8F6c",
+      "youtubeTitle": "Perl Tutorial",
+      "youtubeChannel": "Derek Banas",
+      "youtubeDuration": "5h 07m"
     },
     {
       "id": "matlab",
@@ -2541,7 +2977,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 110,
-      "nextId": "interview-prep"
+      "nextId": "interview-prep",
+      "youtubeId": "T_ekAD7U-wU",
+      "youtubeTitle": "The Complete MATLAB Course: Beginner to Advanced!",
+      "youtubeChannel": "Joseph Delgadillo",
+      "youtubeDuration": "1h 57m"
     },
     {
       "id": "interview-prep",
@@ -2564,7 +3004,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 111,
-      "nextId": "open-source"
+      "nextId": "open-source",
+      "youtubeId": "xwI5OBEnsZU",
+      "youtubeTitle": "Data Structures and Algorithms Mega Course – Master Technical Interviews in 49 Hours",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "49h"
     },
     {
       "id": "open-source",
@@ -2587,7 +3031,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 112,
-      "nextId": "xml"
+      "nextId": "xml",
+      "youtubeId": "mklEhT_RLos",
+      "youtubeTitle": "Contributing To Open Source – Beginner's Guide",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "33m 25s"
     },
     {
       "id": "xml",
@@ -2610,7 +3058,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 113,
-      "nextId": "graphql"
+      "nextId": "graphql",
+      "youtubeId": "knE8qfRj4A4",
+      "youtubeTitle": "ULTIMATE XML Full Course for beginners in 1 Hour",
+      "youtubeChannel": "Learn with W3Schools",
+      "youtubeDuration": "1h"
     },
     {
       "id": "graphql",
@@ -2633,7 +3085,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 114,
-      "nextId": "monitoring"
+      "nextId": "monitoring",
+      "youtubeId": "yqWzCV0kU_c",
+      "youtubeTitle": "Learn GraphQL in 4 Hours - From Beginner to Expert",
+      "youtubeChannel": "PedroTech",
+      "youtubeDuration": "4h"
     },
     {
       "id": "monitoring",
@@ -2656,7 +3112,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 115,
-      "nextId": "secure-coding"
+      "nextId": "secure-coding",
+      "youtubeId": "zZcxdWJ_tRc",
+      "youtubeTitle": "Prometheus FULL Course: Docker/K8s, PromQL, Grafana & MORE!",
+      "youtubeChannel": "Rayan Slim",
+      "youtubeDuration": "4h 57m"
     },
     {
       "id": "secure-coding",
@@ -2679,7 +3139,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 116,
-      "nextId": "sql-analytics"
+      "nextId": "sql-analytics",
+      "youtubeId": "F5KJVuii0Yw",
+      "youtubeTitle": "Web App Vulnerabilities - DevSecOps Course for Beginners",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "53m 00s"
     },
     {
       "id": "sql-analytics",
@@ -2702,7 +3166,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 117,
-      "nextId": "mobile-ui-ux"
+      "nextId": "mobile-ui-ux",
+      "youtubeId": "7mz73uXD9DA",
+      "youtubeTitle": "SQL for Data Analytics - Learn SQL in 4 Hours",
+      "youtubeChannel": "Luke Barousse",
+      "youtubeDuration": "4h"
     },
     {
       "id": "mobile-ui-ux",
@@ -2725,7 +3193,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 118,
-      "nextId": "sockets"
+      "nextId": "sockets",
+      "youtubeId": "ThmHV38Ecqk",
+      "youtubeTitle": "FULL UI Design Mobile Apps Course",
+      "youtubeChannel": "Malewicz",
+      "youtubeDuration": "2h 13m+"
     },
     {
       "id": "sockets",
@@ -2748,7 +3220,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 119,
-      "nextId": "uml-diagrams"
+      "nextId": "uml-diagrams",
+      "youtubeId": "SimNmTciQTs",
+      "youtubeTitle": "Learn Network Programming in Python ( concepts + 2 Projects )",
+      "youtubeChannel": "Bek Brace",
+      "youtubeDuration": "1h 08m"
     },
     {
       "id": "uml-diagrams",
@@ -2771,7 +3247,11 @@
       "phaseName": "Phase 4 — Professional",
       "level": "Professional",
       "seq": 120,
-      "nextId": null
+      "nextId": null,
+      "youtubeId": "WnMQ8HlmeXc",
+      "youtubeTitle": "UML Diagrams Full Course (Unified Modeling Language)",
+      "youtubeChannel": "freeCodeCamp.org",
+      "youtubeDuration": "1h 41m"
     }
   ],
   "phases": [

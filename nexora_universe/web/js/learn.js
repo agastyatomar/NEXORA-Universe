@@ -39,6 +39,9 @@
     const installed = prog.installed.includes(p.id), completed = prog.completed.includes(p.id);
     const doneLevels = (prog.levelsDone && prog.levelsDone[p.id]) || [];
     document.title = `${p.name} — Lesson • NEXORA Universe`;
+    const accent = (p.videoTheory && p.videoTheory.colour) || (app?.getState().catalog?.tracks.find(x=>x.id===p.id)?.color) || '#0f766e';
+    root.style.setProperty('--concept-accent', accent);
+    root.classList.add('concept-page');
     root.innerHTML = `
     <section class="page-head"><div class="container">
       <a class="back-link" href="#/ladder">← Back to my ladder</a>
@@ -71,16 +74,47 @@
 
   function renderVideo(body, p){
     const v = p.video;
+    const y = p.youtube || {};
+    const theory = p.videoTheory || {};
+    const vids = [y.primary, y.alternate].filter(Boolean);
+    let activeVid = 0;
     body.innerHTML = `
     <div class="split">
       <div>
+        ${vids.length ? `
+        <div class="yt-stage" id="ytStage">
+          <div class="yt-badge">▶ FULL CONCEPT VIDEO · ${esc(y.primary.scope || 'Complete Course')} · YouTube</div>
+          <div class="yt-facade" id="ytFacade">
+            <img src="${esc(vids[0].thumbnail)}" alt="${esc(vids[0].title)}" loading="lazy" />
+            <div class="yt-play">▶</div>
+            <div class="yt-facade-meta"><strong>${esc(vids[0].title)}</strong><span>${esc(vids[0].channel)} · ${esc(vids[0].durationLabel || 'full video')} · ${esc(vids[0].language || 'English')}</span></div>
+          </div>
+          <div id="ytFrame" class="yt-frame hidden"></div>
+          <div class="video-bar">
+            <div id="ytInfo"><strong>${esc(vids[0].title)}</strong> <span class="muted">· ${esc(vids[0].channel)} · ${esc(vids[0].durationLabel || 'full course')}</span></div>
+            <div class="btn-row" style="gap:6px">
+              ${vids.length > 1 ? `<select id="ytPick" class="input select small-select" aria-label="Choose video">
+                <option value="0">Primary lesson</option><option value="1">Alternate lesson</option>
+              </select>` : ''}
+              <a id="ytOpen" class="btn btn-outline btn-small" href="${esc(vids[0].url)}" target="_blank" rel="noopener">YouTube ↗</a>
+            </div>
+          </div>
+        </div>` : ''}
+        ${(y.primary && y.primary.summary) ? `
+        <div class="video-theory-card" style="margin-top:16px">
+          <div class="about-card-head">📹 About this full course</div>
+          <p style="margin:8px 0 0;line-height:1.75;font-size:14px">${esc(y.primary.summary)}</p>
+          ${(y.primary.topics || []).length ? `<div class="video-topic-chips">${y.primary.topics.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>` : ''}
+        </div>` : ''}
+
+        <h3 style="margin:24px 0 12px">${vids.length ? 'Offline 25-second quick lesson' : 'Lesson video'}</h3>
         <div class="video-card">
           <video id="lessonVideo" controls playsinline preload="metadata" poster="${esc(v.poster)}" src="${esc(v.file)}">
             <track kind="captions" src="${esc(v.captions)}" srclang="en" label="English" default />
             Your browser does not support HTML5 video. <a href="${esc(v.file)}">Download lesson video</a>.
           </video>
           <div class="video-bar">
-            <div><strong>Lesson video</strong> <span class="muted">· 25 sec · 5 chapters · captions included</span></div>
+            <div><strong>Lesson video</strong> <span class="muted">· 25 sec · 5 chapters · captions included · works offline</span></div>
             <div>
               <button class="btn btn-outline btn-small" id="voiceBtn">🔊 Listen (voice)</button>
               <a class="btn btn-ghost btn-small" href="${esc(v.file)}" download>Download MP4</a>
@@ -94,6 +128,7 @@
             <span><strong>${esc(s.title)}</strong><span class="muted chapter-sub"> · ${esc(s.eyebrow)}</span></span>
           </button>`).join('')}
         </div>
+        <div id="notesMount" style="margin-top:22px"></div>
         <h3 style="margin:24px 0 10px">Narration script</h3>
         <div class="note-box" style="background:var(--surface);border-color:var(--line)">${esc(v.script)}</div>
       </div>
@@ -107,14 +142,19 @@
           <ul class="checklist" style="margin-top:8px;gap:8px">
             ${p.topics.slice(0,8).map(x=>`<li><span class="check">✓</span><span>${esc(x)}</span></li>`).join('')}
           </ul>
+          ${y.primary ? `<div class="about-card-head" style="margin-top:18px">Full video</div>
+          <p class="muted" style="font-size:13px;line-height:1.65;margin:6px 0 0">${esc(y.primary.channel)} · ${esc(y.primary.durationLabel || 'full course')} · ${esc(y.primary.language || 'English')}</p>` : ''}
           ${p.nextName ? `<div class="next-cmd-box" style="margin-top:20px"><div><div class="next-cmd-label">Next concept after this</div><code>nexora install ${p.nextId}</code><div class="muted" style="font-size:12px;margin-top:4px">${esc(p.nextName)}</div></div></div>` : ''}
-          <div class="btn-row" style="margin-top:18px"><button class="btn btn-primary btn-small" id="goLevelsBtn">Start levels →</button></div>
+          <div class="btn-row" style="margin-top:18px"><button class="btn btn-primary btn-small" id="goLevelsBtn">Start levels →</button>
+          <button class="btn btn-outline btn-small" id="shareConceptBtn">📤 Share card</button></div>
         </div>
       </div>
     </div>`;
     const video = $('#lessonVideo', body);
     $$('.chapter-row', body).forEach(b=>b.addEventListener('click',()=>{ video.currentTime = Number(b.dataset.seek); video.play().catch(()=>{}); }));
     $('#goLevelsBtn', body).addEventListener('click',()=>{ state.tab='levels'; paint(state.root); });
+    $('#shareConceptBtn', body).addEventListener('click',()=>window.NexoraUI?.shareConceptCard(p));
+    window.NexoraUI?.renderNotes(p.id, $('#notesMount', body));
     $('#voiceBtn', body).addEventListener('click',()=>{
       if(!('speechSynthesis' in window)){ window.NexoraApp?.toast?.('Voice narration not supported in this browser — read the script below.'); return; }
       speechSynthesis.cancel();
@@ -123,6 +163,23 @@
       speechSynthesis.speak(u);
       video.play().catch(()=>{});
     });
+    if(vids.length){
+      const facade = $('#ytFacade', body), frame = $('#ytFrame', body), info = $('#ytInfo', body), open = $('#ytOpen', body), pick = $('#ytPick', body);
+      const playVid = () => {
+        const cur = vids[activeVid];
+        frame.innerHTML = `<iframe src="${esc(cur.embed)}?autoplay=1&rel=0" title="${esc(cur.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+        frame.classList.remove('hidden'); facade.classList.add('hidden');
+      };
+      facade?.addEventListener('click', playVid);
+      pick?.addEventListener('change', e => {
+        activeVid = Number(e.target.value); const cur = vids[activeVid];
+        info.innerHTML = `<strong>${esc(cur.title)}</strong> <span class="muted">· ${esc(cur.channel)} · ${esc(cur.durationLabel || 'full course')}</span>`;
+        open.href = cur.url;
+        facade.querySelector('img').src = cur.thumbnail;
+        facade.querySelector('.yt-facade-meta').innerHTML = `<strong>${esc(cur.title)}</strong><span>${esc(cur.channel)} · ${esc(cur.durationLabel || 'full video')}</span>`;
+        frame.classList.add('hidden'); facade.classList.remove('hidden');
+      });
+    }
   }
 
   function renderLevels(body, p, prog){

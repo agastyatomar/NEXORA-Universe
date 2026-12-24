@@ -1384,5 +1384,64 @@
       "answer": 0,
       "why": "narrowing: JavaScript with static types to catch bugs before code runs"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "TypeScript full course tutorial for beginners",
+    "primary": {
+      "id": "SpwzRDUQ1GI",
+      "title": "Learn TypeScript - Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "1h 04m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=SpwzRDUQ1GI",
+      "embed": "https://www.youtube-nocookie.com/embed/SpwzRDUQ1GI",
+      "thumbnail": "https://i.ytimg.com/vi/SpwzRDUQ1GI/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This freeCodeCamp.org full course introduces TypeScript as a strongly typed superset of JavaScript, helping developers catch errors early and write more maintainable code. Learners start with basic type annotations, primitives, arrays, and objects before moving into unions, type narrowing, interfaces, and reusable generic types. It also demonstrates how TypeScript compiles down to standard JavaScript and integrates into modern web development workflows. Mastering these patterns equips roadmap learners to work safely in large JavaScript, React, and Node.js codebases.",
+      "topics": [
+        "static typing",
+        "type annotations",
+        "interfaces",
+        "type aliases",
+        "unions",
+        "narrowing",
+        "generics",
+        "TypeScript compiler configuration",
+        "JavaScript interoperability"
+      ]
+    },
+    "alternate": {
+      "id": "qrlTkTvW_bI",
+      "title": "TypeScript Full Course for Beginners | Learn TypeScript with Real Project",
+      "channel": "WsCube AI & Tech School",
+      "durationSec": 4709,
+      "url": "https://www.youtube.com/watch?v=qrlTkTvW_bI",
+      "embed": "https://www.youtube-nocookie.com/embed/qrlTkTvW_bI",
+      "thumbnail": "https://i.ytimg.com/vi/qrlTkTvW_bI/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 18m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This freeCodeCamp.org full course introduces TypeScript as a strongly typed superset of JavaScript, helping developers catch errors early and write more maintainable code. Learners start with basic type annotations, primitives, arrays, and objects before moving into unions, type narrowing, interfaces, and reusable generic types. It also demonstrates how TypeScript compiles down to standard JavaScript and integrates into modern web development workflows. Mastering these patterns equips roadmap learners to work safely in large JavaScript, React, and Node.js codebases.",
+    "roadmapDescription": "Types, interfaces, generics, unions, narrowing, TypeScript with JavaScript, React and Node.",
+    "keyTopics": [
+      "static typing",
+      "type annotations",
+      "interfaces",
+      "type aliases",
+      "unions",
+      "narrowing",
+      "generics",
+      "TypeScript compiler configuration",
+      "JavaScript interoperability"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#7c6cff",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

@@ -503,5 +503,58 @@
       "answer": 0,
       "why": "Framing: Write real client/server network programs using TCP and UDP sockets"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "socket programming full course beginners",
+    "primary": {
+      "id": "SimNmTciQTs",
+      "title": "Learn Network Programming in Python ( concepts + 2 Projects )",
+      "channel": "Bek Brace",
+      "durationSec": 0,
+      "durationLabel": "1h 08m",
+      "scope": "Beginner to Project-Based",
+      "url": "https://www.youtube.com/watch?v=SimNmTciQTs",
+      "embed": "https://www.youtube-nocookie.com/embed/SimNmTciQTs",
+      "thumbnail": "https://i.ytimg.com/vi/SimNmTciQTs/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Bek Brace's comprehensive Python network programming tutorial turns networking theory into working code across multiple hands-on projects. Starting from socket programming fundamentals and basic server-client connections (09:02), learners build a multi-client TCP chat room (18:28) to experience stateful socket communication firsthand. Later chapters explore inspecting Wi-Fi networks programmatically, integrating Nmap, and writing a custom TCP port scanner with Python sockets (53:05). It directly satisfies the roadmap's goal of coding sockets, clients, servers, and protocols in practice.",
+      "topics": [
+        "Socket programming concepts",
+        "TCP server-client connections",
+        "multi-client TCP chat room project",
+        "CLI Wi-Fi discovery in Python",
+        "Nmap port scanning",
+        "custom socket-based port scanner"
+      ]
+    },
+    "alternate": {
+      "id": "GmK_yV9_ccY",
+      "title": "From One Connection to One Million: WebSockets Explained with code",
+      "channel": "Chai aur Code",
+      "durationSec": 3257,
+      "url": "https://www.youtube.com/watch?v=GmK_yV9_ccY",
+      "embed": "https://www.youtube-nocookie.com/embed/GmK_yV9_ccY",
+      "thumbnail": "https://i.ytimg.com/vi/GmK_yV9_ccY/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "54m 17s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Bek Brace's comprehensive Python network programming tutorial turns networking theory into working code across multiple hands-on projects. Starting from socket programming fundamentals and basic server-client connections (09:02), learners build a multi-client TCP chat room (18:28) to experience stateful socket communication firsthand. Later chapters explore inspecting Wi-Fi networks programmatically, integrating Nmap, and writing a custom TCP port scanner with Python sockets (53:05). It directly satisfies the roadmap's goal of coding sockets, clients, servers, and protocols in practice.",
+    "roadmapDescription": "Sockets, clients, servers, protocols in practice.",
+    "keyTopics": [
+      "Socket programming concepts",
+      "TCP server-client connections",
+      "multi-client TCP chat room project",
+      "CLI Wi-Fi discovery in Python",
+      "Nmap port scanning",
+      "custom socket-based port scanner"
+    ],
+    "videoScope": "Beginner to Project-Based",
+    "colour": "#f472b6",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

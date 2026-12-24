@@ -1068,5 +1068,62 @@
       "answer": 0,
       "why": "composition API: Progressive framework with reactive components and composition API"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Vue.js full course tutorial for beginners",
+    "primary": {
+      "id": "1GNsWa_EZdw",
+      "title": "Vue.js Tutorial: Beginner to Front-End Developer",
+      "channel": "Envato",
+      "durationSec": 0,
+      "durationLabel": "1h 38m",
+      "scope": "Beginner to Front-End Developer",
+      "url": "https://www.youtube.com/watch?v=1GNsWa_EZdw",
+      "embed": "https://www.youtube-nocookie.com/embed/1GNsWa_EZdw",
+      "thumbnail": "https://i.ytimg.com/vi/1GNsWa_EZdw/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Taught by Jeremy McPeak on Envato's channel, this complete Vue 3 course walks beginners through building modern front-end web applications step by step. It introduces creating your first reactive component and expands into template syntax, directives, component communication, and state organization. Later sections transition learners into multi-view navigation with Vue Router and reusable logic via the Composition API. Its clear, progressive structure equips developers to build maintainable Vue 3 applications and directly aligns with the roadmap's Vue.js objectives.",
+      "topics": [
+        "Vue 3",
+        "components",
+        "reactivity",
+        "directives",
+        "templates",
+        "Vue Router",
+        "Composition API",
+        "front-end application architecture"
+      ]
+    },
+    "alternate": {
+      "id": "0xt_Jv-P_Vo",
+      "title": "Vue JS complete tutorial | Full course for beginners | version 3",
+      "channel": "Code Step By Step",
+      "durationSec": 18625,
+      "url": "https://www.youtube.com/watch?v=0xt_Jv-P_Vo",
+      "embed": "https://www.youtube-nocookie.com/embed/0xt_Jv-P_Vo",
+      "thumbnail": "https://i.ytimg.com/vi/0xt_Jv-P_Vo/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "5h 10m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Taught by Jeremy McPeak on Envato's channel, this complete Vue 3 course walks beginners through building modern front-end web applications step by step. It introduces creating your first reactive component and expands into template syntax, directives, component communication, and state organization. Later sections transition learners into multi-view navigation with Vue Router and reusable logic via the Composition API. Its clear, progressive structure equips developers to build maintainable Vue 3 applications and directly aligns with the roadmap's Vue.js objectives.",
+    "roadmapDescription": "Reactivity, components, directives, Composition API.",
+    "keyTopics": [
+      "Vue 3",
+      "components",
+      "reactivity",
+      "directives",
+      "templates",
+      "Vue Router",
+      "Composition API",
+      "front-end application architecture"
+    ],
+    "videoScope": "Beginner to Front-End Developer",
+    "colour": "#38e0d8",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

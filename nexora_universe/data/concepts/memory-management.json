@@ -504,5 +504,62 @@
       "answer": 2,
       "why": "Garbage collection: Stack, heap, garbage collection, and avoiding leaks"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "memory management operating systems tutorial",
+    "primary": {
+      "id": "zuegQmMdy8M",
+      "title": "Pointers in C / C++ [Full Course]",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "1h 22m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=zuegQmMdy8M",
+      "embed": "https://www.youtube-nocookie.com/embed/zuegQmMdy8M",
+      "thumbnail": "https://i.ytimg.com/vi/zuegQmMdy8M/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Developed by Harsha and Animesh from MyCodeSchool and hosted on freeCodeCamp.org, this renowned full course demystifies pointers and direct memory management in C and C++. Through visual memory-layout diagrams, it explains how variables occupy addresses, how pointers reference and dereference data, and how pointers interact with arrays and functions. Crucially, it clarifies how programs organize data across the stack and dynamic heap memory, laying the groundwork for avoiding leaks and dangling references. Even developers working in garbage-collected languages gain lasting insight into runtime memory behavior.",
+      "topics": [
+        "pointers",
+        "memory addresses",
+        "pointer arithmetic",
+        "stack vs heap memory",
+        "dynamic memory allocation",
+        "arrays and pointers",
+        "function pointers",
+        "memory safety concepts"
+      ]
+    },
+    "alternate": {
+      "id": "up5MT44owLM",
+      "title": "Operating System 05 | Memory Management & Paging | CS & IT | GATE 2025 Crash Course",
+      "channel": "GATE Wallah CSE & DA",
+      "durationSec": 5619,
+      "url": "https://www.youtube.com/watch?v=up5MT44owLM",
+      "embed": "https://www.youtube-nocookie.com/embed/up5MT44owLM",
+      "thumbnail": "https://i.ytimg.com/vi/up5MT44owLM/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 33m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Developed by Harsha and Animesh from MyCodeSchool and hosted on freeCodeCamp.org, this renowned full course demystifies pointers and direct memory management in C and C++. Through visual memory-layout diagrams, it explains how variables occupy addresses, how pointers reference and dereference data, and how pointers interact with arrays and functions. Crucially, it clarifies how programs organize data across the stack and dynamic heap memory, laying the groundwork for avoiding leaks and dangling references. Even developers working in garbage-collected languages gain lasting insight into runtime memory behavior.",
+    "roadmapDescription": "Stack, heap, garbage collection, memory leaks, pointers concepts.",
+    "keyTopics": [
+      "pointers",
+      "memory addresses",
+      "pointer arithmetic",
+      "stack vs heap memory",
+      "dynamic memory allocation",
+      "arrays and pointers",
+      "function pointers",
+      "memory safety concepts"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#f472b6",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

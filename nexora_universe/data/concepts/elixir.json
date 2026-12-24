@@ -442,5 +442,60 @@
       "answer": 1,
       "why": "Phoenix: Functional, fault-tolerant language on the Erlang BEAM VM"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Elixir full course for beginners",
+    "primary": {
+      "id": "IiIgm_yaoOA",
+      "title": "Functional Programming with Elixir – Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 19082,
+      "durationLabel": "5h 18m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=IiIgm_yaoOA",
+      "embed": "https://www.youtube-nocookie.com/embed/IiIgm_yaoOA",
+      "thumbnail": "https://i.ytimg.com/vi/IiIgm_yaoOA/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This full course from freeCodeCamp.org introduces functional programming through Elixir, a modern language built on the battle-tested Erlang VM (BEAM). It teaches immutability, expressive pattern matching, pipe operators, and recursive data transformation from scratch. Learners see how Elixir organizes logic into clean modules and functions rather than mutable object state. It also introduces the mindset behind lightweight processes and fault-tolerant concurrency that makes Elixir popular for scalable backends. This aligns directly with the roadmap's functional programming and concurrency goals.",
+      "topics": [
+        "Elixir syntax",
+        "immutability",
+        "pattern matching",
+        "recursion",
+        "functional pipelines",
+        "modules",
+        "concurrent programming concepts on BEAM"
+      ]
+    },
+    "alternate": {
+      "id": "gRQIPvDFuts",
+      "title": "Elixir & Phoenix Fundamentals Full Course For Beginners",
+      "channel": "Elixirprogrammer",
+      "durationSec": 21005,
+      "url": "https://www.youtube.com/watch?v=gRQIPvDFuts",
+      "embed": "https://www.youtube-nocookie.com/embed/gRQIPvDFuts",
+      "thumbnail": "https://i.ytimg.com/vi/gRQIPvDFuts/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "5h 50m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This full course from freeCodeCamp.org introduces functional programming through Elixir, a modern language built on the battle-tested Erlang VM (BEAM). It teaches immutability, expressive pattern matching, pipe operators, and recursive data transformation from scratch. Learners see how Elixir organizes logic into clean modules and functions rather than mutable object state. It also introduces the mindset behind lightweight processes and fault-tolerant concurrency that makes Elixir popular for scalable backends. This aligns directly with the roadmap's functional programming and concurrency goals.",
+    "roadmapDescription": "Functional programming, concurrency.",
+    "keyTopics": [
+      "Elixir syntax",
+      "immutability",
+      "pattern matching",
+      "recursion",
+      "functional pipelines",
+      "modules",
+      "concurrent programming concepts on BEAM"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#94a3b8",
+    "phase": "Phase 5 — Specializations"
+  }
 }

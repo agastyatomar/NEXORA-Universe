@@ -445,5 +445,58 @@
       "answer": 3,
       "why": "Network tab: Browser and editor tools for inspecting, debugging, and profiling code"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "VS Code full tutorial for beginners",
+    "primary": {
+      "id": "WPqXP_kLzpo",
+      "title": "Visual Studio Code Crash Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "15m 28s",
+      "scope": "Complete Crash Course",
+      "url": "https://www.youtube.com/watch?v=WPqXP_kLzpo",
+      "embed": "https://www.youtube-nocookie.com/embed/WPqXP_kLzpo",
+      "thumbnail": "https://i.ytimg.com/vi/WPqXP_kLzpo/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This popular freeCodeCamp.org crash course turns developers into productive power users of Visual Studio Code. It walks through core editor layout, fast keyboard navigation, multi-cursor editing, and workspace configuration. Learners see how to integrate the built-in terminal, source control tools, and essential extensions into a unified daily coding workflow. The course highlights features that reduce friction when writing, navigating, and debugging multi-file projects. It directly supports the editor, tooling, and workflow objectives of Concept 111.",
+      "topics": [
+        "VS Code interface and navigation",
+        "editor shortcuts",
+        "integrated terminal",
+        "extensions ecosystem",
+        "debugging workflow",
+        "developer productivity settings"
+      ]
+    },
+    "alternate": {
+      "id": "t90FMQr9WWc",
+      "title": "VS Code Tutorial + Python Setup | Python Tutorials For Absolute Beginners In Hindi #121",
+      "channel": "CodeWithHarry",
+      "durationSec": 3177,
+      "url": "https://www.youtube.com/watch?v=t90FMQr9WWc",
+      "embed": "https://www.youtube-nocookie.com/embed/t90FMQr9WWc",
+      "thumbnail": "https://i.ytimg.com/vi/t90FMQr9WWc/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "52m 57s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This popular freeCodeCamp.org crash course turns developers into productive power users of Visual Studio Code. It walks through core editor layout, fast keyboard navigation, multi-cursor editing, and workspace configuration. Learners see how to integrate the built-in terminal, source control tools, and essential extensions into a unified daily coding workflow. The course highlights features that reduce friction when writing, navigating, and debugging multi-file projects. It directly supports the editor, tooling, and workflow objectives of Concept 111.",
+    "roadmapDescription": "Editor, debugger, DevTools, developer workflow.",
+    "keyTopics": [
+      "VS Code interface and navigation",
+      "editor shortcuts",
+      "integrated terminal",
+      "extensions ecosystem",
+      "debugging workflow",
+      "developer productivity settings"
+    ],
+    "videoScope": "Complete Crash Course",
+    "colour": "#a78bfa",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

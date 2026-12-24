@@ -915,5 +915,72 @@
       "answer": 0,
       "why": "Objects: Expressive dynamic language built for developer happiness"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Ruby full course for beginners",
+    "primary": {
+      "id": "t_ispmWmdjY",
+      "title": "Ruby Programming Language - Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 14571,
+      "durationLabel": "4h 02m",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=t_ispmWmdjY",
+      "embed": "https://www.youtube-nocookie.com/embed/t_ispmWmdjY",
+      "thumbnail": "https://i.ytimg.com/vi/t_ispmWmdjY/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This complete Ruby course from freeCodeCamp walks beginners through the fundamentals of the Ruby programming language from installation to object-oriented design. It covers variables, primitive and compound data structures (arrays and hashes), methods, branching, loops, and working with user input and files. The course then moves into exception handling, writing classes and objects, constructors, inheritance, and organizing code with modules. Its clear progression and idiomatic examples establish the core syntax and OOP foundation needed before stepping into Ruby on Rails and gems.",
+      "topics": [
+        "Ruby setup",
+        "variables and data types",
+        "strings",
+        "arrays",
+        "hashes",
+        "methods",
+        "conditionals",
+        "loops",
+        "file I/O",
+        "exception handling",
+        "classes and objects",
+        "inheritance",
+        "modules"
+      ]
+    },
+    "alternate": {
+      "id": "fmyvWz5TUWg",
+      "title": "Learn Ruby on Rails - Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 14629,
+      "url": "https://www.youtube.com/watch?v=fmyvWz5TUWg",
+      "embed": "https://www.youtube-nocookie.com/embed/fmyvWz5TUWg",
+      "thumbnail": "https://i.ytimg.com/vi/fmyvWz5TUWg/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 03m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This complete Ruby course from freeCodeCamp walks beginners through the fundamentals of the Ruby programming language from installation to object-oriented design. It covers variables, primitive and compound data structures (arrays and hashes), methods, branching, loops, and working with user input and files. The course then moves into exception handling, writing classes and objects, constructors, inheritance, and organizing code with modules. Its clear progression and idiomatic examples establish the core syntax and OOP foundation needed before stepping into Ruby on Rails and gems.",
+    "roadmapDescription": "Syntax, OOP, blocks, gems.",
+    "keyTopics": [
+      "Ruby setup",
+      "variables and data types",
+      "strings",
+      "arrays",
+      "hashes",
+      "methods",
+      "conditionals",
+      "loops",
+      "file I/O",
+      "exception handling",
+      "classes and objects",
+      "inheritance",
+      "modules"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

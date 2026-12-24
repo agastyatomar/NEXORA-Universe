@@ -607,5 +607,60 @@
       "answer": 2,
       "why": "bits: How numbers, text, colors, and everything else become bits and bytes"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "binary number system tutorial computer science",
+    "primary": {
+      "id": "FFDMzbrEXaE",
+      "title": "Number Systems Introduction - Decimal, Binary, Octal & Hexadecimal",
+      "channel": "The Organic Chemistry Tutor",
+      "durationSec": 0,
+      "durationLabel": "22m 15s",
+      "scope": "Complete Introduction",
+      "url": "https://www.youtube.com/watch?v=FFDMzbrEXaE",
+      "embed": "https://www.youtube-nocookie.com/embed/FFDMzbrEXaE",
+      "thumbnail": "https://i.ytimg.com/vi/FFDMzbrEXaE/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "The Organic Chemistry Tutor delivers a crystal-clear, step-by-step introduction to the four essential number systems used throughout computing: decimal, binary, octal, and hexadecimal. Using worked whiteboard examples, it builds intuition for positional place values across different bases and demonstrates systematic conversion workflows between them. Learners see why binary underpins digital hardware and why hexadecimal serves as a compact shorthand for memory addresses and color codes. Mastering these conversions underpins bitwise operations, networking subnetting, and low-level debugging.",
+      "topics": [
+        "decimal (base-10)",
+        "binary (base-2)",
+        "octal (base-8)",
+        "hexadecimal (base-16)",
+        "positional value systems",
+        "number base conversions",
+        "binary arithmetic foundations"
+      ]
+    },
+    "alternate": {
+      "id": "LpuPe81bc2w",
+      "title": "Binary Numbers and Base Systems as Fast as Possible",
+      "channel": "Techquickie",
+      "durationSec": 320,
+      "url": "https://www.youtube.com/watch?v=LpuPe81bc2w",
+      "embed": "https://www.youtube-nocookie.com/embed/LpuPe81bc2w",
+      "thumbnail": "https://i.ytimg.com/vi/LpuPe81bc2w/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "5m 20s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "The Organic Chemistry Tutor delivers a crystal-clear, step-by-step introduction to the four essential number systems used throughout computing: decimal, binary, octal, and hexadecimal. Using worked whiteboard examples, it builds intuition for positional place values across different bases and demonstrates systematic conversion workflows between them. Learners see why binary underpins digital hardware and why hexadecimal serves as a compact shorthand for memory addresses and color codes. Mastering these conversions underpins bitwise operations, networking subnetting, and low-level debugging.",
+    "roadmapDescription": "Binary, hexadecimal, bits, bytes, number conversions.",
+    "keyTopics": [
+      "decimal (base-10)",
+      "binary (base-2)",
+      "octal (base-8)",
+      "hexadecimal (base-16)",
+      "positional value systems",
+      "number base conversions",
+      "binary arithmetic foundations"
+    ],
+    "videoScope": "Complete Introduction",
+    "colour": "#34d399",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

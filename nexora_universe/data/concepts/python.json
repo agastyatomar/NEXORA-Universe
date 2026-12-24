@@ -2325,5 +2325,66 @@
       "answer": 0,
       "why": "files: A readable, general-purpose language for scripting, backend, data, and AI"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Python full course tutorial for beginners",
+    "primary": {
+      "id": "rfscVS0vtbw",
+      "title": "Learn Python - Full Course for Beginners [Tutorial]",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "2h 02m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "embed": "https://www.youtube-nocookie.com/embed/rfscVS0vtbw",
+      "thumbnail": "https://i.ytimg.com/vi/rfscVS0vtbw/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "With over 49 million views, Mike Dane's Python full course on freeCodeCamp.org is one of the most widely completed programming introductions on the internet. It guides absolute beginners from installing Python and writing their first script through variables, collections, functions, control flow, and loops. Later chapters advance into error handling, reading and writing external files, importing modules, and object-oriented programming with classes and inheritance. Its clear step-by-step teaching style makes it an ideal bedrock for scripting, backend web development, and algorithmic problem solving.",
+      "topics": [
+        "Python setup",
+        "variables and data types",
+        "strings and numbers",
+        "lists and dictionaries",
+        "functions",
+        "conditionals and loops",
+        "error handling",
+        "file I/O",
+        "modules",
+        "classes and OOP"
+      ]
+    },
+    "alternate": {
+      "id": "ERCMXc8x7mc",
+      "title": "Python Tutorial for Beginners - Full Course (with Notes & Practice Questions)",
+      "channel": "Apna College",
+      "durationSec": 37491,
+      "url": "https://www.youtube.com/watch?v=ERCMXc8x7mc",
+      "embed": "https://www.youtube-nocookie.com/embed/ERCMXc8x7mc",
+      "thumbnail": "https://i.ytimg.com/vi/ERCMXc8x7mc/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "10h 24m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "With over 49 million views, Mike Dane's Python full course on freeCodeCamp.org is one of the most widely completed programming introductions on the internet. It guides absolute beginners from installing Python and writing their first script through variables, collections, functions, control flow, and loops. Later chapters advance into error handling, reading and writing external files, importing modules, and object-oriented programming with classes and inheritance. Its clear step-by-step teaching style makes it an ideal bedrock for scripting, backend web development, and algorithmic problem solving.",
+    "roadmapDescription": "Syntax, advanced programming, OOP, modules, files, virtual environments, scripting.",
+    "keyTopics": [
+      "Python setup",
+      "variables and data types",
+      "strings and numbers",
+      "lists and dictionaries",
+      "functions",
+      "conditionals and loops",
+      "error handling",
+      "file I/O",
+      "modules",
+      "classes and OOP"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#ffb84d",
+    "phase": "Phase 2 — Programming & Core CS"
+  }
 }

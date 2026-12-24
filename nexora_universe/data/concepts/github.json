@@ -605,5 +605,58 @@
       "answer": 0,
       "why": "Repositories: Host Git repos, review pull requests, and automate workflows with the community"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "GitHub full course for beginners tutorial",
+    "primary": {
+      "id": "0PbxpIao_EU",
+      "title": "GitHub Actions Tutorial for Beginners – CI/CD Pipeline from Scratch (2026)",
+      "channel": "Thetips4you",
+      "durationSec": 0,
+      "durationLabel": "2h 31m",
+      "scope": "Beginner to Practical",
+      "url": "https://www.youtube.com/watch?v=0PbxpIao_EU",
+      "embed": "https://www.youtube-nocookie.com/embed/0PbxpIao_EU",
+      "thumbnail": "https://i.ytimg.com/vi/0PbxpIao_EU/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This 2026 GitHub Actions tutorial teaches developers how to automate build, test, and deployment workflows directly inside GitHub repositories with zero prior DevOps experience. Learners build a working CI/CD pipeline triggered automatically on repository pushes, explore reusable actions from the GitHub Actions Marketplace, and configure scheduled triggers with cron expressions. It complements core Git collaboration skills by showing how modern teams automate quality checks and releases on GitHub.",
+      "topics": [
+        "GitHub Actions fundamentals",
+        "YAML workflows",
+        "automated builds on push",
+        "testing and deployment pipelines",
+        "Actions Marketplace",
+        "scheduled cron triggers"
+      ]
+    },
+    "alternate": {
+      "id": "ZbrufHI9l7o",
+      "title": "GitHub Full Course | for Beginners 2026",
+      "channel": "Website Learners",
+      "durationSec": 2282,
+      "url": "https://www.youtube.com/watch?v=ZbrufHI9l7o",
+      "embed": "https://www.youtube-nocookie.com/embed/ZbrufHI9l7o",
+      "thumbnail": "https://i.ytimg.com/vi/ZbrufHI9l7o/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "38m 02s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This 2026 GitHub Actions tutorial teaches developers how to automate build, test, and deployment workflows directly inside GitHub repositories with zero prior DevOps experience. Learners build a working CI/CD pipeline triggered automatically on repository pushes, explore reusable actions from the GitHub Actions Marketplace, and configure scheduled triggers with cron expressions. It complements core Git collaboration skills by showing how modern teams automate quality checks and releases on GitHub.",
+    "roadmapDescription": "Pull requests, issues, Actions, collaboration.",
+    "keyTopics": [
+      "GitHub Actions fundamentals",
+      "YAML workflows",
+      "automated builds on push",
+      "testing and deployment pipelines",
+      "Actions Marketplace",
+      "scheduled cron triggers"
+    ],
+    "videoScope": "Beginner to Practical",
+    "colour": "#a3e635",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

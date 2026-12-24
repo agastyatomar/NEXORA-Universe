@@ -1239,5 +1239,60 @@
       "answer": 2,
       "why": "scripting: The operating system powering servers, containers, Android, and supercomputers"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Linux tutorial for beginners full course bash",
+    "primary": {
+      "id": "SjQmo5tJB4c",
+      "title": "Linux Command Line Full Course | Beginners To Experts",
+      "channel": "CodeWithHarry",
+      "durationSec": 0,
+      "durationLabel": "2h 27m",
+      "scope": "Beginners to Experts",
+      "url": "https://www.youtube.com/watch?v=SjQmo5tJB4c",
+      "embed": "https://www.youtube-nocookie.com/embed/SjQmo5tJB4c",
+      "thumbnail": "https://i.ytimg.com/vi/SjQmo5tJB4c/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This full Linux command-line course guides learners from setting up Ubuntu Linux on VirtualBox in Windows (00:00:01) to mastering essential terminal navigation and shell commands. Starting with core commands like ls (00:24:36), it builds fluency manipulating files, directories, and Linux environments directly from the CLI. Its beginner-to-expert framing supports developers transitioning from GUI workflows to managing Linux servers, containers, and DevOps tooling throughout Phase 4.",
+      "topics": [
+        "Ubuntu Linux installation on VirtualBox",
+        "ls and filesystem navigation",
+        "Linux commands",
+        "file management",
+        "permissions",
+        "shell workflows",
+        "command-line mastery"
+      ]
+    },
+    "alternate": {
+      "id": "e01GGTKmtpc",
+      "title": "Linux For DevOps In One Shot | Complete Beginners to Advanced Linux (Hindi)",
+      "channel": "TrainWithShubham",
+      "durationSec": 20760,
+      "url": "https://www.youtube.com/watch?v=e01GGTKmtpc",
+      "embed": "https://www.youtube-nocookie.com/embed/e01GGTKmtpc",
+      "thumbnail": "https://i.ytimg.com/vi/e01GGTKmtpc/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "5h 46m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This full Linux command-line course guides learners from setting up Ubuntu Linux on VirtualBox in Windows (00:00:01) to mastering essential terminal navigation and shell commands. Starting with core commands like ls (00:24:36), it builds fluency manipulating files, directories, and Linux environments directly from the CLI. Its beginner-to-expert framing supports developers transitioning from GUI workflows to managing Linux servers, containers, and DevOps tooling throughout Phase 4.",
+    "roadmapDescription": "Commands, files, permissions, pipes, scripting.",
+    "keyTopics": [
+      "Ubuntu Linux installation on VirtualBox",
+      "ls and filesystem navigation",
+      "Linux commands",
+      "file management",
+      "permissions",
+      "shell workflows",
+      "command-line mastery"
+    ],
+    "videoScope": "Beginners to Experts",
+    "colour": "#a3e635",
+    "phase": "Phase 4 — Systems, DevOps & Cloud"
+  }
 }

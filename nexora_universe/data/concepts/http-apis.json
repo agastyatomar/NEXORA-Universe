@@ -1078,5 +1078,66 @@
       "answer": 0,
       "why": "REST design: How clients and servers exchange structured data over HTTP"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "REST API HTTP full course for beginners",
+    "primary": {
+      "id": "2JYT5f2isg4",
+      "title": "Full HTTP Networking Course – Fetch and REST APIs in JavaScript",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 18528,
+      "durationLabel": "5h 08m",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=2JYT5f2isg4",
+      "embed": "https://www.youtube-nocookie.com/embed/2JYT5f2isg4",
+      "thumbnail": "https://i.ytimg.com/vi/2JYT5f2isg4/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by Lane Wagner of Boot.dev and published on freeCodeCamp, this interactive-style course teaches the HTTP protocol deeply through more than 80 coding exercises and quizzes in JavaScript. Learners master how HTTP requests and responses work—methods, headers, status codes, JSON payloads, and RESTful conventions—by connecting to a live RESTful server using the Fetch API. To tie every concept together, the course culminates in building a real web crawler using Node.js. It provides hands-on protocol mastery tailored to backend and full-stack developers.",
+      "topics": [
+        "HTTP protocol fundamentals",
+        "URLs",
+        "DNS",
+        "HTTP methods",
+        "status codes",
+        "headers",
+        "JSON",
+        "RESTful API design",
+        "Fetch API in JavaScript",
+        "building a Node.js web crawler"
+      ]
+    },
+    "alternate": {
+      "id": "qgZiUvV41TI",
+      "title": "HTTP crash course | HTTP Methods | HTTP headers",
+      "channel": "Chai aur Code",
+      "durationSec": 1459,
+      "url": "https://www.youtube.com/watch?v=qgZiUvV41TI",
+      "embed": "https://www.youtube-nocookie.com/embed/qgZiUvV41TI",
+      "thumbnail": "https://i.ytimg.com/vi/qgZiUvV41TI/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "24m 19s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by Lane Wagner of Boot.dev and published on freeCodeCamp, this interactive-style course teaches the HTTP protocol deeply through more than 80 coding exercises and quizzes in JavaScript. Learners master how HTTP requests and responses work—methods, headers, status codes, JSON payloads, and RESTful conventions—by connecting to a live RESTful server using the Fetch API. To tie every concept together, the course culminates in building a real web crawler using Node.js. It provides hands-on protocol mastery tailored to backend and full-stack developers.",
+    "roadmapDescription": "Methods, status codes, headers, REST, JSON, authentication.",
+    "keyTopics": [
+      "HTTP protocol fundamentals",
+      "URLs",
+      "DNS",
+      "HTTP methods",
+      "status codes",
+      "headers",
+      "JSON",
+      "RESTful API design",
+      "Fetch API in JavaScript",
+      "building a Node.js web crawler"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#22d3ee",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

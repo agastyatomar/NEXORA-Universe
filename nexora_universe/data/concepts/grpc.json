@@ -442,5 +442,58 @@
       "answer": 2,
       "why": "Code generation: High-performance RPC using HTTP/2 and Protocol Buffers contracts"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "gRPC and Protobuf full tutorial",
+    "primary": {
+      "id": "Yw4rkaTc0f8",
+      "title": "gRPC Crash Course - Modes, Examples, Pros & Cons and more",
+      "channel": "Hussein Nasser",
+      "durationSec": 0,
+      "durationLabel": "2h 39m",
+      "scope": "Crash Course",
+      "url": "https://www.youtube.com/watch?v=Yw4rkaTc0f8",
+      "embed": "https://www.youtube-nocookie.com/embed/Yw4rkaTc0f8",
+      "thumbnail": "https://i.ytimg.com/vi/Yw4rkaTc0f8/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Hussein Nasser's gRPC crash course unpacks how Google's high-performance RPC framework enables strongly typed, low-latency communication between microservices. It covers gRPC's core execution modes—unary, server streaming, client streaming, and bidirectional streaming—alongside concrete examples illustrating service contracts and Protocol Buffers serialization. The tutorial also evaluates practical trade-offs, showing when gRPC excels over REST/JSON and where browser compatibility or debugging complexity creates friction. It fits the roadmap's 10-level gRPC/Protobuf overview cleanly.",
+      "topics": [
+        "gRPC architecture",
+        "HTTP/2 foundation",
+        "Protocol Buffers contracts",
+        "unary and streaming RPC modes",
+        "practical code examples",
+        "pros and cons vs REST"
+      ]
+    },
+    "alternate": {
+      "id": "UbbEBUg-3XU",
+      "title": "Spring Boot + gRPC Crash Course | Build Ultra-Fast Microservices 🚀",
+      "channel": "Java Techie",
+      "durationSec": 10452,
+      "url": "https://www.youtube.com/watch?v=UbbEBUg-3XU",
+      "embed": "https://www.youtube-nocookie.com/embed/UbbEBUg-3XU",
+      "thumbnail": "https://i.ytimg.com/vi/UbbEBUg-3XU/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "2h 54m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Hussein Nasser's gRPC crash course unpacks how Google's high-performance RPC framework enables strongly typed, low-latency communication between microservices. It covers gRPC's core execution modes—unary, server streaming, client streaming, and bidirectional streaming—alongside concrete examples illustrating service contracts and Protocol Buffers serialization. The tutorial also evaluates practical trade-offs, showing when gRPC excels over REST/JSON and where browser compatibility or debugging complexity creates friction. It fits the roadmap's 10-level gRPC/Protobuf overview cleanly.",
+    "roadmapDescription": "Contracts, RPC, streaming concepts.",
+    "keyTopics": [
+      "gRPC architecture",
+      "HTTP/2 foundation",
+      "Protocol Buffers contracts",
+      "unary and streaming RPC modes",
+      "practical code examples",
+      "pros and cons vs REST"
+    ],
+    "videoScope": "Crash Course",
+    "colour": "#22d3ee",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

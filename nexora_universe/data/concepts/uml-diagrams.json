@@ -380,5 +380,56 @@
       "answer": 1,
       "why": "Flowcharts: Visual modeling of classes, sequences, and system flows"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "UML diagrams full tutorial for beginners",
+    "primary": {
+      "id": "WnMQ8HlmeXc",
+      "title": "UML Diagrams Full Course (Unified Modeling Language)",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 6091,
+      "durationLabel": "1h 41m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=WnMQ8HlmeXc",
+      "embed": "https://www.youtube-nocookie.com/embed/WnMQ8HlmeXc",
+      "thumbnail": "https://i.ytimg.com/vi/WnMQ8HlmeXc/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Created by Ave Coders and distributed by freeCodeCamp.org, this full UML course teaches developers how to visualize software architecture and databases clearly. It introduces standard Unified Modeling Language notation across the most widely used diagram types in industry. Step-by-step walkthroughs show how to read and construct diagrams that communicate class relationships, object interactions, and process flows across engineering teams. Mastering these visuals accelerates both system design interviews and technical documentation. It directly covers the roadmap's diagramming goals.",
+      "topics": [
+        "Unified Modeling Language notation",
+        "structural and behavioral diagrams",
+        "class diagrams",
+        "sequence diagrams",
+        "database and system design visualization"
+      ]
+    },
+    "alternate": {
+      "id": "nPJyyO9pb5s",
+      "title": "What is UML Diagrams | Class & Sequence Diagrams with Real Examples",
+      "channel": "Coder Army",
+      "durationSec": 4330,
+      "url": "https://www.youtube.com/watch?v=nPJyyO9pb5s",
+      "embed": "https://www.youtube-nocookie.com/embed/nPJyyO9pb5s",
+      "thumbnail": "https://i.ytimg.com/vi/nPJyyO9pb5s/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 12m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Created by Ave Coders and distributed by freeCodeCamp.org, this full UML course teaches developers how to visualize software architecture and databases clearly. It introduces standard Unified Modeling Language notation across the most widely used diagram types in industry. Step-by-step walkthroughs show how to read and construct diagrams that communicate class relationships, object interactions, and process flows across engineering teams. Mastering these visuals accelerates both system design interviews and technical documentation. It directly covers the roadmap's diagramming goals.",
+    "roadmapDescription": "Flowcharts, sequence diagrams, class diagrams.",
+    "keyTopics": [
+      "Unified Modeling Language notation",
+      "structural and behavioral diagrams",
+      "class diagrams",
+      "sequence diagrams",
+      "database and system design visualization"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#f59e0b",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

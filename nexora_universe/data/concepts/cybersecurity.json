@@ -754,5 +754,60 @@
       "answer": 3,
       "why": "Patch management: Protect systems and data using the CIA triad and safe practices"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "cybersecurity full course for beginners",
+    "primary": {
+      "id": "ug8W0sFiVJo",
+      "title": "Hands-On Cybersecurity and Ethical Hacking – Full Course",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 0,
+      "durationLabel": "15m 41s",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=ug8W0sFiVJo",
+      "embed": "https://www.youtube-nocookie.com/embed/ug8W0sFiVJo",
+      "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Published on freeCodeCamp in 2026, this full-length cybersecurity and ethical hacking course blends foundational security theory with practical, hands-on demonstrations. It introduces core threat models, how attackers probe and compromise systems, and how defenders apply safe practices and layered controls to reduce risk. Rather than staying purely abstract, learners see real tooling and techniques applied methodically from initial assessment through remediation principles. It builds a solid security mindset for developers entering Phase 3.",
+      "topics": [
+        "Cybersecurity fundamentals",
+        "threat landscape",
+        "defensive principles",
+        "ethical hacking methodology",
+        "reconnaissance",
+        "vulnerability assessment",
+        "hands-on security labs"
+      ]
+    },
+    "alternate": {
+      "id": "hOQTPFjMitU",
+      "title": "Cybersecurity Full Course 2027 [FREE] | Complete Cyber Security Training for Beginners | Simplilearn",
+      "channel": "Simplilearn",
+      "durationSec": 72247,
+      "url": "https://www.youtube.com/watch?v=hOQTPFjMitU",
+      "embed": "https://www.youtube-nocookie.com/embed/hOQTPFjMitU",
+      "thumbnail": "https://i.ytimg.com/vi/hOQTPFjMitU/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "20h 04m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Published on freeCodeCamp in 2026, this full-length cybersecurity and ethical hacking course blends foundational security theory with practical, hands-on demonstrations. It introduces core threat models, how attackers probe and compromise systems, and how defenders apply safe practices and layered controls to reduce risk. Rather than staying purely abstract, learners see real tooling and techniques applied methodically from initial assessment through remediation principles. It builds a solid security mindset for developers entering Phase 3.",
+    "roadmapDescription": "Threats, CIA triad, safe practices.",
+    "keyTopics": [
+      "Cybersecurity fundamentals",
+      "threat landscape",
+      "defensive principles",
+      "ethical hacking methodology",
+      "reconnaissance",
+      "vulnerability assessment",
+      "hands-on security labs"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#fb7185",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

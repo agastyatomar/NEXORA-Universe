@@ -502,5 +502,60 @@
       "answer": 0,
       "why": "Derived state: Predictable shared state across components and pages"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "state management in React Redux tutorial",
+    "primary": {
+      "id": "5yEG6GhoJBs",
+      "title": "Redux - Complete Tutorial (with Redux Toolkit)",
+      "channel": "Cosden Solutions",
+      "durationSec": 0,
+      "durationLabel": "1h 10m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=5yEG6GhoJBs",
+      "embed": "https://www.youtube-nocookie.com/embed/5yEG6GhoJBs",
+      "thumbnail": "https://i.ytimg.com/vi/5yEG6GhoJBs/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "Cosden Solutions delivers a crisp, modern guide to predictable global state management using Redux Toolkit. It starts by clarifying when applications outgrow local component state and need a centralized store. Step by step, learners configure stores, define slices and reducers, and dispatch actions with minimal boilerplate compared to legacy Redux. The architectural principles—single source of truth, immutable updates, and selector-based reads—transfer smoothly to lighter alternatives like Zustand and Pinia. It serves as an ideal core tutorial for Concept 114.",
+      "topics": [
+        "Global state architecture",
+        "Redux store",
+        "slices and reducers",
+        "actions",
+        "Redux Toolkit (RTK) modern patterns",
+        "avoiding boilerplate",
+        "React state integration"
+      ]
+    },
+    "alternate": {
+      "id": "JZQWKYjfZlQ",
+      "title": "Introduction to Redux | Complete React Course in Hindi #73",
+      "channel": "CodeWithHarry",
+      "durationSec": 529,
+      "url": "https://www.youtube.com/watch?v=JZQWKYjfZlQ",
+      "embed": "https://www.youtube-nocookie.com/embed/JZQWKYjfZlQ",
+      "thumbnail": "https://i.ytimg.com/vi/JZQWKYjfZlQ/hqdefault.jpg",
+      "language": "Hindi / Hinglish",
+      "durationLabel": "8m 49s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "Cosden Solutions delivers a crisp, modern guide to predictable global state management using Redux Toolkit. It starts by clarifying when applications outgrow local component state and need a centralized store. Step by step, learners configure stores, define slices and reducers, and dispatch actions with minimal boilerplate compared to legacy Redux. The architectural principles—single source of truth, immutable updates, and selector-based reads—transfer smoothly to lighter alternatives like Zustand and Pinia. It serves as an ideal core tutorial for Concept 114.",
+    "roadmapDescription": "Redux, Zustand, Pinia concepts.",
+    "keyTopics": [
+      "Global state architecture",
+      "Redux store",
+      "slices and reducers",
+      "actions",
+      "Redux Toolkit (RTK) modern patterns",
+      "avoiding boilerplate",
+      "React state integration"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#67e8f9",
+    "phase": "Phase 6 — Engineering, Tools & Career"
+  }
 }

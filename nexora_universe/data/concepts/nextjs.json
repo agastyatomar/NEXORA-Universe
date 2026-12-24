@@ -1077,5 +1077,62 @@
       "answer": 3,
       "why": "Routing: React framework with file routing, SSR/SSG, and API routes"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "Next.js full course tutorial for beginners",
+    "primary": {
+      "id": "I1V9YWqRIeI",
+      "title": "Next.js 16 Full Course | Build and Deploy a Production-Ready Full Stack App",
+      "channel": "JavaScript Mastery",
+      "durationSec": 0,
+      "durationLabel": "1h 27m",
+      "scope": "Complete Course",
+      "url": "https://www.youtube.com/watch?v=I1V9YWqRIeI",
+      "embed": "https://www.youtube-nocookie.com/embed/I1V9YWqRIeI",
+      "thumbnail": "https://i.ytimg.com/vi/I1V9YWqRIeI/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "JavaScript Mastery's Next.js 16 full course guides developers through building and deploying a modern, production-ready full-stack application using the official React framework. It teaches core Next.js architectural concepts including file-based routing, server and client rendering strategies, data fetching, and full-stack backend integration. By working through an end-to-end application rather than isolated snippets, learners see how layout composition, optimization, and deployment fit together in practice. The October 2025 release ensures learners practice current Next.js patterns relevant to modern React development.",
+      "topics": [
+        "Next.js 16",
+        "App Router",
+        "routing",
+        "server-side rendering",
+        "static generation",
+        "data fetching",
+        "full-stack API routes",
+        "production deployment"
+      ]
+    },
+    "alternate": {
+      "id": "aEo95gIYYv4",
+      "title": "Next.js Series - Learn What Matters 1: Understanding Next.js",
+      "channel": "Sheryians Coding School",
+      "durationSec": 6168,
+      "url": "https://www.youtube.com/watch?v=aEo95gIYYv4",
+      "embed": "https://www.youtube-nocookie.com/embed/aEo95gIYYv4",
+      "thumbnail": "https://i.ytimg.com/vi/aEo95gIYYv4/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "1h 42m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "JavaScript Mastery's Next.js 16 full course guides developers through building and deploying a modern, production-ready full-stack application using the official React framework. It teaches core Next.js architectural concepts including file-based routing, server and client rendering strategies, data fetching, and full-stack backend integration. By working through an end-to-end application rather than isolated snippets, learners see how layout composition, optimization, and deployment fit together in practice. The October 2025 release ensures learners practice current Next.js patterns relevant to modern React development.",
+    "roadmapDescription": "Routing, SSR, SSG, data fetching, API routes, deployment.",
+    "keyTopics": [
+      "Next.js 16",
+      "App Router",
+      "routing",
+      "server-side rendering",
+      "static generation",
+      "data fetching",
+      "full-stack API routes",
+      "production deployment"
+    ],
+    "videoScope": "Complete Course",
+    "colour": "#38e0d8",
+    "phase": "Phase 1 — Web Foundations & Frontend"
+  }
 }

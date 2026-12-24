@@ -443,5 +443,56 @@
       "answer": 0,
       "why": "Reconnection: Persistent two-way communication over a single TCP connection"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "WebSockets full tutorial",
+    "primary": {
+      "id": "CzcfeL7ymbU",
+      "title": "WebSockets Beginners Tutorial with Socket.IO",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 4807,
+      "durationLabel": "1h 20m",
+      "scope": "Beginner to Practical",
+      "url": "https://www.youtube.com/watch?v=CzcfeL7ymbU",
+      "embed": "https://www.youtube-nocookie.com/embed/CzcfeL7ymbU",
+      "thumbnail": "https://i.ytimg.com/vi/CzcfeL7ymbU/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This focused freeCodeCamp tutorial introduces real-time web communication using WebSockets and Socket.IO. It contrasts traditional short-lived HTTP request-response cycles with persistent, full-duplex WebSocket connections that remain open for continuous data exchange between browser and server. Learners implement event-driven client-server communication step by step using Socket.IO, gaining practical insight into real-time apps like chat systems, live dashboards, and multiplayer updates.",
+      "topics": [
+        "Persistent bi-directional connections",
+        "WebSockets vs HTTP request-response",
+        "Socket.IO setup",
+        "event emission and listeners",
+        "real-time messaging use cases"
+      ]
+    },
+    "alternate": {
+      "id": "GmK_yV9_ccY",
+      "title": "From One Connection to One Million: WebSockets Explained with code",
+      "channel": "Chai aur Code",
+      "durationSec": 3257,
+      "url": "https://www.youtube.com/watch?v=GmK_yV9_ccY",
+      "embed": "https://www.youtube-nocookie.com/embed/GmK_yV9_ccY",
+      "thumbnail": "https://i.ytimg.com/vi/GmK_yV9_ccY/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "54m 17s",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This focused freeCodeCamp tutorial introduces real-time web communication using WebSockets and Socket.IO. It contrasts traditional short-lived HTTP request-response cycles with persistent, full-duplex WebSocket connections that remain open for continuous data exchange between browser and server. Learners implement event-driven client-server communication step by step using Socket.IO, gaining practical insight into real-time apps like chat systems, live dashboards, and multiplayer updates.",
+    "roadmapDescription": "Real-time communication, events, use cases.",
+    "keyTopics": [
+      "Persistent bi-directional connections",
+      "WebSockets vs HTTP request-response",
+      "Socket.IO setup",
+      "event emission and listeners",
+      "real-time messaging use cases"
+    ],
+    "videoScope": "Beginner to Practical",
+    "colour": "#22d3ee",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }

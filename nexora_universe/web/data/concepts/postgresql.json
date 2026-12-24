@@ -749,5 +749,66 @@
       "answer": 0,
       "why": "Window functions: A powerful open-source relational DB with JSONB and advanced SQL"
     }
-  ]
+  ],
+  "youtube": {
+    "query": "PostgreSQL full course tutorial for beginners",
+    "primary": {
+      "id": "qw--VYLpxG4",
+      "title": "Learn PostgreSQL Tutorial - Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "durationSec": 15574,
+      "durationLabel": "4h 19m",
+      "scope": "Full Course",
+      "url": "https://www.youtube.com/watch?v=qw--VYLpxG4",
+      "embed": "https://www.youtube-nocookie.com/embed/qw--VYLpxG4",
+      "thumbnail": "https://i.ytimg.com/vi/qw--VYLpxG4/hqdefault.jpg",
+      "language": "English",
+      "verified": true,
+      "roadmap": true,
+      "summary": "This flagship freeCodeCamp course provides a complete introduction to PostgreSQL, the industry-standard open-source object-relational database used in modern backends. Learners install PostgreSQL, navigate the psql command line, create tables, and populate realistic datasets using SQL import files. The course walks through querying, sorting, grouping, aggregations, constraints, joins, and relational modeling. It gives backend engineers practical command-line confidence in Postgres beyond generic SQL theory.",
+      "topics": [
+        "PostgreSQL installation",
+        "psql CLI",
+        "creating databases and tables",
+        "importing SQL data",
+        "SELECT/WHERE/ORDER BY",
+        "aggregates",
+        "GROUP BY",
+        "primary and foreign keys",
+        "joins",
+        "extensions"
+      ]
+    },
+    "alternate": {
+      "id": "o4Aa_kUqTAU",
+      "title": "Master PostgreSQL In 4 Hours: From Zero To Database Pro || Beginners Only Course",
+      "channel": "Knowledge 360",
+      "durationSec": 14550,
+      "url": "https://www.youtube.com/watch?v=o4Aa_kUqTAU",
+      "embed": "https://www.youtube-nocookie.com/embed/o4Aa_kUqTAU",
+      "thumbnail": "https://i.ytimg.com/vi/o4Aa_kUqTAU/hqdefault.jpg",
+      "language": "English",
+      "durationLabel": "4h 02m",
+      "verified": false
+    }
+  },
+  "videoTheory": {
+    "summary": "This flagship freeCodeCamp course provides a complete introduction to PostgreSQL, the industry-standard open-source object-relational database used in modern backends. Learners install PostgreSQL, navigate the psql command line, create tables, and populate realistic datasets using SQL import files. The course walks through querying, sorting, grouping, aggregations, constraints, joins, and relational modeling. It gives backend engineers practical command-line confidence in Postgres beyond generic SQL theory.",
+    "roadmapDescription": "Advanced SQL, JSONB, indexes, transactions.",
+    "keyTopics": [
+      "PostgreSQL installation",
+      "psql CLI",
+      "creating databases and tables",
+      "importing SQL data",
+      "SELECT/WHERE/ORDER BY",
+      "aggregates",
+      "GROUP BY",
+      "primary and foreign keys",
+      "joins",
+      "extensions"
+    ],
+    "videoScope": "Full Course",
+    "colour": "#60a5fa",
+    "phase": "Phase 3 — Backend, Databases, Networking & Security"
+  }
 }
