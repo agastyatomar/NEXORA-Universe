@@ -7,13 +7,20 @@
 > **Learn every computer concept — one concept at a time, from your first line of code to professional mastery.**
 
 [![Version](https://img.shields.io/badge/version-0.3.2-14b8a6)](pyproject.toml)
+[![Stars](https://img.shields.io/github/stars/agastyatomar/NEXORA-Universe?style=social)](https://github.com/agastyatomar/NEXORA-Universe/stargazers)
+[![Forks](https://img.shields.io/github/forks/agastyatomar/NEXORA-Universe?style=social)](https://github.com/agastyatomar/NEXORA-Universe/forks)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-0f766e)](https://python.org)
 [![120 concepts](https://img.shields.io/badge/concepts-120-7c6cff)](nexora_universe/data/catalog.json)
 [![2,797 levels](https://img.shields.io/badge/levels-2,797-ea580c)](nexora_universe/data/concepts)
 [![120 logos](https://img.shields.io/badge/real--logos-120-2563eb)](nexora_universe/web/logos)
 [![Live diagrams](https://img.shields.io/badge/live--diagrams-120-0f766e)](nexora_universe/web/js/diagrams.js)
+[![Pages](https://img.shields.io/badge/Pages-live-brightgreen)](https://agastyatomar.github.io/NEXORA-Universe/)
+[![Pages CI](https://img.shields.io/github/actions/workflow/status/agastyatomar/NEXORA-Universe/pages.yml?label=pages%20build)](.github/workflows/pages.yml)
+[![Integrity CI](https://img.shields.io/github/actions/workflow/status/agastyatomar/NEXORA-Universe/ci.yml?label=integrity%20ci)](.github/workflows/ci.yml)
+[![Android APK](https://img.shields.io/github/actions/workflow/status/agastyatomar/NEXORA-Android/build-apk.yml?label=android%20apk)](https://github.com/agastyatomar/NEXORA-Android)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0f766e)](LICENSE)
-[![Public PWA](https://img.shields.io/badge/PWA-live-brightgreen)](https://agastyatomar.github.io/NEXORA-Universe/)
+
+<img src="assets/social-preview.png" alt="NEXORA Universe — 120 concepts, 2,797 levels, 120 real logos, 120 live diagrams" width="100%" />
 
 **120 languages & technologies · 2,797 complete levels · 120 real MP4 lessons · 120 full-concept YouTube courses · 120 real logos · 120 live animated diagrams · 20 interactive simulations · 219 primary research links**
 
@@ -400,6 +407,21 @@ NEXORA-Universe/
 - Browser smoke tests (local live server + public GitHub Pages): **0 JS errors**
 - Fresh `pip install` from GitHub → `nexora --version` → **0.3.2**
 - GitHub Actions: **NEXORA-APK** (Android) + **Deploy NEXORA Universe to GitHub Pages** (public site) ✓
+
+---
+
+## 🤝 Grow the universe with us
+
+Want to help NEXORA become a top open-source learning repo?
+
+- ⭐ **Star & share** [the public app](https://agastyatomar.github.io/NEXORA-Universe/) (social cover: [`assets/social-preview.png`](assets/social-preview.png))
+- 🗺️ Follow the [Roadmap](docs/ROADMAP.md) — next up: 250 concepts, PyPI release, Hindi/Spanish UI, 50+ new live diagrams
+- 🛠️ [Contribute](CONTRIBUTING.md) a logo, live diagram, level, or translation — PRs welcome
+- 🎬 Use the **[Video] Replace / add a YouTube video** issue template: send a concept + link and we update the TXT + app
+- 💬 Join [Discussions](https://github.com/agastyatomar/NEXORA-Universe/discussions) for study groups and Show & Tell
+- 📜 [Code of Conduct](CODE_OF_CONDUCT.md) · [Security Policy](SECURITY.md) · [Cite this repo](CITATION.cff)
+
+<img src="https://api.star-history.com/svg?repos=agastyatomar/NEXORA-Universe&type=Date" alt="Star history" width="75%" />
 
 ---
 

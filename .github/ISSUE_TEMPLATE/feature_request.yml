@@ -1,0 +1,23 @@
+name: 🚀 Feature / concept request
+description: Propose a new concept, live diagram, simulation, or feature
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should we build?
+      description: New concept, better diagram, extra level, simulation, platform support...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter for learners?
+    validations:
+      required: true
+  - type: input
+    id: resources
+    attributes:
+      label: Helpful links (docs, YouTube, spec)
+      placeholder: "https://..."

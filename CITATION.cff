@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: NEXORA Universe
+message: If you use NEXORA Universe in your learning, teaching, or research, please cite it.
+type: software
+authors:
+  - given-names: Aadi
+    family-names: Tomar
+    alias: agastyatomar
+repository-code: https://github.com/agastyatomar/NEXORA-Universe
+url: https://agastyatomar.github.io/NEXORA-Universe/
+abstract: >-
+  NEXORA Universe is a local-first, offline-ready learning platform covering 120
+  computer concepts with 2,797 structured levels, 120 real concept logos,
+  120 live interactive SVG diagrams, full-concept YouTube courses, 20 simulations,
+  and a strict one-concept-at-a-time installer.
+keywords:
+  - education
+  - computer science
+  - interactive learning
+  - progressive web app
+  - offline-first
+license: MIT
+version: 0.3.2

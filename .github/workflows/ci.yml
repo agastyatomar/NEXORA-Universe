@@ -1,0 +1,41 @@
+name: NEXORA Universe Integrity CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: 120-concept integrity & JS check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify 120 concepts, logos, diagrams, videos, TXT & version sync
+        run: python scripts/validate.py
+
+      - name: Check JavaScript syntax
+        run: |
+          for f in nexora_universe/web/js/*.js nexora_universe/web/sw.js; do
+            node --check "$f" || exit 1
+          done
+          echo "All JS files parse cleanly"
+
+      - name: Verify README is generated from catalog
+        run: |
+          python scripts/build_readme.py
+          git diff --exit-code README.md || {
+            echo "README.md is out of date — run: python scripts/build_readme.py"
+            exit 1
+          }

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Discussions & study group
+    url: https://github.com/agastyatomar/NEXORA-Universe/discussions
+    about: Ask questions, share your progress, or propose big ideas.
+  - name: 🌐 Live public app
+    url: https://agastyatomar.github.io/NEXORA-Universe/
+    about: Try the app before filing an issue.

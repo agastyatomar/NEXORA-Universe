@@ -12,6 +12,7 @@ const CORE = [
   './js/learn.js',
   './manifest.webmanifest',
   './icons/icon.svg',
+  './og-image.png',
   './data/catalog.json',
   './data/youtube.json',
   './NEXORA-120-concepts-video-list.txt'

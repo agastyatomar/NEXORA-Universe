@@ -1,0 +1,24 @@
+name: 🎬 Replace / add a YouTube video
+description: Send a YouTube link for any concept number and we'll update the TXT + app
+title: "[Video] "
+labels: ["video"]
+body:
+  - type: input
+    id: concept
+    attributes:
+      label: Concept number or ID
+      placeholder: "3 or html"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: YouTube link
+      placeholder: "https://www.youtube.com/watch?v=..."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this video? (optional)
+      placeholder: "Better full-course explanation, Hindi/English, updated..."
