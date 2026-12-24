@@ -7,6 +7,8 @@
 > **Learn every computer concept — one concept at a time, from your first line of code to professional mastery.**
 
 [![Version](https://img.shields.io/badge/version-0.3.2-14b8a6)](pyproject.toml)
+[![Latest release](https://img.shields.io/github/v/release/agastyatomar/NEXORA-Universe?label=release&color=14b8a6)](https://github.com/agastyatomar/NEXORA-Universe/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/agastyatomar/NEXORA-Universe/total?color=7c6cff)](https://github.com/agastyatomar/NEXORA-Universe/releases)
 [![Stars](https://img.shields.io/github/stars/agastyatomar/NEXORA-Universe?style=social)](https://github.com/agastyatomar/NEXORA-Universe/stargazers)
 [![Forks](https://img.shields.io/github/forks/agastyatomar/NEXORA-Universe?style=social)](https://github.com/agastyatomar/NEXORA-Universe/forks)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-0f766e)](https://python.org)
@@ -357,7 +359,11 @@ python -m nexora_universe setup --phase 1
 python -m nexora_universe serve
 ```
 
-### Option 4 — install as an App (PWA)
+### Option 4 — download the offline ZIP (zero CLI)
+
+Grab [`NEXORA-Universe-v0.3.2-offline-web.zip`](https://github.com/agastyatomar/NEXORA-Universe/releases/latest) from Releases, unzip, and serve the `nexora_universe/web` folder with `python -m http.server 8777` — all 120 logos, live diagrams, MP4 lessons and levels work offline.
+
+### Option 5 — install as an App (PWA)
 
 Chrome/Edge → "Install App"; Android Chrome → "Add to Home screen"; Safari iOS → Share → "Add to Home Screen". Works offline after first load.
 
